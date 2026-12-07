@@ -1,0 +1,55 @@
+Welcome to your one commute deep dive on ITIL version 4.
+
+If you've ever sat through an outage call where nobody knows who owns the next action, this episode is for you. ITIL v4 is not about adding bureaucracy. At its best, it is about creating flow, reducing operational confusion, and keeping customer value at the center.
+
+Let's start with the origin story.
+
+ITIL started as guidance for consistent IT service management. Older versions were often implemented as rigid process catalogs. Teams ended up doing process theater: lots of forms, little value. ITIL v4 evolved to match modern delivery models, including Agile, DevOps, and cloud-native operations.
+
+The central shift is from process compliance to value co-creation. That phrase sounds abstract, so here is the practical interpretation. Your users care about outcomes: uptime, response time, trust, and fast restoration when things break. ITIL v4 gives you a system to organize people, technology, and practices around those outcomes.
+
+Now the core mechanism.
+
+At the top sits the Service Value System, or SVS. Think of this as the operating system for your service organization. It includes guiding principles, governance, service value chain activities, continual improvement, and the portfolio of practices.
+
+Inside that, the Service Value Chain is the workflow engine. Its activities are plan, improve, engage, design and transition, obtain and build, and deliver and support. You can combine these activities into value streams for specific services.
+
+Then we have the seven guiding principles. Focus on value. Start where you are. Progress iteratively with feedback. Collaborate and promote visibility. Think and work holistically. Keep it simple and practical. Optimize and automate.
+
+If you only remember two, remember focus on value and progress iteratively with feedback. Those two principles prevent ninety percent of failed framework rollouts.
+
+Let's make this concrete in an engineering workflow.
+
+For incident management, define severity levels tied to customer impact, not internal panic. Build a lightweight response playbook: incident commander, communications lead, and operations lead. During the incident, optimize for restoration, not root cause perfection. Afterward, run a blameless review and feed actions into problem management.
+
+For change enablement, classify changes by risk. Standard low-risk changes should be pre-approved and automated. High-risk changes require peer review and explicit rollback plans. The point is controlled speed, not slow safety theater.
+
+For problem management, track recurring incidents and debt patterns. Use known error records and prioritize fixes by service risk reduction.
+
+For continual improvement, maintain a small, visible backlog. Each item needs a hypothesis, expected impact, owner, and due date. If you can't measure it, don't call it improvement.
+
+Now, where does ITIL v4 sit relative to alternatives?
+
+COBIT is stronger at governance and enterprise controls, especially in regulated environments. ISO and IEC 20000 is a certifiable management system standard and works well when formal compliance is required. SRE, on the other hand, gives you reliability engineering mechanics like error budgets and service level objectives. In practice, many modern organizations blend them: ITIL for service management structure, SRE for reliability execution, and COBIT or ISO where governance requires it.
+
+Let's finish with a practical 30-day rollout plan.
+
+Week one: pick one service and map its value stream from request to resolution.
+Week two: implement clear incident severity, roles, and communication templates.
+Week three: split change types by risk and automate standard changes.
+Week four: launch a weekly improvement review with three metrics: mean time to restore, change failure rate, and customer-impacting incidents.
+
+Avoid these anti-patterns. Do not launch all practices at once. Do not create committees without ownership. Do not confuse documentation volume with operational maturity.
+
+Final synthesis.
+
+ITIL v4 works when treated as a decision framework, not a paperwork machine. Keep it lightweight. Tie every change to service outcomes. Combine governance with engineering telemetry. Build momentum through small wins.
+
+Your action checklist for today.
+One, choose one critical service.
+Two, define incident roles and severity by customer impact.
+Three, automate low-risk changes.
+Four, track three reliability metrics weekly.
+Five, run one improvement experiment every sprint.
+
+That's ITIL v4 in one commute. Save this episode, share it with your operations lead, and start with one value stream this week.

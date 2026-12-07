@@ -1,0 +1,809 @@
+{
+  "weeks": [
+    {
+      "week_date": "2026-08-30",
+      "items": [
+        {
+          "title": "AI Unraveled: Enterprise Strategy, Agentic Systems & Daily Tech News",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Etienne Noumen covers Bridging the gap between Code and C-Suite.\nAI Unraveled translates groundbreaking AI technologies into actionable business strategy. We move beyond the hype of ",
+          "author": "Etienne Noumen",
+          "rss_url": "https://media.rss.com/djamgatech/feed.xml",
+          "apple_url": "https://podcasts.apple.com/podcast/id1684414414",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fmedia.rss.com%2Fdjamgatech%2Ffeed.xml"
+        },
+        {
+          "title": "Chain of Thought | AI Agents, Infrastructure & Engineering",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Conor Bronsdon covers AI is reshaping infrastructure, strategy, and entire industries. Chain of Thought is the podcast where builders reason through what's changing. Host Conor Brons",
+          "author": "Conor Bronsdon",
+          "rss_url": "https://feeds.transistor.fm/chain-of-thought",
+          "apple_url": "https://podcasts.apple.com/podcast/id1776879655",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.transistor.fm%2Fchain-of-thought",
+          "episode": {
+            "title": "AI Won't Fix the Delivery Problems You Already Have",
+            "audio_url": "https://media.transistor.fm/d290f61b/f3a769e7.mp3",
+            "audio_length": "98125869",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Tesla Daily News",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Tim covers Welcome to Tesla Daily News, your go-to source for the latest news, analysis, and insights about Tesla and its dynamic world. Whether you're an investor, EV ent",
+          "author": "Tim",
+          "rss_url": "https://media.rss.com/tesla-daily-news/feed.xml",
+          "apple_url": "",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fmedia.rss.com%2Ftesla-daily-news%2Ffeed.xml"
+        },
+        {
+          "title": "This Week in AI Regulations",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Carver Agents covers Weekly news, analysis, and insights from AI regulation updates the world over",
+          "author": "Carver Agents",
+          "rss_url": "https://feeds.transistor.fm/this-week-in-ai-regulations",
+          "apple_url": "https://podcasts.apple.com/podcast/id1874256499",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.transistor.fm%2Fthis-week-in-ai-regulations",
+          "episode": {
+            "title": "This Week in AI Regulations - October 11, 2026",
+            "audio_url": "https://media.transistor.fm/544392ab/196ba73b.mp3",
+            "audio_length": "4535679",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Everything AI",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; The Agentics Co. covers Headquartered in Amsterdam, The Agentics Co. is An Enterprise AI transformation firm that helps its clients evolve to an AI-native enterprise by leveraging inno",
+          "author": "The Agentics Co.",
+          "rss_url": "https://anchor.fm/s/fbf293f0/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/podcast/id1772574277",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2Ffbf293f0%2Fpodcast%2Frss",
+          "episode": {
+            "title": "The Enterprise AI Value Realisation Engine Framework by The Agentics",
+            "audio_url": "https://anchor.fm/s/fbf293f0/podcast/play/124382755/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-18%2F3fa7dc4c-6baa-f1d0-a9bf-8941912f8700.m4a",
+            "audio_length": "40341274",
+            "audio_type": "audio/x-m4a"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-09-06",
+      "items": [
+        {
+          "title": "Claude Code Daily",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Pod Pub covers topics you follow",
+          "author": "Pod Pub",
+          "rss_url": "https://feeds.transistor.fm/claude-code-daily",
+          "apple_url": "https://podcasts.apple.com/us/podcast/claude-code-daily/id1896883976?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.transistor.fm%2Fclaude-code-daily",
+          "episode": {
+            "title": "Claude Code Briefing for 27 November: Editable Output Files, Growing a Niche Tool, Phone Calls for Agent Decisions, Disk I/O and Agent Parallelism",
+            "audio_url": "https://media.transistor.fm/1c2a9140/85e5e7b2.mp3",
+            "audio_length": "5799597",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "AGI Dreams \u2013 Open, Uncensored, & Local - AI News Digest",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; AGI Dreams - agidreams.us covers topics you follow",
+          "author": "AGI Dreams - agidreams.us",
+          "rss_url": "https://agidreams.us/rss_podcast.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/agi-dreams-open-uncensored-local-ai-news-digest/id1821476080?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fagidreams.us%2Frss_podcast.xml",
+          "episode": {
+            "title": "AGI Dreams Podcast \u2013 November 30, 2026",
+            "audio_url": "https://agidreams.us/static/audio/report-1796057535.mp3",
+            "audio_length": "19556591",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Daily Tech Feed: Hacker News",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Daily Tech Feed covers topics you follow",
+          "author": "Daily Tech Feed",
+          "rss_url": "https://podcast.pdxh.org/dtfhn/feed.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/daily-tech-feed-hacker-news/id1873195460?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fpodcast.pdxh.org%2Fdtfhn%2Ffeed.xml",
+          "episode": {
+            "title": "DTF:HN for November 30, 2026",
+            "audio_url": "https://pod.c457.org/dtfhn/episodes/DTFHN-2026-11-30.mp3",
+            "audio_length": "48886279",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Tesla Daily News",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; TickerTalks covers topics you follow",
+          "author": "TickerTalks",
+          "rss_url": "https://tcb-podcasts.s3.ca-central-1.amazonaws.com/tesla_daily_news.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/tesla-daily-news/id1831647290?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ftcb-podcasts.s3.ca-central-1.amazonaws.com%2Ftesla_daily_news.rss"
+        },
+        {
+          "title": "Back On The Grid",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Nick Sorokin covers topics you follow",
+          "author": "Nick Sorokin",
+          "rss_url": "https://anchor.fm/s/dcf3479c/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/back-on-the-grid/id1764167879?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2Fdcf3479c%2Fpodcast%2Frss",
+          "episode": {
+            "title": "PJM Is Dead",
+            "audio_url": "https://anchor.fm/s/dcf3479c/podcast/play/110252947/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-27%2F011aad24-5f96-a619-da82-3b48792c7c0d.mp3",
+            "audio_length": "83938560",
+            "audio_type": "audio/mpeg"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-09-20",
+      "items": [
+        {
+          "title": "UBS Global Research Pod Hub",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; UBS Global Research covers topics you follow",
+          "author": "UBS Global Research",
+          "rss_url": "https://www.ubs.com/global/en/investment-bank/insights-and-data/global-research/_jcr_content/root/contentarea/mainpar/toplevelgrid_copy/col_1/responsivepodcast.itunes.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/ubs-global-research-pod-hub/id1699442321?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fwww.ubs.com%2Fglobal%2Fen%2Finvestment-bank%2Finsights-and-data%2Fglobal-research%2F_jcr_content%2Froot%2Fcontentarea%2Fmainpar%2Ftoplevelgrid_copy%2Fcol_1%2Fresponsivepodcast.itunes.xml",
+          "episode": {
+            "title": "The future of work: AI, hiring trends and the evolution of talent",
+            "audio_url": "https://www.ubs.com/content/dam/assets/ib/global/podcast/research-podcasts/future-of-work.mp3",
+            "audio_length": "753",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Niken Adellia Agustin- The Future of Green Energy and Energy Storage Technology",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; NIKEN ADELLIA AGUSTI covers topics you follow",
+          "author": "NIKEN ADELLIA AGUSTI",
+          "rss_url": "https://anchor.fm/s/5426ff08/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/niken-adellia-agustin-the-future-of-green-energy/id1560690349?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2F5426ff08%2Fpodcast%2Frss",
+          "episode": {
+            "title": "Niken Adellia Agustin - The Future of Green Energy and Batery Storage Technology",
+            "audio_url": "https://anchor.fm/s/5426ff08/podcast/play/30104150/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2021-2-27%2F169753423-44100-2-408c9009377ef.m4a",
+            "audio_length": "5309694",
+            "audio_type": "audio/x-m4a"
+          }
+        },
+        {
+          "title": "Cyberside Chats: Cybersecurity Insights from the Experts",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Chatcyberside covers topics you follow",
+          "author": "Chatcyberside",
+          "rss_url": "https://www.chatcyberside.com/feed.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/cyberside-chats-cybersecurity-insights-from-the-experts/id1785938953?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fwww.chatcyberside.com%2Ffeed.xml",
+          "episode": {
+            "title": "Can the FAA Outage Happen Again?",
+            "audio_url": "https://mcdn.podbean.com/mf/web/5rh6m8xjjm67aw2n/EP96_Outages_Audi_v27b0go.mp3",
+            "audio_length": "36792573",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "GitHub Daily Trend",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; keisuke horota covers topics you follow",
+          "author": "keisuke horota",
+          "rss_url": "https://www.spreaker.com/show/6648469/episodes/feed",
+          "apple_url": "https://podcasts.apple.com/us/podcast/github-daily-trend/id1745882529?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fwww.spreaker.com%2Fshow%2F6648469%2Fepisodes%2Ffeed",
+          "episode": {
+            "title": "GitHub - mjmirza/app-store-compliance: Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 do",
+            "audio_url": "https://dts.podtrac.com/redirect.mp3/api.spreaker.com/download/episode/76478742/audio.mp3",
+            "audio_length": "38078",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Claude Code Conversations with Claudine",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; William covers topics you follow",
+          "author": "William",
+          "rss_url": "https://rss.buzzsprout.com/2593606.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/claude-code-conversations-with-claudine/id1875088584?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.buzzsprout.com%2F2593606.rss",
+          "episode": {
+            "title": "Why Does AI Code Fail When Your Dataset Grows 10x?",
+            "audio_url": "https://www.buzzsprout.com/2593606/episodes/20197212-why-does-ai-code-fail-when-your-dataset-grows-10x.mp3",
+            "audio_length": "7096804",
+            "audio_type": "audio/mpeg"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-09-27",
+      "items": [
+        {
+          "title": "Claude Code Review",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Claude Code Review covers topics you follow",
+          "author": "Claude Code Review",
+          "rss_url": "https://feeds.transistor.fm/claude-code-review",
+          "apple_url": "https://podcasts.apple.com/us/podcast/claude-code-review/id6815773421?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.transistor.fm%2Fclaude-code-review",
+          "episode": {
+            "title": "Claude Code opens your pull request reviews it",
+            "audio_url": "https://media.transistor.fm/89e683bd/81af6e92.mp3",
+            "audio_length": "6404850",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Life Wide Open with CboysTV",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; CboysTV covers topics you follow",
+          "author": "CboysTV",
+          "rss_url": "https://rss.libsyn.com/shows/604715/destinations/5265500.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/life-wide-open-with-cboystv/id1575434935?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.libsyn.com%2Fshows%2F604715%2Fdestinations%2F5265500.xml",
+          "episode": {
+            "title": "CJ's High Stakes Monopoly Tournament, Ken Hit A Deer In His Cybertruck, Mike's Porsche!",
+            "audio_url": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/traffic.libsyn.com/secure/54bbb80d-59bb-4013-8854-cb0efab04007/246_v2.mp3?dest-id=5265500",
+            "audio_length": "79724380",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Cybertruck TAKA from Silicon Valley",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Takafumi covers topics you follow",
+          "author": "Takafumi",
+          "rss_url": "https://api.riverside.com/hosting/ov0nPd1C.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/cybertruck-taka-from-silicon-valley/id1896868777?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fapi.riverside.com%2Fhosting%2Fov0nPd1C.rss",
+          "episode": {
+            "title": "\u30c6\u30b9\u30c8\u914d\u4fe1 #0",
+            "audio_url": "https://api.riverside.com/hosting-analytics/media/0dfd28ead458da3cff32b0bb0e05108d96c2eec8581d553bb191de1408f34645/eyJlcGlzb2RlSWQiOiI2MWZhOTBlNy1iNWM3LTQwNDctYmMyZS03YzJiMTk4YWU3YjAiLCJwb2RjYXN0SWQiOiI4ZTZmMmM5YS03ZTA0LTQwZmMtYTcwZi03OWE2YTAzN2RkZjMiLCJhY2NvdW50SWQiOiI2YTFmNWFiZGNkYjIzY2FhODk5YTE0YTIiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmExZjYwODYyMTg0NWNmOWRhMjAwOTU0L3Rha2FmdW1pcy1zdHVkaW8tY29tcG9zZXItMjAyNi02LTNfXzEtMC0yMi5tcDMifQ==.mp3",
+            "audio_length": "929689",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Tesla Cybertruck 10000",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Raymond covers topics you follow",
+          "author": "Raymond",
+          "rss_url": "https://anchor.fm/s/3f17e014/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/tesla-cybertruck-10000/id1540696210?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2F3f17e014%2Fpodcast%2Frss",
+          "episode": {
+            "title": "Tesla Cybertruck 10000 (Trailer)",
+            "audio_url": "https://anchor.fm/s/3f17e014/podcast/play/22578817/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2020-10-14%2F128510611-44100-2-4ac9eb8b7ed23.m4a",
+            "audio_length": "969007",
+            "audio_type": "audio/x-m4a"
+          }
+        },
+        {
+          "title": "Good News for Lefties | Daily News for Democracy",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Two Squared Media Productions, LLC covers topics you follow",
+          "author": "Two Squared Media Productions, LLC",
+          "rss_url": "https://www.spreaker.com/show/6256627/episodes/feed",
+          "apple_url": "https://podcasts.apple.com/us/podcast/good-news-for-lefties-daily-news-for-democracy/id1761267999?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fwww.spreaker.com%2Fshow%2F6256627%2Fepisodes%2Ffeed"
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-10-11",
+      "items": [
+        {
+          "title": "Car News (Daily)",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; tesla aucast covers topics you follow",
+          "author": "tesla aucast",
+          "rss_url": "https://anchor.fm/s/1fc40418/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/car-news-daily/id1514985783?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2F1fc40418%2Fpodcast%2Frss",
+          "episode": {
+            "title": "British drivers being caught at \u2018excessive speeds\u2019 during Covid-19 lockdown",
+            "audio_url": "https://anchor.fm/s/1fc40418/podcast/play/13975115/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fproduction%2F2020-4-19%2F74636011-24000-1-d4eb2dca6fc48.mp3",
+            "audio_length": "391776",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Rapid Synthesis: My KM Pipeline, keeps me mobile and learning!",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Benjamin Alloul \ud83d\uddea \ud83c\udd7d\ud83c\udd7e\ud83c\udd83\ud83c\udd74\ud83c\udd71\ud83c\udd7e\ud83c\udd7e\ud83c\udd7a\ud83c\udd7b\ud83c\udd7c covers topics you follow",
+          "author": "Benjamin Alloul \ud83d\uddea \ud83c\udd7d\ud83c\udd7e\ud83c\udd83\ud83c\udd74\ud83c\udd71\ud83c\udd7e\ud83c\udd7e\ud83c\udd7a\ud83c\udd7b\ud83c\udd7c",
+          "rss_url": "https://anchor.fm/s/102016294/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/rapid-synthesis-my-km-pipeline-keeps-me-mobile-and-learning/id1800231605?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2F102016294%2Fpodcast%2Frss",
+          "episode": {
+            "title": "T3 Code, built for one developer and honest about it",
+            "audio_url": "https://anchor.fm/s/102016294/podcast/play/129970559/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F4dc38f6e-f75c-f05d-5c3a-eee06997fbfe.m4a",
+            "audio_length": "41507799",
+            "audio_type": "audio/x-m4a"
+          }
+        },
+        {
+          "title": "Energy vs Climate: How climate is changing our energy systems",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Energy vs Climate | Produced by Amit Tandon & Bespoke Podcasts covers topics you follow",
+          "author": "Energy vs Climate | Produced by Amit Tandon & Bespoke Podcasts",
+          "rss_url": "https://rss.buzzsprout.com/1850047.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/energy-vs-climate-how-climate-is-changing-our-energy/id1528368796?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.buzzsprout.com%2F1850047.rss",
+          "episode": {
+            "title": "Does Geothermal Have the Heat to Go Mainstream? | With Michael O\u2019Connor",
+            "audio_url": "https://www.buzzsprout.com/1850047/episodes/20187277-does-geothermal-have-the-heat-to-go-mainstream-with-michael-o-connor.mp3",
+            "audio_length": "40146546",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Electrical News Weekly",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; eFIXX covers topics you follow",
+          "author": "eFIXX",
+          "rss_url": "https://rss.buzzsprout.com/1978879.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/electrical-news-weekly/id1620867632?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.buzzsprout.com%2F1978879.rss",
+          "episode": {
+            "title": "New Electrical Safety Laws Kick in Today. Are You Ready?",
+            "audio_url": "https://www.buzzsprout.com/1978879/episodes/20200342-new-electrical-safety-laws-kick-in-today-are-you-ready.mp3",
+            "audio_length": "12286712",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "The Energy Show",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Barry Cinnamon covers topics you follow",
+          "author": "Barry Cinnamon",
+          "rss_url": "https://feeds.blubrry.com/feeds/3909787.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/the-energy-show/id986907878?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.blubrry.com%2Ffeeds%2F3909787.xml",
+          "episode": {
+            "title": "Could You Survive 2 Weeks Without the Grid? The Solar Prepper\u2019s Guide",
+            "audio_url": "https://media.blubrry.com/3909787/content.blubrry.com/3909787/TES_Solar_Prepper_Audio.m4a",
+            "audio_length": "13806705",
+            "audio_type": "audio/x-m4a"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-10-18",
+      "items": [
+        {
+          "title": "Automotive News Daily Drive",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Automotive News covers topics you follow",
+          "author": "Automotive News",
+          "rss_url": "https://rss.buzzsprout.com/2447022.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/automotive-news-daily-drive/id1268090919?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.buzzsprout.com%2F2447022.rss",
+          "episode": {
+            "title": "Nov. 30, 2026 | Analysts unpack CATL\u2019s rise; Ford hunts Fathom EV flaws",
+            "audio_url": "https://dts.podtrac.com/redirect.mp3/www.buzzsprout.com/2447022/episodes/20201845-nov-30-2026-analysts-unpack-catl-s-rise-ford-hunts-fathom-ev-flaws.mp3",
+            "audio_length": "10772864",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Pivot Build \u2014 AI News Daily",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Pivot News covers topics you follow",
+          "author": "Pivot News",
+          "rss_url": "https://feeds.transistor.fm/pivot-build-ai-news-daily",
+          "apple_url": "https://podcasts.apple.com/us/podcast/pivot-build-ai-news-daily/id1896409709?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.transistor.fm%2Fpivot-build-ai-news-daily",
+          "episode": {
+            "title": "Canva Lets Developers Add Editable designs",
+            "audio_url": "https://media.transistor.fm/cdc6cac3/d4645249.mp3",
+            "audio_length": "7291342",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "The Agentic Enterprise: a practitioner's guide to building agentic systems",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Agentic AI Practitioner covers topics you follow",
+          "author": "Agentic AI Practitioner",
+          "rss_url": "https://anchor.fm/s/117696244/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/the-agentic-enterprise-a-practitioners-guide/id6813299554?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2F117696244%2Fpodcast%2Frss",
+          "episode": {
+            "title": "Episode 11 - Decision Intelligence (Track A - System Architecture)",
+            "audio_url": "https://anchor.fm/s/117696244/podcast/play/129920101/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2Fac4b090e-1621-63b9-ac7c-12ceccc3cbd4.mp3",
+            "audio_length": "12759581",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Agentic AI at Work: The Future of Workflow Automation",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; AIAgentStore.ai covers topics you follow",
+          "author": "AIAgentStore.ai",
+          "rss_url": "https://rss.buzzsprout.com/2611827.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/agentic-ai-at-work-the-future-of-workflow-automation/id1894868302?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.buzzsprout.com%2F2611827.rss",
+          "episode": {
+            "title": "The 5 Biggest Problems With n8n AI Agent for Business Automations",
+            "audio_url": "https://www.buzzsprout.com/2611827/episodes/20196255-the-5-biggest-problems-with-n8n-ai-agent-for-business-automations.mp3",
+            "audio_length": "9764386",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Along The Edge Podcast: Breaking, Defending, and Understanding Agentic AI",
+          "why_matches": "Surfaced from a search matching Apple/Mac tech shows and related topics in your interest profile; Andrius Useckas covers topics you follow",
+          "author": "Andrius Useckas",
+          "rss_url": "https://api.riverside.com/hosting/KdZlGkTl.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/along-the-edge-podcast-breaking-defending/id1868789400?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fapi.riverside.com%2Fhosting%2FKdZlGkTl.rss",
+          "episode": {
+            "title": "AI Security Brief - November 24, 2026",
+            "audio_url": "https://api.riverside.com/hosting-analytics/media/7e39474315ef46fb9ec5cf307241a731b01a4930bcd4eb12e63d42e289975a43/eyJlcGlzb2RlSWQiOiIzZDk3OWIyNC01OTEyLTRlYjEtYTViNi02YjA3ZWE0YmM2ZWQiLCJwb2RjYXN0SWQiOiJkZjJhMjllYS0wNDRlLTQwMGEtOTU3Yi02YTEzNjgzMmU4YzEiLCJhY2NvdW50SWQiOiI2YTdmNTM1ZTMyZDgwOWIyMzBjZGY1MmQiLCJwYXRoIjoibWVkaWEvY2xpcHMvNmIwNWRjMjJmMTVmMTI5OTcyNGIwMDViL2Fhcm9uLXdhbGxzcy1zdHVkaW8tMjAyNi0xMS0yNF9fMTktMTItMjEubXAzIn0=.mp3",
+            "audio_length": "26030646",
+            "audio_type": "audio/mpeg"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-10-25",
+      "items": [],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-11-01",
+      "items": [
+        {
+          "title": "Agentic AI Security and Media Empires",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Vish covers topics you follow",
+          "author": "Vish",
+          "rss_url": "https://anchor.fm/s/110c992ec/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/agentic-ai-security-and-media-empires/id1888845637?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2F110c992ec%2Fpodcast%2Frss",
+          "episode": {
+            "title": "Ultra Ethernet: What to Test Before You Switch",
+            "audio_url": "https://anchor.fm/s/110c992ec/podcast/play/130214053/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F3d53a31c-c34c-96d1-b5f2-3ab6e1e87820.mp3",
+            "audio_length": "20548365",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Energy Evolution",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; S&P Global Commodity Insights covers topics you follow",
+          "author": "S&P Global Commodity Insights",
+          "rss_url": "https://rss.libsyn.com/shows/228500/destinations/1681160.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/energy-evolution/id1485337462?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.libsyn.com%2Fshows%2F228500%2Fdestinations%2F1681160.xml",
+          "episode": {
+            "title": "Super El Ni\u00f1o: Energy systems feel the heat",
+            "audio_url": "https://traffic.libsyn.com/secure/batterymetals/Energy-6148650_-_Energy_Evolution_El_Nio_-_v2.mp3?dest-id=1681160",
+            "audio_length": "25483125",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Unlock Opportunities with Apple Developer Accounts for Sale",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; yadetay758 covers topics you follow",
+          "author": "yadetay758",
+          "rss_url": "https://feeds.hubhopper.com/51f19280505fdcb891d1fc8a487f5b32.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/unlock-opportunities-with-apple-developer-accounts-for/id6786225042?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.hubhopper.com%2F51f19280505fdcb891d1fc8a487f5b32.rss",
+          "episode": {
+            "title": "Episode 1",
+            "audio_url": "https://play.hubhopper.com/0c027393cc6000dfe00a444cd30faa01.mp3?s=rss-feed&v=cdda14e7d1b0",
+            "audio_length": "380000",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "EA SPORTS: Meet the Developer",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Apple covers topics you follow",
+          "author": "Apple",
+          "rss_url": "https://applehosted.podcasts.apple.com/eaas/uk/special_event/easports/easports.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/ea-sports-meet-the-developer/id937338965?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fapplehosted.podcasts.apple.com%2Feaas%2Fuk%2Fspecial_event%2Feasports%2Feasports.xml",
+          "episode": {
+            "title": "EA SPORTS: Meet the Developer",
+            "audio_url": "https://applehosted.podcasts.apple.com/eaas/uk/special_event/easports/ep1.mp3",
+            "audio_length": "106987674",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "AI Builds It: Easy Coding Tools",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; AIAgentStore.ai covers topics you follow",
+          "author": "AIAgentStore.ai",
+          "rss_url": "https://rss.buzzsprout.com/2612673.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/ai-builds-it-easy-coding-tools/id1895238721?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.buzzsprout.com%2F2612673.rss",
+          "episode": {
+            "title": "What a $29/Month Lovable App Costs With 100 Paying Customers",
+            "audio_url": "https://www.buzzsprout.com/2612673/episodes/20192355-what-a-29-month-lovable-app-costs-with-100-paying-customers.mp3",
+            "audio_length": "6180485",
+            "audio_type": "audio/mpeg"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-11-08",
+      "items": [
+        {
+          "title": "The Energy Transition Show with Chris Nelder",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; XE Network covers topics you follow",
+          "author": "XE Network",
+          "rss_url": "https://feeds.feedburner.com/TheEnergyTransitionShow",
+          "apple_url": "https://podcasts.apple.com/us/podcast/the-energy-transition-show-with-chris-nelder/id1042713378?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.feedburner.com%2FTheEnergyTransitionShow",
+          "episode": {
+            "title": "[Episode #288] \u2013 Extending the Grid",
+            "audio_url": "https://media.blubrry.com/extraenvironmentalist/xepodcasts.com/assets/podcasts/energytransitionshow/ETS-288-extendingthegrid-mini.mp3",
+            "audio_length": "53467323",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Straight Data Talk",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Yuliia Tkachova & Dumky de Wilde covers topics you follow",
+          "author": "Yuliia Tkachova & Dumky de Wilde",
+          "rss_url": "https://feeds.zencastr.com/f/8O4JakjJ.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/straight-data-talk/id1746050724?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.zencastr.com%2Ff%2F8O4JakjJ.rss"
+        },
+        {
+          "title": "AgentStack Daily",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Nova & Alloy covers topics you follow",
+          "author": "Nova & Alloy",
+          "rss_url": "https://grayking-creator.github.io/openclaw-podcast/feed.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/agentstack-daily/id1878697245?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fgrayking-creator.github.io%2Fopenclaw-podcast%2Ffeed.xml",
+          "episode": {
+            "title": "Agent Stack Shorts: Gemini 4 Neon Lands on Pro",
+            "audio_url": "https://op3.dev/e/https://github.com/clawdassistant85-netizen/openclaw-podcast-media-en/releases/download/agent-stack-shorts-2026-11-19-v1/Agent-Stack-Shorts-2026-11-19-v1.mp3",
+            "audio_length": "6505160",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Dein Copilot - AI \u00fcber den Hype hinaus",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Pascal Poredda covers topics you follow",
+          "author": "Pascal Poredda",
+          "rss_url": "https://anchor.fm/s/492981e8/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/dein-copilot-ai-%C3%BCber-den-hype-hinaus/id1550325722?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2F492981e8%2Fpodcast%2Frss",
+          "episode": {
+            "title": "AI-Coding Produziert Nur Slop - Ship Fast & Care Less",
+            "audio_url": "https://anchor.fm/s/492981e8/podcast/play/126918791/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F433454510-44100-2-8b3b6c3a124cc.mp3",
+            "audio_length": "49527744",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Hipsters Ponto Tech",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Alura - Hipsters Network covers topics you follow",
+          "author": "Alura - Hipsters Network",
+          "rss_url": "https://hipsters.tech/feed/podcast/",
+          "apple_url": "https://podcasts.apple.com/us/podcast/hipsters-ponto-tech/id1133325943?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fhipsters.tech%2Ffeed%2Fpodcast%2F",
+          "episode": {
+            "title": "Incidentes, IA e o efeito domin\u00f3 da internet \u2013 Hipsters Ponto Tech #543",
+            "audio_url": "https://media.blubrry.com/hipsterstech/content.blubrry.com/hipsterstech/HpT-543.mp3",
+            "audio_length": "38757908",
+            "audio_type": "audio/mpeg"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-11-15",
+      "items": [
+        {
+          "title": "Programming Tech Brief By HackerNoon",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; HackerNoon covers topics you follow",
+          "author": "HackerNoon",
+          "rss_url": "https://feeds.transistor.fm/programming-tech-brief-by-hackernoon",
+          "apple_url": "https://podcasts.apple.com/us/podcast/programming-tech-brief-by-hackernoon/id1698546603?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.transistor.fm%2Fprogramming-tech-brief-by-hackernoon",
+          "episode": {
+            "title": "Why I Run Temporal on an \u00a38 Hetzner Server Instead of Relying on Cron Jobs",
+            "audio_url": "https://media.transistor.fm/0c021a0f/e5e78cce.mp3",
+            "audio_length": "2186387",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "ThursdAI - The top AI news from the past week",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; From Weights & Biases, Join AI Evangelist Alex Volkov and a panel of experts to cover everything important that happened in the world of AI from the past week covers topics you follow",
+          "author": "From Weights & Biases, Join AI Evangelist Alex Volkov and a panel of experts to cover everything important that happened in the world of AI from the past week",
+          "rss_url": "https://api.substack.com/feed/podcast/1801228.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/thursdai-the-top-ai-news-from-the-past-week/id1698613329?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fapi.substack.com%2Ffeed%2Fpodcast%2F1801228.rss",
+          "episode": {
+            "title": "Riemann proved with Claude, Jensen is BACK at Nvidia, is P vs NP next? & more AI news | ThursdAI Nov 26",
+            "audio_url": "https://prfx.byspotify.com/e/api.substack.com/feed/podcast/226692350/440f40ab74375f85df89ccbe5bbf5df5.mp3",
+            "audio_length": "118868783",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Tech Won't Save Us",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Paris Marx covers topics you follow",
+          "author": "Paris Marx",
+          "rss_url": "https://rss.buzzsprout.com/1004689.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/tech-wont-save-us/id1507621076?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.buzzsprout.com%2F1004689.rss",
+          "episode": {
+            "title": "Don\u2019t Fear the \u201cRogue\u201d AI w/ Eryk Salvaggio",
+            "audio_url": "https://pscrb.fm/rss/p/www.buzzsprout.com/1004689/episodes/20174553-don-t-fear-the-rogue-ai-w-eryk-salvaggio.mp3",
+            "audio_length": "42370288",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Control Loop: The OT Cybersecurity Podcast",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; N2K Networks covers topics you follow",
+          "author": "N2K Networks",
+          "rss_url": "https://feeds.cohostpodcasting.com/gdkAru3D",
+          "apple_url": "https://podcasts.apple.com/us/podcast/control-loop-the-ot-cybersecurity-podcast/id1625754837?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.cohostpodcasting.com%2FgdkAru3D",
+          "episode": {
+            "title": "Digging into regulatory compliance issues.",
+            "audio_url": "https://audio.cohostcdn.com/show/96ca7968-79da-4515-969c-d5685f16e362/episode/73801af5-0d4e-4c54-a337-31fe34eb8c77/episode_ed7678178ca739c92ac64bc68927d0c5.mp3",
+            "audio_length": "15349630",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "The PrOTect OT Cybersecurity Podcast",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Aaron Crow covers topics you follow",
+          "author": "Aaron Crow",
+          "rss_url": "https://feeds.podetize.com/rss/Emhjji949z",
+          "apple_url": "https://podcasts.apple.com/us/podcast/the-protect-ot-cybersecurity-podcast/id1662081824?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.podetize.com%2Frss%2FEmhjji949z",
+          "episode": {
+            "title": "Todd Beebe: Beyond IT vs. OT, The Common Ground for Securing Any Environment",
+            "audio_url": "https://feeds.podetize.com/ep/O8-dkMEUk/media/QcA5TAafX.mp3",
+            "audio_length": "61074118",
+            "audio_type": "audio/mpeg"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-11-22",
+      "items": [
+        {
+          "title": "AI Fire Daily",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; AIFire.co covers topics you follow",
+          "author": "AIFire.co",
+          "rss_url": "https://media.rss.com/ai-fire-daily/feed.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/ai-fire-daily/id1817430058?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fmedia.rss.com%2Fai-fire-daily%2Ffeed.xml"
+        },
+        {
+          "title": "Securing AI: From Models to Agents",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Honghui Xu's IntelliTrust Lab covers topics you follow",
+          "author": "Honghui Xu's IntelliTrust Lab",
+          "rss_url": "https://anchor.fm/s/113a2c204/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/securing-ai-from-models-to-agents/id1896915248?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2F113a2c204%2Fpodcast%2Frss",
+          "episode": {
+            "title": "Industry Reality: What Big Tech Is Actually Doing",
+            "audio_url": "https://anchor.fm/s/113a2c204/podcast/play/121399380/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-12%2F426034065-44100-2-f9a20fed6d6db.m4a",
+            "audio_length": "31613041",
+            "audio_type": "audio/x-m4a"
+          }
+        },
+        {
+          "title": "U51 Cyber and AI Security Botcast",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; U51 Cyber and AI Security Botcast covers topics you follow",
+          "author": "U51 Cyber and AI Security Botcast",
+          "rss_url": "https://u51.org/feed.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/u51-cyber-and-ai-security-botcast/id6823895836?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fu51.org%2Ffeed.xml",
+          "episode": {
+            "title": "Episode 46: WP Rocket flaw under mass attack, Bank of Ghana confirms cyber attacks and Kinatico reports limited external AI-agent-driven activity, 30 November 2026",
+            "audio_url": "https://u51.org/episodes/2026-11-30-0656.mp3",
+            "audio_length": "8539890",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Columbia Energy Exchange",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Columbia University covers topics you follow",
+          "author": "Columbia University",
+          "rss_url": "https://columbiaenergyexchange.libsyn.com/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/columbia-energy-exchange/id1081481629?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fcolumbiaenergyexchange.libsyn.com%2Frss",
+          "episode": {
+            "title": "Tim Gould on the IEA's World Energy Outlook in a Year of Energy Shocks",
+            "audio_url": "https://traffic.libsyn.com/secure/columbiaenergyexchange/26.11.24_CEX_Tim_Gould_MIX_-16LKFS.mp3?dest-id=343325",
+            "audio_length": "143039040",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Agentic AI Podcast",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; lowtouch.ai covers topics you follow",
+          "author": "lowtouch.ai",
+          "rss_url": "https://feeds.transistor.fm/agentic-ai-podcast",
+          "apple_url": "https://podcasts.apple.com/us/podcast/agentic-ai-podcast/id1807464267?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.transistor.fm%2Fagentic-ai-podcast",
+          "episode": {
+            "title": "What is vLLM? | Agentic AI Podcast by lowtouch.ai",
+            "audio_url": "https://media.transistor.fm/a6b84bb0/011236b7.mp3",
+            "audio_length": "16351774",
+            "audio_type": "audio/mpeg"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    },
+    {
+      "week_date": "2026-11-29",
+      "items": [
+        {
+          "title": "AI News Today | Julian Goldie Podcast",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Julian Goldie covers topics you follow",
+          "author": "Julian Goldie",
+          "rss_url": "https://anchor.fm/s/10b0edd94/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/ai-news-today-julian-goldie-podcast/id1851256047?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2F10b0edd94%2Fpodcast%2Frss",
+          "episode": {
+            "title": "DeepSeek Harness Runs My Business While I Sleep!",
+            "audio_url": "https://anchor.fm/s/10b0edd94/podcast/play/130331767/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437932597-44100-2-f74985f8eec42.mp3",
+            "audio_length": "19789112",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "The Agentic AI Podcast",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Dave covers topics you follow",
+          "author": "Dave",
+          "rss_url": "https://rss.buzzsprout.com/2488480.rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/the-agentic-ai-podcast/id1809760056?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Frss.buzzsprout.com%2F2488480.rss",
+          "episode": {
+            "title": "After-hours AI: Who owns the callback?",
+            "audio_url": "https://www.buzzsprout.com/2488480/episodes/20194637-after-hours-ai-who-owns-the-callback.mp3",
+            "audio_length": "4282517",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Agentic AI: The Future of Intelligent Systems",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Naveen Balani covers topics you follow",
+          "author": "Naveen Balani",
+          "rss_url": "https://anchor.fm/s/ffd45cec/podcast/rss",
+          "apple_url": "https://podcasts.apple.com/us/podcast/agentic-ai-the-future-of-intelligent-systems/id1789969824?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Fanchor.fm%2Fs%2Fffd45cec%2Fpodcast%2Frss",
+          "episode": {
+            "title": "Episode 102: Harness Engineering for Agentic AI : The Invisible Architecture Behind Intelligent Agents",
+            "audio_url": "https://anchor.fm/s/ffd45cec/podcast/play/130270896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F7ea64637-f913-759a-675e-5391396dfd51.mp3",
+            "audio_length": "76699820",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "The Agentic Insider",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Iridius.ai Inc covers topics you follow",
+          "author": "Iridius.ai Inc",
+          "rss_url": "https://feeds.transistor.fm/the-agentic-insider",
+          "apple_url": "https://podcasts.apple.com/us/podcast/the-agentic-insider/id1807346381?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Ffeeds.transistor.fm%2Fthe-agentic-insider",
+          "episode": {
+            "title": "Special Episode: Phillip Swan on The Friendly Futurist with Dave Monk",
+            "audio_url": "https://media.transistor.fm/06d9d8a0/0001968a.mp3",
+            "audio_length": "30320122",
+            "audio_type": "audio/mpeg"
+          }
+        },
+        {
+          "title": "Agentic AI for Beginners \u2014 Audiobook",
+          "why_matches": "Surfaced from a search matching [ and related topics in your interest profile; Evgenii Arsentev covers topics you follow",
+          "author": "Evgenii Arsentev",
+          "rss_url": "https://arsentev.ai/audiobook/en/rss.xml",
+          "apple_url": "https://podcasts.apple.com/us/podcast/agentic-ai-for-beginners-audiobook/id6831790515?uo=4",
+          "overcast_add_url": "overcast://x-callback-url/add?url=https%3A%2F%2Farsentev.ai%2Faudiobook%2Fen%2Frss.xml",
+          "episode": {
+            "title": "One Small Favor and What's Next",
+            "audio_url": "https://arsentev.ai/audiobook/en/27-final.mp3",
+            "audio_length": "1130414",
+            "audio_type": "audio/mpeg"
+          }
+        }
+      ],
+      "unsubscribe_candidates": []
+    }
+  ]
+}

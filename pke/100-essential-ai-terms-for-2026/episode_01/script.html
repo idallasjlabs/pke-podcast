@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 1/10: Kickoff: The 100-Term AI Stack for 2026 — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_02/script.html">Ep. 2 →</a></nav>
+<h1>Episode 1: Kickoff — The 100-Term AI Stack for 2026</h1>
+<p>[HOST]: I’m George, and welcome to the PKE feed. Today we’re launching a deep technical conversational masterclass: <strong>100 essential Artificial Intelligence terms for 2026, categorized by domain</strong>. If you want expert status, you need layered understanding—from hardware and optimization math to agent orchestration and safety.</p>
+<p>[EXPERT]: I’m Matilda. Think of this as a systems map, not a vocabulary quiz. We’ll cover all 100 terms, but we’ll tie each term to engineering decisions: latency, cost, reliability, and risk.</p>
+<p>[HOST]: Let’s start with Domain 1, <strong>Foundations and Architecture</strong>—terms 1 to 15.</p>
+<p>[EXPERT]: The core is the <strong>Transformer</strong>, powered by <strong>Self-Attention</strong> and <strong>Multi-Head Attention</strong>. These attention heads operate across token relationships in parallel, letting the model capture syntax, semantics, and long-range references at once. The model’s learned capacity lives in <strong>Parameters</strong>, implemented as <strong>Weights and Biases</strong>, arranged through stacked <strong>Layers (Hidden Layers)</strong>.</p>
+<p>[HOST]: And we still need clear mental separation of <strong>Encoder</strong> and <strong>Decoder</strong>, even though many large language models are decoder-only in deployment.</p>
+<p>[EXPERT]: Exactly. Encoders build representations; decoders generate autoregressive outputs. Inside each block, a <strong>Feed-Forward Network</strong> and an <strong>Activation Function</strong> like ReLU or Softmax transform and normalize signals. Training updates happen through <strong>Backpropagation</strong>, and <strong>Residual Connections</strong> keep gradient flow stable as depth increases. Meaning emerges in <strong>Latent Space</strong>, expressed via <strong>Embeddings</strong>, and sequence order is preserved through <strong>Positional Encoding</strong>.</p>
+<p>[HOST]: Domain 2, <strong>Training and Optimization</strong>, terms 16 to 30.</p>
+<p>[EXPERT]: The lifecycle begins with <strong>Pre-training</strong> on broad corpora, then <strong>Fine-tuning</strong> for domain-specific behavior, then <strong>Instruction Tuning</strong> for command-following. Alignment often uses <strong>Reinforcement Learning from Human Feedback (RLHF)</strong> or <strong>Direct Preference Optimization (DPO)</strong>.</p>
+<p>[HOST]: Optimization math anchors this: <strong>Gradient Descent</strong>, tuned by <strong>Learning Rate</strong>, iterated over each <strong>Epoch</strong>, with updates on each <strong>Batch Size</strong>.</p>
+<p>[EXPERT]: Right, and you watch pathologies: <strong>Overfitting</strong>, <strong>Underfitting</strong>, and <strong>Catastrophic Forgetting</strong>. Efficient adaptation methods include <strong>Low-Rank Adaptation (LoRA)</strong> and <strong>Quantized Low-Rank Adaptation (QLoRA)</strong>. And at macro scale, <strong>Scaling Laws</strong> predict capability gains as compute, data, and model size rise—up to bottlenecks in data quality, architecture, and training stability.</p>
+<p>[HOST]: Domain 3 is <strong>Model Efficiency and Deployment</strong>, terms 31 to 40.</p>
+<p>[EXPERT]: Production starts at <strong>Inference</strong>. We shrink memory with <strong>Quantization</strong>, compress knowledge via <strong>Distillation</strong>, and remove weak structure through <strong>Pruning</strong>. Numeric formats—<strong>FP16</strong>, <strong>BF16</strong>, <strong>INT8</strong>—directly impact performance and numerical robustness.</p>
+<p>[HOST]: Hardware-side that translates to <strong>Video RAM (VRAM)</strong> constraints.</p>
+<p>[EXPERT]: Exactly. Runtime service quality tracks <strong>Throughput (tokens per second)</strong> and <strong>Latency</strong> to first token. Advanced decoding systems add <strong>Speculative Decoding</strong>, where a small draft model proposes tokens and a larger model verifies. For long interactions, <strong>Key-Value (KV) Cache</strong> prevents recomputing prior attention states.</p>
+<p>[HOST]: Domain 4: <strong>Tokens and Context</strong>, terms 41 to 48.</p>
+<p>[EXPERT]: A <strong>Token</strong> is the processing atom; <strong>Tokenization</strong> methods like Byte-Pair Encoding (BPE) and WordPiece segment input. The <strong>Context Window</strong> is finite, so long sessions can hit <strong>Context Overflow</strong>. Extension methods like <strong>YaRN</strong> and <strong>RoPE</strong> variants improve long-context behavior.</p>
+<p>[HOST]: And testing long-context claims requires hard probes.</p>
+<p>[EXPERT]: Exactly—<strong>Needle In A Haystack (NIAH)</strong> evaluates retrieval of tiny facts buried in huge prompts. <strong>Sliding Window Attention</strong> trades global awareness for efficiency by focusing on recent spans. And <strong>Context Density</strong> matters: high-signal prompts beat bloated prompts every time.</p>
+<p>[HOST]: Domain 5, <strong>Advanced LLM Concepts</strong>, terms 49 to 60.</p>
+<p>[EXPERT]: A <strong>Frontier Model</strong> sits at top capability boundaries. Some systems use <strong>Mixture of Experts (MoE)</strong> to activate only relevant sub-networks. To reduce factual drift, we rely on <strong>Retrieval-Augmented Generation (RAG)</strong> backed by a <strong>Vector Database</strong> and <strong>Semantic Search</strong>.</p>
+<p>[HOST]: That addresses <strong>Hallucination</strong>, especially when we enforce <strong>Grounding</strong> to cited sources.</p>
+<p>[EXPERT]: Exactly. Output control parameters include <strong>Temperature</strong>, <strong>Top-P (Nucleus Sampling)</strong>, and <strong>Top-K</strong>. System behavior starts with the <strong>System Prompt</strong>. Reasoning prompts may ask for <strong>Chain-of-Thought (CoT)</strong>, but in production you often keep reasoning latent and evaluate outputs directly for correctness and safety.</p>
+<p>[HOST]: Domain 6 is where execution meets autonomy: <strong>Agents and Orchestration</strong>, terms 61 to 70.</p>
+<p>[EXPERT]: <strong>Agentic AI</strong> means goal-directed systems, not single-turn chat. A key interoperability standard is <strong>Model Context Protocol (MCP)</strong>, which supports standardized <strong>Tool Use / Function Calling</strong>. Planning frameworks include <strong>ReAct</strong> and <strong>Plan-and-Execute</strong>.</p>
+<p>[HOST]: And coordination patterns scale from one loop to many roles.</p>
+<p>[EXPERT]: Correct. <strong>Multi-Agent Systems</strong> split responsibilities across workers. <strong>Agent Scaffolding</strong> is the external runtime code managing memory, tools, retries, and policy. A central <strong>Orchestrator</strong> assigns subtasks. <strong>Long-term Memory</strong> stores durable context beyond current window limits. <strong>Autonomous Loops</strong> run until success or policy stop conditions are triggered.</p>
+<p>[HOST]: Domain 7, <strong>Safety, Ethics, and Evaluation</strong>, terms 71 to 80.</p>
+<p>[EXPERT]: <strong>Alignment</strong> is the umbrella objective: model behavior should match user and societal constraints. <strong>Constitutional AI</strong> encodes normative principles. Runtime <strong>Guardrails</strong> enforce limits in real time. <strong>Red Teaming</strong> stress-tests failure modes.</p>
+<p>[HOST]: Security-specific threat: <strong>Prompt Injection</strong>.</p>
+<p>[EXPERT]: Yes, plus structural bias. <strong>Algorithmic Bias</strong> audits identify unfair performance patterns. On model quality we use metrics like <strong>Perplexity</strong> and benchmark suites such as <strong>MMLU</strong>, <strong>GSM8K</strong>, and <strong>HumanEval</strong>. Leaderboards may use <strong>Elo Rating</strong> from blind preference votes, but this is only one signal. Finally, <strong>Explainability (XAI)</strong> remains limited for deep generative systems; interpretability tools are improving but not complete.</p>
+<p>[HOST]: Domain 8: <strong>Multimodal and Emerging Tech</strong>, terms 81 to 90.</p>
+<p>[EXPERT]: <strong>Multimodal</strong> models unify text, images, audio, and video. Image generation relies on <strong>Diffusion Models</strong>, often in compressed form through <strong>Latent Diffusion</strong>. <strong>Vision-Language Models (VLMs)</strong> combine visual encoders with language decoders.</p>
+<p>[HOST]: Voice stack includes <strong>Text-to-Speech (TTS)</strong> and <strong>Speech-to-Text (STT)</strong>.</p>
+<p>[EXPERT]: Correct. Frontier simulation work explores <strong>World Models</strong>. For 3D reconstruction, <strong>Neural Radiance Fields (NeRF)</strong> synthesize scenes from multi-view images. Video generators like <strong>Sora</strong> and <strong>Veo</strong> push temporal consistency and motion realism. Underneath all of it sits compute demand measured in <strong>Floating Point Operations (FLOPs)</strong>.</p>
+<p>[HOST]: Domain 9, the industry “vibe” layer, terms 91 to 100.</p>
+<p>[EXPERT]: Strategic discourse includes <strong>Artificial General Intelligence (AGI)</strong> and <strong>Artificial Superintelligence (ASI)</strong>. On content quality, teams now confront <strong>AI Slop</strong>. Critics use the term <strong>Stochastic Parrot</strong> to challenge claims of genuine understanding.</p>
+<p>[HOST]: Infrastructure economics are anchored in <strong>GPU Clusters</strong>.</p>
+<p>[EXPERT]: Right, and deployment choices split into <strong>Closed-Source / Proprietary</strong> versus <strong>Open-Weights</strong> ecosystems. Efficiency trends push <strong>Edge AI</strong> onto device hardware. Debate persists with the <strong>Scaling Law Denier</strong> position, which argues Transformers alone are insufficient. And culturally, 2025/2026 is widely described as <strong>The Year of the Agent</strong>.</p>
+<p>[HOST]: Let’s tie it together. If I’m building an enterprise-grade AI stack, what’s the minimum layered checklist?</p>
+<p>[EXPERT]: Five layers:</p>
+<ol>
+<li>model and tokenizer foundations,</li>
+<li>adaptation and optimization pipeline,</li>
+<li>retrieval and grounding controls,</li>
+<li>agent runtime with tool and memory governance,</li>
+<li>safety and evaluation with red-team feedback loops.</li>
+</ol>
+<p>[HOST]: And where do teams fail most often?</p>
+<p>[EXPERT]: Three places. First, they optimize prompts but ignore data and evaluation. Second, they build tool-calling agents without permission boundaries. Third, they track demo quality but not production observability: cost per task, completion rate, failure taxonomy, and rollback policies.</p>
+<p>[HOST]: Before we close, give listeners the kickoff study path.</p>
+<p>[EXPERT]: Week 1: Foundations and training (terms 1–30). Week 2: inference/runtime and context engineering (31–60). Week 3: agents and safety (61–80). Week 4: multimodal plus market strategy (81–100). For each term, add one concrete artifact: code snippet, system diagram, or benchmark result.</p>
+<p>[HOST]: Perfect. Three action items:</p>
+<ol>
+<li>Build your own 100-term glossary with one production example per term.</li>
+<li>Map your current architecture against the 9 domains and identify blind spots.</li>
+<li>Create your 30-day study board and schedule one implementation experiment per week.</li>
+</ol>
+<p>[EXPERT]: Once you can explain these terms causally—not just define them—you move from consumer to builder.</p>
+<p>[HOST]: I’m George, this is the PKE feed, and this was our kickoff episode: <strong>100 Essential AI Terms for 2026, Categorized by Domain</strong>. Next step: if you want, we can generate the expanded multi-episode study path and turn each domain into its own deep-dive sequence. See you next episode.</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

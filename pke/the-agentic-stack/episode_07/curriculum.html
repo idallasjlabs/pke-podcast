@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Agent Runtime — Memory, Planning, and Evaluation — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<h1>Episode 7 Curriculum: "The Agent Runtime — Memory, Planning, and Evaluation"</h1>
+
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Episodes 1-6: LLM fundamentals, prompt engineering, function calling, RAG, coding agents, and autonomous agents</li>
+<li>Understanding of the three core agent architectures: ReAct, Plan-and-Execute, and hybrid approaches</li>
+<li>Experience with multi-agent patterns and the concept of "agent tax"</li>
+<li>Familiarity with system design concepts: state management, persistence, and observability</li>
+<li>Basic knowledge of database concepts (relational, NoSQL, vector databases)</li>
+<li>Understanding of software testing, metrics collection, and performance monitoring</li>
+<li>Experience with logging, debugging, and distributed system troubleshooting</li>
+</ul>
+
+<h2>Learning Objectives</h2>
+
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>Define</strong> the five types of agent memory: conversation context, working memory, long-term vector storage, episodic files, and shared multi-agent memory</li>
+<li><strong>List</strong> the four planning strategies: task decomposition, tree-of-thought, plan-then-execute, and iterative refinement</li>
+<li><strong>Identify</strong> the six core evaluation metrics: task completion rate, cost per task, latency, error recovery rate, safety violations, and human escalation rate</li>
+<li><strong>Recall</strong> that the context window problem requires summarization, compression, or selective memory strategies</li>
+</ul>
+
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>Explain</strong> why memory persistence and planning separate production agents from toy demos</li>
+<li><strong>Describe</strong> how state management enables agents to track progress, handle failures, and resume interrupted tasks</li>
+<li><strong>Summarize</strong> why traditional debugging approaches fail for non-deterministic agent systems</li>
+</ul>
+
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>Implement</strong> a memory hierarchy using file-based working memory and vector database long-term storage</li>
+<li><strong>Configure</strong> observability tooling to trace agent decision-making across planning and execution phases</li>
+<li><strong>Execute</strong> evaluation frameworks that measure both functional success and operational efficiency</li>
+</ul>
+
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>Compare</strong> upfront planning versus reactive execution strategies based on task complexity and uncertainty</li>
+<li><strong>Evaluate</strong> memory system trade-offs: persistence vs speed, capacity vs cost, consistency vs availability</li>
+<li><strong>Examine</strong> when to escalate to human oversight based on confidence scores and safety thresholds</li>
+</ul>
+
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>Assess</strong> agent runtime performance using production-grade metrics and SLA requirements</li>
+<li><strong>Justify</strong> memory architecture decisions based on task patterns, user expectations, and cost constraints</li>
+<li><strong>Critique</strong> planning strategies for specific use cases: coding tasks, research workflows, customer support</li>
+</ul>
+
+<h3>Create (Synthesis)</h3>
+<ul>
+<li><strong>Design</strong> a comprehensive agent runtime that balances memory efficiency, planning effectiveness, and evaluation rigor</li>
+<li><strong>Construct</strong> custom evaluation frameworks tailored to domain-specific agent applications</li>
+<li><strong>Develop</strong> observability dashboards that provide actionable insights into agent behavior and performance</li>
+</ul>
+
+<h2>Episode Arc (5 Parts)</h2>
+
+<h3>1. Hook: The Production Reality Check (3 minutes)</h3>
+<p><strong>"Your demo agent works perfectly... until it doesn't."</strong></p>
+
+<p>Open with a real scenario: An agent successfully completes 47 customer support tickets, then gets stuck in an infinite loop on ticket #48 because it forgot what it tried 20 steps ago. This illustrates why memory, planning, and evaluation aren't nice-to-haves—they're the difference between a demo and a production system.</p>
+
+<p>Connect to the stack metaphor: "We've built the brain (LLM), the senses (RAG), the hands (tools), and the coordination (multi-agent). Now we need the nervous system—the runtime that makes it all work reliably."</p>
+
+<h3>2. Foundation: The Three Pillars of Agent Runtime (5 minutes)</h3>
+<p><strong>"Memory is what you know, planning is what you'll do, evaluation is how you know it worked."</strong></p>
+
+<p>Establish the conceptual framework:</p>
+<ul>
+<li><strong>Memory</strong>: The agent's ability to persist and recall information across different timescales</li>
+<li><strong>Planning</strong>: The agent's approach to breaking down goals into executable steps</li>
+<li><strong>Evaluation</strong>: The agent's capacity to measure success and learn from failures</li>
+</ul>
+
+<p>Use the human analogy: Short-term memory (conversation context), working memory (scratchpad), long-term memory (vector DB), and episodic memory (logs/files). Connect each to specific agent use cases.</p>
+
+<h3>3. Deep Dive: Memory Hierarchies and Planning Strategies (10 minutes)</h3>
+<p><strong>"Not all memory is created equal, and not all plans survive first contact."</strong></p>
+
+<h4>Memory Systems Deep Dive:</h4>
+<ul>
+<li><strong>Conversation Context</strong>: Limited by context window, instant access, perfect for current task state</li>
+<li><strong>Working Memory (Scratchpad)</strong>: Unlimited file-based storage for intermediate results and plans</li>
+<li><strong>Long-term Vector Storage</strong>: Semantic search across historical knowledge and documentation</li>
+<li><strong>Episodic Files/DB</strong>: Structured storage for task logs, user preferences, and audit trails</li>
+<li><strong>Shared Memory</strong>: Multi-agent coordination and handoff mechanisms</li>
+</ul>
+
+<h4>Planning Strategy Analysis:</h4>
+<ul>
+<li><strong>Task Decomposition</strong>: Breaking complex goals into manageable subtasks</li>
+<li><strong>Tree-of-Thought</strong>: Exploring multiple solution paths before committing</li>
+<li><strong>Plan-then-Execute</strong>: Upfront planning with structured execution phases</li>
+<li><strong>Iterative Refinement</strong>: Reactive planning that adapts based on intermediate results</li>
+</ul>
+
+<p>Include concrete examples: A coding agent using working memory for file diffs, long-term memory for API documentation, and episodic memory for user coding patterns.</p>
+
+<h3>4. Application: Building Observable, Evaluable Agents (5 minutes)</h3>
+<p><strong>"If you can't measure it, you can't manage it—especially when it's non-deterministic."</strong></p>
+
+<p>Focus on practical implementation:</p>
+<ul>
+<li><strong>State Management Patterns</strong>: File-based vs in-memory vs database approaches</li>
+<li><strong>Observability Stack</strong>: Structured logging, distributed tracing, and decision trees</li>
+<li><strong>Evaluation Frameworks</strong>: Automated metrics collection and human feedback loops</li>
+<li><strong>Context Window Management</strong>: Summarization strategies and selective memory retention</li>
+</ul>
+
+<p>Provide CLI examples for setting up agent observability and evaluation pipelines using open-source tools.</p>
+
+<h3>5. Synthesis: The Production Agent Runtime (2 minutes)</h3>
+<p><strong>"The runtime is where agent theory meets engineering reality."</strong></p>
+
+<p>Synthesize the concepts into a coherent production architecture. Address the key engineering trade-offs:</p>
+<ul>
+<li>Memory consistency vs performance</li>
+<li>Planning depth vs execution speed</li>
+<li>Evaluation rigor vs operational overhead</li>
+</ul>
+
+<p>Connect back to the stack: "With runtime, our agent stack is complete—from tokens to production systems."</p>
+
+<h2>Key Concepts</h2>
+
+<ul>
+<li><strong>Memory Hierarchy</strong>: Layered storage system optimizing for different access patterns and persistence requirements</li>
+<li><strong>Working Memory (Scratchpad)</strong>: File-based temporary storage for intermediate results and planning artifacts</li>
+<li><strong>Context Window Problem</strong>: Challenge of maintaining conversation state when exceeding LLM input limits</li>
+<li><strong>Planning Strategy</strong>: Systematic approach to goal decomposition and execution sequencing</li>
+<li><strong>State Management</strong>: Tracking agent progress, decisions, and environmental changes across task execution</li>
+<li><strong>Observability</strong>: Comprehensive logging and tracing of agent decision-making for debugging and optimization</li>
+<li><strong>Evaluation Framework</strong>: Systematic measurement of agent performance across functional and operational dimensions</li>
+<li><strong>Error Recovery</strong>: Agent's ability to detect, diagnose, and correct failures during task execution</li>
+<li><strong>Human Escalation</strong>: Structured handoff to human operators when agent confidence or safety thresholds are exceeded</li>
+<li><strong>Agent Tax</strong>: Performance overhead of autonomous operation compared to direct LLM interaction</li>
+</ul>
+
+<h2>Free Reference Resources</h2>
+
+<ol>
+<li><strong>LangChain Memory Documentation</strong>: https://python.langchain.com/docs/modules/memory/</li>
+</ol>
+<p>   - Comprehensive guide to implementing different memory types in agent systems</p>
+<p>   - Examples of conversation buffers, summary memory, and vector store memory</p>
+
+<ol>
+<li><strong>OpenAI Function Calling Best Practices</strong>: https://platform.openai.com/docs/guides/function-calling</li>
+</ol>
+<p>   - Official guidance on structured tool use and error handling patterns</p>
+<p>   - Examples of planning and execution loops using function calls</p>
+
+<ol>
+<li><strong>Weights & Biases Agent Evaluation Guide</strong>: https://wandb.ai/site/articles/evaluating-llms</li>
+</ol>
+<p>   - Open methodology for measuring LLM and agent performance</p>
+<p>   - Frameworks for both automated metrics and human evaluation</p>
+
+<ol>
+<li><strong>Vector Database Comparison (Pinecone Learning Center)</strong>: https://www.pinecone.io/learn/vector-database/</li>
+</ol>
+<p>   - Free educational content on vector storage and retrieval patterns</p>
+<p>   - Performance characteristics of different vector database architectures</p>
+
+<ol>
+<li><strong>OpenTelemetry Documentation</strong>: https://opentelemetry.io/docs/</li>
+</ol>
+<p>   - Industry-standard observability framework for distributed systems</p>
+<p>   - Applicable to agent runtime tracing and performance monitoring</p>
+
+<h2>Stack Connection</h2>
+
+<p>This episode completes the agentic stack by adding the runtime layer that makes all previous components work reliably in production:</p>
+
+<p><strong>Episode 1 (LLM Foundation)</strong> → <strong>Episode 2 (Prompt Engineering)</strong> → <strong>Episode 3 (Tool Use)</strong> → <strong>Episode 4 (RAG)</strong> → <strong>Episode 5 (Coding Agents)</strong> → <strong>Episode 6 (Multi-Agent)</strong> → <strong>Episode 7 (Runtime)</strong></p>
+
+<p>The runtime layer provides:</p>
+<ul>
+<li>Memory systems that persist knowledge from RAG (Episode 4)</li>
+<li>Planning capabilities that coordinate tool use (Episode 3) </li>
+<li>Evaluation frameworks that measure multi-agent effectiveness (Episode 6)</li>
+<li>Observability that debugs prompt engineering issues (Episode 2)</li>
+<li>State management that enables coding agent workflows (Episode 5)</li>
+</ul>
+
+<p>This sets up Episode 8 to focus on deployment, scaling, and production operations—taking the complete stack from development to production environments.</p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

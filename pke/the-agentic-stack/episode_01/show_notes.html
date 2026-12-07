@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Is an LLM, Really?</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_02/show_notes.html">Ep. 2 →</a></nav>
+<h1>Episode 1: &quot;What Is an LLM, Really?&quot;</h1>
+<p>Welcome to the inaugural episode of The Agentic Stack, where we delve into the foundational layers of AI systems. Today, we explore the world of Large Language Models (LLMs), often described as the most expensive autocomplete systems ever built. Our host demonstrates how a simple Python function prompt in OpenAI's playground can lead to a fully fleshed-out function, showcasing the power and complexity of LLMs like GPT-4.</p>
+<h2>Key Topics Covered</h2>
+<ol>
+<li><p><strong>Understanding LLMs</strong>:</p>
+<ul>
+<li>LLMs are sophisticated next-token predictors, not databases retrieving information.</li>
+<li>They operate on tokens, which are the basic units of text processing, roughly equivalent to four characters or three-quarters of a word.</li>
+</ul>
+</li>
+<li><p><strong>Tokenization and Costs</strong>:</p>
+<ul>
+<li>Tokenization is crucial for understanding API costs, as services charge by the token.</li>
+<li>Example: A 10,000-character document translates to approximately 2,500 tokens, costing about 7.5 cents to process with GPT-4.</li>
+</ul>
+</li>
+<li><p><strong>Transformer Architecture</strong>:</p>
+<ul>
+<li>LLMs use a transformer architecture with self-attention, allowing them to consider all parts of the input text simultaneously.</li>
+<li>This architecture enables the prediction of coherent and contextually relevant text.</li>
+</ul>
+</li>
+<li><p><strong>Model Parameters and Emergent Capabilities</strong>:</p>
+<ul>
+<li>Larger models (e.g., GPT-3 with 175 billion parameters) exhibit emergent capabilities not present in smaller models.</li>
+<li>The scale of parameters is crucial for the model's ability to generalize and perform complex tasks.</li>
+</ul>
+</li>
+<li><p><strong>Build vs. Buy Framework</strong>:</p>
+<ul>
+<li>Closed models (e.g., GPT-4, Claude) offer state-of-the-art performance via API but come with ongoing costs and data privacy concerns.</li>
+<li>Open weights models (e.g., Llama, Mistral) provide full control and no per-token costs but require handling infrastructure complexity.</li>
+</ul>
+</li>
+<li><p><strong>Context Windows</strong>:</p>
+<ul>
+<li>The context window is the model's working memory, affecting how much text it can process at once.</li>
+<li>Larger context windows allow for more comprehensive input but are more costly and slower to process.</li>
+</ul>
+</li>
+</ol>
+<h2>Action Items</h2>
+<ol>
+<li>Experiment with OpenAI or Anthropic API playgrounds to understand token prediction.</li>
+<li>Use a token counter tool to estimate token counts in your text.</li>
+<li>Read the abstract of the &quot;Attention Is All You Need&quot; paper for insights into transformer architecture.</li>
+</ol>
+<h2>What to Remember</h2>
+<p>LLMs are sophisticated statistical systems that predict the next token based on learned patterns, with their capabilities and costs directly influenced by tokenization, model size, and context window management.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://platform.openai.com/tokenizer">OpenAI Tokenizer Tool</a></li>
+<li><a href="https://huggingface.co/docs/transformers/index">Hugging Face Transformers Documentation</a></li>
+<li><a href="https://jalammar.github.io/illustrated-transformer/">Attention Is All You Need Paper (Simplified)</a></li>
+<li><a href="https://huggingface.co/meta-llama">LLaMA Model Cards</a></li>
+<li><a href="https://docs.anthropic.com/claude/docs/models-overview">Anthropic's Model Documentation</a></li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_01/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_01/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_01/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

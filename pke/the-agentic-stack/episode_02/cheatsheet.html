@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt Engineering and In-Context Learning — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<h1>Prompt Engineering and In-Context Learning Cheat Sheet</h1>
+
+<h2>Core Components of Effective Prompts</h2>
+<ul>
+<li><strong>Role</strong>: Define the AI's persona (e.g., "You are a senior software engineer...")</li>
+<li><strong>Task</strong>: Specify the task (e.g., "Extract action items from meeting notes...")</li>
+<li><strong>Context</strong>: Provide relevant background (e.g., "The meeting was about sprint planning...")</li>
+<li><strong>Constraints</strong>: Set limits (e.g., "Return exactly 3-5 items, each under 20 words...")</li>
+<li><strong>Format</strong>: Define output structure (e.g., "Output as JSON array with 'task' and 'owner' fields...")</li>
+</ul>
+
+<h2>Prompting Techniques</h2>
+<ul>
+<li><strong>Zero-shot</strong>: Task without examples; relies on LLM's training.</li>
+<li><strong>Few-shot</strong>: Include 3-5 examples to establish a pattern.</li>
+<li><strong>Chain-of-Thought</strong>: Use step-by-step reasoning for complex tasks.</li>
+</ul>
+
+<h2>System vs User Prompts</h2>
+<ul>
+<li><strong>System Prompt</strong>: Sets AI's role and behavior for the conversation.</li>
+<li><strong>User Prompt</strong>: Specific tasks within the conversation.</li>
+</ul>
+
+<h2>Structured Output</h2>
+<ul>
+<li>Ensure responses follow specific formats (e.g., JSON, YAML).</li>
+<li>Use few-shot examples to demonstrate desired output format.</li>
+</ul>
+
+<h2>Token Economics</h2>
+<ul>
+<li><strong>Zero-shot</strong>: Lower token cost, less context.</li>
+<li><strong>Few-shot</strong>: Higher token cost, better pattern establishment.</li>
+<li><strong>Chain-of-Thought</strong>: More tokens for complex reasoning.</li>
+</ul>
+
+<h2>Temperature Parameter</h2>
+<ul>
+<li><strong>0.0</strong>: Deterministic, consistent output.</li>
+<li><strong>1.0</strong>: Creative, varied output.</li>
+</ul>
+
+<h2>When to Move Beyond Prompting</h2>
+<ul>
+<li>When structured prompts and examples fail to yield reliable results.</li>
+<li>When needing new facts or specific writing styles not in training data.</li>
+</ul>
+
+<h2>Resources</h2>
+<ul>
+<li><a href="https://platform.openai.com/docs/guides/prompt-engineering">OpenAI Prompt Engineering Guide</a></li>
+<li><a href="https://docs.anthropic.com/claude/docs/prompt-engineering">Anthropic's Prompt Engineering Interactive Tutorial</a></li>
+<li><a href="https://ai.google.dev/docs/prompt_best_practices">Google's Prompt Design Strategies</a></li>
+</ul>
+
+<p>Pin this cheat sheet to your desk for quick reference while crafting and optimizing prompts!</p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coding Agents — From Autocomplete to Autonomous — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<h1>Episode 5 Curriculum: "Coding Agents — From Autocomplete to Autonomous"</h1>
+
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Episodes 1-4: LLM fundamentals, prompt engineering, function calling, and RAG</li>
+<li>Proficiency in at least one programming language and version control (Git)</li>
+<li>Experience with IDEs, text editors, and command-line tools</li>
+<li>Understanding of software testing concepts (unit tests, linting, type checking)</li>
+<li>Familiarity with file system operations and diff/patch concepts</li>
+<li>Basic knowledge of CI/CD pipelines and code review processes</li>
+</ul>
+
+<h2>Learning Objectives</h2>
+
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>Define</strong> the four evolutionary stages of coding agents: autocomplete, chat, edit, autonomous</li>
+<li><strong>List</strong> the core components of the agentic coding loop: explore, plan, edit, verify, iterate</li>
+<li><strong>Identify</strong> the key architectural patterns: diff-based editing, context management, verification loops</li>
+<li><strong>Recall</strong> the trust spectrum from "suggest and approve" to "just do it" permission models</li>
+</ul>
+
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>Explain</strong> why diff-based editing is more reliable than full file rewrites for agent operations</li>
+<li><strong>Describe</strong> how coding agents manage context windows when working with large codebases</li>
+<li><strong>Summarize</strong> the trade-offs between different permission models in autonomous coding systems</li>
+</ul>
+
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>Configure</strong> a basic coding agent using Aider CLI with proper Git integration</li>
+<li><strong>Implement</strong> a verification loop that runs tests and handles failures in an agent workflow</li>
+<li><strong>Execute</strong> multi-file refactoring tasks using agent-driven search-and-replace patterns</li>
+</ul>
+
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>Compare</strong> the architectural differences between Copilot, Cursor, and autonomous CLI agents</li>
+<li><strong>Evaluate</strong> when to use autocomplete vs chat vs autonomous modes based on task complexity</li>
+<li><strong>Examine</strong> how context management strategies affect agent performance and accuracy</li>
+</ul>
+
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>Assess</strong> the reliability of different verification strategies (tests, linting, type checking)</li>
+<li><strong>Critique</strong> the security implications of autonomous code execution in production environments</li>
+<li><strong>Justify</strong> the choice between IDE-integrated vs CLI-based coding agents for team workflows</li>
+</ul>
+
+<h3>Create (Synthesis)</h3>
+<ul>
+<li><strong>Design</strong> a custom verification pipeline that combines multiple feedback mechanisms</li>
+<li><strong>Construct</strong> a permission model that balances autonomy with safety for your development workflow</li>
+<li><strong>Develop</strong> a context management strategy for agents working with large, multi-language codebases</li>
+</ul>
+
+<h2>Episode Arc (5 Parts)</h2>
+
+<h3>Part 1: Hook - "The Evolution of Code Assistance" (4 minutes)</h3>
+<p><strong>Opening scenario</strong>: A developer goes from manually writing a sorting function, to getting autocomplete suggestions, to having an agent refactor an entire module while they grab coffee.</p>
+
+<p><strong>Key transition</strong>: "We've moved from tools that help us type faster to agents that can think through complex coding problems. But how did we get here, and what makes coding agents work?"</p>
+
+<h3>Part 2: Foundation - "The Four Stages of Coding Agents" (5 minutes)</h3>
+<p><strong>Core concepts</strong>:</p>
+<ul>
+<li><strong>Stage 1: Autocomplete</strong> (GitHub Copilot) - Predict next lines based on context</li>
+<li><strong>Stage 2: Chat</strong> (ChatGPT Code Interpreter) - Answer questions and generate code snippets  </li>
+<li><strong>Stage 3: Edit</strong> (Cursor, Claude Artifacts) - Make targeted changes to existing code</li>
+<li><strong>Stage 4: Autonomous</strong> (Aider, Devin) - Plan and execute complex multi-file changes</li>
+</ul>
+
+<p><strong>Stack connection</strong>: "Each stage builds on the previous episodes' concepts - from basic LLM prediction (Episode 1) to tool use (Episode 3) to knowledge retrieval (Episode 4)."</p>
+
+<h3>Part 3: Deep Dive - "The Agentic Coding Loop Architecture" (8 minutes)</h3>
+<p><strong>Technical breakdown</strong>:</p>
+<pre><code>
+1. EXPLORE: Read files, understand codebase structure
+   - Tools: glob patterns, grep, AST parsing
+   - Context: Repository maps, dependency graphs
+
+2. PLAN: Break down task into atomic changes
+   - Strategy: Identify affected files, change sequence
+   - Constraints: Maintain functionality, follow patterns
+
+3. EDIT: Apply changes using diff-based operations
+   - Pattern: Search-and-replace, not full rewrites
+   - Safety: Atomic operations, rollback capability
+
+4. VERIFY: Run tests, check types, lint code
+   - Feedback: Parse error messages, identify failures
+   - Iteration: Fix issues, re-run verification
+
+5. REPORT: Summarize changes, commit to version control
+</code></pre>
+
+<p><strong>Key insight</strong>: "This observe-think-act loop is the same pattern we'll see in all autonomous agents - coding agents just happen to be the most mature implementation."</p>
+
+<h3>Part 4: Application - "Hands-On with Aider CLI" (5 minutes)</h3>
+<p><strong>Practical walkthrough</strong>:</p>
+<pre><code class="language-bash">
+# Install and setup
+pip install aider-chat
+export OPENAI_API_KEY=your_key
+
+# Basic usage - add files to context
+aider src/main.py tests/test_main.py
+
+# Request a change
+&gt; "Refactor the User class to use dataclasses and add type hints"
+
+# Aider will:
+# 1. Read both files to understand structure
+# 2. Plan the refactoring steps
+# 3. Show you the proposed changes
+# 4. Apply them after confirmation
+# 5. Run tests to verify nothing broke
+</code></pre>
+
+<p><strong>Permission models comparison</strong>:</p>
+<ul>
+<li><strong>Manual approval</strong>: Aider shows diffs, you approve each change</li>
+<li><strong>Auto-apply</strong>: Agent makes changes directly, you review after</li>
+<li><strong>Tiered trust</strong>: Auto-apply simple changes, ask for complex ones</li>
+</ul>
+
+<h3>Part 5: Synthesis - "Building Reliable Coding Agents" (3 minutes)</h3>
+<p><strong>Design principles</strong>:</p>
+<ul>
+<li><strong>Context management</strong>: Use repository maps and relevance filtering for large codebases</li>
+<li><strong>Diff-based editing</strong>: Minimize blast radius, enable easy rollback</li>
+<li><strong>Verification loops</strong>: Always run tests, handle failures gracefully</li>
+<li><strong>Permission models</strong>: Match trust level to task complexity and team culture</li>
+</ul>
+
+<p><strong>Looking ahead</strong>: "The patterns we've explored - autonomous planning, tool orchestration, verification loops - these are the building blocks for agents in any domain. Next episode, we'll see how these same concepts apply to agents that manage infrastructure and deploy applications."</p>
+
+<h2>Key Concepts</h2>
+
+<ul>
+<li><strong>Diff-based editing</strong>: Making targeted changes to specific lines rather than rewriting entire files</li>
+<li><strong>Context window budgeting</strong>: Strategically selecting which files to include in the agent's context</li>
+<li><strong>Repository map</strong>: A high-level overview of codebase structure used for navigation and planning</li>
+<li><strong>Verification loop</strong>: Automated testing and validation cycle that provides feedback to the agent</li>
+<li><strong>Permission model</strong>: The trust and approval framework governing what agents can do autonomously</li>
+<li><strong>Atomic operations</strong>: Changes that can be applied or rolled back as a single unit</li>
+<li><strong>Search-and-replace pattern</strong>: The core editing primitive used by most coding agents</li>
+<li><strong>Tool orchestration</strong>: Coordinating multiple tools (file readers, test runners, linters) in sequence</li>
+<li><strong>Error recovery</strong>: The agent's ability to parse failure messages and attempt fixes</li>
+</ul>
+
+<h2>Free Reference Resources</h2>
+
+<ol>
+<li><strong>Aider Documentation</strong> - https://aider.chat/docs/</li>
+</ol>
+<p>   Complete guide to the open-source autonomous coding agent, including setup, usage patterns, and architecture details</p>
+
+<ol>
+<li><strong>GitHub Copilot Technical Blog</strong> - https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/</li>
+</ol>
+<p>   Official introduction explaining the technical approach behind code completion and suggestion systems</p>
+
+<ol>
+<li><strong>OpenAI Function Calling Guide</strong> - https://platform.openai.com/docs/guides/function-calling</li>
+</ol>
+<p>   Technical documentation for implementing tool use in coding agents, including JSON schema examples</p>
+
+<ol>
+<li><strong>Git Diff Format Specification</strong> - https://git-scm.com/docs/git-diff</li>
+</ol>
+<p>   Official documentation of the unified diff format used by most coding agents for change representation</p>
+
+<ol>
+<li><strong>Language Server Protocol (LSP) Specification</strong> - https://microsoft.github.io/language-server-protocol/</li>
+</ol>
+<p>   Standard protocol that many coding agents use to understand code structure and provide intelligent editing</p>
+
+<h2>Stack Integration</h2>
+
+<p>This episode serves as the crucial bridge between <strong>tools</strong> (Episodes 1-4) and <strong>agents</strong> (Episodes 6-8). The agentic coding loop introduced here - observe, plan, act, verify - becomes the foundational pattern for all autonomous agents in the series.</p>
+
+<p><strong>Previous layers</strong>:</p>
+<ul>
+<li>Episode 1 (LLM Foundation): Provides the reasoning capability</li>
+<li>Episode 2 (Prompting): Enables task specification and chain-of-thought planning  </li>
+<li>Episode 3 (Tool Use): Powers file operations, test execution, and Git commands</li>
+<li>Episode 4 (RAG): Enables codebase understanding and context retrieval</li>
+</ul>
+
+<p><strong>Next layers</strong>: The autonomous patterns learned here will extend to infrastructure agents (Episode 6), workflow orchestration (Episode 7), and multi-agent systems (Episode 8).</p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

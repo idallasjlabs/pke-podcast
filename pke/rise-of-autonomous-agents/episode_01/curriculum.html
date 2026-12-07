@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rise of Autonomous Agents — Benefits, Risks, and the Agentic Future — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+
+<h1>Episode 1 Curriculum: Rise of Autonomous Agents — Benefits, Risks, and the Agentic Future</h1>
+
+<h2>Prerequisites</h2>
+<ul>
+<li>Basic familiarity with AI/ChatGPT (has used a conversational AI tool)</li>
+<li>General understanding of software tools and APIs</li>
+<li>No machine learning or programming background required</li>
+</ul>
+
+<h2>Learning Objectives</h2>
+
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>Define</strong> autonomous agents vs. conversational AI vs. coding assistants</li>
+<li><strong>Identify</strong> the two-tier model architecture (reasoning vs. speed models)</li>
+<li><strong>List</strong> the five core security risks: prompt injection, privilege escalation, data exfiltration, supply chain, audit gaps</li>
+<li><strong>Recall</strong> the agent stack layers: foundation model → tools → skills → orchestrator → guardrails → application</li>
+</ul>
+
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>Explain</strong> why MCP (Model Context Protocol) is "USB-C for AI tools"</li>
+<li><strong>Describe</strong> how OpenClaw's AgentShroud security module works</li>
+<li><strong>Summarize</strong> Isaiah's thesis: autonomous agents are as inevitable as the internet</li>
+<li><strong>Paraphrase</strong> the difference between trusted operator context and untrusted world context</li>
+</ul>
+
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>Implement</strong> a minimum security checklist before deploying an autonomous agent</li>
+<li><strong>Configure</strong> least-privilege scoping for agent tools</li>
+<li><strong>Use</strong> the two-tier model selection strategy for cost-effective agent design</li>
+<li><strong>Execute</strong> a security audit of existing AI agent deployments</li>
+</ul>
+
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>Compare</strong> OpenClaw, NanoClaw, PicoClaw, and CrocBot architectural approaches</li>
+<li><strong>Evaluate</strong> the trade-offs between agent autonomy and security controls</li>
+<li><strong>Differentiate</strong> between coding assistants (Claude Code) and fully autonomous agents (OpenClaw)</li>
+<li><strong>Examine</strong> why prompt injection is fundamentally different from traditional security vulnerabilities</li>
+</ul>
+
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>Assess</strong> whether a team is ready to deploy autonomous agents in production</li>
+<li><strong>Judge</strong> the security maturity of different autonomous agent frameworks</li>
+<li><strong>Justify</strong> the business case for autonomous agents despite security risks</li>
+<li><strong>Critique</strong> the "retrofit security later" approach to agent deployment</li>
+</ul>
+
+<h3>Create (Synthesis)</h3>
+<ul>
+<li><strong>Design</strong> a security-first autonomous agent architecture for a specific use case</li>
+<li><strong>Construct</strong> a skills library for domain-specific agent workflows</li>
+<li><strong>Develop</strong> an incident response plan for compromised autonomous agents</li>
+<li><strong>Formulate</strong> organizational policies for autonomous agent governance</li>
+</ul>
+
+<h2>Episode Arc (25 minutes)</h2>
+
+<h3>Part 1: Hook — Three Scenarios (2 minutes)</h3>
+<p><strong>Learning Focus:</strong> Establish the spectrum from conversational AI to autonomous agents</p>
+
+<p><strong>Content Structure:</strong></p>
+<ul>
+<li>Sarah: ChatGPT query (10 seconds, human-driven)</li>
+<li>Marcus: Claude Code refactoring (3 minutes, agentic loop, human approval)</li>
+<li>Elena: Autonomous infrastructure monitoring (continuous, unattended)</li>
+</ul>
+
+<p><strong>Key Insight:</strong> These feel like the same technology but represent fundamentally different system architectures.</p>
+
+<h3>Part 2: Foundation — Model Landscape & Coding Assistants (11 minutes)</h3>
+
+<p><strong>Segment 2A: Frontier Models (6 minutes)</strong></p>
+<p><strong>Learning Focus:</strong> Understand the two-tier architecture and model selection strategy</p>
+
+<p><strong>Content Structure:</strong></p>
+<ul>
+<li>Reasoning tier: Claude Opus, GPT-4o, Gemini Pro/Ultra, o-series</li>
+<li>Speed tier: Claude Sonnet/Haiku, GPT-4o-mini, Gemini Flash</li>
+<li>Cost architecture: why smart agents route simple steps to cheap models</li>
+<li>Model comparison table with agent use cases</li>
+</ul>
+
+<p><strong>Segment 2B: Coding Assistants (5 minutes)</strong></p>
+<p><strong>Learning Focus:</strong> Bridge from assisted coding to autonomous agents</p>
+
+<p><strong>Content Structure:</strong></p>
+<ul>
+<li>Three paradigms: chat mode → agentic assistants → IDE-integrated</li>
+<li>Agentic loop: Observe → Think → Act → Verify</li>
+<li>Tools: Bash, file operations, testing frameworks</li>
+<li>The autonomy spectrum: 3-hour unattended bug fixes are already autonomous</li>
+</ul>
+
+<h3>Part 3: Deep Dive — Agent Architecture & Security (10 minutes)</h3>
+
+<p><strong>Segment 3A: MCPs, Skills, and the Stack (5 minutes)</strong></p>
+<p><strong>Learning Focus:</strong> Understand how agents actually work under the hood</p>
+
+<p><strong>Content Structure:</strong></p>
+<ul>
+<li>MCP as "USB-C for AI tools" — standardized tool integration</li>
+<li>Skills as "SOPs for agents" — encoded expert knowledge</li>
+<li>Six-layer stack: model → tools → skills → orchestrator → guardrails → application</li>
+<li>Why decomposition enables security and portability</li>
+</ul>
+
+<p><strong>Segment 3B: Security Deep Dive (5 minutes)</strong></p>
+<p><strong>Learning Focus:</strong> Analyze real security risks and mitigation strategies</p>
+
+<p><strong>Content Structure:</strong></p>
+<ul>
+<li>Five threat vectors with concrete examples</li>
+<li>OpenClaw/AgentShroud security architecture</li>
+<li>Minimum security bar: least privilege, egress control, audit trail, prompt injection hardening, human gates for irreversible actions</li>
+</ul>
+
+<h3>Part 4: Application — OpenClaw Case Study & Landscape (5 minutes)</h3>
+<p><strong>Learning Focus:</strong> Evaluate production-grade autonomous agent architecture</p>
+
+<p><strong>Content Structure:</strong></p>
+<ul>
+<li>OpenClaw as reference architecture: persistent operation, multi-tool workflows, proactive behavior</li>
+<li>Security-first design philosophy</li>
+<li>Competitive landscape: NanoBot, NanoClaw, PicoClaw, Zetherion, memU, CrocBot</li>
+<li>Isaiah's thesis: agents are inevitable, security is an engineering problem to solve</li>
+</ul>
+
+<h3>Part 5: Synthesis — The Agentic Future (2 minutes)</h3>
+<p><strong>Learning Focus:</strong> Synthesize learnings into actionable next steps</p>
+
+<p><strong>Content Structure:</strong></p>
+<ul>
+<li>Stack mapping: Sarah (foundation), Marcus (agentic assistant), Elena (autonomous agent)</li>
+<li>Security-first vs. retrofit-later mindset</li>
+<li>Closing action items: audit current deployments, evaluate security modules, explore open-source frameworks</li>
+</ul>
+
+<h2>Key Concepts</h2>
+
+<ul>
+<li><strong>Autonomous Agent:</strong> AI system that operates continuously, takes sequences of actions without human approval for each step, and can initiate tasks proactively</li>
+<li><strong>MCP (Model Context Protocol):</strong> Open standard for connecting LLMs to tool servers, enabling standardized agent capabilities</li>
+<li><strong>Two-Tier Architecture:</strong> Using expensive reasoning models for planning and cheap speed models for routine steps to optimize agent cost</li>
+<li><strong>Agentic Loop:</strong> Observe → Think → Act → Verify cycle that enables agents to take goal-directed sequences of actions</li>
+<li><strong>Skills:</strong> Reusable, parameterized instruction sets that encode expert knowledge as structured procedures for agents</li>
+<li><strong>Prompt Injection:</strong> Security vulnerability where malicious instructions in agent-readable content override the agent's system prompt</li>
+<li><strong>AgentShroud:</strong> Security hardening module that provides prompt injection detection, PII redaction, and egress control for autonomous agents</li>
+<li><strong>Least Privilege Scoping:</strong> Security principle where each agent tool has access only to the minimum resources required for its function</li>
+<li><strong>Egress Control:</strong> Security mechanism that monitors and filters all outbound network traffic from autonomous agents</li>
+<li><strong>Supply Chain Risk:</strong> Security threat from malicious or compromised third-party components (like MCP servers) in the agent ecosystem</li>
+</ul>
+
+<h2>Skill Progression</h2>
+
+<p><strong>Beginner → Intermediate:</strong></p>
+<ul>
+<li>From "AI is magic" to understanding the model/tool/skill stack</li>
+<li>From "security is someone else's problem" to implementing basic security controls</li>
+<li>From using single-shot AI to designing multi-step agentic workflows</li>
+</ul>
+
+<p><strong>Intermediate → Advanced:</strong></p>
+<ul>
+<li>From deploying agents to architecting secure agent systems</li>
+<li>From consuming existing tools to building custom MCP servers</li>
+<li>From reactive security to proactive threat modeling for agent deployments</li>
+</ul>
+
+<h2>Free Reference Resources</h2>
+
+<ol>
+<li><strong>Model Context Protocol Specification</strong></li>
+</ol>
+<p>   - https://spec.modelcontextprotocol.io/</p>
+<p>   - Official MCP standard documentation with implementation examples</p>
+
+<ol>
+<li><strong>Anthropic's Tool Use Documentation</strong></li>
+</ol>
+<p>   - https://docs.anthropic.com/en/docs/build-with-claude/tool-use</p>
+<p>   - Comprehensive guide to building tool-enabled AI systems</p>
+
+<ol>
+<li><strong>OpenAI Function Calling Guide</strong></li>
+</ol>
+<p>   - https://platform.openai.com/docs/guides/function-calling</p>
+<p>   - Technical documentation for implementing agent tool capabilities</p>
+
+<ol>
+<li><strong>NIST AI Risk Management Framework</strong></li>
+</ol>
+<p>   - https://www.nist.gov/itl/ai-risk-management-framework</p>
+<p>   - Government framework for AI security and risk assessment</p>
+
+<ol>
+<li><strong>OWASP Top 10 for LLM Applications</strong></li>
+</ol>
+<p>   - https://owasp.org/www-project-top-10-for-large-language-model-applications/</p>
+<p>   - Security vulnerabilities specific to LLM-based systems including agents</p>
+
+<h2>Assessment Questions</h2>
+
+<p><strong>Knowledge Check:</strong></p>
+<ul>
+<li>What are the five layers of the agent stack?</li>
+<li>Name three security risks specific to autonomous agents.</li>
+</ul>
+
+<p><strong>Application Challenge:</strong></p>
+<ul>
+<li>Design a security checklist for deploying an autonomous agent in your organization.</li>
+<li>Compare the cost implications of using Claude Opus vs. Claude Sonnet for different agent tasks.</li>
+</ul>
+
+<p><strong>Analysis Exercise:</strong></p>
+<ul>
+<li>Evaluate why prompt injection is fundamentally different from SQL injection.</li>
+<li>Assess the trade-offs between agent autonomy and security controls in a specific use case.</li>
+</ul>
+
+<h2>Next Episode Preview</h2>
+<p>Episode 2 will dive deep into building your first autonomous agent, covering practical implementation with OpenClaw, setting up MCP servers, writing effective skills, and deploying with proper security controls.</p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/rise-of-autonomous-agents/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kickoff: The 100-Term AI Stack for 2026 — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_02/show_notes.html">Ep. 2 →</a></nav>
+<h1>Episode 1 Curriculum: Kickoff — The 100-Term AI Stack for 2026</h1>
+
+<h2>Episode Metadata</h2>
+<ul>
+<li><strong>Series:</strong> 100 Essential AI Terms for 2026, Categorized by Domain</li>
+<li><strong>Episode:</strong> 1 of 1 (Kickoff Masterclass)</li>
+<li><strong>Target Audience:</strong> Engineers, architects, and technical leaders building AI-enabled systems</li>
+<li><strong>Target Runtime:</strong> 25-35 minutes</li>
+</ul>
+
+<h2>Core Thesis</h2>
+<p>To reach expert-level fluency in 2026, you need a layered mental model from compute and model internals up through retrieval, tools, agents, safety, and market-level deployment realities.</p>
+
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<ol>
+<li><strong>Remember:</strong> Define all 100 terms and place each in the correct domain.</li>
+<li><strong>Understand:</strong> Explain causal links between architecture terms (e.g., attention, embeddings, context windows) and runtime behavior.</li>
+<li><strong>Apply:</strong> Choose optimization techniques (quantization, distillation, KV cache, speculative decoding) based on latency/throughput/cost constraints.</li>
+<li><strong>Analyze:</strong> Compare agent patterns (ReAct, plan-and-execute, orchestrator-worker, autonomous loops) and identify failure modes.</li>
+<li><strong>Evaluate:</strong> Critique AI systems using alignment, guardrails, benchmark coverage, and red-team readiness.</li>
+<li><strong>Create:</strong> Build a personal 30-day study roadmap that advances from foundations to production-safe agent orchestration.</li>
+</ol>
+
+<h2>5-Part Episode Arc</h2>
+<ol>
+<li><strong>Hook:</strong> Why memorizing terms is insufficient without system-level causal understanding.</li>
+<li><strong>Foundation Layer:</strong> Terms 1-30 (architecture + training optimization).</li>
+<li><strong>Runtime Layer:</strong> Terms 31-60 (inference, tokens/context, advanced LLM controls).</li>
+<li><strong>Agent + Safety Layer:</strong> Terms 61-80 (orchestration, trust boundaries, evaluation).</li>
+<li><strong>Frontier Layer:</strong> Terms 81-100 (multimodal systems, compute economics, ecosystem trends).</li>
+</ol>
+
+<h2>Must-Cover Technical Threads</h2>
+<ul>
+<li>Transformer execution path: tokenization → embeddings → attention blocks → logits → decoding</li>
+<li>Training adaptation ladder: pre-training → instruction tuning → Reinforcement Learning from Human Feedback (RLHF) / Direct Preference Optimization (DPO) → Low-Rank Adaptation (LoRA) / Quantized Low-Rank Adaptation (QLoRA)</li>
+<li>Production optimization ladder: precision formats + memory controls + cache strategy + speculative decoding</li>
+<li>RAG architecture: retrieval quality, grounding controls, hallucination mitigation</li>
+<li>Agent runtime: tool contract schemas, memory tiers, orchestration policies, loop termination safeguards</li>
+<li>Safety/evaluation stack: prompt injection defense, benchmark limits, red-team process, explainability boundaries</li>
+</ul>
+
+<h2>Key Concepts for This Episode</h2>
+<ul>
+<li><strong>Transformer:</strong> The architectural substrate that made long-range sequence modeling practical.</li>
+<li><strong>Self-attention:</strong> Dynamic token-token relevance weighting, the engine of contextual reasoning.</li>
+<li><strong>Embeddings:</strong> Vectorized semantic representation enabling similarity operations and retrieval.</li>
+<li><strong>Context Window:</strong> Finite token memory budget that constrains planning and generation.</li>
+<li><strong>Retrieval-Augmented Generation (RAG):</strong> External knowledge attachment pattern to improve factuality.</li>
+<li><strong>Model Context Protocol (MCP):</strong> Tool/data interop standard for agent toolchains.</li>
+<li><strong>Guardrails:</strong> Runtime safety controls that constrain unsafe instructions and actions.</li>
+<li><strong>Multimodal:</strong> Unified modeling across text, image, audio, and video modalities.</li>
+<li><strong>Compute (FLOPs):</strong> Core scaling currency behind training frontier systems.</li>
+</ul>
+
+<h2>Output Requirements</h2>
+<ul>
+<li>Two-speaker technical dialogue with <code>[HOST]:</code> and <code>[EXPERT]:</code> tags.</li>
+<li>Include category-by-category walkthrough across all 100 terms.</li>
+<li>Keep explanations implementation-oriented, not purely conceptual.</li>
+<li>End with a practical study path kickoff.</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

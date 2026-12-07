@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tool Use, Function Calling, and the Action Layer — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<h1>Episode 3 Curriculum: "Tool Use, Function Calling, and the Action Layer"</h1>
+
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Episodes 1-2: Understanding LLM fundamentals and prompt engineering</li>
+<li>Familiarity with JSON Schema and API design patterns</li>
+<li>Basic understanding of HTTP requests/responses and error handling</li>
+<li>Experience with CLI tools and configuration files</li>
+<li>Understanding of client-server architectures</li>
+</ul>
+
+<h2>Learning Objectives</h2>
+
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>Define</strong> function calling as the mechanism for LLMs to invoke external tools via structured JSON</li>
+<li><strong>List</strong> the four components of the tool-use loop: generation, execution, feedback, response</li>
+<li><strong>Identify</strong> the required fields in function calling schema: name, description, parameters</li>
+<li><strong>Recall</strong> that Model Context Protocol (MCP) standardizes tool connectivity across providers</li>
+</ul>
+
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>Explain</strong> how tool use transforms LLMs from "text in, text out" to "thought in, action out"</li>
+<li><strong>Describe</strong> why parallel tool calls reduce latency compared to sequential execution</li>
+<li><strong>Summarize</strong> the security implications of giving LLMs access to external systems</li>
+<li><strong>Paraphrase</strong> how tool descriptions act as "API documentation" for the LLM</li>
+</ul>
+
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>Implement</strong> a basic weather tool with proper JSON Schema definition</li>
+<li><strong>Configure</strong> error handling patterns for failed tool executions</li>
+<li><strong>Execute</strong> multi-tool queries that require coordination between different APIs</li>
+<li><strong>Use</strong> MCP client libraries to connect tools to LLM applications</li>
+</ul>
+
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>Compare</strong> function calling implementations across OpenAI, Anthropic, and Google</li>
+<li><strong>Examine</strong> the trade-offs between tool granularity (many small tools vs few large tools)</li>
+<li><strong>Differentiate</strong> between forced tool use and optional tool availability</li>
+<li><strong>Evaluate</strong> when to use streaming vs batch tool execution</li>
+</ul>
+
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>Assess</strong> tool call injection risks and mitigation strategies</li>
+<li><strong>Justify</strong> permission boundary decisions for production agent systems</li>
+<li><strong>Critique</strong> tool descriptions for clarity and LLM comprehension</li>
+</ul>
+
+<h3>Create (Synthesis)</h3>
+<ul>
+<li><strong>Design</strong> a multi-tool agent architecture for a specific business use case</li>
+<li><strong>Construct</strong> error recovery flows for graceful degradation</li>
+<li><strong>Develop</strong> tool orchestration patterns for complex workflows</li>
+</ul>
+
+<h2>Episode Arc (20-25 minutes)</h2>
+
+<h3>Part 1: Hook - "The Moment Everything Changes" (3-4 minutes)</h3>
+<p><strong>Stack Connection</strong>: "In Episodes 1-2, we built the foundation and reasoning layers. Now we add the action layer — where agents stop just talking and start doing."</p>
+
+<p><strong>Opening Scenario</strong>: Live demo of asking an agent "Do I need an umbrella for my 3pm meeting?" and watching it:</p>
+<ol>
+<li>Check weather API for current conditions</li>
+<li>Query calendar API for meeting location</li>
+<li>Synthesize both into actionable advice</li>
+</ol>
+
+<p><strong>Key Insight</strong>: This isn't just a chatbot anymore — it's a digital assistant that can interact with your entire software ecosystem.</p>
+
+<h3>Part 2: Foundation - "Anatomy of Tool Use" (5-6 minutes)</h3>
+<p><strong>The Tool-Use Loop Explained</strong>:</p>
+<pre><code>
+User: "What's the weather in Seattle?"
+LLM: Generates tool call JSON
+Runtime: Executes get_weather(location="Seattle")
+API: Returns {"temp": 72, "condition": "sunny"}
+LLM: "It's 72°F and sunny in Seattle today"
+</code></pre>
+
+<p><strong>Function Calling Schema Deep Dive</strong>:</p>
+<pre><code class="language-json">
+{
+  "name": "get_weather",
+  "description": "Get current weather for a specific location",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "location": {
+        "type": "string",
+        "description": "City name or address"
+      }
+    },
+    "required": ["location"]
+  }
+}
+</code></pre>
+
+<p><strong>Why Descriptions Matter</strong>: Show examples of vague vs precise tool descriptions and their impact on LLM decision-making.</p>
+
+<h3>Part 3: Deep Dive - "Advanced Tool Patterns" (8-10 minutes)</h3>
+<p><strong>Parallel Tool Calls</strong>:</p>
+<ul>
+<li>When models call multiple tools simultaneously</li>
+<li>Latency benefits: 3 sequential calls (3x latency) vs parallel (1x latency)</li>
+<li>Design implications: tools must be stateless and independent</li>
+</ul>
+
+<p><strong>Error Handling Strategies</strong>:</p>
+<pre><code class="language-python">
+# Retry pattern example
+def execute_tool_with_retry(tool_call, max_retries=3):
+    for attempt in range(max_retries):
+        try:
+            return tool_registry[tool_call.name](**tool_call.args)
+        except TemporaryError:
+            if attempt == max_retries - 1:
+                return {"error": "Tool temporarily unavailable"}
+            time.sleep(2 ** attempt)  # Exponential backoff
+</code></pre>
+
+<p><strong>Model Context Protocol (MCP)</strong>:</p>
+<ul>
+<li>Emerging standard for tool connectivity</li>
+<li>Server/client architecture separates tool logic from LLM integration</li>
+<li>Enables tool sharing across different agent frameworks</li>
+</ul>
+
+<p><strong>Provider Comparison Table</strong> (as specified in content brief)</p>
+
+<h3>Part 4: Application - "Building a Multi-Tool Agent" (6-7 minutes)</h3>
+<p><strong>Step-by-Step Implementation</strong>:</p>
+
+<ol>
+<li><strong>Define Tools</strong>:</li>
+</ol>
+<pre><code class="language-python">
+tools = [
+    {
+        "name": "get_weather",
+        "description": "Get current weather conditions",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "location": {"type": "string"}
+            }
+        }
+    },
+    {
+        "name": "get_calendar",
+        "description": "Get upcoming calendar events",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "timeframe": {"type": "string"}
+            }
+        }
+    }
+]
+</code></pre>
+
+<ol>
+<li><strong>Handle the Query</strong>: "Do I need an umbrella for my 3pm meeting?"</li>
+<li><strong>Show the JSON Exchange</strong>:</li>
+</ol>
+<pre><code class="language-json">
+// LLM generates parallel tool calls
+[
+  {"name": "get_calendar", "args": {"timeframe": "today"}},
+  {"name": "get_weather", "args": {"location": "user_location"}}
+]
+</code></pre>
+
+<ol>
+<li><strong>Demonstrate Result Synthesis</strong>: How the LLM combines weather data + meeting location to give actionable advice.</li>
+</ol>
+
+<h3>Part 5: Synthesis - "Security and Production Considerations" (3-4 minutes)</h3>
+<p><strong>Security Threats</strong>:</p>
+<ul>
+<li>Tool call injection: malicious prompts that trick the LLM into calling dangerous tools</li>
+<li>Permission boundaries: principle of least privilege for tool access</li>
+<li>Sandboxing: isolating tool execution from core systems</li>
+</ul>
+
+<p><strong>Production Patterns</strong>:</p>
+<ul>
+<li>Tool versioning and backward compatibility</li>
+<li>Monitoring and observability for tool usage</li>
+<li>Rate limiting and cost controls</li>
+</ul>
+
+<p><strong>Stack Integration</strong>: "The action layer sits on top of our reasoning layer (prompts) and foundation layer (LLMs). Next episode, we'll explore memory and state management — how agents remember what they've done."</p>
+
+<h2>Key Concepts</h2>
+
+<ul>
+<li><strong>Function Calling</strong>: LLM capability to generate structured JSON that invokes external tools</li>
+<li><strong>Tool-Use Loop</strong>: The cycle of generation → execution → feedback → response</li>
+<li><strong>Parallel Tool Calls</strong>: Simultaneous execution of multiple tools to reduce latency</li>
+<li><strong>JSON Schema</strong>: Standard format for defining tool parameters and validation rules</li>
+<li><strong>Model Context Protocol (MCP)</strong>: Emerging standard for tool connectivity across LLM providers</li>
+<li><strong>Tool Call Injection</strong>: Security vulnerability where malicious prompts manipulate tool execution</li>
+<li><strong>Forced Tool Use</strong>: Configuration that requires the LLM to use specific tools for certain queries</li>
+<li><strong>Tool Orchestration</strong>: Coordination of multiple tools to accomplish complex workflows</li>
+</ul>
+
+<h2>Free Reference Resources</h2>
+
+<ol>
+<li><strong>OpenAI Function Calling Documentation</strong>: https://platform.openai.com/docs/guides/function-calling</li>
+</ol>
+<p>   - Official guide with examples and best practices for OpenAI's function calling API</p>
+
+<ol>
+<li><strong>Anthropic Tool Use Guide</strong>: https://docs.anthropic.com/en/docs/tool-use</li>
+</ol>
+<p>   - Comprehensive documentation for Claude's tool use capabilities and patterns</p>
+
+<ol>
+<li><strong>Model Context Protocol Specification</strong>: https://modelcontextprotocol.io/</li>
+</ol>
+<p>   - Open standard specification and reference implementations for tool connectivity</p>
+
+<ol>
+<li><strong>JSON Schema Documentation</strong>: https://json-schema.org/learn/getting-started-step-by-step</li>
+</ol>
+<p>   - Complete guide to JSON Schema for defining tool parameters</p>
+
+<ol>
+<li><strong>LangChain Tools Documentation</strong>: https://python.langchain.com/docs/modules/tools/</li>
+</ol>
+<p>   - Open-source examples of tool implementations and patterns</p>
+
+<h2>Skill Progression Checkpoints</h2>
+
+<p><strong>After this episode, listeners should be able to</strong>:</p>
+
+<ol>
+<li><strong>Design</strong> a function calling schema for any API they want to integrate</li>
+<li><strong>Implement</strong> basic error handling for tool execution failures</li>
+<li><strong>Evaluate</strong> the security implications of giving an LLM access to specific tools</li>
+<li><strong>Build</strong> a simple multi-tool agent that can coordinate between different APIs</li>
+<li><strong>Debug</strong> tool calling issues by examining the JSON exchange between LLM and runtime</li>
+<li><strong>Choose</strong> appropriate tools and granularity for their specific use case</li>
+<li><strong>Configure</strong> parallel vs sequential tool execution based on dependencies</li>
+</ol>
+
+<h2>Connection to Previous Episodes</h2>
+
+<p><strong>Episode 1 Foundation</strong>: Tool use leverages the LLM's next-token prediction to generate structured JSON instead of just natural language. The attention mechanism helps the LLM understand which tools are relevant for a given query.</p>
+
+<p><strong>Episode 2 Reasoning</strong>: Tool descriptions are essentially specialized prompts that teach the LLM when and how to use each tool. The prompt engineering principles (clarity, context, constraints) apply directly to writing effective tool descriptions.</p>
+
+<p><strong>Stack Metaphor</strong>: "We've built the foundation (LLMs) and reasoning layer (prompts). Now we're adding the action layer — the interface between thought and execution. This transforms our stack from a thinking system into an acting system."</p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,101 @@
+{
+  "podcast_title": "100 Essential AI Terms for 2026, Categorized by Domain",
+  "podcast_description": "A technical PKE series that builds AI expertise layer-by-layer across 9 domains, from model foundations to multimodal systems, safety, and industry strategy.",
+  "channel": "pke",
+  "series_id": "100-essential-ai-terms-for-2026",
+  "audience": "Software engineers, ML platform teams, and technical leaders building production AI systems.",
+  "system_prompt_addendum": "Expand acronyms on first use, emphasize implementation tradeoffs, and keep examples production-relevant with explicit latency-cost-safety implications.",
+  "episodes": [
+    {
+      "episode_number": 1,
+      "title": "Kickoff: The 100-Term AI Stack for 2026",
+      "summary": "Master map of all 100 terms and how the 9 domains connect into one production architecture.",
+      "coverage_type": "overview",
+      "content_brief": "Provide a high-level walkthrough of all domains and terms with strong system-level narrative continuity."
+    },
+    {
+      "episode_number": 2,
+      "title": "Domain 1: Foundations & Architecture",
+      "summary": "Deep dive into transformer internals, attention mechanics, latent representations, and sequence modeling foundations.",
+      "coverage_type": "deep-dive",
+      "content_brief": "Cover terms 1-15 in technical depth with implementation intuition and model internals.",
+      "audio_source": "elevenlabs"
+    },
+    {
+      "episode_number": 3,
+      "title": "Domain 2: Training & Optimization",
+      "summary": "How modern models are trained, adapted, and aligned using optimization methods from gradient descent to DPO and QLoRA.",
+      "coverage_type": "deep-dive",
+      "content_brief": "Cover terms 16-30 and connect training decisions to model capability, stability, and adaptation cost.",
+      "audio_source": "elevenlabs"
+    },
+    {
+      "episode_number": 4,
+      "title": "Domain 3: Model Efficiency & Deployment",
+      "summary": "Inference architecture, precision formats, memory constraints, and decoding strategies for production serving.",
+      "coverage_type": "deep-dive",
+      "content_brief": "Cover terms 31-40 with practical deployment and performance tuning examples.",
+      "audio_source": "elevenlabs"
+    },
+    {
+      "episode_number": 5,
+      "title": "Domain 4: Tokens & Context",
+      "summary": "Tokenization mechanics, context window limits, long-context extension methods, and prompt density engineering.",
+      "coverage_type": "deep-dive",
+      "content_brief": "Cover terms 41-48 and include context overflow mitigation patterns and evaluation methods.",
+      "audio_source": "elevenlabs"
+    },
+    {
+      "episode_number": 6,
+      "title": "Domain 5: Advanced LLM Concepts",
+      "summary": "MoE routing, RAG systems, grounding patterns, sampling controls, and reliability boundaries of large language models.",
+      "coverage_type": "deep-dive",
+      "content_brief": "Cover terms 49-60 with architecture diagrams and operational control levers.",
+      "audio_source": "elevenlabs"
+    },
+    {
+      "episode_number": 7,
+      "title": "Domain 6: Agents & Orchestration",
+      "summary": "Agent runtimes, tool protocols, planning frameworks, multi-agent coordination, and orchestrator design.",
+      "coverage_type": "deep-dive",
+      "content_brief": "Cover terms 61-70 with concrete orchestration patterns and failure-mode controls.",
+      "audio_source": "elevenlabs"
+    },
+    {
+      "episode_number": 8,
+      "title": "Domain 7: Safety, Ethics & Evaluation",
+      "summary": "Alignment, guardrails, adversarial testing, benchmark interpretation, and explainability constraints in production AI.",
+      "coverage_type": "deep-dive",
+      "content_brief": "Cover terms 71-80 and provide an actionable safety and evaluation checklist.",
+      "audio_source": "elevenlabs"
+    },
+    {
+      "episode_number": 9,
+      "title": "Domain 8: Multi-modal & Emerging Tech",
+      "summary": "Vision, audio, diffusion, world models, and frontier multimodal system design under compute constraints.",
+      "coverage_type": "deep-dive",
+      "content_brief": "Cover terms 81-90 with realistic multimodal architecture stacks and compute tradeoffs.",
+      "audio_source": "elevenlabs"
+    },
+    {
+      "episode_number": 10,
+      "title": "Domain 9: Industry & Trends",
+      "summary": "Strategic landscape of AGI/ASI discourse, open vs closed ecosystems, infrastructure economics, and agent adoption trends.",
+      "coverage_type": "capstone",
+      "content_brief": "Cover terms 91-100 and synthesize a build roadmap for 2026 AI programs.",
+      "audio_source": "elevenlabs"
+    }
+  ],
+  "voices": {
+    "host": {
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "name": "George",
+      "description": "Curious technical host focused on architecture and implementation clarity"
+    },
+    "expert": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "name": "Matilda",
+      "description": "Senior machine learning systems engineer focused on production AI reliability"
+    }
+  }
+}

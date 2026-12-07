@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autonomous Agents and Multi-Agent Systems</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<h1>Episode 6: &quot;Autonomous Agents and Multi-Agent Systems&quot;</h1>
+<p>Welcome to Episode 6 of The Agentic Stack, where we explore the orchestration layer of our AI agent stack. In this episode, we delve into autonomous agents and multi-agent systems, examining how they differ from simple chatbots and how they can achieve complex goals through coordination and specialization.</p>
+<h2>Key Concepts</h2>
+<ul>
+<li><strong>Autonomous Agents vs. Chatbots</strong>: Autonomous agents pursue goals, decomposing tasks and self-correcting, unlike chatbots that react to inputs.</li>
+<li><strong>Agent Architectures</strong>:<ul>
+<li><strong>ReAct (Reasoning and Acting)</strong>: Interleaves thinking and acting.</li>
+<li><strong>Plan-and-Execute</strong>: Plans upfront and executes sequentially.</li>
+<li><strong>Hybrid Approaches</strong>: Combines planning with reactive adaptation.</li>
+</ul>
+</li>
+<li><strong>Multi-Agent Patterns</strong>:<ul>
+<li><strong>Orchestrator-Worker</strong>: Central coordinator delegates tasks to specialized agents.</li>
+<li><strong>Peer-to-Peer</strong>: Agents collaborate as equals.</li>
+<li><strong>Pipeline</strong>: Sequential handoff of tasks.</li>
+</ul>
+</li>
+<li><strong>Communication Protocols</strong>: Shared memory, message passing, and artifact handoff.</li>
+<li><strong>Failure Modes</strong>: Infinite loops, goal drift, cascading errors, and communication deadlock.</li>
+</ul>
+<h2>Practical Insights</h2>
+<ul>
+<li><strong>Trade-offs</strong>: ReAct offers flexibility but is inefficient; Plan-and-Execute is efficient but less adaptable.</li>
+<li><strong>Agent Tax</strong>: Consider latency, cost, and complexity when deciding to use agents.</li>
+<li><strong>Decision Framework</strong>: Use agents for tasks requiring decomposition, specialization, and parallel processing.</li>
+</ul>
+<h2>Real-World Application</h2>
+<ul>
+<li><strong>Podcast Pipeline Example</strong>: Demonstrates orchestrator-worker pattern with specialized agents handling curriculum design, content generation, quality audit, audio production, and publishing.</li>
+<li><strong>Debugging and Monitoring</strong>: Importance of observability, structured logging, and circuit breakers to manage complex systems.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Multi-agent systems orchestrate the capabilities of individual agents to solve complex problems through specialization and collaboration.</p>
+<h2>Resources</h2>
+<ol>
+<li><a href="https://langchain-ai.github.io/langgraph/">LangGraph Documentation</a></li>
+<li><a href="https://microsoft.github.io/autogen/">AutoGen Framework</a></li>
+<li><a href="https://github.com/ysymyth/ReAct">ReAct Paper Implementation</a></li>
+<li><a href="https://docs.crewai.com/">CrewAI Documentation</a></li>
+<li><a href="http://www.multiagent.com/">Multi-Agent Systems: A Modern Approach</a></li>
+</ol>
+<h2>Next Episode</h2>
+<p>Join us next time as we explore the evaluation and monitoring layer of our stack, ensuring agents work correctly in production environments.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

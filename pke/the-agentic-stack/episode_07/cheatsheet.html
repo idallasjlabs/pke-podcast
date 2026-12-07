@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Agent Runtime — Memory, Planning, and Evaluation — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<h1>Agent Runtime Cheat Sheet</h1>
+
+<h2>Memory Types</h2>
+<ul>
+<li><strong>Conversation Context</strong>: Short-term, immediate task state.</li>
+<li><strong>Working Memory</strong>: File-based, session-scoped intermediate results.</li>
+<li><strong>Long-term Vector Storage</strong>: Permanent, searchable knowledge.</li>
+<li><strong>Episodic Memory</strong>: Structured historical data.</li>
+<li><strong>Shared Memory</strong>: Coordination for multi-agent systems.</li>
+</ul>
+
+<h2>Planning Strategies</h2>
+<ul>
+<li><strong>Task Decomposition</strong>: Clear goals, well-understood domains.</li>
+<li><strong>Tree-of-Thought</strong>: Explore multiple paths.</li>
+<li><strong>Plan-then-Execute</strong>: Predictable environments.</li>
+<li><strong>Iterative Refinement</strong>: Dynamic environments.</li>
+</ul>
+
+<h2>Evaluation Metrics</h2>
+<ul>
+<li><strong>Functional</strong>: Task completion rate, accuracy, safety.</li>
+<li><strong>Operational</strong>: Cost per task, latency, resource utilization.</li>
+</ul>
+
+<h2>Observability</h2>
+<ul>
+<li><strong>Log Everything</strong>: Prompts, tool calls, reasoning steps.</li>
+<li><strong>Tracing</strong>: Use distributed tracing for flow tracking.</li>
+<li><strong>Decision Trees</strong>: Visualize reasoning paths.</li>
+</ul>
+
+<h2>Context Management</h2>
+<ul>
+<li><strong>Summarization</strong>: Compress older conversation parts.</li>
+<li><strong>Compression</strong>: Truncate or encode efficiently.</li>
+<li><strong>Selective Memory</strong>: Retain relevant parts.</li>
+</ul>
+
+<h2>State Management</h2>
+<ul>
+<li><strong>File-based</strong>: Simple JSON/YAML for progress tracking.</li>
+<li><strong>In-memory</strong>: High-performance, non-persistent.</li>
+<li><strong>Database</strong>: Complex, long-running tasks.</li>
+</ul>
+
+<h2>Error Recovery</h2>
+<ul>
+<li><strong>Detection</strong>: Timeouts, output validation.</li>
+<li><strong>Escalation</strong>: Confidence-based handoff to humans.</li>
+</ul>
+
+<h2>Engineering Trade-offs</h2>
+<ul>
+<li><strong>Consistency vs. Performance</strong>: Memory systems.</li>
+<li><strong>Depth vs. Speed</strong>: Planning strategies.</li>
+<li><strong>Rigor vs. Overhead</strong>: Evaluation frameworks.</li>
+</ul>
+
+<h2>What to Remember</h2>
+<ul>
+<li>The runtime layer is essential for transforming agent demos into reliable production systems.</li>
+</ul>
+
+<h2>Quick Commands</h2>
+<ul>
+<li><strong>Set up Working Memory</strong>: <code>echo "plan: ..." > agent_workspace.md</code></li>
+<li><strong>Log Observability</strong>: <code>echo "prompt: ..., response: ..." >> logs.txt</code></li>
+</ul>
+
+<h2>Resources</h2>
+<ul>
+<li><a href="https://python.langchain.com/docs/modules/memory/">LangChain Memory Documentation</a></li>
+<li><a href="https://opentelemetry.io/docs/">OpenTelemetry Documentation</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>
