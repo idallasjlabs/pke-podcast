@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why an OT Organization Adopted ITILv4 — And How They're Making It Stick — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+
+<h1>ITIL v4 for OT Organizations - Quick Reference</h1>
+
+<h2>The Reframe</h2>
+<p>❌ "We're not IT, this doesn't apply"  </p>
+<p>✅ "Do we deliver managed services to paying customers under contracts?"</p>
+
+<h2>Three Resistance Types</h2>
+<ol>
+<li><strong>"We're Not IT"</strong> → Reframe to managed services</li>
+<li><strong>"I Have Experience"</strong> → Make knowledge scalable  </li>
+<li><strong>"Compliance Theater"</strong> → Tie to customer outcomes</li>
+</ol>
+
+<h2>Coverage Audit Process</h2>
+<ol>
+<li>List all 34 ITIL practices</li>
+<li>Assign primary owner to each</li>
+<li>Calculate coverage percentage  </li>
+<li>Target 85%+ coverage</li>
+</ol>
+
+<h2>One Degree Test</h2>
+<p><strong>Every role completes:</strong> "I directly enable [person/team] who does [customer activity]"</p>
+<ul>
+<li>✅ First degree: Direct customer service</li>
+<li>✅ One degree: Enable customer-facing teams</li>
+<li>❌ Two+ degrees: Overhead risk</li>
+</ul>
+
+<h2>Key Practice Examples</h2>
+<table>
+<thead><tr>
+<th>Practice</th>
+<th>OT Application</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Incident Management</strong></td>
+<td>Equipment failures, alarm response</td>
+</tr>
+<tr>
+<td><strong>Problem Management</strong></td>
+<td>Known Error Database for field issues</td>
+</tr>
+<tr>
+<td><strong>Change Management</strong></td>
+<td>Asset updates, software deployments</td>
+</tr>
+<tr>
+<td><strong>Service Level Management</strong></td>
+<td>LTSA performance tracking</td>
+</tr>
+</tbody></table>
+
+<h2>Success Metrics</h2>
+<ul>
+<li><strong>Before:</strong> 79% practice coverage</li>
+<li><strong>After:</strong> 85% practice coverage  </li>
+<li><strong>Customer Impact:</strong> Faster resolution, fewer repeats, proactive communication</li>
+</ul>
+
+<h2>5-Step Action Plan</h2>
+<ol>
+<li><strong>Map roles</strong> to one degree test</li>
+<li><strong>Audit coverage</strong> of 34 ITIL practices</li>
+<li><strong>Reframe objections</strong> using managed services lens</li>
+<li><strong>Document heroic knowledge</strong> before people leave</li>
+<li><strong>Create dependency register</strong> for your team</li>
+</ol>
+
+<h2>Internal vs External</h2>
+<ul>
+<li><strong>SLAs:</strong> Face paying customers</li>
+<li><strong>OLAs:</strong> Internal team coordination</li>
+<li><strong>No "internal customers"</strong> - creates wrong incentives</li>
+</ul>
+
+<h2>Quick Commands</h2>
+<pre><code class="language-bash">
+# Coverage audit formula
+(Practices with clear owners / 34 total practices) × 100 = Coverage %
+
+# One degree test
+"I directly enable [WHO] who does [WHAT customer activity]"
+
+# Dependency mapping
+What we PRODUCE → What others NEED from us → What we NEED from others
+</code></pre>
+
+<h2>Red Flags</h2>
+<p>⚠️ Heroic individuals as single points of failure  </p>
+<p>⚠️ Tribal knowledge not documented  </p>
+<p>⚠️ No clear practice owners  </p>
+<p>⚠️ Internal optimization over customer outcomes</p>
+
+<h2>Goal</h2>
+<p>Make it structurally impossible for customers to receive anything less than exceptional service.</p>
+
+<hr />
+<p><strong>Pin this to your desk for quick ITIL v4 OT reference</strong></p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/eke/gs-itilv4-transformation/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

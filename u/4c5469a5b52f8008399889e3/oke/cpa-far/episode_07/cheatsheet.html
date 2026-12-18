@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PP&amp;E: Depreciation, Disposal, and Impairment — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-far/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasj.github.io/pke/oke/cpa-far/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<h1>Episode 7 Cheat Sheet: PP&amp;E — Depreciation, Disposal, and Impairment</h1>
+<h2>Worked Example: Depreciation Schedule Comparison</h2>
+<p><strong>Asset:</strong> Cost $110,000 | Salvage Value $10,000 | Useful Life 5 years | Est. Total Production 100,000 units
+<strong>Depreciable Base = $110,000 − $10,000 = $100,000</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Year</th>
+  <th>Straight-Line</th>
+  <th>DDB (Rate = 40%)</th>
+  <th>Units-of-Production ($1.00/unit)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>$20,000</td>
+  <td>$44,000 (40% × $110,000)</td>
+  <td>$25,000 (25,000 units)</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>$20,000</td>
+  <td>$26,400 (40% × $66,000)</td>
+  <td>$30,000 (30,000 units)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>$20,000</td>
+  <td>$15,840 (40% × $39,600)</td>
+  <td>$20,000 (20,000 units)</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>$20,000</td>
+  <td>$9,504 (40% × $23,760)</td>
+  <td>$15,000 (15,000 units)</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>$20,000</td>
+  <td><strong>$4,256 (floored at salvage — NOT 40% × $14,256)</strong></td>
+  <td>$10,000 (10,000 units)</td>
+</tr>
+<tr>
+  <td><strong>Total</strong></td>
+  <td><strong>$100,000</strong></td>
+  <td><strong>$100,000</strong></td>
+  <td><strong>$100,000</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> DDB rate = 2 ÷ useful life, applied to BOOK VALUE (never the depreciable base). Always floor the last year at salvage value.</p>
+</blockquote>
+<h2>Depreciation Formula Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Straight-Line</td>
+  <td>(Cost − Salvage) ÷ Useful Life</td>
+</tr>
+<tr>
+  <td>Double-Declining-Balance</td>
+  <td>Beginning Book Value × (2 ÷ Useful Life); floor at Salvage Value</td>
+</tr>
+<tr>
+  <td>Units-of-Production</td>
+  <td>[(Cost − Salvage) ÷ Total Est. Units] × Actual Units This Period</td>
+</tr>
+</tbody>
+</table>
+<h2>Impairment Decision Tree (Held for Use)</h2>
+<pre><code>Step 1: RECOVERABILITY TEST
+Carrying Value vs. Sum of UNDISCOUNTED Future Cash Flows
+│
+├── Carrying Value ≤ Undiscounted Cash Flows → NOT impaired. STOP.
+│
+└── Carrying Value &gt; Undiscounted Cash Flows → IMPAIRED. Go to Step 2.
+       │
+       Step 2: MEASUREMENT
+       Impairment Loss = Carrying Value − Fair Value
+       New cost basis = Fair Value
+       (No subsequent write-up ever allowed for held-for-use assets)
+</code></pre>
+<h2>Worked Example: Two-Step Impairment Test</h2>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Carrying value</td>
+  <td>$500,000</td>
+</tr>
+<tr>
+  <td>Undiscounted future cash flows</td>
+  <td>$460,000</td>
+</tr>
+<tr>
+  <td>Step 1 result</td>
+  <td>$460,000 &lt; $500,000 → IMPAIRED</td>
+</tr>
+<tr>
+  <td>Fair value</td>
+  <td>$410,000</td>
+</tr>
+<tr>
+  <td><strong>Impairment loss (Step 2)</strong></td>
+  <td><strong>$500,000 − $410,000 = $90,000</strong></td>
+</tr>
+<tr>
+  <td>New carrying value</td>
+  <td>$410,000</td>
+</tr>
+</tbody>
+</table>
+<h2>Held for Use vs. Held for Sale</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Held for Use</th>
+  <th>Held for Sale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Test</td>
+  <td>Two-step (recoverability, then measurement)</td>
+  <td>One-step: lower of carrying value or FV less costs to sell</td>
+</tr>
+<tr>
+  <td>Undiscounted cash flow screen?</td>
+  <td>Yes (Step 1)</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td>Write-up allowed?</td>
+  <td>Never</td>
+  <td>Yes, up to original carrying value</td>
+</tr>
+<tr>
+  <td>Depreciation?</td>
+  <td>Continues</td>
+  <td>Stops</td>
+</tr>
+</tbody>
+</table>
+<h2>Disposal / Exchange / Involuntary Conversion Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Event</th>
+  <th>Gain/Loss Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Sale or retirement</td>
+  <td>Proceeds − Book Value</td>
+</tr>
+<tr>
+  <td>Exchange (commercial substance)</td>
+  <td>Fair value basis; gain/loss recognized</td>
+</tr>
+<tr>
+  <td>Exchange (no commercial substance / FV not determinable)</td>
+  <td>Carryover basis; no gain recognized</td>
+</tr>
+<tr>
+  <td>Involuntary conversion (casualty/condemnation)</td>
+  <td>Proceeds − Book Value (monetary event, not an exchange)</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Skip straight to fair value comparison for impairment&quot;</strong> → WRONG. Always run the undiscounted Step 1 recoverability test first</li>
+<li><strong>&quot;DDB rate applies to the depreciable base&quot;</strong> → WRONG. It applies to beginning-of-year BOOK VALUE</li>
+<li><strong>&quot;DDB can depreciate below salvage value&quot;</strong> → WRONG. Floor the final year at salvage value</li>
+<li><strong>&quot;Held-for-sale assets can never be written back up&quot;</strong> → WRONG. That rule is for held-for-USE assets; held-for-sale CAN be written up (capped at original carrying value)</li>
+<li><strong>&quot;Impairment loss = Carrying Value − Undiscounted Cash Flows&quot;</strong> → WRONG. Step 2 uses FAIR VALUE, not the Step 1 undiscounted cash flow figure</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>PP&amp;E</td>
+  <td>Property, Plant, and Equipment</td>
+</tr>
+<tr>
+  <td>DDB</td>
+  <td>Double-Declining-Balance</td>
+</tr>
+<tr>
+  <td>FV</td>
+  <td>Fair Value</td>
+</tr>
+<tr>
+  <td>GAAP</td>
+  <td>Generally Accepted Accounting Principles</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.3 MCQ Focus Areas</h2>
+<ol>
+<li>Depreciation schedule computation — straight-line, DDB, and units-of-production for the same asset</li>
+<li>Two-step impairment test — recoverability test, then measurement, for held-for-use assets</li>
+<li>Held-for-use vs. held-for-sale — different impairment models and depreciation treatment</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

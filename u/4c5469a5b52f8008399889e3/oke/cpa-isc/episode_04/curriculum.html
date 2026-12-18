@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Process Automation and ERP Systems — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — Information Systems and Controls&quot;
+episode: 4
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;Episode 1: Information Systems — Components and Architecture&quot;, &quot;Episode 2: Data Management&quot;, &quot;Episode 3: Systems Development Life Cycle (SDLC)&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;1.4&quot;
+coverage_type: gap_fill
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 4 Curriculum: Business Process Automation and ERP Systems</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 4: Business Process Automation and ERP Systems&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> ISC Information Systems &amp; Data Management (Series 1 of 6, Episode 4 of 4 — final episode of Series 1)
+<strong>Target Audience:</strong> CPA candidate studying with Gleim CPA Review, ISC Discipline section
+<strong>Gleim Study Unit:</strong> 1.4 — Business Process Automation and ERP Systems
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)
+<strong>Coverage Type:</strong> Gap-fill — targets the ERP integration model, automation-specific risks, and the RPA-vs-integration distinction that candidates commonly blur</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 1: Information systems components and TPS/MIS/DSS</li>
+<li>Episode 2: Data management — databases, warehouses, lakes, master data management</li>
+<li>Episode 3: SDLC, change management controls, segregation of duties</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Explain how enterprise resource planning (ERP) systems integrate business processes</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO2:</strong> Identify the risks and controls unique to highly automated business processes</li>
+<li><strong>LO4:</strong> Explain the audit implications of a fully integrated ERP environment</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>LO3:</strong> Distinguish robotic process automation (RPA) from traditional system integration</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li>Analyze a business process scenario to determine whether ERP integration, RPA, or traditional point-to-point integration is being described</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li>Assess whether a company's controls are adequate given the risks introduced by a highly automated, integrated ERP environment</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;One System to Run the Whole Business&quot;</p>
+<ul>
+<li>Callback to Episodes 1-3: systems, data, and how systems get built — now, what happens when one system runs nearly everything?</li>
+<li>Frame the risk/reward: ERP systems integrate finance, HR, supply chain, and operations into a single system of record — powerful, but a single point of failure and a concentrated control risk</li>
+<li>Preview: today covers ERP integration, the specific risks of automation, and how robotic process automation (RPA) differs from traditional system integration — closing out Series 1</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>What ERP Systems Actually Integrate</strong></p>
+<ul>
+<li>Define enterprise resource planning (ERP): an integrated suite of applications that manages core business processes — finance/accounting, human resources, procurement, inventory, manufacturing, sales — in a single, shared database</li>
+<li>Before ERP: siloed systems (separate finance system, separate HR system, separate inventory system) requiring manual reconciliation and data re-entry between them</li>
+<li>With ERP: a single transaction (e.g., a sales order) automatically flows through inventory (reducing stock), triggers shipping, updates accounts receivable, and feeds the general ledger — all without manual re-entry</li>
+<li>Key concept: a single shared database (echoing Episode 2's relational database concepts) is what enables this integration — modules share master data (customers, vendors, chart of accounts — echoing Episode 2's master data management concept)</li>
+<li>Examples of common ERP vendors referenced conceptually (SAP, Oracle, Microsoft Dynamics) without endorsing any specific product</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>Risks and Controls in Highly Automated Environments, and RPA vs. Integration</strong></p>
+<ul>
+<li>Risks unique to highly automated/ERP environments: a single error or unauthorized change can propagate instantly across every downstream process (concentration risk); broad user access across modules increases segregation-of-duties risk (e.g., a single user with both purchasing and payment approval access); reliance on automated controls means testing must confirm the control operated correctly for the entire population of transactions, not just a sample, because automated controls (unlike manual ones) are consistent — until they're not, if the underlying logic is flawed or changed</li>
+<li>Controls unique to automated environments: role-based access control tied to job function, automated segregation-of-duties matrices/conflict checks, exception reports for overridden controls, configuration change controls (echoing Episode 3's change management), and periodic access recertification</li>
+<li>Robotic process automation (RPA): software &quot;bots&quot; that mimic human interactions with existing system user interfaces to perform repetitive, rules-based tasks (e.g., copying data from an email attachment into an ERP field) — RPA does NOT require changing or integrating the underlying systems; it automates the human interaction layer</li>
+<li>Traditional system integration: connecting two or more systems directly via application programming interfaces (APIs) or middleware so they exchange data automatically at the system level, without a human (or bot mimicking a human) in the loop</li>
+<li>Key distinction: RPA operates at the presentation/user-interface layer, imitating a human user; system integration operates at the data/system layer, connecting systems directly — RPA is often used as a faster, lower-cost bridge when true system integration isn't feasible or is too costly</li>
+<li>Audit implications of full ERP integration: understanding the system requires understanding how modules interact, not evaluating each department's system in isolation; auditors must test IT general controls (access, change management) in addition to application controls, because a single ERP weakness can affect multiple financial statement areas simultaneously</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through an MCQ distinguishing ERP integration from RPA</li>
+<li>Walk through an MCQ on a segregation-of-duties risk unique to ERP environments</li>
+<li>Common wrong-answer traps: describing RPA as &quot;system integration&quot; (it's not — no API/middleware connection, it mimics a user); assuming ERP eliminates the need for segregation of duties because &quot;the system handles it&quot; (access still must be properly restricted and configured)</li>
+<li>Exam tip: if the scenario describes software &quot;logging in&quot; and &quot;clicking through&quot; a screen like a person would, that's RPA; if it describes systems exchanging data directly through an interface without a user-facing action, that's traditional integration</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together — And Closing Out Series 1</strong></p>
+<ul>
+<li>ERP systems integrate core business processes into a single shared database, eliminating manual re-entry and enabling straight-through processing</li>
+<li>Highly automated environments concentrate risk — a single flawed control or unauthorized access point can affect many financial statement areas at once — requiring role-based access, automated segregation-of-duties checks, and rigorous change management</li>
+<li>RPA automates the human interaction layer with existing systems; traditional integration connects systems directly at the data layer — know the difference</li>
+<li>Series 1 recap: information systems components (Episode 1) → data management (Episode 2) → SDLC (Episode 3) → business process automation and ERP (Episode 4) — the full foundation of ISC Study Unit 1</li>
+<li>Preview: Series 2 begins with Episode 5, &quot;IT Infrastructure: Hardware, Software, and Cloud Computing,&quot; covering on-premises infrastructure, the OS/middleware/application layers, and the shift to cloud computing, mapping to Gleim Study Unit 2.1</li>
+<li>Gleim MCQ call-to-action: Study Unit 1.4 MCQs focusing on ERP integration concepts, automation-specific risks and controls, and RPA vs. traditional integration</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>Enterprise Resource Planning (ERP)</strong> — An integrated suite of applications managing core business processes (finance, HR, procurement, inventory, manufacturing, sales) through a single, shared database</li>
+<li><strong>Straight-Through Processing</strong> — Transaction processing that flows automatically across integrated modules/systems without manual re-entry at each step</li>
+<li><strong>Concentration Risk (Automation Context)</strong> — The risk that a single error, unauthorized change, or control failure can propagate across multiple business processes simultaneously in a highly integrated environment</li>
+<li><strong>Role-Based Access Control (RBAC)</strong> — Restricting system access based on a user's job function/role, limiting exposure to segregation-of-duties conflicts</li>
+<li><strong>Robotic Process Automation (RPA)</strong> — Software &quot;bots&quot; that mimic human user interactions with existing system interfaces to automate repetitive, rules-based tasks, without requiring underlying system integration</li>
+<li><strong>Traditional System Integration</strong> — Direct connection between two or more systems via application programming interfaces (APIs) or middleware, exchanging data at the system/data layer without a human-mimicking interface</li>
+<li><strong>Application Programming Interface (API)</strong> — A defined interface allowing two software systems to exchange data and instructions directly</li>
+<li><strong>IT General Controls (ITGCs)</strong> — Controls over the IT environment as a whole (access, change management, operations) that support the reliability of all application-level controls</li>
+<li><strong>Application Controls</strong> — Controls built into a specific application/system to ensure complete, accurate processing of transactions (as opposed to ITGCs, which apply broadly)</li>
+<li><strong>Segregation of Duties (ERP Context)</strong> — Ensuring no single user's access spans conflicting functions (e.g., creating a vendor and approving payment to that vendor) within an integrated system</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands information systems components, data management concepts, and SDLC/change management controls from Episodes 1-3</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can explain how ERP systems integrate business processes through a shared database</li>
+<li>Can identify risks and controls specific to highly automated environments</li>
+<li>Can distinguish RPA from traditional system integration</li>
+<li>Can explain the audit implications of a fully integrated ERP environment</li>
+<li>Has completed the full Series 1 foundation of ISC Study Unit 1</li>
+</ul>
+<h3>Short-Term (After Gleim SU 1.4 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on ERP integration, automation risk, and RPA vs. integration with 75%+ accuracy</li>
+<li>Is prepared to move into Series 2 (IT infrastructure and cloud computing)</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>AICPA CPA Exam Blueprints — ISC Section</strong></p>
+<ul>
+<li>https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html</li>
+<li>Official content specification covering business process automation and ERP topics</li>
+</ul>
+</li>
+<li><p><strong>ISACA — COBIT Framework</strong></p>
+<ul>
+<li>https://www.isaca.org/resources/cobit</li>
+<li>Governance framework for IT general controls, access management, and automated business processes</li>
+</ul>
+</li>
+<li><p><strong>NIST Special Publication 800-53 Rev. 5 — Access Control Family</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final</li>
+<li>Reference for role-based access control and segregation-of-duties control design</li>
+</ul>
+</li>
+<li><p><strong>COSO Internal Control–Integrated Framework</strong></p>
+<ul>
+<li>https://www.coso.org/guidance-on-ic</li>
+<li>Control activities and monitoring components applicable to highly automated ERP environments</li>
+</ul>
+</li>
+<li><p><strong>AICPA — Emerging Technologies Resources (RPA and Automation)</strong></p>
+<ul>
+<li>https://www.aicpa.org/resources/toolkit/emerging-technologies</li>
+<li>AICPA resources on robotic process automation and its implications for the accounting profession</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>How does an ERP system integrate business processes compared to siloed legacy systems?</li>
+<li>What risks are unique to highly automated, integrated environments?</li>
+<li>What is the difference between RPA and traditional system integration?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a scenario describing a bot that logs into a screen and copies data, is that RPA or system integration?</li>
+<li>Why does a single ERP access weakness potentially affect multiple financial statement areas at once?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you eliminate wrong answers that call RPA &quot;system integration&quot;?</li>
+<li>Can you identify a segregation-of-duties conflict unique to an integrated ERP access scenario?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 1.4</h2>
+<ol>
+<li><strong>ERP integration model</strong> — Shared database, cross-module straight-through processing</li>
+<li><strong>Automation-specific risks and controls</strong> — Concentration risk, role-based access, automated segregation-of-duties checks</li>
+<li><strong>RPA vs. traditional integration</strong> — Presentation-layer bots vs. direct system-to-system data exchange (APIs/middleware)</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,2116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Transformation Files — MEMS 1063 Exam 2 Study Guide</title>
+    <description>Professor T's audio study companion for Phase Transformations in Metals and Alloys (MEMS 1063). Covers crystal interfaces (Ch. 3), solidification (Ch. 4), and diffusion (Ch. 2) with technical depth, worked homework problems, and real-world examples. Aligned to HW5, HW6, and HW7 — Exam 2 study guide.</description>
+    <link>https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/feed.xml</link>
+    <language>en-us</language>
+    <atom:link href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Isaiah Jefferson</itunes:author>
+    <itunes:owner>
+      <itunes:name>Isaiah Jefferson</itunes:name>
+      <itunes:email>idallasj@gmail.com</itunes:email>
+    </itunes:owner>
+
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+
+    <item>
+      <title>Ep. 1/7: Interfaces — The Boundaries That Define Materials</title>
+      <description>Chapter 3 deep dive: coherent, semi-coherent, and incoherent interfaces; interfacial energy; Ostwald's Rule of Stages; why metastable precipitates form first; loss of coherency during growth. HW7 Q1 worked in full.</description>
+      <itunes:summary>Chapter 3 deep dive: coherent, semi-coherent, and incoherent interfaces; interfacial energy; Ostwald's Rule of Stages; why metastable precipitates form first; loss of coherency during growth. HW7 Q1 worked in full.</itunes:summary>
+      <content:encoded><![CDATA[<h1>The Transformation Files — Episode 1</h1>
+<h2>Interfaces — The Boundaries That Define Materials</h2>
+<p><strong>Chapter 3 | HW7 Q1 | ~35 minutes</strong></p>
+<hr />
+<h2>Executive Summary</h2>
+<p>This episode establishes the foundational taxonomy of crystal interfaces — coherent, semi-coherent, and incoherent — and connects interface type directly to interfacial energy, nucleation kinetics, and the precipitation sequence observed in real alloy systems. The central argument is that the nucleation barrier scales as the cube of interfacial energy, which means even modest reductions in gamma (achieved by forming coherent interfaces) produce dramatic reductions in the nucleation barrier. This explains Ostwald's Rule of Stages, coherency loss during precipitate growth, and all three parts of HW7 Q1.</p>
+<hr />
+<h2>Key Takeaways</h2>
+<ol>
+<li><p><strong>Interface type controls nucleation</strong>: The nucleation barrier delta-G* scales as gamma-cubed. Coherent interfaces have gamma ~10–200 mJ/m²; incoherent interfaces are ~500–1000 mJ/m². The factor of ~5–50x difference in gamma becomes a factor of ~125–125,000x difference in the nucleation barrier. This is the most important quantitative insight in this episode.</p>
+</li>
+<li><p><strong>Ostwald's Rule of Stages is a nucleation argument, not a thermodynamics argument</strong>: Metastable phases form first not because they are stable, but because their structural similarity to the matrix allows them to form coherent or semi-coherent interfaces with much lower gamma. The gamma-cubed term in delta-G* overwhelms the smaller driving force.</p>
+</li>
+<li><p><strong>Coherency is lost as precipitates grow because strain energy scales as r³</strong>: A coherent precipitate stores volumetric elastic strain energy proportional to r³. The cost of introducing a circumferential misfit dislocation scales as r (linear). Above a critical radius r_crit, the system saves energy by nucleating dislocations. The interface transitions from coherent to semi-coherent.</p>
+</li>
+<li><p><strong>Semi-coherent interfaces have two energy contributions</strong>: Chemical (unlike-neighbor bonds, present in all interface types) and structural (dislocation core energies and strain fields). The structural contribution scales as delta/b — higher misfit means more dislocations per unit area means higher energy.</p>
+</li>
+<li><p><strong>Engineering alloys exploit interface type deliberately</strong>: Nickel superalloys are designed with gamma-prime lattice parameter mismatch delta &lt; 0.3% so precipitates remain coherent to large sizes, maximizing the coherency strengthening contribution at high temperature. Al-Cu precipitation heat treatment exploits the GP zone / theta-double-prime / theta-prime / theta sequence for peak-aged strength.</p>
+</li>
+</ol>
+<hr />
+<h2>Concepts Explained</h2>
+<h3>Coherent Interface</h3>
+<p>A boundary between two crystalline phases with perfect lattice registry — every atom on one side corresponds to an atom on the other. Crystal planes are continuous across the interface. The interfacial energy has only a chemical contribution (unlike-neighbor bonds). Typical energy: 10–200 mJ/m². The coherency is maintained by elastic strain distributed through the adjacent lattice.</p>
+<p><strong>Examples:</strong> GP zones in Al-Cu, gamma-prime in Ni superalloys (early stage), thin Al2O3 films on Al (early oxidation), martensite lath boundaries (early stage)</p>
+<h3>Semi-Coherent Interface</h3>
+<p>A boundary with partial lattice registry maintained through a periodic network of misfit dislocations. Between dislocations, the lattice is locally coherent. At dislocation cores, registry is broken. Energy has chemical + structural contributions. Dislocation spacing D = b/delta. Typical energy: 200–500 mJ/m².</p>
+<p><strong>Examples:</strong> theta-prime in Al-Cu (&gt;~10 nm), gamma-prime after extended aging in Ni superalloys, carbides in tempered martensite, pearlite colony boundaries</p>
+<h3>Incoherent Interface</h3>
+<p>A boundary with no crystallographic registry. Structurally disordered transition zone. Both chemical and high structural energy contributions. Isotropic (no preferred orientation relationship). Typical energy: 500–1000 mJ/m².</p>
+<p><strong>Examples:</strong> equilibrium theta (Al2Cu), slag inclusions in steel, high-angle grain boundaries in polycrystalline Al, graphite flakes in gray cast iron</p>
+<h3>Misfit Parameter (delta)</h3>
+<p>delta = (d_beta - d_alpha) / d_alpha. Dimensionless. Fractional difference in interplanar spacing between precipitate and matrix. Controls dislocation spacing (D = b/delta) and rate of coherency strain energy accumulation.</p>
+<h3>Ostwald's Rule of Stages</h3>
+<p>The least thermodynamically stable phase (closest free energy to the parent) forms first during a precipitation reaction. Reason: structural similarity to the matrix → coherent or semi-coherent interface → low gamma → nucleation barrier delta-G* ∝ gamma³ is dramatically smaller.</p>
+<h3>Nucleation Barrier (delta-G*)</h3>
+<p>delta-G* = (16/3) * pi * gamma³ / (delta-Gv)². Activation energy for forming a critical nucleus. Scales as gamma cubed. Lower interfacial energy → exponentially faster nucleation rate ∝ exp(-delta-G*/kT).</p>
+<h3>Critical Radius for Coherency Loss (r_crit)</h3>
+<p>The precipitate size at which total elastic coherency strain energy (∝ r³) equals the energy cost of introducing the first circumferential misfit dislocation (∝ r). Above r_crit, coherency is lost and the interface becomes semi-coherent. Smaller delta → larger r_crit.</p>
+<h3>Coherency Strain Energy</h3>
+<p>Elastic strain energy stored in the matrix surrounding a coherent precipitate due to the lattice mismatch accommodated elastically. Scales as precipitate volume (∝ r³). Drives coherency loss at large precipitate sizes.</p>
+<hr />
+<h2>Equations Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Equation</th>
+  <th>Expression</th>
+  <th>What It Tells You</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Misfit parameter</td>
+  <td>delta = (d_beta - d_alpha) / d_alpha</td>
+  <td>Fractional lattice mismatch</td>
+</tr>
+<tr>
+  <td>Dislocation spacing</td>
+  <td>D = b / delta</td>
+  <td>Spacing between misfit dislocations; higher mismatch → closer dislocations</td>
+</tr>
+<tr>
+  <td>Semi-coherent energy</td>
+  <td>gamma_semi = gamma_chem + gamma_struct</td>
+  <td>Two contributions; structural ∝ delta/b</td>
+</tr>
+<tr>
+  <td>Nucleation barrier</td>
+  <td>delta-G* = (16pi/3) * gamma³ / (delta-Gv)²</td>
+  <td>Scales as gamma³ — the key scaling relationship</td>
+</tr>
+<tr>
+  <td>Coherency loss</td>
+  <td>E_strain ∝ r³, E_disloc ∝ r → critical r_crit</td>
+  <td>Geometric argument, not a closed-form equation</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>HW7 Q1 Answer Summary</h2>
+<p><strong>Q1(a) [6 pts]:</strong> Ostwald's Rule of Stages. Metastable beta-prime has crystal structure similar to alpha matrix → coherent/semi-coherent interface → low gamma. Nucleation barrier delta-G* ∝ gamma³, so lower gamma wins even with smaller driving force delta-Gv. Beta-prime nucleates orders of magnitude faster than stable beta.</p>
+<p><strong>Q1(b) [3 pts]:</strong> Coherency strain energy scales as r³ (volume). Cost of introducing misfit dislocation scales as r (linear). At r_crit these are equal. Above r_crit, the system lowers energy by nucleating dislocations → interface becomes semi-coherent. Smaller delta → larger r_crit.</p>
+<p><strong>Q1(c) [3 pts]:</strong> Coherent: perfect registry, no structural dislocations, strain distributed in adjacent volume, gamma = gamma_chem only, 10–200 mJ/m². Semi-coherent: periodic dislocation array spaced D = b/delta, strain localized at dislocation cores, gamma = gamma_chem + gamma_struct where gamma_struct ∝ delta/b, 200–500 mJ/m².</p>
+<hr />
+<h2>Further Reading</h2>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Porter, Easterling &amp; Sherif — <em>Phase Transformations in Metals and Alloys</em>, Ch. 3</td>
+  <td>Primary reference. Read before exam.</td>
+</tr>
+<tr>
+  <td>DoITPoMS Cambridge — Precipitation Strengthening</td>
+  <td>URL: https://www.doitpoms.ac.uk/tlplib/precipitation_strenghtening/index.php — <strong>UNVERIFIED: confirm before use</strong></td>
+</tr>
+<tr>
+  <td>MIT OpenCourseWare 3.40J (or equivalent)</td>
+  <td>URL: https://ocw.mit.edu — <strong>UNVERIFIED: search for current course number</strong></td>
+</tr>
+<tr>
+  <td>ASM Handbook Vol. 9 — Metallography and Microstructures</td>
+  <td>TEM micrographs of all interface types discussed</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_01/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_01/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_01/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_01/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_01/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_01/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:01:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/audio/episode_01.mp3#v3-1774399000</guid>
+      <itunes:duration>40:02</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_01.mp3" length="38438075" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 2/7: Solidification Fundamentals — From Liquid to Solid</title>
+      <description>Chapter 4 fundamentals: entropy of solidification, Richard's Rule, rough vs. faceted interfaces, temperature gradient and solidification velocity heat balance. HW7 Q3 and Q5 worked in full.</description>
+      <itunes:summary>Chapter 4 fundamentals: entropy of solidification, Richard's Rule, rough vs. faceted interfaces, temperature gradient and solidification velocity heat balance. HW7 Q3 and Q5 worked in full.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 2: Solidification Fundamentals</h1>
+<h2>Episode Summary</h2>
+<p>Why does aluminum solidify as branching dendritic snowflakes while silicon grows as geometrically flat crystal faces? The answer is the Jackson alpha factor — a single dimensionless number that predicts the character of the solid-liquid interface. In this episode, Professor T derives the entropy of solidification from thermodynamic first principles, introduces Richard's Rule for simple metals, and works through both HW7 Q3 (entropy and alpha calculations for Al, Si, Bi, Ga) and HW7 Q5 (temperature gradient calculation at a moving solidification front) completely and from scratch. Runtime: approximately 30 minutes.</p>
+<hr />
+<h2>Learning Objectives</h2>
+<p>By the end of this episode you should be able to:</p>
+<ol>
+<li>Calculate the entropy of solidification using ΔS_f = L_f / T_m</li>
+<li>State Richard's Rule and explain why it applies to simple metals</li>
+<li>Compute the Jackson alpha factor and use it to predict rough vs. faceted interface behavior</li>
+<li>Describe the morphological consequence of rough and faceted interfaces (dendritic vs. crystal faces)</li>
+<li>Write the heat balance equation at a solidification front and solve for the required temperature gradient</li>
+<li>Complete HW7 Q3 and HW7 Q5 with correct units, numeric answers, and physical interpretation</li>
+</ol>
+<hr />
+<h2>Key Equations</h2>
+<h3>Equation 1: Entropy of Solidification</h3>
+<pre><code>ΔS_f = L_f / T_m
+</code></pre>
+<ul>
+<li>ΔS_f: entropy of fusion [J/mol·K]</li>
+<li>L_f: molar latent heat of fusion [J/mol]</li>
+<li>T_m: melting temperature [K] — must be in Kelvin</li>
+</ul>
+<p><strong>Derived from:</strong> ΔG = 0 at equilibrium → ΔH = T_m · ΔS_f → ΔS_f = ΔH/T_m = L_f/T_m</p>
+<hr />
+<h3>Equation 2: Jackson Alpha Factor</h3>
+<pre><code>α = ΔS_f / R
+</code></pre>
+<ul>
+<li>α: Jackson alpha factor [dimensionless]</li>
+<li>R: universal gas constant = 8.314 J/mol·K</li>
+</ul>
+<p><strong>Threshold:</strong></p>
+<ul>
+<li>α &lt; ~2 → Rough interface → Dendritic / equiaxed growth</li>
+<li>α &gt; ~2 → Faceted (smooth) interface → Crystal faces, hopper growth</li>
+</ul>
+<hr />
+<h3>Equation 3: Heat Balance at Solidification Front</h3>
+<pre><code>K_S · (dT/dx) = ρ · L_f · v
+</code></pre>
+<p>Solved for temperature gradient:</p>
+<pre><code>dT/dx = (ρ · L_f · v) / K_S
+</code></pre>
+<ul>
+<li>K_S: thermal conductivity of solid [W/m·K]</li>
+<li>dT/dx: temperature gradient in solid at interface [K/m]</li>
+<li>ρ: density [kg/m³]</li>
+<li>L_f: latent heat [J/kg] — note: per kg, not per mol</li>
+<li>v: solidification front velocity [m/s]</li>
+</ul>
+<hr />
+<h2>HW7 Q3 — Results Table</h2>
+<table>
+<thead>
+<tr>
+  <th>Material</th>
+  <th>L_f (J/mol)</th>
+  <th>T_m (K)</th>
+  <th>ΔS_f (J/mol·K)</th>
+  <th>α</th>
+  <th>Interface</th>
+  <th>Morphology</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Al</strong></td>
+  <td>10,670</td>
+  <td>933</td>
+  <td>11.4</td>
+  <td>1.37</td>
+  <td>Rough</td>
+  <td>Dendritic</td>
+</tr>
+<tr>
+  <td><strong>Si</strong></td>
+  <td>46,440</td>
+  <td>1,687</td>
+  <td>27.5</td>
+  <td>3.31</td>
+  <td>Faceted</td>
+  <td>Flat crystal faces</td>
+</tr>
+<tr>
+  <td><strong>Bi</strong></td>
+  <td>11,300</td>
+  <td>544</td>
+  <td>20.8</td>
+  <td>2.50</td>
+  <td>Borderline faceted</td>
+  <td>Hopper crystals</td>
+</tr>
+<tr>
+  <td><strong>Ga</strong></td>
+  <td>5,590</td>
+  <td>303</td>
+  <td>18.4</td>
+  <td>2.21</td>
+  <td>Borderline faceted</td>
+  <td>Unusual facets</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>HW7 Q5 — Full Solution</h2>
+<p><strong>Problem:</strong> Estimate the temperature gradient required in solid aluminum for a planar solidification front moving at 0.001 m/s into liquid aluminum at its melting point.</p>
+<p><strong>Given values:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Value</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>K_S</td>
+  <td>225</td>
+  <td>W/m·K</td>
+</tr>
+<tr>
+  <td>ρ</td>
+  <td>2,700</td>
+  <td>kg/m³</td>
+</tr>
+<tr>
+  <td>L_f</td>
+  <td>398,000</td>
+  <td>J/kg</td>
+</tr>
+<tr>
+  <td>v</td>
+  <td>0.001</td>
+  <td>m/s</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Calculation:</strong></p>
+<pre><code>dT/dx = (ρ · L_f · v) / K_S
+      = (2700 × 398,000 × 0.001) / 225
+      = 1,074,600 / 225
+      = 4,776 K/m
+      ≈ 4.78 K/mm
+</code></pre>
+<p><strong>Physical meaning:</strong> For every millimeter into the solid away from the interface, temperature must increase by ~4.78°C. This gradient drives the latent heat flux away from the interface at exactly the rate it is generated by the advancing front.</p>
+<hr />
+<h2>Concept Quick-Reference</h2>
+<h3>Richard's Rule</h3>
+<p>For simple metals (FCC, BCC, HCP): <strong>ΔS_f ≈ R = 8.314 J/mol·K</strong></p>
+<p>This holds because metallic melts have only translational disorder — no directional bonds, no network structure to break. Covalent solids (Si, Ge) have much higher ΔS_f because melting destroys a highly ordered bond network.</p>
+<h3>Rough vs. Faceted Interface</h3>
+<table>
+<thead>
+<tr>
+  <th>Property</th>
+  <th>Rough (α &lt; 2)</th>
+  <th>Faceted (α &gt; 2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Attachment sites</td>
+  <td>Anywhere on interface</td>
+  <td>Only steps and kinks</td>
+</tr>
+<tr>
+  <td>Growth anisotropy</td>
+  <td>Isotropic</td>
+  <td>Strongly anisotropic</td>
+</tr>
+<tr>
+  <td>Resulting morphology</td>
+  <td>Dendrites, equiaxed grains</td>
+  <td>Crystal faces, geometric shapes</td>
+</tr>
+<tr>
+  <td>Examples</td>
+  <td>Al, Cu, Fe, Ni</td>
+  <td>Si, Ge, Bi, ice, diamond</td>
+</tr>
+<tr>
+  <td>Industrial relevance</td>
+  <td>Most metal castings</td>
+  <td>Semiconductor wafer growth</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Real-World Examples Referenced</h2>
+<h3>Rough Interface (Dendritic) Examples</h3>
+<ol>
+<li><strong>Aluminum castings</strong> (α = 1.37) — dendrites in every automotive engine block and aerospace forging</li>
+<li><strong>Steel continuous casting</strong> — dendritic shell formation controls surface quality and breakout risk</li>
+<li><strong>Copper wire rod casting</strong> — dendritic solidification determines grain structure of electrical wire stock</li>
+<li><strong>Nickel superalloy turbine blades</strong> — dendritic growth controlled directionally by thermal gradient</li>
+</ol>
+<h3>Faceted Interface Examples</h3>
+<ol>
+<li><strong>Silicon Czochralski growth</strong> (α = 3.31) — flat {111} and {100} faces on 300 mm single-crystal ingots for semiconductor wafers</li>
+<li><strong>Bismuth hopper crystals</strong> (α = 2.50) — stepped cubic forms from slow cooling of molten Bi; used in thermometers and fusible alloys</li>
+<li><strong>Gallium</strong> (α = 2.21) — melts at 29.8°C, used in liquid metal electronics with faceted droplet behavior</li>
+<li><strong>Germanium Czochralski growth</strong> (α ≈ 3.2) — historically the first semiconductor transistor material (Bell Labs, 1947)</li>
+</ol>
+<h3>Temperature Gradient (Process) Examples</h3>
+<ol>
+<li><strong>Sand casting</strong>: G ~ 0.1–1 K/mm → coarse dendrite arm spacing → lower mechanical properties</li>
+<li><strong>Directional solidification of Ni turbine blades</strong>: G ~ 5–10 K/mm → single crystal or columnar grains → high creep resistance</li>
+<li><strong>Laser powder bed fusion (metal 3D printing)</strong>: G ~ 10^4–10^6 K/mm → ultra-fine microstructure, non-equilibrium compositions</li>
+<li><strong>Continuous casting of steel</strong>: G ~ 1–5 K/mm → shell thickness management, surface crack prevention</li>
+</ol>
+<hr />
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Unit mismatch on L_f</strong>: Use J/mol for ΔS_f calculation. Use J/kg for heat balance equation. They are the same energy expressed differently.</li>
+<li><strong>Temperature units</strong>: Always convert melting point to Kelvin (add 273.15 to Celsius).</li>
+<li><strong>Borderline alpha values</strong>: If α is near 2.0 ± 0.3, say &quot;borderline&quot; and explain the tendency.</li>
+<li><strong>Sign of temperature gradient</strong>: dT/dx is positive in the solid (temperature increases away from interface toward cold mold).</li>
+<li><strong>Richard's Rule is approximate</strong>: ΔS_f ≈ R for simple metals does not mean ΔS_f = R exactly. Al gives 11.4 vs. R = 8.314 — within the same order of magnitude but not identical.</li>
+</ol>
+<hr />
+<h2>Further Reading</h2>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Porter, Easterling &amp; Sheratt — <em>Phase Transformations in Metals and Alloys</em>, 3rd Ed., Ch. 4</td>
+  <td>Primary course text; covers derivations directly</td>
+</tr>
+<tr>
+  <td>Kurz &amp; Fisher — <em>Fundamentals of Solidification</em>, 4th Ed., Ch. 1–2</td>
+  <td>Advanced research-level treatment of interface thermodynamics</td>
+</tr>
+<tr>
+  <td>ASM Handbook Vol. 15: Casting</td>
+  <td>Industrial material property data, process parameters</td>
+</tr>
+<tr>
+  <td>Jackson, K.A. (1958) in <em>Liquid Metals and Solidification</em>, ASM</td>
+  <td>Original paper introducing the alpha factor model</td>
+</tr>
+<tr>
+  <td>DoITPoMS Solidification TLP — https://www.doitpoms.ac.uk/tlplib/solidification/index.php</td>
+  <td>Free interactive learning (URL UNVERIFIED — confirm before use)</td>
+</tr>
+<tr>
+  <td>NPTEL Phase Transformations lecture series</td>
+  <td>Search YouTube: &quot;NPTEL phase transformations solidification&quot; — free IIT lecture series</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Glossary (Quick Definitions)</h2>
+<ul>
+<li><strong>Entropy of fusion (ΔS_f)</strong>: Entropy change per mole on solidification at T_m; equals L_f / T_m</li>
+<li><strong>Latent heat of fusion (L_f)</strong>: Energy released per unit amount when liquid becomes solid</li>
+<li><strong>Jackson alpha factor (α)</strong>: ΔS_f / R; predicts interface roughness; threshold ~2</li>
+<li><strong>Richard's Rule</strong>: ΔS_f ≈ R for simple close-packed metals</li>
+<li><strong>Rough interface</strong>: Disordered, atomically bumpy interface; atoms attach anywhere; leads to dendrites</li>
+<li><strong>Faceted interface</strong>: Ordered, atomically smooth interface; atoms attach only at steps/kinks; leads to crystal faces</li>
+<li><strong>Temperature gradient (G = dT/dx)</strong>: Rate of temperature change with position in solid [K/m]</li>
+<li><strong>Solidification velocity (v)</strong>: Speed of solid-liquid interface advance [m/s]</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_02/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_02/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_02/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_02/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_02/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_02/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:02:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/audio/episode_02.mp3#v3-1774399399</guid>
+      <itunes:duration>40:54</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_02.mp3" length="39270649" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 3/7: The Partition Coefficient — How Solute Gets Trapped</title>
+      <description>Chapter 4: partition coefficient K derivation from phase diagram geometry, microsegregation vs. macrosegregation, zone refining. HW7 Q2 worked in full with phase diagram analysis.</description>
+      <itunes:summary>Chapter 4: partition coefficient K derivation from phase diagram geometry, microsegregation vs. macrosegregation, zone refining. HW7 Q2 worked in full with phase diagram analysis.</itunes:summary>
+      <content:encoded><![CDATA[<h1>The Transformation Files — Episode 3</h1>
+<h2>The Partition Coefficient — How Solute Gets Trapped</h2>
+<p><strong>Series:</strong> The Transformation Files | MEMS 1063 Exam 2 Study Guide
+<strong>Chapter:</strong> 4 | <strong>HW Coverage:</strong> HW7 Q2
+<strong>Runtime:</strong> ~25 minutes</p>
+<hr />
+<h2>Episode Summary</h2>
+<p>When a metal alloy solidifies, solute atoms are not distributed equally between the solid and liquid phases. The partition coefficient K quantifies exactly how much a solute prefers the liquid over the solid (or vice versa). In this episode, Professor T builds the complete conceptual and mathematical framework for K: its definition, its derivation from phase diagram geometry, and its engineering consequences at two scales — microsegregation (dendrite-arm scale) and macrosegregation (casting scale). The episode closes with a full narrated derivation of HW7 Q2.</p>
+<hr />
+<h2>Learning Objectives</h2>
+<p>After this episode you will be able to:</p>
+<ol>
+<li>Define K = C_S / C_L and explain the local equilibrium assumption at the solid–liquid interface</li>
+<li>Derive K = m_L / m_S from a binary phase diagram with straight liquidus and solidus lines</li>
+<li>Read K directly from a phase diagram as K = C_alpha / C_l at temperature T</li>
+<li>Distinguish microsegregation (coring) from macrosegregation by length scale, mechanism, and remedy</li>
+<li>Solve HW7 Q2 in full algebraic form with physical interpretation</li>
+</ol>
+<hr />
+<h2>Key Concepts Covered</h2>
+<table>
+<thead>
+<tr>
+  <th>Concept</th>
+  <th>Definition</th>
+  <th>Significance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Partition coefficient K</td>
+  <td>C_S/C_L at interface under local equilibrium</td>
+  <td>Governs all solute redistribution during solidification</td>
+</tr>
+<tr>
+  <td>K &lt; 1</td>
+  <td>Solute prefers liquid; solid depleted</td>
+  <td>Most engineering solutes — Cu in Al, C in Fe, B in Si</td>
+</tr>
+<tr>
+  <td>K = m_L/m_S</td>
+  <td>Slope ratio for straight-line phase diagrams</td>
+  <td>Allows K calculation directly from diagram geometry</td>
+</tr>
+<tr>
+  <td>Microsegregation / Coring</td>
+  <td>Compositional gradient within a dendrite arm (μm scale)</td>
+  <td>Causes non-uniform properties; corrected by homogenization anneal</td>
+</tr>
+<tr>
+  <td>Macrosegregation</td>
+  <td>Compositional variation across a casting (cm–m scale)</td>
+  <td>Cannot be annealed out; requires process control</td>
+</tr>
+<tr>
+  <td>Local equilibrium</td>
+  <td>Interface compositions follow equilibrium phase diagram</td>
+  <td>Key assumption enabling K to be read from the phase diagram</td>
+</tr>
+<tr>
+  <td>Zone refining</td>
+  <td>Repeated molten-zone passes exploit K &lt; 1 to purify material</td>
+  <td>Silicon: 9-nines purity for semiconductors</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Key Equations</h2>
+<h3>Partition Coefficient Definition</h3>
+<pre><code>K = C_S / C_L
+</code></pre>
+<ul>
+<li>C_S = solute concentration in solid at interface [wt% or mol fraction]</li>
+<li>C_L = solute concentration in liquid at interface [wt% or mol fraction]</li>
+<li>Evaluated under local equilibrium at the solid–liquid interface</li>
+</ul>
+<h3>Geometric Reading from Phase Diagram</h3>
+<pre><code>K = C_alpha / C_l
+</code></pre>
+<ul>
+<li>C_alpha = equilibrium solid composition at temperature T (read from solidus)</li>
+<li>C_l = equilibrium liquid composition at temperature T (read from liquidus)</li>
+</ul>
+<h3>Algebraic Derivation (Straight-Line Diagram)</h3>
+<pre><code>Liquidus:  C_L = (T - T_m) / m_L
+Solidus:   C_S = (T - T_m) / m_S
+K = C_S/C_L = m_L / m_S
+</code></pre>
+<ul>
+<li>m_L = slope of liquidus [°C / wt%]</li>
+<li>m_S = slope of solidus [°C / wt%]</li>
+<li>(T - T_m) term cancels; K is temperature-independent for straight-line diagrams</li>
+</ul>
+<hr />
+<h2>Real-World K Values Referenced</h2>
+<table>
+<thead>
+<tr>
+  <th>System</th>
+  <th>Solute</th>
+  <th>K</th>
+  <th>Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Silicon</td>
+  <td>Boron (B)</td>
+  <td>~0.8</td>
+  <td>Semiconductor zone refining</td>
+</tr>
+<tr>
+  <td>Silicon</td>
+  <td>Phosphorus (P)</td>
+  <td>~0.35</td>
+  <td>Semiconductor zone refining</td>
+</tr>
+<tr>
+  <td>Al-Cu</td>
+  <td>Copper (Cu)</td>
+  <td>~0.17</td>
+  <td>Aerospace castings, 2024 Al alloy</td>
+</tr>
+<tr>
+  <td>Steel (delta-Fe)</td>
+  <td>Carbon (C)</td>
+  <td>~0.19</td>
+  <td>Continuous casting, centerline segregation</td>
+</tr>
+<tr>
+  <td>Steel</td>
+  <td>Manganese (Mn)</td>
+  <td>~0.77</td>
+  <td>Continuous casting</td>
+</tr>
+<tr>
+  <td>Ni superalloy</td>
+  <td>Rhenium (Re)</td>
+  <td>~0.6</td>
+  <td>Single-crystal turbine blades</td>
+</tr>
+<tr>
+  <td>Ni superalloy</td>
+  <td>Tungsten (W)</td>
+  <td>~0.7</td>
+  <td>Directionally solidified blades</td>
+</tr>
+<tr>
+  <td>Ni superalloy</td>
+  <td>Tantalum (Ta)</td>
+  <td>~0.88</td>
+  <td>DS blade alloy design</td>
+</tr>
+<tr>
+  <td>Cu-Sn (bronze)</td>
+  <td>Tin (Sn)</td>
+  <td>~0.19</td>
+  <td>Bronze castings, historical cannon</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>HW7 Q2 — Solution Walkthrough</h2>
+<p><strong>Given:</strong> Binary eutectic phase diagram with straight liquidus and solidus lines, both passing through T_m at C = 0. Parameters: T_m, T_e, C_e, C_s (= C_alpha at temperature T), C_l.</p>
+<p><strong>Find:</strong> K</p>
+<p><strong>Solution:</strong></p>
+<ol>
+<li><strong>Definition:</strong> K = C_S / C_L (local equilibrium at interface)</li>
+<li><strong>Read from diagram at temperature T:</strong> C_S = C_alpha (from solidus), C_L = C_l (from liquidus)</li>
+<li><strong>Direct answer:</strong> K = C_alpha / C_l</li>
+<li><strong>Algebraic form using straight-line geometry:</strong><ul>
+<li>C_L = (T - T_m) / m_L</li>
+<li>C_S = (T - T_m) / m_S</li>
+<li>K = m_L / m_S (the (T - T_m) factors cancel)</li>
+</ul>
+</li>
+</ol>
+<p><strong>Physical check:</strong> m_S more negative than m_L (steeper solidus) → |m_S| &gt; |m_L| → K = m_L/m_S &lt; 1 for typical solute-depressing systems. Confirms solute enrichment in liquid. Correct.</p>
+<hr />
+<h2>Microsegregation vs Macrosegregation</h2>
+<table>
+<thead>
+<tr>
+  <th>Property</th>
+  <th>Microsegregation</th>
+  <th>Macrosegregation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Length scale</td>
+  <td>Dendrite arm spacing (μm–hundreds of μm)</td>
+  <td>Casting dimension (cm–m)</td>
+</tr>
+<tr>
+  <td>Cause</td>
+  <td>Non-equilibrium solidification; K ≠ 1</td>
+  <td>Bulk fluid flow, shrinkage, convection</td>
+</tr>
+<tr>
+  <td>Observable</td>
+  <td>Optical microscope, electron microprobe</td>
+  <td>Chemical analysis across cross-section</td>
+</tr>
+<tr>
+  <td>Remedy</td>
+  <td>Homogenization anneal (solid-state diffusion)</td>
+  <td>Process control (stirring, soft reduction); cannot anneal</td>
+</tr>
+<tr>
+  <td>Example</td>
+  <td>Al-Cu coring; Cu-Sn bronze</td>
+  <td>Steel billet centerline; Ni superalloy freckles</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Further Reading</h2>
+<ul>
+<li>Porter, Easterling &amp; Sherif — <em>Phase Transformations in Metals and Alloys</em>, 3rd ed., Chapter 4</li>
+<li>Kurz &amp; Fisher — <em>Fundamentals of Solidification</em>, Chapter 2</li>
+<li>W.G. Pfann — &quot;Zone Melting,&quot; *Transactions AIME*, 1952</li>
+<li>ASM Handbook Vol. 15: Casting</li>
+<li>MEMS 1063 Lecture Notes, Chapter 4</li>
+<li>HW7 Problem Set, Question 2</li>
+</ul>
+<hr />
+<h2>Coming Up: Episode 4</h2>
+<p><strong>The Scheil Equation — Non-Equilibrium Solidification in Detail</strong>
+We take K from this episode and derive the Scheil equation: C_S* = K·C_0·(1-f_S)^(K-1). This describes the full composition profile as a function of fraction solidified under the assumption of no diffusion in the solid and complete mixing in the liquid. Essential for predicting the final as-cast composition distribution.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:03:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/audio/episode_03.mp3#v3-1774399732</guid>
+      <itunes:duration>33:26</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_03.mp3" length="32111008" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 4/7: Constitutional Supercooling and the Instability of Flat Fronts</title>
+      <description>Chapter 4: constitutional supercooling definition, criterion for CS onset, planar-to-cellular-to-dendritic morphological transitions, full derivation of steady-state solute profile C_L(x). HW7 Q6 and Q7 worked in full.</description>
+      <itunes:summary>Chapter 4: constitutional supercooling definition, criterion for CS onset, planar-to-cellular-to-dendritic morphological transitions, full derivation of steady-state solute profile C_L(x). HW7 Q6 and Q7 worked in full.</itunes:summary>
+      <content:encoded><![CDATA[<h1>The Transformation Files — Episode 4</h1>
+<h2>Constitutional Supercooling and the Instability of Flat Fronts</h2>
+<p><strong>Chapter 4 | HW7 Q6, Q7 | ~40 minutes</strong></p>
+<hr />
+<h2>Executive Summary</h2>
+<p>This episode derives constitutional supercooling from first principles and connects it directly to the morphological instability of solidification fronts. The central argument is that solute rejection at the advancing front creates an enriched boundary layer that depresses the local liquidus temperature, and if the actual temperature gradient G is not steep enough relative to the front velocity v, the liquid ahead of the front becomes constitutionally supercooled — triggering the planar-to-cellular-to-dendritic morphological sequence seen in virtually every engineering casting. The two HW7 problems are worked completely: Q6 applies the CS criterion quantitatively and Q7 derives the steady-state solute profile C_L(x) = (C_0/K)[K + (1−K)exp(−vx/D_L)] from the moving-frame diffusion equation with full algebraic detail.</p>
+<hr />
+<h2>Key Takeaways</h2>
+<ol>
+<li><p><strong>Constitutional supercooling is not thermal supercooling.</strong> CS arises from solute enrichment depressing the LOCAL liquidus temperature below the actual temperature. Thermal supercooling requires only that the actual temperature falls below the BULK liquidus. CS requires a composition gradient — it cannot occur in a pure metal.</p>
+</li>
+<li><p><strong>The CS criterion depends on G/v, not G or v alone.</strong> The relevant control variable is the ratio of temperature gradient to front velocity. Increasing G or decreasing v both push the system toward a stable planar front. This is why slow-pull Czochralski growth and zone refining avoid CS while fast casting does not.</p>
+</li>
+<li><p><strong>The interface composition at steady state is always C_0/K.</strong> This result, derived from the mass balance boundary condition, is universal for all planar-front solidification at steady state. For K = 0.14 (Cu in Al), the interface concentration is over seven times the bulk concentration — massive enrichment that drives strong liquidus depression.</p>
+</li>
+<li><p><strong>The boundary layer thickness is D_L/v.</strong> The enriched zone is confined to a region of thickness delta = D_L/v. Fast growth → thin layer but steep gradient. Slow growth → thick layer over wide zone. Both directions have implications for CS severity.</p>
+</li>
+<li><p><strong>Morphological transitions are a sequence, not a binary switch.</strong> Increasing CS severity drives: planar → cellular → columnar dendritic → equiaxed dendritic. Each transition is controlled by the magnitude of (G/v) relative to the CS threshold and by the availability of heterogeneous nuclei ahead of the front.</p>
+</li>
+</ol>
+<hr />
+<h2>Concepts Explained</h2>
+<h3>Constitutional Supercooling (CS)</h3>
+<p>The condition where the liquid ahead of a solidification front is supercooled relative to its LOCAL liquidus temperature, due to solute enrichment depressing that liquidus. Occurs because solute with partition coefficient K &lt; 1 is rejected into the liquid during solidification, creating a concentration gradient ahead of the front, which creates a liquidus temperature gradient that opposes the actual temperature gradient. When the actual gradient is insufficient, CS zone develops.</p>
+<p><strong>Key distinction from thermal supercooling:</strong> Thermal supercooling requires only T &lt; T_liq(C_0). Constitutional supercooling requires T &lt; T_liq(C_L(x)) where C_L(x) &gt; C_0 due to solute enrichment.</p>
+<p><strong>Examples:</strong> Al-Cu casting (dendritic microstructure), Czochralski Si (CS prevented by design), steel continuous casting mushy zone, sea ice brine channel networks</p>
+<h3>Constitutional Supercooling Criterion</h3>
+<p>CS occurs when:</p>
+<pre><code>G/v &lt; -m_L × C_0 × (1 - K) / (D_L × K)
+</code></pre>
+<p>To maintain a PLANAR (stable) front:</p>
+<pre><code>G/v &gt; -m_L × C_0 × (1 - K) / (D_L × K)
+</code></pre>
+<p><strong>Physical origin:</strong> Derived by comparing the actual temperature gradient G at the interface to the liquidus temperature gradient at the interface (which equals m_L × dC_L/dx|₀ = m_L × (−v/D_L) × (C_0/K)(1−K)). CS onset occurs when G falls below the liquidus gradient magnitude.</p>
+<h3>Diffusion Boundary Layer</h3>
+<p>The solute-enriched zone ahead of the solidification front. Thickness:</p>
+<pre><code>delta = D_L / v
+</code></pre>
+<p>The concentration decays from C_L(0) = C_0/K at the interface to C_0 in the bulk over a characteristic length delta. Physically: at distance ~3–4 × delta from the interface, the composition is essentially bulk.</p>
+<h3>Morphological Regimes</h3>
+<table>
+<thead>
+<tr>
+  <th>Regime</th>
+  <th>CS Severity</th>
+  <th>G/v Relative to Threshold</th>
+  <th>Key Feature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Planar</td>
+  <td>None</td>
+  <td>Above threshold</td>
+  <td>Stable flat front; self-stabilizing against perturbations</td>
+</tr>
+<tr>
+  <td>Cellular</td>
+  <td>Mild</td>
+  <td>Slightly below threshold</td>
+  <td>Regular scallop-shaped cells; solute in intercell grooves; no side branches</td>
+</tr>
+<tr>
+  <td>Columnar dendritic</td>
+  <td>Moderate to severe</td>
+  <td>Well below threshold</td>
+  <td>Primary arms + secondary branches; solute in interdendritic channels; preferred growth direction</td>
+</tr>
+<tr>
+  <td>Equiaxed dendritic</td>
+  <td>Severe or grain-refined</td>
+  <td>Far below threshold</td>
+  <td>Random-orientation dendrites nucleating ahead of front; equiaxed grain structure</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>CS Criterion Derivation (Qualitative Steps)</h2>
+<ol>
+<li><strong>Steady-state interface enrichment:</strong> C_L(0) = C_0/K (derived from mass balance; see Q7)</li>
+<li><strong>Liquidus temperature at any point x:</strong> T_liq(x) = T_melt + m_L × C_L(x); since m_L &lt; 0, T_liq decreases as C_L increases</li>
+<li><strong>Liquidus temperature gradient at interface:</strong> dT_liq/dx|₀ = m_L × dC_L/dx|₀ = m_L × (−v/D_L) × (C_0/K)(1−K); this is positive (liquidus rises away from interface into bulk)</li>
+<li><strong>CS condition:</strong> Actual temperature gradient G &lt; liquidus temperature gradient magnitude → G &lt; −m_L × (v/D_L) × (C_0/K)(1−K)</li>
+<li><strong>Rearrange:</strong> G/v &lt; −m_L × C_0 × (1−K) / (D_L × K)</li>
+</ol>
+<hr />
+<h2>HW7 Q7 Derivation — Full Solute Profile</h2>
+<h3>Assumptions (must state all)</h3>
+<ol>
+<li>Steady state in the moving reference frame</li>
+<li>Planar interface (1D problem)</li>
+<li>No convection in liquid</li>
+<li>No back-diffusion in solid (D_S ≈ 0)</li>
+<li>Constant D_L</li>
+<li>Local equilibrium at interface: C_S(0) = K × C_L(0)</li>
+</ol>
+<h3>Step-by-Step Derivation</h3>
+<p><strong>Step 1 — ODE in moving frame:</strong></p>
+<pre><code>D_L × d²C/dx² + v × dC/dx = 0
+</code></pre>
+<p>The v×dC/dx term arises from the frame transformation: in the moving frame, liquid appears to flow toward the interface at speed v (convective term).</p>
+<p><strong>Step 2 — General solution:</strong></p>
+<pre><code>C_L(x) = A₁ + A₂ × exp(−vx/D_L)
+</code></pre>
+<p>Derived by substituting C' = u → first-order separable ODE → integrating twice.</p>
+<p><strong>Step 3 — BC1 (far field, x → ∞):</strong></p>
+<pre><code>C_L(∞) = C_0  →  A₁ = C_0
+</code></pre>
+<p><strong>Step 4 — BC2 (mass balance at interface, x = 0):</strong></p>
+<pre><code>v × [C_L(0) − C_S(0)] = −D_L × dC_L/dx|₀
+v × C_L(0)(1 − K) = v × A₂
+→  A₂ = C_L(0)(1 − K)
+</code></pre>
+<p><strong>Step 5 — Solve for C_L(0):</strong></p>
+<pre><code>C_L(0) = C_0 + A₂ = C_0 + C_L(0)(1 − K)
+C_L(0) × K = C_0
+C_L(0) = C_0/K
+</code></pre>
+<p><strong>Step 6 — Find A₂ and write final result:</strong></p>
+<pre><code>A₂ = (C_0/K)(1 − K)
+
+C_L(x) = C_0 + (C_0/K)(1 − K) × exp(−vx/D_L)
+
+C_L(x) = (C_0/K) × [K + (1 − K) × exp(−vx/D_L)]
+</code></pre>
+<h3>Physical Interpretation</h3>
+<table>
+<thead>
+<tr>
+  <th>Location</th>
+  <th>C_L</th>
+  <th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>x = 0 (interface)</td>
+  <td>C_0/K</td>
+  <td>Maximum enrichment; always &gt; C_0 for K &lt; 1</td>
+</tr>
+<tr>
+  <td>x = D_L/v (= delta)</td>
+  <td>C_0 + (C_0/K − C_0)/e ≈ C_0 + 0.37×(C_0/K − C_0)</td>
+  <td>Decayed to 37% of maximum enrichment above C_0</td>
+</tr>
+<tr>
+  <td>x → ∞ (bulk)</td>
+  <td>C_0</td>
+  <td>Bulk composition recovered</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Boundary Layer Thickness — Numerical Examples</h2>
+<table>
+<thead>
+<tr>
+  <th>System</th>
+  <th>D_L (m²/s)</th>
+  <th>v (m/s)</th>
+  <th>delta = D_L/v (m)</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cu in liquid Al, fast casting</td>
+  <td>3×10⁻⁹</td>
+  <td>10⁻³</td>
+  <td>3 μm</td>
+  <td>Thin layer; fast growth</td>
+</tr>
+<tr>
+  <td>Cu in liquid Al, slow casting</td>
+  <td>3×10⁻⁹</td>
+  <td>10⁻⁵</td>
+  <td>300 μm</td>
+  <td>Thick layer; more CS zone</td>
+</tr>
+<tr>
+  <td>Dopant in liquid Si (Czochralski)</td>
+  <td>10⁻⁸</td>
+  <td>10⁻⁴</td>
+  <td>100 μm</td>
+  <td>Operating point for Czochralski</td>
+</tr>
+<tr>
+  <td>C in liquid Fe (continuous casting)</td>
+  <td>2×10⁻⁸</td>
+  <td>0.02</td>
+  <td>1 μm</td>
+  <td>Extremely thin; drives wide mushy zone</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Engineering Examples by Concept</h2>
+<h3>Constitutional Supercooling Examples</h3>
+<table>
+<thead>
+<tr>
+  <th>Example</th>
+  <th>Mechanism</th>
+  <th>Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Al-Cu casting</td>
+  <td>Cu rejection → enriched layer → depressed liquidus → cellular/dendritic</td>
+  <td>Standard dendritic as-cast microstructure</td>
+</tr>
+<tr>
+  <td>Si Czochralski growth</td>
+  <td>Dopant rejection → CS prevented by high G/v</td>
+  <td>Planar interface → single-crystal wafer</td>
+</tr>
+<tr>
+  <td>Steel continuous casting</td>
+  <td>C rejection → wide CS zone → large mushy zone</td>
+  <td>Centerline segregation and porosity</td>
+</tr>
+<tr>
+  <td>Sea ice</td>
+  <td>Salt rejection → brine channels → hexagonal brine pocket arrays</td>
+  <td>Ecosystem habitat; visible from satellite</td>
+</tr>
+</tbody>
+</table>
+<h3>Morphological Transition Examples</h3>
+<table>
+<thead>
+<tr>
+  <th>Morphology</th>
+  <th>Example System</th>
+  <th>Control Variable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Planar</td>
+  <td>Zone-refined high-purity Si at v ~10⁻⁵ m/s</td>
+  <td>Very low v, steep G</td>
+</tr>
+<tr>
+  <td>Cellular</td>
+  <td>Fe-0.5wt%C at moderate G/v</td>
+  <td>Just below CS threshold</td>
+</tr>
+<tr>
+  <td>Columnar dendritic</td>
+  <td>Al-4wt%Cu permanent mold casting</td>
+  <td>Standard casting G/v</td>
+</tr>
+<tr>
+  <td>Equiaxed dendritic</td>
+  <td>Al alloy center with TiB₂ grain refiner</td>
+  <td>Severe CS + heterogeneous nuclei</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Further Reading</h2>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Porter, Easterling &amp; Sherif, <em>Phase Transformations in Metals and Alloys</em>, Chapter 4</td>
+  <td>Primary reference; full derivation of CS criterion and solute profiles</td>
+</tr>
+<tr>
+  <td>Kurz &amp; Fisher, <em>Fundamentals of Solidification</em>, Chapters 3–4</td>
+  <td>Advanced treatment of solute redistribution and morphological stability</td>
+</tr>
+<tr>
+  <td>DoITPoMS Cambridge — Solidification module</td>
+  <td>Interactive animations of CS and dendritic growth (verify URL before use)</td>
+</tr>
+<tr>
+  <td>ASM Handbook Vol. 15 — Casting</td>
+  <td>Practical microstructure reference for solidification morphologies</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:04:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/audio/episode_04.mp3#v3-1774400213</guid>
+      <itunes:duration>48:21</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_04.mp3" length="46429454" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 5/7: Eutectic and Off-Eutectic Solidification — Why Al-4%Cu Has Eutectic In It</title>
+      <description>Chapter 4: eutectic reaction, Scheil equation, why non-equilibrium solidification produces eutectic in hypoeutectic alloys (HW7 Q4), eutectic morphologies, ingot structure zones.</description>
+      <itunes:summary>Chapter 4: eutectic reaction, Scheil equation, why non-equilibrium solidification produces eutectic in hypoeutectic alloys (HW7 Q4), eutectic morphologies, ingot structure zones.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 5 Show Notes</h1>
+<h2>The Transformation Files — MEMS 1063 Exam 2 Study Guide</h2>
+<p><strong>Episode:</strong> 5 of 10
+<strong>Runtime:</strong> ~35 minutes
+<strong>Chapter Coverage:</strong> Chapter 4 — Solidification
+<strong>Study List:</strong> 4.3.2 (Eutectic Solidification), 4.3.3 (Non-Equilibrium Solidification / Scheil)
+<strong>Homework:</strong> HW7 Q4</p>
+<hr />
+<h2>What This Episode Answers</h2>
+<p>A student asks: <em>&quot;I have an Al-4%Cu alloy. The eutectic is at 33 wt% Cu. So why does my as-cast microstructure show eutectic?&quot;</em></p>
+<p>The answer requires understanding the difference between equilibrium solidification (lever rule) and non-equilibrium solidification (Scheil equation). This episode builds that understanding from the ground up.</p>
+<hr />
+<h2>Learning Objectives</h2>
+<p>By the end of this episode you should be able to:</p>
+<ol>
+<li>Define the eutectic reaction (L → α + β) and apply the Gibbs Phase Rule to confirm F = 0</li>
+<li>State the three assumptions of the Scheil equation</li>
+<li>Apply the Scheil equation: C_S* = K × C_0 × (1 - f_S)^(K-1)</li>
+<li>Explain why Al-4%Cu produces eutectic microstructure under non-equilibrium solidification</li>
+<li>Distinguish lamellar from rod eutectic morphologies</li>
+<li>Describe hypoeutectic vs. hypereutectic solidification sequences</li>
+<li>Identify and explain the three zones in a solidified ingot</li>
+<li>Construct a full model answer to HW7 Q4</li>
+</ol>
+<hr />
+<h2>Core Concepts</h2>
+<h3>The Eutectic Reaction</h3>
+<ul>
+<li><strong>Reaction:</strong> L → α + β (liquid decomposes simultaneously into two solid phases)</li>
+<li><strong>Invariant:</strong> Gibbs Phase Rule gives F = C − P + 1 = 2 − 3 + 1 = <strong>0</strong></li>
+<li>Zero degrees of freedom: fixed temperature AND fixed composition</li>
+</ul>
+<table>
+<thead>
+<tr>
+  <th>System</th>
+  <th>Eutectic Temp (°C)</th>
+  <th>Eutectic Comp</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Al-Si</td>
+  <td>577</td>
+  <td>12.6 wt% Si</td>
+  <td>Most common foundry alloy basis</td>
+</tr>
+<tr>
+  <td>Al-Cu</td>
+  <td>548.2</td>
+  <td>33 wt% Cu</td>
+  <td>Central to HW7 Q4</td>
+</tr>
+<tr>
+  <td>Pb-Sn</td>
+  <td>183</td>
+  <td>61.9 wt% Sn</td>
+  <td>Classic solder</td>
+</tr>
+<tr>
+  <td>Fe-C</td>
+  <td>1148</td>
+  <td>4.3 wt% C</td>
+  <td>Ledeburite; basis of cast iron</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>The Scheil Equation</h3>
+<p><strong>Formula:</strong></p>
+<pre><code>C_S* = K × C_0 × (1 - f_S)^(K-1)
+</code></pre>
+<p><strong>Symbol definitions:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Meaning</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C_S*</td>
+  <td>Composition of solid forming right now</td>
+  <td>wt% solute</td>
+</tr>
+<tr>
+  <td>K</td>
+  <td>Partition coefficient (C_S / C_L at interface)</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>C_0</td>
+  <td>Initial bulk alloy composition</td>
+  <td>wt% solute</td>
+</tr>
+<tr>
+  <td>f_S</td>
+  <td>Fraction solid already formed</td>
+  <td>dimensionless (0 to 1)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Three assumptions (must memorize):</strong></p>
+<ol>
+<li>Perfect mixing in the liquid at all times</li>
+<li>No back-diffusion in the solid (D_S ≈ 0)</li>
+<li>Local equilibrium at the solid-liquid interface (C_S / C_L = K)</li>
+</ol>
+<hr />
+<h3>HW7 Q4 — Why Al-4%Cu Shows Eutectic</h3>
+<p><strong>System:</strong> Al-4 wt% Cu | K = 0.17 | C_eutectic = 33 wt% Cu</p>
+<p><strong>Step 1 — First solid composition:</strong></p>
+<pre><code>C_S*(f_S=0) = 0.17 × 4 × 1 = 0.68 wt% Cu
+</code></pre>
+<p><strong>Step 2 — Solid composition at 50% and 80% solidified:</strong></p>
+<pre><code>f_S = 0.50 → C_S* ≈ 1.21 wt% Cu
+f_S = 0.80 → C_S* ≈ 2.62 wt% Cu
+f_S = 0.95 → C_S* ≈ 9.2 wt% Cu
+</code></pre>
+<p><strong>Step 3 — When does liquid reach eutectic composition?</strong></p>
+<pre><code>Set C_L = 33 wt% → solve for f_S
+Result: f_S ≈ 0.921 (about 92% solidified)
+</code></pre>
+<p><strong>Step 4 — Eutectic reaction:</strong>
+When ~7.9% of liquid remains, trapped in interdendritic channels, it has reached 33 wt% Cu at 548.2°C → eutectic reaction triggers → fine α-Al + Al2Cu forms</p>
+<p><strong>Key physical reason:</strong> D_S ≈ 10⁻¹³ m²/s vs D_L ≈ 3×10⁻⁹ m²/s (difference of ~10,000×). Solid cannot back-diffuse. Copper enriches progressively in remaining liquid until eutectic composition is reached.</p>
+<hr />
+<h3>Eutectic Morphologies</h3>
+<table>
+<thead>
+<tr>
+  <th>Morphology</th>
+  <th>Condition</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Lamellar</td>
+  <td>Both phases non-faceted; similar volume fractions</td>
+  <td>Pb-Sn, In-Bi</td>
+</tr>
+<tr>
+  <td>Rod</td>
+  <td>One phase small volume fraction (&lt;25%)</td>
+  <td>Some Al-alloy eutectics</td>
+</tr>
+<tr>
+  <td>Anomalous (Chinese script)</td>
+  <td>One phase faceted (e.g., Si)</td>
+  <td>Al-Si (unmodified)</td>
+</tr>
+<tr>
+  <td>Nodular/Fibrous</td>
+  <td>Faceted phase modified by trace additions</td>
+  <td>Al-Si + Sr or Na</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Hypoeutectic vs. Hypereutectic</h3>
+<table>
+<thead>
+<tr>
+  <th>Type</th>
+  <th>Composition</th>
+  <th>First Phase to Solidify</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Hypoeutectic</td>
+  <td>Left of eutectic</td>
+  <td>Primary α</td>
+  <td>Al-4%Cu, Al-7%Si</td>
+</tr>
+<tr>
+  <td>Eutectic</td>
+  <td>At eutectic</td>
+  <td>α + β simultaneously</td>
+  <td>Al-12.6%Si</td>
+</tr>
+<tr>
+  <td>Hypereutectic</td>
+  <td>Right of eutectic</td>
+  <td>Primary β (or intermetallic)</td>
+  <td>Al-18%Si, white iron</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Three-Zone Ingot Structure</h3>
+<table>
+<thead>
+<tr>
+  <th>Zone</th>
+  <th>Location</th>
+  <th>Grain Shape</th>
+  <th>Formation Mechanism</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Chill zone</td>
+  <td>Mold wall</td>
+  <td>Fine equiaxed</td>
+  <td>Rapid quench; many nuclei; high undercooling</td>
+</tr>
+<tr>
+  <td>Columnar zone</td>
+  <td>Between wall and center</td>
+  <td>Elongated, directional</td>
+  <td>Competitive growth; &lt;100&gt; oriented grains survive</td>
+</tr>
+<tr>
+  <td>Equiaxed zone</td>
+  <td>Center</td>
+  <td>Equiaxed</td>
+  <td>Low thermal gradient; equiaxed nucleation ahead of columnar front</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Columnar-to-Equiaxed Transition (CET):</strong> promoted by low G/V ratio, grain refiners (Al-Ti-B), electromagnetic stirring.</p>
+<hr />
+<h2>The Four-Part Model Answer (HW7 Q4)</h2>
+<blockquote>
+<p>Use this exact four-part structure on the exam.</p>
+</blockquote>
+<p><strong>Part A — Equilibrium prediction:</strong> Under lever rule with perfect back-diffusion, Al-4%Cu fully solidifies before the liquid reaches 33% Cu. No eutectic expected.</p>
+<p><strong>Part B — Why reality differs:</strong> D_S &lt;&lt; D_L by ~4-5 orders of magnitude. Solid cannot re-equilibrate by back-diffusion during casting. Each layer of solid is frozen at its formation composition.</p>
+<p><strong>Part C — Scheil equation:</strong> C_S* = K × C_0 × (1 − f_S)^(K−1). K = 0.17, C_0 = 4%. Interdendritic liquid enriches to 33% Cu at f_S ≈ 0.92.</p>
+<p><strong>Part D — Eutectic forms:</strong> Remaining ~8% liquid at 33% Cu triggers eutectic reaction at 548.2°C → interdendritic α-Al + Al2Cu eutectic. Final microstructure: cored dendrites + interdendritic eutectic.</p>
+<hr />
+<h2>Glossary Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Eutectic reaction</td>
+  <td>L → α + β; invariant, F = 0</td>
+</tr>
+<tr>
+  <td>Scheil equation</td>
+  <td>Describes solid composition under no-back-diffusion assumption</td>
+</tr>
+<tr>
+  <td>Partition coefficient K</td>
+  <td>C_S / C_L at interface; &lt;1 means solute prefers liquid</td>
+</tr>
+<tr>
+  <td>Microsegregation</td>
+  <td>Compositional variation at dendrite arm spacing scale</td>
+</tr>
+<tr>
+  <td>Coring</td>
+  <td>Cu-lean dendrite core, Cu-rich outer layers</td>
+</tr>
+<tr>
+  <td>Hypoeutectic</td>
+  <td>Composition left of eutectic; primary α first</td>
+</tr>
+<tr>
+  <td>Hypereutectic</td>
+  <td>Composition right of eutectic; primary β first</td>
+</tr>
+<tr>
+  <td>CET</td>
+  <td>Columnar-to-equiaxed transition</td>
+</tr>
+<tr>
+  <td>Ledeburite</td>
+  <td>Fe-C eutectic microstructure (austenite + Fe₃C or graphite)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Further Reading</h2>
+<ul>
+<li>Porter, Easterling &amp; Sherif — <em>Phase Transformations in Metals and Alloys</em>, 3rd ed. — Chapter 4</li>
+<li>Kurz &amp; Fisher — <em>Fundamentals of Solidification</em>, 4th ed. — Chapters 2, 4</li>
+<li>Flemings — <em>Solidification Processing</em> (1974) — Scheil derivation</li>
+<li>ASM Handbook Vol. 15 — <em>Casting</em> — Eutectic morphologies</li>
+<li>MEMS 1063 Lecture Notes — Chapter 4 slides</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:05:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/audio/episode_05.mp3#v3-1774400687</guid>
+      <itunes:duration>47:28</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_05.mp3" length="45583086" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 6/7: Diffusion — The Engine Behind Every Phase Transformation</title>
+      <description>Chapter 2 complete: Fick's First and Second Laws, error function solution, Arrhenius D(T), vacancy and interstitial mechanisms, grain boundary diffusion, connection to solidification and homogenization. Textbook problems 2.1, 2.2, 2.6 worked in full.</description>
+      <itunes:summary>Chapter 2 complete: Fick's First and Second Laws, error function solution, Arrhenius D(T), vacancy and interstitial mechanisms, grain boundary diffusion, connection to solidification and homogenization. Textbook problems 2.1, 2.2, 2.6 worked in full.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 6 Show Notes</h1>
+<h2>Diffusion — The Engine Behind Every Phase Transformation</h2>
+<p><strong>Series:</strong> The Transformation Files — MEMS 1063 Exam 2 Study Guide
+<strong>Chapter:</strong> 2 | <strong>Runtime:</strong> ~35 min | <strong>Date:</strong> 2026-03-24</p>
+<hr />
+<h2>Episode Summary</h2>
+<p>Every phase transformation in materials science — nucleation, growth, solidification, homogenization — is rate-limited by atomic diffusion. This episode builds the complete diffusion toolkit required for Exam 2: Fick's First and Second Laws, the error function solution for transient diffusion, the Arrhenius temperature dependence of diffusivity, three physical diffusion mechanisms, and full worked solutions to textbook problems 2.1, 2.2, and 2.6.</p>
+<hr />
+<h2>Core Equations</h2>
+<h3>Equation 1 — Fick's First Law (Steady-State)</h3>
+<p>$$J = -D \frac{dC}{dx}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>J</td>
+  <td>Diffusion flux</td>
+  <td>mol/m²·s or kg/m²·s</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Diffusivity (diffusion coefficient)</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>dC/dx</td>
+  <td>Concentration gradient</td>
+  <td>mol/m⁴</td>
+</tr>
+<tr>
+  <td>− sign</td>
+  <td>Flux flows DOWN the gradient (high → low C)</td>
+  <td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When to use:</strong> Composition profile is constant in time (steady state).</p>
+<hr />
+<h3>Equation 2 — Fick's Second Law (Transient)</h3>
+<p>$$\frac{\partial C}{\partial t} = D \frac{\partial^2 C}{\partial x^2}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>∂C/∂t</td>
+  <td>Time rate of change of concentration at fixed x</td>
+  <td>mol/m³·s</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Diffusivity (assumed concentration-independent)</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>∂²C/∂x²</td>
+  <td>Second spatial derivative of C (curvature of profile)</td>
+  <td>mol/m⁵</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When to use:</strong> Composition profile is evolving with time (transient / non-steady-state).</p>
+<hr />
+<h3>Equation 3 — Semi-Infinite Solid Solution (constant surface concentration)</h3>
+<p>$$\frac{C(x,t) - C_0}{C_s - C_0} = 1 - \text{erf}!\left(\frac{x}{2\sqrt{Dt}}\right)$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C(x,t)</td>
+  <td>Concentration at depth x after time t</td>
+  <td>wt% or mol/m³</td>
+</tr>
+<tr>
+  <td>C₀</td>
+  <td>Initial bulk concentration</td>
+  <td>wt%</td>
+</tr>
+<tr>
+  <td>Cₛ</td>
+  <td>Surface concentration (held constant)</td>
+  <td>wt%</td>
+</tr>
+<tr>
+  <td>x</td>
+  <td>Depth from surface</td>
+  <td>m</td>
+</tr>
+<tr>
+  <td>t</td>
+  <td>Time</td>
+  <td>s</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Diffusivity at temperature T</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>2√(Dt)</td>
+  <td>Diffusion length — characteristic penetration distance</td>
+  <td>m</td>
+</tr>
+<tr>
+  <td>erf</td>
+  <td>Error function (tabulated)</td>
+  <td>dimensionless</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key erf values:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>z</th>
+  <th>erf(z)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>0</td>
+  <td>0</td>
+</tr>
+<tr>
+  <td>0.25</td>
+  <td>0.276</td>
+</tr>
+<tr>
+  <td>0.50</td>
+  <td>0.520</td>
+</tr>
+<tr>
+  <td>0.75</td>
+  <td>0.711</td>
+</tr>
+<tr>
+  <td>1.00</td>
+  <td>0.843</td>
+</tr>
+<tr>
+  <td>1.25</td>
+  <td>0.923</td>
+</tr>
+<tr>
+  <td>1.50</td>
+  <td>0.966</td>
+</tr>
+<tr>
+  <td>2.00</td>
+  <td>0.995</td>
+</tr>
+<tr>
+  <td>∞</td>
+  <td>1.000</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Equation 4 — Arrhenius Equation for D</h3>
+<p>$$D = D_0 \exp!\left(\frac{-Q}{RT}\right)$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>D₀</td>
+  <td>Pre-exponential factor</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>Q</td>
+  <td>Activation energy for diffusion</td>
+  <td>J/mol (or kJ/mol)</td>
+</tr>
+<tr>
+  <td>R</td>
+  <td>Universal gas constant = 8.314</td>
+  <td>J/mol·K</td>
+</tr>
+<tr>
+  <td>T</td>
+  <td>Absolute temperature</td>
+  <td>K (never °C)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Linearized form (Arrhenius plot):</strong></p>
+<p>$$\ln D = \ln D_0 - \frac{Q}{R} \cdot \frac{1}{T}$$</p>
+<p>Plot ln(D) vs. 1/T → straight line with slope = −Q/R, intercept = ln(D₀)</p>
+<hr />
+<h3>Equation 5 — Activation Energy from Two D Measurements</h3>
+<p>$$Q = \frac{-R \cdot \ln(D_1/D_2)}{1/T_1 - 1/T_2}$$</p>
+<p><strong>Derivation:</strong> Write Arrhenius for T₁ and T₂, subtract to eliminate ln(D₀), rearrange.</p>
+<hr />
+<h3>Equation 6 — Homogenization Time (Problem 2.6 type)</h3>
+<p>$$t_{\text{hom}} \approx \frac{(\lambda/2)^2}{\pi^2 D_S}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>λ</td>
+  <td>Secondary dendrite arm spacing</td>
+  <td>m</td>
+</tr>
+<tr>
+  <td>λ/2</td>
+  <td>Half-spacing — diffusion distance required</td>
+  <td>m</td>
+</tr>
+<tr>
+  <td>D_S</td>
+  <td>Solid-state diffusivity at homogenization temperature</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>π² ≈ 9.87</td>
+  <td>From Fourier analysis of composition wave</td>
+  <td>—</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Reference Diffusivity Data (D₀ and Q)</h2>
+<table>
+<thead>
+<tr>
+  <th>System</th>
+  <th>Mechanism</th>
+  <th>D₀ (m²/s)</th>
+  <th>Q (kJ/mol)</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C in γ-Fe (austenite)</td>
+  <td>Interstitial</td>
+  <td>2.0 × 10⁻⁵</td>
+  <td>142</td>
+  <td>Carburization basis</td>
+</tr>
+<tr>
+  <td>Fe self-diffusion in γ-Fe</td>
+  <td>Vacancy</td>
+  <td>4.9 × 10⁻⁵</td>
+  <td>284</td>
+  <td>Sintering, grain growth</td>
+</tr>
+<tr>
+  <td>Cu in Al</td>
+  <td>Vacancy</td>
+  <td>6.5 × 10⁻⁵</td>
+  <td>136</td>
+  <td>Age hardening basis</td>
+</tr>
+<tr>
+  <td>Al self-diffusion</td>
+  <td>Vacancy</td>
+  <td>1.7 × 10⁻⁴</td>
+  <td>142</td>
+  <td>Recovery, recrystallization</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Diffusion Mechanism Comparison</h2>
+<table>
+<thead>
+<tr>
+  <th>Mechanism</th>
+  <th>Diffusing Species</th>
+  <th>Activation Energy Q</th>
+  <th>Speed</th>
+  <th>Requires Vacancy?</th>
+  <th>Key Temp. Range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Vacancy (substitutional)</td>
+  <td>Metal atoms in metal host (Cu in Al, Fe in Fe)</td>
+  <td>High (100–300 kJ/mol)</td>
+  <td>Slow</td>
+  <td>Yes</td>
+  <td>High T (&gt;0.5 Tm)</td>
+</tr>
+<tr>
+  <td>Interstitial</td>
+  <td>C, N, H in metal</td>
+  <td>Low (~23–142 kJ/mol)</td>
+  <td>Fast</td>
+  <td>No</td>
+  <td>Moderate T</td>
+</tr>
+<tr>
+  <td>Grain boundary</td>
+  <td>Any species along GB</td>
+  <td>Very low (&lt; bulk Q)</td>
+  <td>Very fast</td>
+  <td>No</td>
+  <td>Low to moderate T</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Worked Problem Solutions</h2>
+<h3>Problem 2.1 — Carburization at 950°C, 4 Hours, 1 mm Depth</h3>
+<p><strong>Given:</strong> C₀ = 0.2 wt%, Cₛ = 1.0 wt%, T = 950°C = 1223 K, t = 4 h = 14,400 s, x = 1 mm = 0.001 m</p>
+<p><strong>Step 1 — Calculate D(950°C):</strong></p>
+<ul>
+<li>Exponent = −142,000 / (8.314 × 1223) = −142,000 / 10,168 = −13.96</li>
+<li>D = 2.0 × 10⁻⁵ × e^(−13.96) = 2.0 × 10⁻⁵ × 8.6 × 10⁻⁷ = <strong>1.72 × 10⁻¹¹ m²/s</strong></li>
+</ul>
+<p><strong>Step 2 — Calculate Dt:</strong></p>
+<ul>
+<li>Dt = 1.72 × 10⁻¹¹ × 14,400 = <strong>2.47 × 10⁻⁷ m²</strong></li>
+</ul>
+<p><strong>Step 3 — Calculate diffusion length:</strong></p>
+<ul>
+<li>√(Dt) = √(2.47 × 10⁻⁷) = 4.97 × 10⁻⁴ m</li>
+<li>2√(Dt) = <strong>9.94 × 10⁻⁴ m ≈ 0.994 mm</strong></li>
+</ul>
+<p><strong>Step 4 — Argument of erf:</strong></p>
+<ul>
+<li>z = x / 2√(Dt) = 0.001 / 0.000994 = <strong>1.006</strong></li>
+</ul>
+<p><strong>Step 5 — Look up erf(1.006):</strong></p>
+<ul>
+<li>erf(1.0) = 0.843; interpolate → erf(1.006) ≈ <strong>0.847</strong></li>
+</ul>
+<p><strong>Step 6 — Calculate C:</strong></p>
+<ul>
+<li>(C − 0.2) / (1.0 − 0.2) = 1 − 0.847 = 0.153</li>
+<li>C − 0.2 = 0.153 × 0.8 = 0.122</li>
+<li><strong>C = 0.322 wt% C</strong> ✓</li>
+</ul>
+<hr />
+<h3>Problem 2.2 — Activation Energy from Two D Values</h3>
+<p><strong>Given:</strong> D₁ = 5.9 × 10⁻¹² m²/s at T₁ = 900°C = 1173 K; D₂ = 2.3 × 10⁻¹¹ m²/s at T₂ = 1000°C = 1273 K</p>
+<p><strong>Step 1 — ln(D₁/D₂):</strong></p>
+<ul>
+<li>D₁/D₂ = 5.9 × 10⁻¹² / 2.3 × 10⁻¹¹ = 0.2565</li>
+<li>ln(0.2565) = <strong>−1.360</strong></li>
+</ul>
+<p><strong>Step 2 — 1/T₁ − 1/T₂:</strong></p>
+<ul>
+<li>1/1173 = 8.525 × 10⁻⁴ K⁻¹</li>
+<li>1/1273 = 7.855 × 10⁻⁴ K⁻¹</li>
+<li>Difference = <strong>6.70 × 10⁻⁵ K⁻¹</strong></li>
+</ul>
+<p><strong>Step 3 — Solve for Q:</strong></p>
+<ul>
+<li>Q = −R × (−1.360) / (6.70 × 10⁻⁵)</li>
+<li>Q = 8.314 × 1.360 / 6.70 × 10⁻⁵</li>
+<li>Q = 11.31 / 6.70 × 10⁻⁵</li>
+<li><strong>Q = 168,800 J/mol ≈ 169 kJ/mol</strong> ✓</li>
+</ul>
+<hr />
+<h3>Problem 2.6 — Homogenization of Al-4Cu, λ = 100 μm at 500°C</h3>
+<p><strong>Given:</strong> λ = 100 μm = 10⁻⁴ m, T = 500°C = 773 K, D₀ = 6.5 × 10⁻⁵ m²/s, Q = 136 kJ/mol</p>
+<p><strong>Step 1 — Calculate D_S at 500°C:</strong></p>
+<ul>
+<li>Exponent = −136,000 / (8.314 × 773) = −136,000 / 6,427 = −21.16</li>
+<li>e^(−21.16) ≈ 6.4 × 10⁻¹⁰</li>
+<li>D_S = 6.5 × 10⁻⁵ × 6.4 × 10⁻¹⁰ = <strong>4.16 × 10⁻¹⁴ m²/s</strong></li>
+</ul>
+<p><strong>Step 2 — Apply homogenization formula:</strong></p>
+<ul>
+<li>(λ/2)² = (5 × 10⁻⁵)² = 2.5 × 10⁻⁹ m²</li>
+<li>π² × D_S = 9.87 × 4.16 × 10⁻¹⁴ = 4.11 × 10⁻¹³ m²/s</li>
+<li>t_hom = 2.5 × 10⁻⁹ / 4.11 × 10⁻¹³ = <strong>6,080 s ≈ 101 min</strong></li>
+</ul>
+<p><strong>Answer: ~100 minutes (theoretical); industry uses 8–24 h for full homogenization + margin</strong> ✓</p>
+<hr />
+<h2>Connections to Previous Episodes</h2>
+<table>
+<thead>
+<tr>
+  <th>Episode</th>
+  <th>Topic</th>
+  <th>Diffusion Connection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Ep 3 — Scheil</td>
+  <td>D_S = 0 assumption</td>
+  <td>D_L / D_S ≈ 10⁸ at melting point — assumption quantitatively justified</td>
+</tr>
+<tr>
+  <td>Ep 4 — Constitutional Supercooling</td>
+  <td>δ = D_L / v</td>
+  <td>Liquid diffusivity D_L determines boundary layer thickness</td>
+</tr>
+<tr>
+  <td>Ep 5 — Eutectic Solidification</td>
+  <td>Lamellar spacing</td>
+  <td>Eutectic spacing set by diffusion length during cooperative growth</td>
+</tr>
+<tr>
+  <td>Ep 7 (next) — Precipitation</td>
+  <td>Nucleation and growth</td>
+  <td>Precipitate growth rate ∝ D; TTT diagrams shaped by Arrhenius D(T)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Key Terms Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Diffusion flux J</td>
+  <td>Moles of atoms crossing 1 m² per second</td>
+</tr>
+<tr>
+  <td>Diffusivity D</td>
+  <td>Mobility of diffusing species; m²/s; Arrhenius T-dependent</td>
+</tr>
+<tr>
+  <td>Concentration gradient dC/dx</td>
+  <td>Spatial rate of composition change; driving force for diffusion</td>
+</tr>
+<tr>
+  <td>Fick's First Law</td>
+  <td>J = −D × dC/dx; steady-state only</td>
+</tr>
+<tr>
+  <td>Fick's Second Law</td>
+  <td>∂C/∂t = D × ∂²C/∂x²; transient diffusion</td>
+</tr>
+<tr>
+  <td>Error function erf(z)</td>
+  <td>Tabulated function describing diffusion front shape</td>
+</tr>
+<tr>
+  <td>Diffusion length</td>
+  <td>2√(Dt); characteristic depth of diffusion in time t</td>
+</tr>
+<tr>
+  <td>Arrhenius equation</td>
+  <td>D = D₀ exp(−Q/RT)</td>
+</tr>
+<tr>
+  <td>Activation energy Q</td>
+  <td>Energy barrier for atomic jump; J/mol</td>
+</tr>
+<tr>
+  <td>Pre-exponential D₀</td>
+  <td>Jump frequency × geometry; m²/s</td>
+</tr>
+<tr>
+  <td>Vacancy diffusion</td>
+  <td>Substitutional atom swaps with vacancy; slower, higher Q</td>
+</tr>
+<tr>
+  <td>Interstitial diffusion</td>
+  <td>Small atom hops between interstitial sites; faster, lower Q</td>
+</tr>
+<tr>
+  <td>Grain boundary diffusion</td>
+  <td>Enhanced diffusion along GB; D_gb &gt;&gt; D_bulk</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Exam Strategy Notes</h2>
+<ol>
+<li><strong>Always convert to Kelvin</strong> before computing D(T). T[K] = T[°C] + 273.</li>
+<li><strong>Always convert x to meters</strong> and t to seconds before plugging into the erf solution.</li>
+<li><strong>Check sign of Q</strong>: activation energy must be positive. If you get negative Q, recheck sign convention in 1/T₁ − 1/T₂.</li>
+<li><strong>Memorize erf values</strong>: erf(0) = 0, erf(0.5) ≈ 0.52, erf(1.0) ≈ 0.843, erf(∞) = 1.</li>
+<li><strong>Diffusion length sanity check</strong>: compute 2√(Dt) and compare to x. If x &gt;&gt; 2√(Dt), the concentration at x is essentially unchanged (C ≈ C₀). If x &lt;&lt; 2√(Dt), the concentration is close to Cₛ.</li>
+<li><strong>Homogenization scaling</strong>: t ∝ λ². Finer dendrites = faster homogenization — remember this for conceptual questions.</li>
+</ol>
+<hr />
+<p>*Show Notes generated by Athena — Episode 6 | The Transformation Files | OKE2*</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:06:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/audio/episode_06.mp3#v3-1774401227</guid>
+      <itunes:duration>53:13</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_06.mp3" length="51095550" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 7/7: Exam 2 Full Review — The Transformation Files: Final Session</title>
+      <description>Comprehensive review: master glossary of all key terms, equation sheet narration, exam strategy, 5-problem speed round covering all chapters, and verified reading list.</description>
+      <itunes:summary>Comprehensive review: master glossary of all key terms, equation sheet narration, exam strategy, 5-problem speed round covering all chapters, and verified reading list.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 7: Exam 2 Full Review — The Transformation Files</h1>
+<h2>Executive Summary</h2>
+<p>This bonus episode is a comprehensive fifty-minute review covering all material from Episodes 1 through 6 of The Transformation Files, corresponding to Chapters 2, 3, and 4 of Porter, Easterling, and Sherif's <em>Phase Transformations in Metals and Alloys</em> (4th ed., 2022). Professor T walks through a master glossary of 40+ key terms, narrates all 14 core equations symbol by symbol with units, provides targeted exam strategy and common-mistake analysis, and works five practice problems step-by-step covering interfaces, partition coefficient/Scheil, Jackson alpha, constitutional supercooling, and diffusion. The episode closes with a curated further reading list and a confidence-building send-off.</p>
+<h2>Key Takeaways</h2>
+<ul>
+<li>The Scheil equation and constitutional supercooling criterion are the two highest-yield equations for Exam 2 — memorize them cold</li>
+<li>k₀ &lt; 1 means solute is rejected into the liquid; the last liquid to solidify is always solute-rich</li>
+<li>The lever rule (equilibrium) and Scheil equation (no solid diffusion) give fundamentally different predictions — read the problem statement to know which to apply</li>
+<li>Jackson alpha &lt; 2 means rough interface and non-faceted dendritic growth; alpha &gt; 2 means smooth faceted growth</li>
+<li>The constitutional supercooling criterion has a sign subtlety: m_L is negative, so -m_L is positive, making the right-hand side positive</li>
+<li>Always convert temperature to Kelvin before using the Arrhenius equation</li>
+<li>The error function argument is x / (2√(Dt)) — the factor of 2 is critical</li>
+<li>Draw the phase diagram for every solidification problem, even if the problem does not provide one</li>
+<li>Label all axes on all diagrams — unlabeled axes lose points</li>
+<li>Show all work step-by-step for partial credit; write the equation first, then substitute values</li>
+<li>Semi-coherent interfaces accommodate mismatch with periodic misfit dislocations (typically 1-25% mismatch range)</li>
+<li>The characteristic diffusion length 2√(Dt) tells you how far a concentration profile has penetrated at time t</li>
+</ul>
+<h2>Concept Summaries</h2>
+<h3>Interfaces (Episode 1 Review)</h3>
+<p>Crystal interfaces are classified by their degree of lattice matching: coherent (full match, low energy, high strain), semi-coherent (partial match with misfit dislocations), and incoherent (no matching, high energy, low strain). Grain boundaries separate grains of the same phase with different orientations — low-angle boundaries (&lt; ~15 degrees) are arrays of dislocations described by the Read-Shockley model, while high-angle boundaries have a disordered slab structure. Interfacial free energy gamma (J/m²) drives microstructural evolution: precipitate shape, grain growth, and wetting behavior. The dihedral angle at triple junctions is governed by the balance of interfacial energies.</p>
+<h3>Solidification Fundamentals (Episode 2 Review)</h3>
+<p>Solidification begins with nucleation — the formation of tiny solid particles in the undercooled liquid. Homogeneous nucleation requires large undercooling; heterogeneous nucleation on existing surfaces requires much less. The entropy of fusion ΔS_f = L_f / T_m determines the character of the solid-liquid interface. The Jackson alpha factor α = ξ ΔH_f / (RT_m) predicts whether the interface is atomically rough (α &lt; 2, non-faceted dendritic growth, typical of metals) or smooth (α &gt; 2, faceted growth, typical of semiconductors).</p>
+<h3>Partition Coefficient (Episode 3 Review)</h3>
+<p>The equilibrium partition coefficient k₀ = C_S / C_L describes how solute partitions between solid and liquid at equilibrium. For k₀ &lt; 1, the solid rejects solute. The lever rule gives phase fractions under full equilibrium (complete diffusion in both phases). The Scheil equation C_S* = k₀ C₀ (1 - f_S)^(k₀-1) describes non-equilibrium solidification with no solid diffusion and complete liquid mixing, predicting microsegregation and coring. As f_S approaches 1, the last liquid reaches the eutectic composition.</p>
+<h3>Constitutional Supercooling (Episode 4 Review)</h3>
+<p>Solute rejected at the solidification front creates a composition profile in the liquid that depresses the local liquidus temperature. If the actual temperature gradient G is not steep enough, the liquid ahead of the front is below its liquidus — constitutionally supercooled. The criterion for stability: G/v ≥ -m_L C₀ (1-k₀) / (D_L k₀). Below this critical G/v, the planar front breaks down into cellular, then dendritic morphology. The steady-state solute profile C_L(x) = (C₀/k₀)[1 - (1-k₀)exp(-vx/D_L)] describes solute distribution ahead of the front.</p>
+<h3>Eutectic Solidification (Episode 5 Review)</h3>
+<p>The eutectic reaction transforms liquid directly into two solid phases at an invariant temperature. Regular eutectics (both phases non-faceted) produce cooperative lamellar or rod microstructures. Irregular eutectics (one faceted phase) produce less organized structures. Off-eutectic alloys solidify as primary phase plus eutectic. Under non-equilibrium (Scheil) conditions, even alloys far from the eutectic composition produce some eutectic in the last liquid to solidify, because solute rejection continuously enriches the remaining liquid toward the eutectic composition.</p>
+<h3>Diffusion (Episode 6 Review)</h3>
+<p>Fick's First Law J = -D dC/dx describes steady-state diffusive flux down the concentration gradient. Fick's Second Law ∂C/∂t = D ∂²C/∂x² describes how concentration profiles evolve with time. The error function solution C(x,t) = C_s - (C_s - C₀)erf(x/(2√(Dt))) solves the semi-infinite diffusion problem. Diffusivity follows Arrhenius behavior: D = D₀ exp(-Q/(RT)), with D₀ the pre-exponential factor and Q the activation energy. Interstitial diffusion (C, N, H in metals) is faster than substitutional diffusion (which requires vacancies).</p>
+<h2>All Equations (Quick Reference)</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Name</th>
+  <th>Equation</th>
+  <th>Key Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Interfacial free energy</td>
+  <td>γ = excess free energy per unit area</td>
+  <td>J/m²</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Read-Shockley model</td>
+  <td>γ_GB = γ₀ θ (A - ln θ)</td>
+  <td>J/m², θ in radians</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Dihedral angle</td>
+  <td>cos(θ/2) = γ_GB / (2γ_SL)</td>
+  <td>γ in J/m², θ in degrees</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Jackson alpha factor</td>
+  <td>α = ξ ΔH_f / (RT_m)</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Entropy of fusion</td>
+  <td>ΔS_f = L_f / T_m</td>
+  <td>J/(mol·K)</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Partition coefficient</td>
+  <td>k₀ = C_S / C_L</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Lever rule</td>
+  <td>f_S = (C_L - C₀) / (C_L - C_S)</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>Scheil equation</td>
+  <td>C_S* = k₀ C₀ (1-f_S)^(k₀-1)</td>
+  <td>wt%</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>Constitutional supercooling</td>
+  <td>G/v ≥ -m_L C₀(1-k₀) / (D_L k₀)</td>
+  <td>K·s/m²</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>Steady-state solute profile</td>
+  <td>C_L(x) = (C₀/k₀)[1-(1-k₀)exp(-vx/D_L)]</td>
+  <td>wt%</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td>Fick's First Law</td>
+  <td>J = -D dC/dx</td>
+  <td>atoms/(m²·s)</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td>Fick's Second Law</td>
+  <td>∂C/∂t = D ∂²C/∂x²</td>
+  <td>—</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td>Error function solution</td>
+  <td>C(x,t) = C_s - (C_s-C₀)erf(x/(2√(Dt)))</td>
+  <td>wt% or at%</td>
+</tr>
+<tr>
+  <td>14</td>
+  <td>Arrhenius equation</td>
+  <td>D = D₀ exp(-Q/(RT))</td>
+  <td>m²/s</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Strategy</h2>
+<ul>
+<li><strong>Topic weighting (approximate):</strong> Interfaces ~20%, Partition coefficient/Scheil ~15%, Entropy/Jackson alpha ~15%, Non-equilibrium eutectic ~15%, Constitutional supercooling ~20%, Diffusion ~15%</li>
+<li><strong>Memorize cold:</strong> Scheil equation and constitutional supercooling criterion</li>
+<li><strong>Common mistakes to avoid:</strong><ul>
+<li>Forgetting k₀ &lt; 1 means solute rejected into liquid</li>
+<li>Confusing Scheil (no solid diffusion) vs. lever rule (full equilibrium)</li>
+<li>Getting the sign wrong on constitutional supercooling (m_L is negative)</li>
+<li>Forgetting to convert °C to K for Arrhenius</li>
+<li>Using wrong erf argument (must be x/(2√(Dt)))</li>
+</ul>
+</li>
+<li><strong>Draw the phase diagram</strong> for every solidification problem</li>
+<li><strong>Label all axes</strong> on all diagrams</li>
+<li><strong>Show all work</strong> — equation first, then substitution, then simplification</li>
+<li><strong>Work in consistent units</strong> from the start</li>
+</ul>
+<h2>Practice Problems Summary</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Topic</th>
+  <th>Problem</th>
+  <th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Interfaces</td>
+  <td>3% mismatch Cu-Zn precipitate; dihedral angle = 60°</td>
+  <td>Semi-coherent; γ_GB/γ_SL = 1.732</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Scheil</td>
+  <td>C₀ = 2 wt%, k₀ = 0.3, find C_S* at f_S = 0.9</td>
+  <td>C_S* ≈ 3.01 wt%</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Jackson alpha</td>
+  <td>Al: ΔH_f = 10.7 kJ/mol, T_m = 933 K</td>
+  <td>α ≈ 1.38 → rough interface</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Constitutional supercooling</td>
+  <td>Sn-0.5wt%Bi, k₀=0.0066, m_L=-2.9, D_L=3×10⁻⁹, v=5×10⁻⁵</td>
+  <td>G_crit ≈ 3.64×10⁶ K/m</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Diffusion</td>
+  <td>C in Fe at 1000°C, find D and depth for C=0.6 wt% at t=1hr</td>
+  <td>D ≈ 2.94×10⁻¹¹ m²/s; x ≈ 0.387 mm</td>
+</tr>
+</tbody>
+</table>
+<h2>Further Reading</h2>
+<ul>
+<li>Porter, D.A., Easterling, K.E., and Sherif, M.Y. <em>Phase Transformations in Metals and Alloys</em> (4th ed.). CRC Press, 2022. Chapters 2, 3, 4.</li>
+<li>ASM International. <em>ASM Handbook Volume 9: Metallography and Microstructures</em>.</li>
+<li>ASM International. <em>ASM Handbook Volume 15: Casting</em>.</li>
+<li>Kurz, W. and Fisher, D.J. <em>Fundamentals of Solidification</em>. Trans Tech Publications.</li>
+<li>Philibert, J. <em>Atom Movements: Diffusion and Mass Transport in Solids</em>. EDP Sciences.</li>
+<li>Glicksman, M.E. <em>Principles of Solidification</em>. Springer.</li>
+</ul>
+<h2>Episode Metadata</h2>
+<ul>
+<li>Episode: 7 of 7</li>
+<li>Series: The Transformation Files — MEMS 1063 Exam 2 Study Guide</li>
+<li>Format: Solo (Professor T)</li>
+<li>Runtime: ~50 min</li>
+<li>Chapters: 2, 3, 4 (All)</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:07:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/audio/episode_07.mp3#v3-1774401808</guid>
+      <itunes:duration>57:26</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_07.mp3" length="55147245" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

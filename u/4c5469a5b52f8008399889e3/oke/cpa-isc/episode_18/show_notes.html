@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOC 2 Engagements: Trust Services Criteria</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_17/show_notes.html">← Ep. 17</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_19/show_notes.html">Ep. 19 →</a></nav>
+<h1>Episode 18 Show Notes: SOC 2 Engagements — Trust Services Criteria</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes builds on the SOC 1 foundation from Episode 17 to introduce SOC 2 engagements, which are built around the five Trust Services Criteria (TSC) rather than internal control over financial reporting (ICFR). We cover the mandatory security baseline, the optional remaining four criteria, the SOC 2 Type 1 vs. Type 2 distinction, the restricted-use nature of SOC 2 reports, and how to discriminate SOC 1 from SOC 2 scenarios on the exam — including a full MCQ walkthrough.</p>
+<p><strong>Gleim Study Unit:</strong> 5.2 — SOC 2 Engagements
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>The five Trust Services Criteria:</strong> security, availability, processing integrity, confidentiality, and privacy</li>
+<li><strong>Security is mandatory in every SOC 2 report</strong> — the other four criteria are selected based on relevance to the service organization's operations</li>
+<li><strong>SOC 2 Type 1 = design only, point in time; SOC 2 Type 2 = design + operating effectiveness, over a period</strong> — same logic as SOC 1, different subject matter</li>
+<li><strong>SOC 2 reports are restricted-use</strong> — intended for management, existing user entities, and other specified parties with sufficient knowledge of the system (not the general public)</li>
+<li><strong>SOC 1 vs. SOC 2 is a matter of subject matter, not industry</strong> — SOC 1 = ICFR-relevant controls; SOC 2 = Trust Services Criteria; a single service organization can need both</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>The Five Trust Services Criteria</h3>
+<table>
+<thead>
+<tr>
+  <th>Criterion</th>
+  <th>Focus</th>
+  <th>Mandatory?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Security</strong></td>
+  <td>Protection against unauthorized access (the &quot;common criteria&quot;)</td>
+  <td>Yes — always included</td>
+</tr>
+<tr>
+  <td><strong>Availability</strong></td>
+  <td>System operational and usable as committed/agreed</td>
+  <td>Optional — selected as relevant</td>
+</tr>
+<tr>
+  <td><strong>Processing Integrity</strong></td>
+  <td>Processing is complete, valid, accurate, timely, authorized</td>
+  <td>Optional — selected as relevant</td>
+</tr>
+<tr>
+  <td><strong>Confidentiality</strong></td>
+  <td>Protection of information designated as confidential</td>
+  <td>Optional — selected as relevant</td>
+</tr>
+<tr>
+  <td><strong>Privacy</strong></td>
+  <td>Personal information handled per privacy commitments</td>
+  <td>Optional — selected as relevant</td>
+</tr>
+</tbody>
+</table>
+<h3>SOC 2 Type 1 vs. Type 2</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Type 1</th>
+  <th>Type 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Addresses</strong></td>
+  <td>Fair presentation of system description + suitability of design</td>
+  <td>Fair presentation + suitability of design + operating effectiveness</td>
+</tr>
+<tr>
+  <td><strong>Timeframe</strong></td>
+  <td>Point in time</td>
+  <td>Period of time (typically 6+ months)</td>
+</tr>
+</tbody>
+</table>
+<h3>SOC 1 vs. SOC 2 — Scope Discrimination</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>SOC 1</th>
+  <th>SOC 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Governing framework</strong></td>
+  <td>AT-C 320 (SSAE 18)</td>
+  <td>AT-C 105 / AT-C 205, applying the Trust Services Criteria</td>
+</tr>
+<tr>
+  <td><strong>Subject matter</strong></td>
+  <td>Internal control over financial reporting (ICFR)</td>
+  <td>Trust Services Criteria (security + optional others)</td>
+</tr>
+<tr>
+  <td><strong>Primary audience</strong></td>
+  <td>User auditors of financial statements</td>
+  <td>Management, customers, risk/security/procurement teams</td>
+</tr>
+<tr>
+  <td><strong>Example trigger</strong></td>
+  <td>Transaction processing, general ledger impact</td>
+  <td>Data security, uptime, confidential/personal data handling</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>If security is missing from a proposed SOC 2 scope, the answer is wrong</strong> — it's always included</li>
+<li><strong>Confidentiality ≠ Privacy</strong> — confidentiality covers any designated-confidential information; privacy is specifically about personal information</li>
+<li>Watch for scenarios where processing described is about the <em>system generally</em> (SOC 2 processing integrity) versus specifically tied to <em>financial statement assertions</em> (SOC 1)</li>
+<li>SOC 2 reports go to <strong>specified parties</strong> with sufficient system knowledge — not the general public (that's SOC 3, next episode)</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 5.2)</h2>
+<ol>
+<li>Identifying which Trust Services Criteria apply to a given scenario</li>
+<li>Discriminating SOC 1 vs. SOC 2 based on subject matter, not industry</li>
+<li>Restricted-use distribution rules — who qualifies as a specified party</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2">AICPA — SOC 2 Report Overview</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/trust-services-criteria">AICPA Trust Services Criteria (2017, as revised)</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/at-c-105-concepts-common-to-all-attestation-engagements">AT-C Section 105: Concepts Common to All Attestation Engagements</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/at-c-205-examination-engagements">AT-C Section 205: Examination Engagements</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/isc-cpa-exam-blueprint">AICPA CPA Exam Blueprints — ISC</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 19:</strong> SOC 3 Reports and Other Attestation Engagements — General-use SOC 3, SOC for Cybersecurity, and SOC for Supply Chain (Gleim SU 5.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_18/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_18/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_18/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 5.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

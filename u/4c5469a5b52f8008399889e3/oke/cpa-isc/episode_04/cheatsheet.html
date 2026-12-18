@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Process Automation and ERP Systems — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<h1>Episode 4 Cheat Sheet: Business Process Automation and ERP Systems</h1>
+<h2>ERP — The Integration Model</h2>
+<table>
+<thead>
+<tr>
+  <th>Concept</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Enterprise Resource Planning (ERP)</strong></td>
+  <td>Integrated suite managing finance, HR, procurement, inventory, manufacturing, sales via one shared database</td>
+</tr>
+<tr>
+  <td><strong>Shared Master Data</strong></td>
+  <td>Same customer/vendor/chart-of-accounts records used across every module</td>
+</tr>
+<tr>
+  <td><strong>Straight-Through Processing</strong></td>
+  <td>One transaction flows automatically across modules with no manual re-entry</td>
+</tr>
+<tr>
+  <td><strong>Before ERP</strong></td>
+  <td>Siloed systems requiring manual reconciliation and re-keying</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;One Database, One Business&quot; — ERP's whole value proposition in four words.</p>
+</blockquote>
+<h2>Risks and Controls — Highly Automated Environments</h2>
+<table>
+<thead>
+<tr>
+  <th>Risk</th>
+  <th>Description</th>
+  <th>Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Concentration Risk</strong></td>
+  <td>One error/unauthorized change propagates across many processes</td>
+  <td>Configuration change controls, exception reports</td>
+</tr>
+<tr>
+  <td><strong>Access Risk (SoD)</strong></td>
+  <td>Broad access → one user creates vendor AND approves payment</td>
+  <td>Role-based access control (RBAC), automated SoD matrices</td>
+</tr>
+<tr>
+  <td><strong>Stale Access</strong></td>
+  <td>Access no longer matches current job role</td>
+  <td>Periodic access recertification</td>
+</tr>
+<tr>
+  <td><strong>Automated Control Consistency</strong></td>
+  <td>Applies to 100% of transactions — great if correct, bad if misconfigured</td>
+  <td>Configuration testing + change management (not sampling)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Key distinction from AUD:</strong> Manual controls → test a <strong>sample</strong> (humans are inconsistent). Automated controls → test <strong>configuration and change history</strong> (machines are consistent — for better or worse).</p>
+</blockquote>
+<h2>RPA vs. Traditional System Integration</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>RPA (Robotic Process Automation)</th>
+  <th>Traditional Integration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Operates At</strong></td>
+  <td>Presentation/UI layer</td>
+  <td>Data/system layer</td>
+</tr>
+<tr>
+  <td><strong>Mechanism</strong></td>
+  <td>Bot mimics human clicking/typing on screens</td>
+  <td>APIs / middleware exchange data directly</td>
+</tr>
+<tr>
+  <td><strong>Requires System Changes?</strong></td>
+  <td>No</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td><strong>Speed/Cost to Implement</strong></td>
+  <td>Fast, low-cost</td>
+  <td>Slower, more structural</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Test:</strong> Does the scenario describe something &quot;logging in,&quot; &quot;clicking,&quot; or &quot;typing&quot; into a screen? → RPA. Does it describe systems &quot;exchanging data&quot; with no visible screen interaction? → Integration.</p>
+</blockquote>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Calling RPA &quot;system integration&quot;</strong> → WRONG. RPA mimics a human at the UI layer; it doesn't connect systems at the data layer</li>
+<li><strong>&quot;ERP eliminates the need for segregation of duties&quot;</strong> → WRONG. Access still must be deliberately restricted and configured (RBAC)</li>
+<li><strong>Assuming automated controls need only be tested once and never again</strong> → WRONG. Any unauthorized configuration change requires re-testing</li>
+<li><strong>Describing vendor-creation + payment-approval access as a &quot;benefit&quot;</strong> → WRONG. That's a classic segregation-of-duties weakness/fraud risk</li>
+<li><strong>Treating ERP modules as independently auditable</strong> → WRONG. A single weakness can affect multiple financial statement areas due to integration</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ERP</td>
+  <td>Enterprise Resource Planning</td>
+</tr>
+<tr>
+  <td>RPA</td>
+  <td>Robotic Process Automation</td>
+</tr>
+<tr>
+  <td>API</td>
+  <td>Application Programming Interface</td>
+</tr>
+<tr>
+  <td>RBAC</td>
+  <td>Role-Based Access Control</td>
+</tr>
+<tr>
+  <td>ITGC</td>
+  <td>IT General Controls</td>
+</tr>
+<tr>
+  <td>SoD</td>
+  <td>Segregation of Duties</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 1.4 MCQ Focus Areas</h2>
+<ol>
+<li>ERP integration model — shared database, straight-through processing</li>
+<li>Automation-specific risks and controls (concentration risk, RBAC, SoD conflicts)</li>
+<li>RPA vs. traditional system integration — presentation layer vs. data layer</li>
+</ol>
+<h2>Series 1 Complete</h2>
+<p>Episodes 1-4 cover the full foundation of Gleim ISC Study Unit 1: information systems components → data management → SDLC → business process automation and ERP. Series 2 begins with Episode 5 on IT infrastructure and cloud computing (Gleim SU 2.1).</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

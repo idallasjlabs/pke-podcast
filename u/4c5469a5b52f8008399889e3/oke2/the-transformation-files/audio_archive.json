@@ -1,0 +1,51 @@
+{
+  "episode_01.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_01.mp3",
+    "size": 38438075,
+    "mtime": 1774399000,
+    "duration": 2402,
+    "sha256": "9f625e2a2cd4eb0eecb7bf872d36c7bab3ef6459febdd11852006f8bde7f7f14"
+  },
+  "episode_02.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_02.mp3",
+    "size": 39270649,
+    "mtime": 1774399399,
+    "duration": 2454,
+    "sha256": "518cc0256cdce4f65b5be891853dab0ccab71b053b24ae977ee5df277054f6ad"
+  },
+  "episode_03.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_03.mp3",
+    "size": 32111008,
+    "mtime": 1774399732,
+    "duration": 2006,
+    "sha256": "cd367f5f196c4f5bce587d159ccb89d2c90a5a6d4fa0b4d894a7a7bba77ba1f5"
+  },
+  "episode_04.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_04.mp3",
+    "size": 46429454,
+    "mtime": 1774400213,
+    "duration": 2901,
+    "sha256": "d0659ae774aedc8af2461c2f4ad18258b16cb376e3cbbc22068624fb0e342088"
+  },
+  "episode_05.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_05.mp3",
+    "size": 45583086,
+    "mtime": 1774400687,
+    "duration": 2848,
+    "sha256": "2045b29aacff7715f71dd8c889f6b6196c25ca017452bd901b064875710a589b"
+  },
+  "episode_06.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_06.mp3",
+    "size": 51095550,
+    "mtime": 1774401227,
+    "duration": 3193,
+    "sha256": "cc4582c26d01d654a82e2f0c1132d4672d9d21d0931244b8420081c0477b0f39"
+  },
+  "episode_07.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-the-transformation-files-episode_07.mp3",
+    "size": 55147245,
+    "mtime": 1774401808,
+    "duration": 3446,
+    "sha256": "ff60a59ece39c71d059457ea4e7d2788d04d08d07727093d71b9d59f6903be18"
+  }
+}

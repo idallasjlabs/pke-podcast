@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Infrastructure: Hardware, Software, and Cloud Computing — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — Information Systems and Controls&quot;
+episode: 5
+bloom_levels: [remember, understand, apply, analyze]
+prerequisites: [&quot;Episode 4: Business Process Automation and ERP Systems&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;2.1&quot;
+coverage_type: overview
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 5 Curriculum: IT Infrastructure — Hardware, Software, and Cloud Computing</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 5: IT Infrastructure — Hardware, Software, and Cloud Computing&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> ISC IT Infrastructure &amp; Networks (Series 2 of 6, Episode 5 of 8 in this series's numbering; Episode 5 overall)
+<strong>Target Audience:</strong> CPA candidate actively studying with Gleim CPA Review
+<strong>Gleim Study Unit:</strong> 2.1 — IT Infrastructure
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 4: Business Process Automation and Enterprise Resource Planning (ERP) Systems — understanding of how integrated systems support business processes</li>
+<li>General familiarity with basic computer terms (hardware, software) is helpful but not required</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Identify the components of on-premises IT infrastructure: servers, storage, and networking equipment</li>
+<li><strong>LO2:</strong> List the layers of the software stack: operating systems, middleware, and application software</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO3:</strong> Distinguish operating systems, middleware, and application software layers and explain what each layer does</li>
+<li><strong>LO4:</strong> Explain the shift from on-premises to cloud-based infrastructure and its control implications</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>LO5:</strong> Identify virtualization concepts (hypervisors, virtual machines) and their effect on IT asset management</li>
+<li><strong>LO6:</strong> Apply infrastructure concepts to a CPA exam-style scenario distinguishing on-premises versus cloud control ownership</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Server Room That Disappeared&quot;</p>
+<ul>
+<li>Brief callback to Episode 4's close on Enterprise Resource Planning (ERP) systems — now that we know how business processes are automated, where does all that actually run?</li>
+<li>The question every ISC candidate must answer: what physically (or virtually) hosts the applications and data we've been discussing?</li>
+<li>Set up the tension: a company used to own every box humming in a server room down the hall; today, that same workload might run on a server it will never see, owned by someone else, in a building it doesn't know the address of</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>Building the On-Premises Infrastructure Stack</strong></p>
+<ul>
+<li>Define IT infrastructure — the combined hardware, software, and network resources that provide the platform for an organization's applications and data</li>
+<li>Hardware layer: servers (compute), storage (disk arrays, storage area networks (SANs), network-attached storage (NAS)), and networking equipment (routers, switches)</li>
+<li>Servers by function: application servers, database servers, web servers, file servers</li>
+<li>Storage concepts: redundancy, RAID (Redundant Array of Independent Disks), backup targets</li>
+<li>The software stack, bottom to top: operating system (OS) → middleware → application software</li>
+<li>Operating system (OS): manages hardware resources and provides the platform other software runs on (e.g., Windows Server, Linux)</li>
+<li>Middleware: the &quot;glue&quot; layer that connects applications to each other and to the OS — enables communication between disparate systems (e.g., message queues, application servers, database connectivity layers)</li>
+<li>Application software: the programs end users interact with directly (ERP modules, accounting software, custom applications)</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>The Shift to Cloud-Based Infrastructure and Virtualization</strong></p>
+<ul>
+<li>Why organizations moved away from owning every server: capital expense (CapEx) versus operating expense (OpEx), scalability, maintenance burden, disaster recovery costs</li>
+<li>Define cloud computing — on-demand delivery of computing resources (servers, storage, applications) over the internet, typically from a third-party provider</li>
+<li>Control implications of the shift: physical security of hardware is no longer the client's responsibility; the auditor must now understand who controls what — this sets up the shared responsibility model (a full topic in Episode 7)</li>
+<li>Virtualization: the technology that allows one physical server to run multiple independent &quot;virtual machines&quot; (VMs)</li>
+<li>Hypervisor: the software layer that creates and manages virtual machines, allocating physical hardware resources among them</li>
+<li>Type 1 hypervisor (&quot;bare-metal&quot;) runs directly on hardware; Type 2 hypervisor runs on top of a host operating system</li>
+<li>Effect on IT asset management: virtualization decouples &quot;logical&quot; assets (VMs, application instances) from physical assets (servers) — asset inventories must track both layers, and a single physical server failure can now affect many virtual workloads at once</li>
+<li>Why this matters for controls: change management, access controls, and capacity planning all shift when infrastructure is virtualized or cloud-hosted — the auditor must identify who is responsible for patching the hypervisor versus the guest OS versus the application</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through a CPA exam-style MCQ distinguishing operating system, middleware, and application software roles</li>
+<li>Walk through an MCQ testing whether a described control responsibility belongs to the client (on-premises) or shifts to a cloud provider</li>
+<li>Common wrong-answer traps: confusing &quot;middleware&quot; with &quot;operating system,&quot; assuming cloud migration eliminates the client's control responsibilities entirely</li>
+<li>Exam tip: when a question describes software that &quot;enables communication between two applications&quot; or &quot;connects the front-end to the database,&quot; think middleware</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>IT infrastructure = hardware + software stack (OS, middleware, applications) + networking</li>
+<li>Virtualization and cloud computing separate logical resources from physical hardware, changing how organizations manage and control IT assets</li>
+<li>The shift to cloud does not eliminate control responsibility — it redistributes it, which is why the shared responsibility model matters</li>
+<li>Preview: Episode 6 will cover network fundamentals and architecture — the OSI model, LANs/WANs/VPNs, and firewalls (Gleim Study Unit 2.2)</li>
+<li>Gleim MCQ call-to-action: Study Unit 2.1 MCQs focusing on infrastructure components, the software stack layers, and virtualization/cloud control implications</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>IT Infrastructure</strong> — The combined hardware, software, and network resources providing the platform for an organization's applications and data</li>
+<li><strong>Server</strong> — A computer (physical or virtual) that provides a service to other computers, such as running applications or hosting a database</li>
+<li><strong>Storage Area Network (SAN)</strong> — A dedicated network providing block-level data storage, typically used for high-performance, centralized storage</li>
+<li><strong>Operating System (OS)</strong> — Software that manages computer hardware and provides a platform on which other software runs</li>
+<li><strong>Middleware</strong> — Software that connects and enables communication between different applications, systems, or components</li>
+<li><strong>Application Software</strong> — Programs designed for end users to perform specific tasks (e.g., ERP modules, accounting systems)</li>
+<li><strong>Cloud Computing</strong> — On-demand delivery of computing resources (servers, storage, databases, software) over the internet from a third-party provider</li>
+<li><strong>Virtualization</strong> — Technology that creates a virtual (rather than physical) version of computing resources, such as servers or storage</li>
+<li><strong>Hypervisor</strong> — Software that creates and manages virtual machines by allocating a physical server's resources among them</li>
+<li><strong>Virtual Machine (VM)</strong> — A software-based emulation of a physical computer that runs an operating system and applications</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands how ERP systems integrate business processes (from Episode 4)</li>
+<li>Has general familiarity with terms like &quot;server&quot; and &quot;software&quot; but no formal IT infrastructure training</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can identify the hardware components of on-premises infrastructure</li>
+<li>Can distinguish operating system, middleware, and application software layers</li>
+<li>Can explain why organizations shift from on-premises to cloud infrastructure</li>
+<li>Can identify virtualization concepts and their effect on IT asset management</li>
+</ul>
+<h3>Short-Term (After Gleim SU 2.1 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on infrastructure components with 75%+ accuracy</li>
+<li>Can distinguish software stack layers on the exam</li>
+<li>Can identify control implications of cloud migration</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>NIST SP 800-145: The NIST Definition of Cloud Computing</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/sp/800/145/final</li>
+<li>The authoritative federal definition of cloud computing, service models, and deployment models</li>
+</ul>
+</li>
+<li><p><strong>NIST SP 800-125: Guide to Security for Full Virtualization Technologies</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/sp/800/125/final</li>
+<li>Foundational guidance on hypervisors, virtual machines, and virtualization security considerations</li>
+</ul>
+</li>
+<li><p><strong>AICPA CPA Exam Blueprints — ISC Section</strong></p>
+<ul>
+<li>https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html</li>
+<li>Official content specification outlining what's tested on the ISC section</li>
+</ul>
+</li>
+<li><p><strong>NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final</li>
+<li>Reference framework for infrastructure-related controls, including system and communications protection</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you list the hardware components of on-premises IT infrastructure?</li>
+<li>What is the difference between an operating system, middleware, and application software?</li>
+<li>What is the difference between on-premises infrastructure and cloud computing?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a scenario describing software that connects a web application to a database, is that middleware, an OS, or application software?</li>
+<li>When an organization migrates a workload to the cloud, which control responsibilities move to the provider, and which stay with the client?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you eliminate wrong answers on MCQs that confuse middleware with the operating system?</li>
+<li>Can you identify how virtualization changes IT asset management and control responsibility?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 2.1</h2>
+<ol>
+<li><strong>Software stack layers</strong> — operating system vs. middleware vs. application software</li>
+<li><strong>On-premises vs. cloud control implications</strong> — who is responsible for what</li>
+<li><strong>Virtualization concepts</strong> — hypervisors, virtual machines, and their effect on asset management</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

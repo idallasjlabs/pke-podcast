@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cloud Service and Deployment Models — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<h1>Episode 7 Cheat Sheet: Cloud Service and Deployment Models</h1>
+<h2>IaaS / PaaS / SaaS Responsibility Split — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Layer</th>
+  <th style="text-align:center">IaaS</th>
+  <th style="text-align:center">PaaS</th>
+  <th style="text-align:center">SaaS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Data &amp; user access</td>
+  <td style="text-align:center"><strong>Customer</strong></td>
+  <td style="text-align:center"><strong>Customer</strong></td>
+  <td style="text-align:center"><strong>Customer</strong></td>
+</tr>
+<tr>
+  <td>Applications</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+<tr>
+  <td>Middleware/runtime</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+<tr>
+  <td>Operating system</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+<tr>
+  <td>Virtualization/hypervisor</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+<tr>
+  <td>Physical hardware/data center</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;I Plan, So...&quot; — <strong>I</strong>aaS = customer manages the most; <strong>P</strong>aaS = middle ground; <strong>S</strong>aaS = customer manages the least (but never nothing — data &amp; access are ALWAYS the customer's job).</p>
+</blockquote>
+<h2>Deployment Models Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Model</th>
+  <th>Who Owns It</th>
+  <th>Who Shares It</th>
+  <th>Analogy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Public</td>
+  <td>Third-party provider</td>
+  <td>Many customers (multi-tenant)</td>
+  <td>Renting an apartment in a large building</td>
+</tr>
+<tr>
+  <td>Private</td>
+  <td>One organization (can be third-party hosted)</td>
+  <td>No one else</td>
+  <td>Owning a standalone house</td>
+</tr>
+<tr>
+  <td>Hybrid</td>
+  <td>Mix of public + private</td>
+  <td>Orchestrated combination</td>
+  <td>Owning a house + renting storage units as needed</td>
+</tr>
+<tr>
+  <td>Community</td>
+  <td>Group of organizations</td>
+  <td>Orgs with common concerns only</td>
+  <td>A gated community with shared amenities</td>
+</tr>
+</tbody>
+</table>
+<h2>The Shared Responsibility Model — The One Rule to Memorize</h2>
+<table>
+<thead>
+<tr>
+  <th>Phrase</th>
+  <th>Who</th>
+  <th>Includes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>&quot;Security OF the cloud&quot;</strong></td>
+  <td>Provider (always)</td>
+  <td>Physical data centers, host infrastructure, hypervisor, increasingly the platform</td>
+</tr>
+<tr>
+  <td><strong>&quot;Security IN the cloud&quot;</strong></td>
+  <td>Customer (always)</td>
+  <td>Data, access management, configuration — even under SaaS</td>
+</tr>
+</tbody>
+</table>
+<h2>Multi-Tenant Risk Considerations</h2>
+<table>
+<thead>
+<tr>
+  <th>Risk</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Data isolation/segregation</td>
+  <td>Provider must prevent cross-tenant data/workload access</td>
+</tr>
+<tr>
+  <td>&quot;Noisy neighbor&quot;</td>
+  <td>One tenant's resource usage degrades performance for others</td>
+</tr>
+<tr>
+  <td>Subservice organizations</td>
+  <td>Provider may rely on another vendor — layered responsibility, addressed via SOC reports</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;SaaS means the provider handles everything&quot;</strong> → WRONG. Data and access management remain the customer's job under every service model.</li>
+<li><strong>&quot;Private cloud must be on-premises&quot;</strong> → WRONG. Private cloud can be third-party hosted; &quot;private&quot; means dedicated, not co-located.</li>
+<li><strong>&quot;Community cloud is the same as private cloud&quot;</strong> → WRONG. Community = shared among multiple organizations with common concerns; private = dedicated to one organization.</li>
+<li><strong>&quot;Deployment model tells you what's delivered&quot;</strong> → WRONG. Service models (IaaS/PaaS/SaaS) describe what's delivered; deployment models (public/private/hybrid/community) describe ownership/sharing.</li>
+<li><strong>&quot;A password/access failure is the provider's fault under SaaS&quot;</strong> → WRONG. Access management failures are &quot;security IN the cloud&quot; — always the customer's responsibility.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>IaaS</td>
+  <td>Infrastructure as a Service</td>
+</tr>
+<tr>
+  <td>PaaS</td>
+  <td>Platform as a Service</td>
+</tr>
+<tr>
+  <td>SaaS</td>
+  <td>Software as a Service</td>
+</tr>
+<tr>
+  <td>SOC</td>
+  <td>Service Organization Control (report)</td>
+</tr>
+<tr>
+  <td>NIST</td>
+  <td>National Institute of Standards and Technology</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.3 MCQ Focus Areas</h2>
+<ol>
+<li>Identify which service model (IaaS/PaaS/SaaS) a scenario describes</li>
+<li>Distinguish the four deployment models, especially private vs. community</li>
+<li>Apply the shared responsibility model to assign a control failure to provider or customer</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

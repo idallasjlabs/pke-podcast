@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X-Ray Generation and Properties — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_02/show_notes.html">Ep. 2 →</a></nav>
+<hr />
+<h2>topic: &quot;X-Ray Generation and Properties&quot;
+episode: 1
+channel: oke2
+type: cheatsheet
+created: &quot;2026-03-26&quot;</h2>
+<h1>Cheatsheet: X-Ray Generation and Properties</h1>
+<hr />
+<h2>Core Equations</h2>
+<h3>Minimum Wavelength (Short-Wavelength Limit)</h3>
+<pre><code>lambda_min = hc / eV = 1.24 / V(kV)   [nm]
+</code></pre>
+<ul>
+<li>Depends ONLY on voltage V — NOT on target material</li>
+<li>At 40 kV: lambda_min = 0.031 nm = 0.31 A</li>
+</ul>
+<h3>Moseley's Law</h3>
+<pre><code>sqrt(nu) = C (Z - sigma)
+</code></pre>
+<ul>
+<li>nu = characteristic frequency, Z = atomic number, sigma ~ 1 (K-alpha)</li>
+<li>Higher Z --&gt; higher frequency --&gt; shorter wavelength</li>
+</ul>
+<h3>K-Alpha Weighted Average</h3>
+<pre><code>lambda_Ka = (2 * lambda_Ka1 + lambda_Ka2) / 3
+</code></pre>
+<ul>
+<li>K-alpha-1 is ~2x more intense than K-alpha-2 (spin-orbit splitting)</li>
+</ul>
+<hr />
+<h2>X-Ray Tube Diagram (Schematic)</h2>
+<pre><code>  Cathode (W filament)           Anode (target metal)
+       |                              |
+       |    electrons ---&gt;            |
+       |    (accelerated by V)        |
+       |                         _____|_____
+       |========================|  Cu/Mo/Cr |
+       |    high voltage V      |  target   |
+       |                        |___________|
+                                     |
+                                X-rays out
+                              (Bremsstrahlung
+                            + characteristic)
+</code></pre>
+<ul>
+<li>Cathode: thermionic emission from heated W filament</li>
+<li>Electrons accelerated across voltage gap (20--50 kV)</li>
+<li>Two emission mechanisms at target: Bremsstrahlung (continuous) + characteristic (discrete)</li>
+</ul>
+<hr />
+<h2>Characteristic Wavelengths Table</h2>
+<table>
+<thead>
+<tr>
+  <th>Target</th>
+  <th>Z</th>
+  <th>K-alpha (A)</th>
+  <th>K-alpha (nm)</th>
+  <th>K-beta (A)</th>
+  <th>Common Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cr</td>
+  <td>24</td>
+  <td>2.2910</td>
+  <td>0.22910</td>
+  <td>2.0849</td>
+  <td>Large d-spacings</td>
+</tr>
+<tr>
+  <td>Fe</td>
+  <td>26</td>
+  <td>1.9373</td>
+  <td>0.19373</td>
+  <td>1.7566</td>
+  <td>Specialized</td>
+</tr>
+<tr>
+  <td>Co</td>
+  <td>27</td>
+  <td>1.7902</td>
+  <td>0.17903</td>
+  <td>1.6208</td>
+  <td>Fe-alloys (avoids fluorescence)</td>
+</tr>
+<tr>
+  <td>Cu</td>
+  <td>29</td>
+  <td>1.5406</td>
+  <td>0.15406</td>
+  <td>1.3922</td>
+  <td>Most common lab XRD</td>
+</tr>
+<tr>
+  <td>Mo</td>
+  <td>42</td>
+  <td>0.7107</td>
+  <td>0.07107</td>
+  <td>0.6323</td>
+  <td>High-energy, less absorption</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Beta-Filter Recommendations</h2>
+<table>
+<thead>
+<tr>
+  <th>X-Ray Source</th>
+  <th>Beta-Filter Element</th>
+  <th>Filter Z</th>
+  <th>Principle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cr (Z=24)</td>
+  <td>V (Z=23)</td>
+  <td>23</td>
+  <td>V K-edge between Cr K-alpha and K-beta</td>
+</tr>
+<tr>
+  <td>Fe (Z=26)</td>
+  <td>Mn (Z=25)</td>
+  <td>25</td>
+  <td>Mn K-edge between Fe K-alpha and K-beta</td>
+</tr>
+<tr>
+  <td>Co (Z=27)</td>
+  <td>Fe (Z=26)</td>
+  <td>26</td>
+  <td>Fe K-edge between Co K-alpha and K-beta</td>
+</tr>
+<tr>
+  <td>Cu (Z=29)</td>
+  <td>Ni (Z=28)</td>
+  <td>28</td>
+  <td>Ni K-edge between Cu K-alpha and K-beta</td>
+</tr>
+<tr>
+  <td>Mo (Z=42)</td>
+  <td>Zr (Z=40)</td>
+  <td>40</td>
+  <td>Zr K-edge between Mo K-alpha and K-beta</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rule</strong>: beta-filter element has Z = Z_source - 1 (or - 2 for Mo)</p>
+<hr />
+<h2>X-Ray Interactions with Matter</h2>
+<table>
+<thead>
+<tr>
+  <th>Interaction</th>
+  <th>Type</th>
+  <th>Wavelength Change</th>
+  <th>Phase</th>
+  <th>Role in XRD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Absorption</td>
+  <td>Photoelectric</td>
+  <td>Photon destroyed</td>
+  <td>—</td>
+  <td>Sample attenuation</td>
+</tr>
+<tr>
+  <td>Thomson</td>
+  <td>Coherent/elastic</td>
+  <td>Same</td>
+  <td>Preserved</td>
+  <td><strong>Diffraction</strong> (constructive interference)</td>
+</tr>
+<tr>
+  <td>Compton</td>
+  <td>Incoherent/inelastic</td>
+  <td>Longer</td>
+  <td>Lost</td>
+  <td>Background noise</td>
+</tr>
+<tr>
+  <td>Fluorescence</td>
+  <td>Secondary emission</td>
+  <td>New characteristic</td>
+  <td>Random</td>
+  <td>Background noise</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Why Co for Fe-Alloys?</h2>
+<pre><code>Fe K-edge:     0.1743 nm  (absorption threshold)
+Cu K-alpha:    0.1541 nm  (SHORTER --&gt; HIGHER energy --&gt; ABOVE Fe K-edge --&gt; FLUORESCENCE!)
+Co K-alpha:    0.1789 nm  (LONGER --&gt; LOWER energy --&gt; BELOW Fe K-edge --&gt; NO fluorescence)
+</code></pre>
+<p><strong>Rule</strong>: source K-alpha wavelength must be LONGER than sample K-edge to avoid fluorescence.</p>
+<hr />
+<h2>HW5 Q1 Quick Answers</h2>
+<table>
+<thead>
+<tr>
+  <th>Part</th>
+  <th>Answer</th>
+  <th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>a</td>
+  <td>lambda_min = 1.24/40 = 0.031 nm. No change for different target.</td>
+  <td>3</td>
+</tr>
+<tr>
+  <td>b</td>
+  <td>White radiation = continuous Bremsstrahlung spectrum (lambda_min to infinity)</td>
+  <td>2</td>
+</tr>
+<tr>
+  <td>c</td>
+  <td>0.179026 nm = weighted avg of K-alpha doublet: (2*0.178897 + 0.179285)/3. Co avoids Fe fluorescence.</td>
+  <td>3</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Key Constants</h2>
+<table>
+<thead>
+<tr>
+  <th>Constant</th>
+  <th>Symbol</th>
+  <th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Planck's constant</td>
+  <td>h</td>
+  <td>6.626 x 10^-34 J*s</td>
+</tr>
+<tr>
+  <td>Speed of light</td>
+  <td>c</td>
+  <td>2.998 x 10^8 m/s</td>
+</tr>
+<tr>
+  <td>Elementary charge</td>
+  <td>e</td>
+  <td>1.602 x 10^-19 C</td>
+</tr>
+<tr>
+  <td>hc/e conversion</td>
+  <td>—</td>
+  <td>1.24 keV*nm</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

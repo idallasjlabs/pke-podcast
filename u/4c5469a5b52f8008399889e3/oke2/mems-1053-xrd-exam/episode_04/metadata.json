@@ -1,0 +1,75 @@
+{
+  "episode_number": 4,
+  "title": "The Structure Factor — What Controls Whether a Peak Exists",
+  "chapter": "4-5",
+  "hw_questions": ["Q2a", "Q2b", "Q2c"],
+  "runtime_estimate_min": 40,
+  "key_terms": [
+    "atomic scattering factor",
+    "structure factor",
+    "systematic absence",
+    "selection rule",
+    "extinction condition",
+    "constructive interference",
+    "destructive interference",
+    "motif",
+    "basis",
+    "Bravais lattice"
+  ],
+  "created": "2026-03-26",
+  "channel": "oke2",
+  "feed": "mems-1053-xrd-exam",
+  "series": "X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide",
+  "host_persona": "PROFESSOR_T",
+  "format": "solo",
+  "bloom_levels": ["Remember", "Understand", "Apply", "Analyze"],
+  "prerequisites": [
+    "Bragg's Law and d-spacing calculations (Episode 2)",
+    "Miller index notation and cubic crystal systems (Episode 3)",
+    "Complex number arithmetic (magnitude, conjugate, Euler's formula)",
+    "Indexing cubic powder patterns (Episode 3)"
+  ],
+  "cold_open_hook": "Why BCC iron shows only 6 peaks below 2theta = 90 degrees while FCC copper shows 8 — the structure factor is the gatekeeper",
+  "exam_connection": {
+    "course": "MEMS 1053",
+    "exam": "XRD Exam",
+    "hw_assignment": "HW6",
+    "question_breakdown": {
+      "Q2a": {"topic": "Derive F_hkl for Al (cF), Ta (cI), GaAs (zinc-blende), CaF2 (fluorite)"},
+      "Q2b": {"topic": "Calculate |F_hkl|^2 for each structure for N up to 12"},
+      "Q2c": {"topic": "State algebraic rules for forbidden reflections in each structure"}
+    },
+    "study_problems": {
+      "SP5": {"topic": "NaCl vs KCl — why KCl appears simple cubic"}
+    }
+  },
+  "further_reading": [
+    {
+      "title": "Elements of X-Ray Diffraction",
+      "authors": "Cullity & Stock",
+      "chapter": "4-5",
+      "verified": true
+    },
+    {
+      "title": "International Tables for Crystallography, Vol. A",
+      "verified": true,
+      "note": "Appendix tables for atomic scattering factors and space group extinction conditions"
+    },
+    {
+      "title": "Structure of Materials: An Introduction to Crystallography, Diffraction, and Symmetry",
+      "authors": "De Graef & McHenry",
+      "chapter": "11-12",
+      "verified": true
+    }
+  ],
+  "files": [
+    "curriculum.md",
+    "script.md",
+    "transcript.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "equations.md",
+    "glossary.json",
+    "metadata.json"
+  ]
+}

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financial Risk Management: Derivatives and Hedging — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_10/show_notes.html">← Ep. 10</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_12/show_notes.html">Ep. 12 →</a></nav>
+<h1>Episode 11 Cheat Sheet: Financial Risk Management — Derivatives and Hedging</h1>
+<h2>The Three Core Financial Risks</h2>
+<table>
+<thead>
+<tr>
+  <th>Risk Type</th>
+  <th>Exposure Source</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Interest Rate Risk</strong></td>
+  <td>Variable-rate debt or fixed-rate instrument value changes</td>
+  <td>Company with a variable-rate loan</td>
+</tr>
+<tr>
+  <td><strong>Foreign Currency (FX) Risk</strong></td>
+  <td>Transactions/assets/liabilities in foreign currency</td>
+  <td>U.S. exporter paid in euros</td>
+</tr>
+<tr>
+  <td><strong>Commodity Price Risk</strong></td>
+  <td>Raw material or output price swings</td>
+  <td>Airline buying jet fuel</td>
+</tr>
+</tbody>
+</table>
+<h2>The Derivative Toolkit — Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Instrument</th>
+  <th>Custom or Standard?</th>
+  <th>Traded Where?</th>
+  <th>Key Feature</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Forward</strong></td>
+  <td>Customized</td>
+  <td>Over-the-counter</td>
+  <td>Counterparty risk</td>
+  <td>Private deal</td>
+</tr>
+<tr>
+  <td><strong>Future</strong></td>
+  <td>Standardized</td>
+  <td>Exchange</td>
+  <td>Marked to market daily</td>
+  <td>Exchange-traded twin of forward</td>
+</tr>
+<tr>
+  <td><strong>Option</strong></td>
+  <td>Either</td>
+  <td>Exchange or OTC</td>
+  <td>Right, not obligation; premium paid</td>
+  <td>Pay to have a choice</td>
+</tr>
+<tr>
+  <td><strong>Swap</strong></td>
+  <td>Customized</td>
+  <td>OTC</td>
+  <td>Exchange of cash flows (fixed-for-floating)</td>
+  <td>Trade your cash flow stream</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;FFOS&quot; — Forwards, Futures, Options, Swaps. Forwards and Futures are cousins (same idea, different market structure); Options give a choice; Swaps trade cash flow streams.</p>
+</blockquote>
+<h2>Fair Value Hedge vs. Cash Flow Hedge</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Fair Value Hedge</th>
+  <th>Cash Flow Hedge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Hedges</strong></td>
+  <td>FV changes in a recognized asset/liability or firm commitment</td>
+  <td>Variability in cash flows from a forecasted transaction</td>
+</tr>
+<tr>
+  <td><strong>Gain/Loss lands in</strong></td>
+  <td>Earnings — immediately</td>
+  <td>OCI (Other Comprehensive Income) first, then earnings</td>
+</tr>
+<tr>
+  <td><strong>Signal phrase</strong></td>
+  <td>&quot;Changes in fair value&quot;</td>
+  <td>&quot;Forecasted transaction&quot;</td>
+</tr>
+<tr>
+  <td><strong>Classic example</strong></td>
+  <td>Fixed-rate debt fair value hedge</td>
+  <td>Forecasted commodity purchase or variable-rate interest payments</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;Fair value hits the Financials (earnings) Fast.&quot; &quot;Cash flow hedges Cool off in OCI (Comprehensive) before Cashing into earnings.&quot;</p>
+</blockquote>
+<h2>Hedging vs. Speculating — The One Question That Matters</h2>
+<p><strong>&quot;Is there an underlying business exposure being offset?&quot;</strong></p>
+<ul>
+<li><strong>Yes</strong> → Hedge (classify as fair value or cash flow based on what's hedged)</li>
+<li><strong>No</strong> → Speculation, regardless of how the instrument looks</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Pattern-matching on &quot;swap&quot; and assuming currency swap</strong> → WRONG. Read for which risk (interest rate vs. FX) is actually being hedged</li>
+<li><strong>Assuming all derivative use is speculative</strong> → WRONG. A derivative offsetting a real exposure is a hedge</li>
+<li><strong>Confusing forward and futures</strong> → WRONG. Forwards = customized/OTC/counterparty risk. Futures = standardized/exchange/marked to market daily</li>
+<li><strong>Cash flow hedge gains/losses hitting earnings immediately</strong> → WRONG. Effective portion goes to OCI first</li>
+<li><strong>Missing the &quot;forecasted transaction&quot; signal</strong> → This phrase almost always means cash flow hedge</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>FX</td>
+  <td>Foreign Exchange</td>
+</tr>
+<tr>
+  <td>OTC</td>
+  <td>Over-the-Counter</td>
+</tr>
+<tr>
+  <td>OCI</td>
+  <td>Other Comprehensive Income</td>
+</tr>
+<tr>
+  <td>ASC</td>
+  <td>Accounting Standards Codification</td>
+</tr>
+<tr>
+  <td>FASB</td>
+  <td>Financial Accounting Standards Board</td>
+</tr>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 3.3 MCQ Focus Areas</h2>
+<ol>
+<li>Identify interest rate, foreign currency, or commodity price risk from a scenario</li>
+<li>Match a derivative instrument (forward, future, option, swap) to a hedging need</li>
+<li>Classify a hedge as fair value or cash flow, including OCI treatment</li>
+<li>Distinguish hedging from speculating based on underlying exposure</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

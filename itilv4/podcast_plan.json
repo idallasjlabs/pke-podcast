@@ -1,0 +1,108 @@
+{
+  "podcast_title": "Mastering ITIL v4: A Deep Dive",
+  "podcast_description": "Explore the intricacies of ITIL v4 with a focus on practical application and integration with modern methodologies like DevOps and Agile.",
+  "episodes": [
+    {
+      "episode_number": 1,
+      "title": "Understanding the ITIL v4 Framework",
+      "summary": "An introduction to ITIL v4, focusing on the Service Value System and the shift from processes to practices.",
+      "learning_objectives": [
+        "Understand the core components of the ITIL v4 framework.",
+        "Differentiate between processes and practices in ITIL v4.",
+        "Recognize the integration of ITIL v4 with modern methodologies."
+      ],
+      "segment_outline": [
+        {
+          "segment": "Introduction to ITIL v4",
+          "minutes": 5,
+          "notes": "Overview of ITIL v4 and its significance in IT service management."
+        },
+        {
+          "segment": "Service Value System (SVS)",
+          "minutes": 10,
+          "notes": "Detailed explanation of SVS and its components."
+        },
+        {
+          "segment": "From Processes to Practices",
+          "minutes": 10,
+          "notes": "Discussion on the transition from rigid processes to flexible practices."
+        },
+        {
+          "segment": "Integration with DevOps and Agile",
+          "minutes": 5,
+          "notes": "How ITIL v4 complements modern methodologies."
+        }
+      ],
+      "notebooklm_prompt": "Explain the key components of the ITIL v4 Service Value System and how they differ from previous versions.",
+      "show_notes": "In this episode, we explore the foundational elements of ITIL v4, focusing on the Service Value System and the paradigm shift from processes to practices."
+    },
+    {
+      "episode_number": 2,
+      "title": "The Service Value Chain and Guiding Principles",
+      "summary": "A detailed look at the Service Value Chain and the 7 Guiding Principles of ITIL v4.",
+      "learning_objectives": [
+        "Understand the structure and purpose of the Service Value Chain.",
+        "Learn the 7 Guiding Principles of ITIL v4.",
+        "Apply the guiding principles to real-world scenarios."
+      ],
+      "segment_outline": [
+        {
+          "segment": "Introduction to the Service Value Chain",
+          "minutes": 5,
+          "notes": "Overview of the Service Value Chain and its role in ITIL v4."
+        },
+        {
+          "segment": "Components of the Service Value Chain",
+          "minutes": 10,
+          "notes": "Detailed breakdown of each component in the Service Value Chain."
+        },
+        {
+          "segment": "7 Guiding Principles",
+          "minutes": 10,
+          "notes": "Explanation and examples of each guiding principle."
+        },
+        {
+          "segment": "Practical Application",
+          "minutes": 5,
+          "notes": "How to apply these principles in everyday IT service management."
+        }
+      ],
+      "notebooklm_prompt": "Describe the Service Value Chain and the 7 Guiding Principles of ITIL v4, providing examples of their application.",
+      "show_notes": "This episode delves into the Service Value Chain and the 7 Guiding Principles, offering insights into their practical application."
+    },
+    {
+      "episode_number": 3,
+      "title": "Practices in ITIL v4: Flexibility and Value",
+      "summary": "Exploring the flexible practices of ITIL v4 and their alignment with value-driven service management.",
+      "learning_objectives": [
+        "Identify key practices in ITIL v4.",
+        "Understand the flexibility of practices compared to traditional processes.",
+        "Evaluate the impact of practices on value-driven service management."
+      ],
+      "segment_outline": [
+        {
+          "segment": "Introduction to ITIL v4 Practices",
+          "minutes": 5,
+          "notes": "Overview of practices and their role in ITIL v4."
+        },
+        {
+          "segment": "Key Practices Explained",
+          "minutes": 10,
+          "notes": "In-depth look at several key practices and their implementation."
+        },
+        {
+          "segment": "Flexibility in Practices",
+          "minutes": 10,
+          "notes": "Discussion on how practices offer flexibility over traditional processes."
+        },
+        {
+          "segment": "Value-Driven Service Management",
+          "minutes": 5,
+          "notes": "How practices contribute to a value-driven approach in IT service management."
+        }
+      ],
+      "notebooklm_prompt": "Discuss the key practices in ITIL v4 and how they provide flexibility and support value-driven service management.",
+      "show_notes": "In this final episode, we explore the flexible practices of ITIL v4 and their role in fostering a value-driven approach to service management."
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Net Investment Income Tax and Additional Medicare Tax — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<h1>Episode 4 Cheat Sheet: Net Investment Income Tax and Additional Medicare Tax</h1>
+<h2>The Core Distinction — Memorize This First</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>NIIT (Net Investment Income Tax)</th>
+  <th>Additional Medicare Tax</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Taxes</strong></td>
+  <td>Investment income</td>
+  <td>Earned income (wages/SE income)</td>
+</tr>
+<tr>
+  <td><strong>Rate</strong></td>
+  <td>3.8%</td>
+  <td>0.9%</td>
+</tr>
+<tr>
+  <td><strong>IRC Authority</strong></td>
+  <td>Section 1411</td>
+  <td>Sections 3101(b)(2) / 1401(b)(2)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;NIIT = Not Income from work. Additional Medicare = Actual work Money.&quot;</p>
+</blockquote>
+<h2>NIIT Computation — The &quot;Lesser Of&quot; Mechanic</h2>
+<p><strong>NIIT = 3.8% × LESSER OF:</strong></p>
+<ol>
+<li>Net Investment Income (NII), or</li>
+<li>MAGI (Modified Adjusted Gross Income) − Threshold</li>
+</ol>
+<table>
+<thead>
+<tr>
+  <th>Filing Status</th>
+  <th>MAGI Threshold</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Single / Head of Household</td>
+  <td>$200,000</td>
+</tr>
+<tr>
+  <td>Married Filing Jointly (MFJ)</td>
+  <td>$250,000</td>
+</tr>
+<tr>
+  <td>Married Filing Separately (MFS)</td>
+  <td>$125,000</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>These thresholds are NOT inflation-indexed — stable since 2013 enactment. Safe to memorize exactly</strong>, unlike AMT figures (Episode 3), which ARE inflation-indexed.</p>
+</blockquote>
+<h3>What Counts as Net Investment Income (NII)</h3>
+<table>
+<thead>
+<tr>
+  <th>Included</th>
+  <th>Excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Interest</td>
+  <td>Wages</td>
+</tr>
+<tr>
+  <td>Dividends</td>
+  <td>Self-employment income</td>
+</tr>
+<tr>
+  <td>Capital gains</td>
+  <td>Active trade/business income (material participation)</td>
+</tr>
+<tr>
+  <td>Royalties</td>
+  <td>Qualified retirement plan distributions</td>
+</tr>
+<tr>
+  <td>Rental income (passive)</td>
+  <td>Rental income (active, non-passive trade/business)</td>
+</tr>
+<tr>
+  <td>Passive activity income</td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<h2>Additional Medicare Tax Computation</h2>
+<p><strong>Additional Medicare Tax = 0.9% × (Wages or SE income − Threshold)</strong></p>
+<p>Same thresholds as NIIT: $200,000 single/HoH, $250,000 MFJ, $125,000 MFS</p>
+<h3>Withholding Mechanics — Where It Gets Tricky</h3>
+<table>
+<thead>
+<tr>
+  <th>Scenario</th>
+  <th>Employer Withholds?</th>
+  <th>Actual Liability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Single employee, wages &gt; $200,000, one employer</td>
+  <td>Yes, on excess over $200,000</td>
+  <td>Matches (single threshold = $200,000)</td>
+</tr>
+<tr>
+  <td>MFJ, each spouse &lt; $200,000, combined &gt; $250,000</td>
+  <td><strong>NO withholding by either employer</strong></td>
+  <td>Owed on combined excess over $250,000</td>
+</tr>
+<tr>
+  <td>MFJ, one spouse &gt; $200,000</td>
+  <td>Yes, on that spouse's excess over $200,000 (may over- or under-withhold vs. joint liability)</td>
+  <td>Reconciled at filing</td>
+</tr>
+<tr>
+  <td>Self-employed</td>
+  <td>No employer — self-computed</td>
+  <td>Computed and paid directly</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;Employers only see YOUR paycheck, never your spouse's.&quot; Reconciliation happens on <strong>Form 8959</strong>.</p>
+</blockquote>
+<h2>Worked Example Recap</h2>
+<h3>NIIT (Denise, single)</h3>
+<ul>
+<li>MAGI $250,000, NII = $8,000 + $6,000 + $10,000 = <strong>$24,000</strong></li>
+<li>MAGI excess = $250,000 − $200,000 = <strong>$50,000</strong></li>
+<li>Lesser of $24,000 vs. $50,000 = <strong>$24,000</strong></li>
+<li><strong>NIIT = $24,000 × 3.8% = $912</strong></li>
+</ul>
+<h3>Additional Medicare Tax (Marcus, single)</h3>
+<ul>
+<li>Wages $220,000, threshold $200,000</li>
+<li>Excess = <strong>$20,000</strong></li>
+<li><strong>Additional Medicare Tax = $20,000 × 0.9% = $180</strong></li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;NIIT = 3.8% of MAGI&quot;</strong> → WRONG. It's 3.8% of the LESSER of NII or MAGI excess</li>
+<li><strong>&quot;Neither spouse withheld, so nothing is owed&quot;</strong> → WRONG. MFJ liability is based on COMBINED wages against the $250,000 threshold, regardless of individual withholding</li>
+<li><strong>Using the $200,000 threshold for an MFJ couple's actual liability</strong> → WRONG. Use $250,000 for MFJ liability; $200,000 only governs per-employer withholding</li>
+<li><strong>Applying NIIT to wages or self-employment income</strong> → WRONG. NIIT never applies to earned income</li>
+<li><strong>Applying Additional Medicare Tax to dividends or capital gains</strong> → WRONG. Additional Medicare Tax never applies to investment income</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>NIIT</td>
+  <td>Net Investment Income Tax</td>
+</tr>
+<tr>
+  <td>NII</td>
+  <td>Net Investment Income</td>
+</tr>
+<tr>
+  <td>MAGI</td>
+  <td>Modified Adjusted Gross Income</td>
+</tr>
+<tr>
+  <td>MFJ</td>
+  <td>Married Filing Jointly</td>
+</tr>
+<tr>
+  <td>MFS</td>
+  <td>Married Filing Separately</td>
+</tr>
+<tr>
+  <td>HoH</td>
+  <td>Head of Household</td>
+</tr>
+<tr>
+  <td>ACA</td>
+  <td>Affordable Care Act</td>
+</tr>
+<tr>
+  <td>IRC</td>
+  <td>Internal Revenue Code</td>
+</tr>
+<tr>
+  <td>SE</td>
+  <td>Self-Employment</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 1.4 MCQ Focus Areas</h2>
+<ol>
+<li>NIIT &quot;lesser of&quot; computation (NII vs. MAGI excess over threshold)</li>
+<li>Additional Medicare Tax withholding mechanics vs. actual filing-status liability</li>
+<li>Applying the correct MAGI threshold by filing status to each surtax</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

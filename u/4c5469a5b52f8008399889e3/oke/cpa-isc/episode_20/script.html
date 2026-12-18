@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 20/24: [Gleim 5.4] SOC Engagement Planning and Reporting — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_19/script.html">← Ep. 19</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_21/script.html">Ep. 21 →</a></nav>
+<h1>Episode 20: SOC Engagement Planning and Reporting</h1>
+<p>[HOST]: Welcome back to CPA ISC Exam Prep! I'm your host, and this is a special episode with Professor Matilda Reyes — the finale of our five-episode... wait, four-episode arc on SOC engagements. [laughs] Episodes 17 through 19 gave us SOC 1, SOC 2, and then SOC 3 plus the extended attestation family. Today we close it out.</p>
+<p>[EXPERT]: [laughs] Four episodes, and I promise this one ties everything together. So far we've talked about SOC reports from the outside — what they ARE, who reads them, what's in them. Today, we flip to the other side of the desk. We're going to talk about how a practitioner actually plans and executes one of these engagements, and how the reporting mechanics work.</p>
+<p>[HOST]: I like that framing — we've been the reader so far, now we're the practitioner. Where does the practitioner's work actually start?</p>
+<p>[EXPERT]: It starts with planning, and the very first, most consequential decision is scoping the system description.</p>
+<p>[HOST]: What does &quot;scoping&quot; mean exactly?</p>
+<p>[EXPERT]: Every SOC engagement is built around management's description of the service organization's system — that includes the infrastructure, the software, the people, the procedures, and the data involved. Scoping is the practitioner's determination, working with management, of exactly what falls inside the boundaries of that description, and — for a Type 2 engagement — over what period.</p>
+<p>[HOST]: So if the description leaves something out, does that create a problem?</p>
+<p>[EXPERT]: It absolutely can, and here's why this matters so much: whatever is scoped INTO the system description is what a report reader — a user auditor, a risk manager, whoever — can actually rely on. If something relevant is scoped OUT, that's a gap the reader needs to know about and address some other way. That's exactly why this leads us into subservice organizations, which is one of the most heavily tested concepts in this unit.</p>
+<p>[HOST]: Let's dig into that. What's a subservice organization?</p>
+<p>[EXPERT]: A subservice organization is a third party that the SERVICE organization itself relies on to perform functions relevant to the system being reported on. Classic example: a payroll processor — our recurring example from this series — might not run its own data centers. Instead, it uses a separate cloud infrastructure provider to host its systems. That infrastructure provider is a subservice organization.</p>
+<p>[HOST]: So it's like a vendor's vendor.</p>
+<p>[EXPERT]: Exactly. And here's where it gets interesting for reporting purposes: there are two ways to handle a subservice organization in the system description. The first is the carve-out method. Under the carve-out method, the subservice organization's controls are EXCLUDED from the description and from the practitioner's testing entirely. But — and this is important — the description still identifies the control objectives that are expected to be achieved by the subservice organization.</p>
+<p>[HOST]: So it's almost like... a CUEC, but owed by another company instead of the user entity?</p>
+<p>[EXPERT]: That's a fantastic way to think about it, and I haven't heard a candidate frame it that way before — you should be proud of that connection! [laughs] Just like a complementary user entity control identifies something the user entity needs to have in place that the report doesn't cover, a carved-out subservice organization identifies control objectives that THAT third party needs to satisfy, which the report also doesn't cover. In both cases, the reader has to go get assurance about that piece somewhere else — often by requesting the subservice organization's own separate SOC report.</p>
+<p>[HOST]: And the other method?</p>
+<p>[EXPERT]: The inclusive method. Under the inclusive method, the subservice organization's controls ARE included within the system description, and the practitioner actually tests them — either by testing directly at the subservice organization, or by obtaining and relying on the subservice organization's own SOC report as part of the audit evidence.</p>
+<p>[HOST]: So carve-out means &quot;go look elsewhere,&quot; and inclusive means &quot;already handled, it's baked into this report&quot;?</p>
+<p>[EXPERT]: Exactly right. And on the exam, if a scenario describes a system description that lists control objectives for a data center provider WITHOUT describing any testing performed over that provider, that's carve-out. If the description details specific tests performed at the data center provider and their results, that's inclusive.</p>
+<p>[HOST]: That's a really clean signal to watch for. Now, let's talk about management's role in all this. You mentioned a &quot;written assertion&quot; earlier — what is that?</p>
+<p>[EXPERT]: Management's written assertion is a required component of every SOC engagement — SOC 1 or SOC 2, Type 1 or Type 2. It's management's own written statement asserting that the system description is fairly presented, that the controls were suitably designed to achieve their objectives, and — for a Type 2 engagement — that the controls operated effectively throughout the period.</p>
+<p>[HOST]: So the practitioner isn't just independently declaring an opinion out of nowhere — they're opining ON management's assertion?</p>
+<p>[EXPERT]: Precisely, and that's a subtle but testable point. The practitioner's opinion is formed in reference to management's assertion. If management's assertion is missing, incomplete, or unsupported, that's a fundamental problem for the whole engagement — the practitioner literally has nothing to opine on.</p>
+<p>[HOST]: Okay, so once the practitioner completes testing, what determines whether the final opinion is clean or not?</p>
+<p>[EXPERT]: This is where we bring together everything from the whole series — the opinion types. There are three. First, an unqualified opinion — sometimes called unmodified — means there are no material exceptions. The description is fairly presented, the controls are suitably designed, and for Type 2, they operated effectively. This is the &quot;clean&quot; opinion.</p>
+<p>[HOST]: And when it's not clean?</p>
+<p>[EXPERT]: Second, a qualified opinion. This means one or more MATERIAL exceptions exist, but they're not pervasive — meaning they're limited to a specific area and don't undermine the report as a whole. The practitioner modifies the opinion to describe exactly what the exception is and where it applies, but the rest of the report can still be relied upon.</p>
+<p>[HOST]: So it's like a asterisk on an otherwise usable report.</p>
+<p>[EXPERT]: That's a great way to put it. And third, an adverse opinion — this is the most severe outcome. It means the exceptions are so pervasive or so significant that the controls are NOT fairly presented, or did NOT operate effectively, taken as a whole. At that point, the practitioner is saying the report's conclusions can't be relied upon in a meaningful way.</p>
+<p>[HOST]: So the spectrum runs from clean, to &quot;clean with a specific caveat,&quot; to &quot;don't rely on this.&quot;</p>
+<p>[EXPERT]: Exactly — unqualified, qualified, adverse. And here's the key discriminator the exam tests constantly: is the exception isolated to one control objective, or is it widespread across most or all of them? Isolated and non-pervasive points to qualified. Widespread and pervasive points to adverse.</p>
+<p>[HOST]: Let's put all of this together with a full practice question, since this feels like it pulls from the whole series.</p>
+<p>[EXPERT]: Perfect way to close it out. Here's the scenario. &quot;During a SOC 1 Type 2 examination, the service auditor identifies that one specific control — the reconciliation of a suspense account — did not operate effectively for two months out of the twelve-month period under examination. All other control objectives across the system were tested and found to be operating effectively throughout the period. The system description also identifies a cloud infrastructure subservice organization, whose controls are excluded from the description and from the service auditor's testing, with the description instead listing the control objectives expected to be met by that provider. Which of the following statements is most accurate? A) The service auditor should issue an adverse opinion because a subservice organization's controls were excluded from testing. B) The subservice organization is being reported under the inclusive method, so no further user auditor action is needed regarding it. C) The service auditor should likely issue a qualified opinion addressing the suspense account reconciliation exception, and the subservice organization is being handled under the carve-out method. D) Because management's written assertion was not mentioned in the scenario, the service auditor cannot form any opinion.&quot;</p>
+<p>[HOST]: Let me work through this. Option A says adverse opinion just because a subservice organization was excluded — but you just explained that excluding a subservice organization is a valid, normal method of reporting, the carve-out method. That doesn't automatically mean an adverse opinion.</p>
+<p>[EXPERT]: Exactly right — eliminate A. Using the carve-out method is a legitimate, common reporting choice; it doesn't by itself trigger an adverse opinion.</p>
+<p>[HOST]: Option B calls this the inclusive method — but the scenario explicitly says the subservice organization's controls were &quot;excluded from the description and from the service auditor's testing,&quot; with control objectives just listed. That's the definition of carve-out, not inclusive.</p>
+<p>[EXPERT]: Correct, eliminate B — that's a direct misapplication of the terminology.</p>
+<p>[HOST]: Option D says no opinion can be formed because management's assertion wasn't explicitly mentioned — that feels like it's reading too much into an omission. The scenario just didn't mention it, which isn't the same as saying it doesn't exist.</p>
+<p>[EXPERT]: Right, eliminate D. The exam won't expect you to invalidate an entire scenario because one background fact wasn't restated — you evaluate the facts you're given.</p>
+<p>[HOST]: Which leaves C — a qualified opinion for the suspense account exception, and carve-out method for the subservice organization.</p>
+<p>[EXPERT]: That's correct, C is the answer. The exception here — two months of ineffective operation for one specific control — is isolated to a single control objective, not pervasive across the system. That points to a qualified opinion, not adverse. And the subservice organization's treatment matches the carve-out method definition exactly: excluded from testing, with control objectives listed for the reader to separately address.</p>
+<p>[HOST]: That question really required tracking two separate concepts at once — the opinion type AND the subservice organization method — and not letting either one distract from the other.</p>
+<p>[EXPERT]: Exactly the kind of integrated, multi-concept scenario the ISC exam builds once you're past the introductory material. You've now got all four episodes of this series working together in one question.</p>
+<p>[HOST]: Let's wrap up the series. What are the big three takeaways from today?</p>
+<p>[EXPERT]: First: scoping the system description is the practitioner's foundational planning decision — it determines exactly what a report reader can rely on. Second: subservice organizations are handled via the carve-out method — excluded, with control objectives listed for separate assurance — or the inclusive method — tested and folded directly into the report. Third: opinions run unqualified, for no material exceptions; qualified, for isolated, non-pervasive exceptions; and adverse, for pervasive or highly significant exceptions — and that opinion is always formed in reference to management's written assertion.</p>
+<p>[HOST]: Scoping, carve-out versus inclusive, and the three opinion types. That's a strong close to the series. Before we look ahead, can we do a quick victory lap across Episodes 17 through 20?</p>
+<p>[EXPERT]: Absolutely. We started with SOC 1 — controls relevant to internal control over financial reporting, governed by AT-C 320, with the Type 1 versus Type 2 distinction and complementary user entity controls. Then SOC 2 — the five Trust Services Criteria, with security as the mandatory baseline, governed by the general AT-C 105 and 205 framework. Then SOC 3 and the extended family — general-use reporting, plus SOC for Cybersecurity and SOC for Supply Chain stepping well beyond the traditional service-organization model. And today, the planning and reporting mechanics that make all of it work — scoping, subservice organizations, management's assertion, and opinion formation.</p>
+<p>[HOST]: That's the whole SOC universe. What's next for our listeners?</p>
+<p>[EXPERT]: We're moving into an entirely new series. Episode 21 kicks off with Data Governance Frameworks and Data Quality — a shift from third-party assurance engagements toward how organizations govern and manage the quality of their OWN data internally. It maps to Gleim Study Unit 6.1, and honestly, a lot of the discipline we just built around system descriptions and control objectives is going to echo in how you think about data governance roles and frameworks.</p>
+<p>[HOST]: That's a great connection to leave on. Homework before we close out Series 5?</p>
+<p>[EXPERT]: Open Gleim and work through Study Unit 5.4's multiple-choice questions. Focus on four themes: the practitioner's scoping responsibilities, carve-out versus inclusive method for subservice organizations, the components of management's written assertion, and determining the correct opinion type — unqualified, qualified, or adverse — from a described set of exceptions.</p>
+<p>[HOST]: Fantastic. And listeners, if you've made it through all four episodes of this series, you now have a genuinely complete picture of the SOC reporting universe — something a lot of practicing CPAs don't have as clearly organized as you do right now. The show notes have links to the AICPA's SOC 1 guide, AT-C 320 and 205, and this episode's cheat sheet with the full comparison tables spanning the whole series. Until next time, remember — scope it right, know your method, and match the opinion to the pervasiveness of the exception. See you in Episode 21!</p>
+<p>[EXPERT]: It's been a great series — thanks for having me, and good luck with Study Unit 5.4!</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

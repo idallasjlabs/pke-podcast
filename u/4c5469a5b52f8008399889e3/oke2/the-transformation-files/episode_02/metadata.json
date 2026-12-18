@@ -1,0 +1,185 @@
+{
+  "episode_number": 2,
+  "title": "Solidification Fundamentals — From Liquid to Solid",
+  "chapter": "4",
+  "hw_questions": ["Q3", "Q5"],
+  "runtime_estimate_min": 30,
+  "key_terms": [
+    "entropy of fusion",
+    "latent heat of fusion",
+    "Richard's Rule",
+    "Jackson alpha factor",
+    "rough interface",
+    "faceted interface",
+    "temperature gradient",
+    "solidification velocity"
+  ],
+  "created": "2026-03-24",
+  "channel": "oke2",
+  "feed": "the-transformation-files",
+  "series": "The Transformation Files",
+  "series_full_title": "The Transformation Files: MEMS 1063 Exam 2 Study Guide",
+  "persona": "Professor T",
+  "voices": {
+    "host": {
+      "name": "George",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "role": "host"
+    },
+    "expert": {
+      "name": "Matilda",
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "role": "expert"
+    }
+  },
+  "content_files": [
+    "curriculum.md",
+    "script.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "glossary.json",
+    "equations.md",
+    "metadata.json"
+  ],
+  "equations": [
+    {
+      "id": "eq1",
+      "name": "Entropy of solidification",
+      "formula": "ΔS_f = L_f / T_m",
+      "units": "J/mol·K",
+      "variables": {
+        "L_f": "molar latent heat of fusion [J/mol]",
+        "T_m": "melting temperature [K]"
+      }
+    },
+    {
+      "id": "eq2",
+      "name": "Jackson alpha factor",
+      "formula": "α = ΔS_f / R",
+      "units": "dimensionless",
+      "threshold": "α < ~2: rough; α > ~2: faceted",
+      "variables": {
+        "ΔS_f": "entropy of fusion [J/mol·K]",
+        "R": "gas constant = 8.314 J/mol·K"
+      }
+    },
+    {
+      "id": "eq3",
+      "name": "Heat balance at solidification front",
+      "formula": "dT/dx = (ρ · L_f · v) / K_S",
+      "units": "K/m",
+      "variables": {
+        "K_S": "thermal conductivity of solid [W/m·K]",
+        "rho": "density [kg/m³]",
+        "L_f": "latent heat [J/kg]",
+        "v": "solidification velocity [m/s]"
+      }
+    }
+  ],
+  "hw7_q3_answers": [
+    {
+      "material": "Al",
+      "L_f_J_per_mol": 10670,
+      "T_m_K": 933,
+      "delta_S_f": 11.4,
+      "alpha": 1.37,
+      "interface": "rough",
+      "morphology": "dendritic"
+    },
+    {
+      "material": "Si",
+      "L_f_J_per_mol": 46440,
+      "T_m_K": 1687,
+      "delta_S_f": 27.5,
+      "alpha": 3.31,
+      "interface": "faceted",
+      "morphology": "flat crystal faces"
+    },
+    {
+      "material": "Bi",
+      "L_f_J_per_mol": 11300,
+      "T_m_K": 544,
+      "delta_S_f": 20.8,
+      "alpha": 2.50,
+      "interface": "borderline faceted",
+      "morphology": "hopper crystals"
+    },
+    {
+      "material": "Ga",
+      "L_f_J_per_mol": 5590,
+      "T_m_K": 303,
+      "delta_S_f": 18.4,
+      "alpha": 2.21,
+      "interface": "borderline faceted",
+      "morphology": "unusual faceted droplets"
+    }
+  ],
+  "hw7_q5_answer": {
+    "problem": "Temperature gradient in solid Al for planar front velocity 0.001 m/s, liquid at T_m",
+    "given": {
+      "K_S": {"value": 225, "units": "W/m·K"},
+      "rho": {"value": 2700, "units": "kg/m³"},
+      "L_f": {"value": 398000, "units": "J/kg"},
+      "v": {"value": 0.001, "units": "m/s"}
+    },
+    "result": {
+      "dT_dx_K_per_m": 4776,
+      "dT_dx_K_per_mm": 4.78,
+      "formula_applied": "dT/dx = (ρ · L_f · v) / K_S",
+      "numerator": 1074600,
+      "denominator": 225
+    }
+  },
+  "bloom_levels_covered": [
+    "Remember",
+    "Understand",
+    "Apply",
+    "Analyze"
+  ],
+  "references": [
+    {
+      "citation": "Porter, D.A., Easterling, K.E., Sheratt, M.Y. Phase Transformations in Metals and Alloys, 3rd Ed., Ch. 4",
+      "type": "primary_textbook"
+    },
+    {
+      "citation": "Kurz, W. & Fisher, D.J. Fundamentals of Solidification, 4th Ed., Ch. 1-2",
+      "type": "supplementary"
+    },
+    {
+      "citation": "ASM Handbook Vol. 15: Casting",
+      "type": "reference"
+    },
+    {
+      "citation": "Jackson, K.A. (1958). Interface structure. In Liquid Metals and Solidification, ASM.",
+      "type": "primary_source"
+    },
+    {
+      "citation": "DoITPoMS Solidification TLP: https://www.doitpoms.ac.uk/tlplib/solidification/index.php",
+      "type": "online",
+      "verified": false,
+      "note": "URL UNVERIFIED — confirm before sharing"
+    },
+    {
+      "citation": "NPTEL Phase Transformations lecture series (search YouTube: NPTEL phase transformations solidification)",
+      "type": "video",
+      "verified": false
+    }
+  ],
+  "tags": [
+    "solidification",
+    "entropy",
+    "phase-transformations",
+    "materials-science",
+    "MEMS-1063",
+    "exam-2",
+    "chapter-4",
+    "HW7",
+    "dendrites",
+    "crystal-growth",
+    "heat-transfer",
+    "Richard's-rule",
+    "Jackson-alpha",
+    "casting",
+    "semiconductor"
+  ]
+}

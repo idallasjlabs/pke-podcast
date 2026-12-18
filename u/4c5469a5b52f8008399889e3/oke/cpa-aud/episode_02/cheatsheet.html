@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Risk Assessment and Audit Planning — The Audit Risk Model — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-aud/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasj.github.io/pke/oke/cpa-aud/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<h1>Episode 2 Cheat Sheet: Risk Assessment and Audit Planning</h1>
+
+<h2>The Audit Risk Model — Memorize This</h2>
+
+<pre><code>
+AR = IR × CR × DR
+
+Where:
+  AR  = Audit Risk (overall risk of inappropriate opinion)
+  IR  = Inherent Risk (raw account susceptibility, no controls)
+  CR  = Control Risk (controls fail to prevent/detect)
+  DR  = Detection Risk (auditor's procedures fail to detect)
+
+Also:
+  RMM = IR × CR  (Risk of Material Misstatement — entity side)
+  DR  = AR / RMM  (solve for detection risk)
+</code></pre>
+
+<h2>The Inverse Relationship — Exam Gold</h2>
+
+<table>
+<thead><tr>
+<th>If RMM is...</th>
+<th>Set DR to...</th>
+<th>Which means...</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>High</strong></td>
+<td><strong>Low</strong></td>
+<td>More testing, larger samples, year-end procedures</td>
+</tr>
+<tr>
+<td><strong>Moderate</strong></td>
+<td><strong>Moderate</strong></td>
+<td>Standard testing</td>
+</tr>
+<tr>
+<td><strong>Low</strong></td>
+<td><strong>High</strong></td>
+<td>Less testing, smaller samples, interim OK</td>
+</tr>
+</tbody></table>
+
+<p>> <strong>Rule:</strong> RMM ↑ = DR ↓ (they move in opposite directions)</p>
+
+<h2>Who Controls What?</h2>
+
+<table>
+<thead><tr>
+<th>Risk Component</th>
+<th>Who?</th>
+<th>Action</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Inherent Risk (IR)</td>
+<td><strong>Assessed</strong> by auditor</td>
+<td>Cannot control — it's the account's nature</td>
+</tr>
+<tr>
+<td>Control Risk (CR)</td>
+<td><strong>Assessed</strong> by auditor</td>
+<td>Cannot control — it's the client's controls</td>
+</tr>
+<tr>
+<td>Detection Risk (DR)</td>
+<td><strong>Controlled</strong> by auditor</td>
+<td>Managed through NTE of procedures</td>
+</tr>
+</tbody></table>
+
+<p>> <strong>Exam shortcut:</strong> "Directly controls" → Detection Risk. Always.</p>
+
+<h2>Materiality Quick Reference</h2>
+
+<table>
+<thead><tr>
+<th>Type</th>
+<th>What It Is</th>
+<th>Relative Size</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Overall Materiality</strong></td>
+<td>Threshold for F/S as a whole</td>
+<td>Larger</td>
+</tr>
+<tr>
+<td><strong>Performance Materiality</strong></td>
+<td>Planning threshold for account testing</td>
+<td>Smaller (60-75% of overall)</td>
+</tr>
+<tr>
+<td><strong>Tolerable Misstatement</strong></td>
+<td>Threshold for individual account balances</td>
+<td>≤ Performance materiality</td>
+</tr>
+</tbody></table>
+
+<p>> <strong>Why performance materiality is lower:</strong> Aggregation risk — small misstatements can add up</p>
+
+<h2>Risk Assessment Procedures (AU-C 315)</h2>
+
+<table>
+<thead><tr>
+<th>Procedure</th>
+<th>What You Do</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Inquiries</strong></td>
+<td>Ask management, staff about risks and controls</td>
+</tr>
+<tr>
+<td><strong>Analytical procedures</strong></td>
+<td>Compare numbers: current vs. prior, vs. industry, vs. budget</td>
+</tr>
+<tr>
+<td><strong>Observation & inspection</strong></td>
+<td>Walk the floor, examine documents, watch processes</td>
+</tr>
+</tbody></table>
+
+<h2>COSO Five Components</h2>
+
+<table>
+<thead><tr>
+<th>#</th>
+<th>Component</th>
+<th>Example</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Control Environment</strong></td>
+<td>Tone at the top, code of ethics, board oversight</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Risk Assessment</strong></td>
+<td>Company's own process for identifying business risks</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Control Activities</strong></td>
+<td>Approvals, reconciliations, segregation of duties</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Information & Communication</strong></td>
+<td>Accounting systems, financial reporting processes</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Monitoring</strong></td>
+<td>Internal audit, board review of quarterly results</td>
+</tr>
+</tbody></table>
+
+<h2>Nature, Timing, Extent (NTE)</h2>
+
+<table>
+<thead><tr>
+<th>Dimension</th>
+<th>Low Risk Response</th>
+<th>High Risk Response</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Nature</strong></td>
+<td>Analytical procedures, inquiry</td>
+<td>Confirmations, physical inspection</td>
+</tr>
+<tr>
+<td><strong>Timing</strong></td>
+<td>Interim testing OK</td>
+<td>Year-end testing required</td>
+</tr>
+<tr>
+<td><strong>Extent</strong></td>
+<td>Smaller sample sizes</td>
+<td>Larger sample sizes</td>
+</tr>
+</tbody></table>
+
+<h2>Significant Risks — Special Audit Consideration Required</h2>
+
+<p>Factors that make a risk "significant":</p>
+<ul>
+<li>Involves fraud (especially revenue recognition)</li>
+<li>Complex transactions</li>
+<li>Related party transactions</li>
+<li>Significant management judgment</li>
+<li>Recent economic or regulatory changes</li>
+</ul>
+
+<p>> <strong>Default significant risk:</strong> Revenue recognition (presumed fraud risk under AU-C 240)</p>
+
+<h2>Key Acronyms</h2>
+
+<table>
+<thead><tr>
+<th>Acronym</th>
+<th>Full Name</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>AR</td>
+<td>Audit Risk</td>
+</tr>
+<tr>
+<td>IR</td>
+<td>Inherent Risk</td>
+</tr>
+<tr>
+<td>CR</td>
+<td>Control Risk</td>
+</tr>
+<tr>
+<td>DR</td>
+<td>Detection Risk</td>
+</tr>
+<tr>
+<td>RMM</td>
+<td>Risk of Material Misstatement</td>
+</tr>
+<tr>
+<td>NTE</td>
+<td>Nature, Timing, and Extent</td>
+</tr>
+<tr>
+<td>COSO</td>
+<td>Committee of Sponsoring Organizations of the Treadway Commission</td>
+</tr>
+</tbody></table>
+
+<h2>Exam Traps to Avoid</h2>
+
+<ol>
+<li><strong>High RMM → high detection risk</strong> → WRONG. It's inverse: high RMM → LOW DR</li>
+<li><strong>Auditor controls inherent risk</strong> → WRONG. Auditor only controls detection risk</li>
+<li><strong>Overall materiality drives testing scope</strong> → WRONG. Performance materiality does</li>
+<li><strong>Risk assessment is done once at planning</strong> → WRONG. It's continuous throughout the audit</li>
+<li><strong>RMM = AR</strong> → WRONG. RMM = IR × CR only; AR also includes DR</li>
+</ol>
+
+<h2>Homework: Gleim SU 1.2 MCQ Focus Areas</h2>
+
+<ol>
+<li>Apply the AR = IR × CR × DR formula to solve for detection risk</li>
+<li>Inverse relationship between RMM and detection risk</li>
+<li>Overall materiality vs. performance materiality</li>
+</ol>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-aud/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

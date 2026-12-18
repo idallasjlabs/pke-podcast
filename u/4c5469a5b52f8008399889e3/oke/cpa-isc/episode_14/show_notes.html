@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Access Controls and Identity Management</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_13/show_notes.html">← Ep. 13</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_15/show_notes.html">Ep. 15 →</a></nav>
+<h1>Episode 14 Show Notes: Access Controls and Identity Management</h1>
+<h2>Episode Summary</h2>
+<p>Professor Matilda Reyes walks through the mechanics of proving identity and controlling access. We distinguish authentication from authorization, break down the three multi-factor authentication (MFA) factor categories with a focus on what actually qualifies as MFA versus a false two-step scheme, apply the principle of least privilege to access provisioning, and explain single sign-on (SSO) and federated identity management — including the risk-concentration trade-off the exam expects you to recognize.</p>
+<p><strong>Gleim Study Unit:</strong> 4.2 — Access Controls and Identity Management
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Authentication proves identity (&quot;who are you&quot;); authorization determines permissions (&quot;what can you do&quot;)</strong> — these are sequential but distinct processes</li>
+<li><strong>Genuine MFA requires two or more independent factor categories</strong> — knowledge, possession, inherence — not two prompts from the same category</li>
+<li><strong>Least privilege means minimum necessary access</strong>, enforced via role-based access control (RBAC) and periodic access recertification</li>
+<li><strong>Least privilege and segregation of duties work together</strong> to prevent toxic combinations of access</li>
+<li><strong>SSO and federated identity improve usability but concentrate risk</strong> into a single credential — a strong argument for pairing them with MFA</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Authentication vs. Authorization</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Authentication</th>
+  <th>Authorization</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Question answered</strong></td>
+  <td>&quot;Who are you?&quot;</td>
+  <td>&quot;What can you do?&quot;</td>
+</tr>
+<tr>
+  <td><strong>Occurs</strong></td>
+  <td>First, at login</td>
+  <td>After authentication succeeds</td>
+</tr>
+<tr>
+  <td><strong>Examples</strong></td>
+  <td>Password, biometric scan, smart card</td>
+  <td>File permissions, transaction approval limits</td>
+</tr>
+</tbody>
+</table>
+<h3>MFA Factor Categories</h3>
+<table>
+<thead>
+<tr>
+  <th>Factor Category</th>
+  <th>Description</th>
+  <th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Knowledge (&quot;something you know&quot;)</td>
+  <td>Information only the user should know</td>
+  <td>Password, PIN, security question</td>
+</tr>
+<tr>
+  <td>Possession (&quot;something you have&quot;)</td>
+  <td>Physical item the user holds</td>
+  <td>Authenticator app, hardware token, smart card</td>
+</tr>
+<tr>
+  <td>Inherence (&quot;something you are&quot;)</td>
+  <td>Biometric characteristic</td>
+  <td>Fingerprint, facial recognition, iris scan</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key rule:</strong> True MFA combines factors from at least two different categories. Two knowledge factors (e.g., password + security question) is NOT MFA — it's two-step verification of the same factor type.</p>
+<h3>Principle of Least Privilege</h3>
+<ul>
+<li>Grant only the minimum access necessary for a user's job function</li>
+<li>Enforced through role-based access control (RBAC) — access tied to role, not individually assigned</li>
+<li>Requires periodic access review/recertification, and prompt deprovisioning on role change or termination</li>
+<li>Works with segregation of duties to prevent toxic combinations (excess access enabling both execution and concealment of fraud)</li>
+</ul>
+<h3>SSO vs. Federated Identity Management</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Single Sign-On (SSO)</th>
+  <th>Federated Identity Management</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Scope</strong></td>
+  <td>Within one organization's system ecosystem</td>
+  <td>Across separate organizations/security domains</td>
+</tr>
+<tr>
+  <td><strong>Mechanism</strong></td>
+  <td>One authentication event grants access to multiple internal systems</td>
+  <td>Trust relationship allows credentials from one domain to authenticate in another</td>
+</tr>
+<tr>
+  <td><strong>Risk trade-off</strong></td>
+  <td>Concentrates risk in one credential</td>
+  <td>Concentrates risk across a broader trust boundary</td>
+</tr>
+<tr>
+  <td><strong>Common mitigation</strong></td>
+  <td>Strong MFA</td>
+  <td>Strong MFA + trust agreement scoping</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li>If a scenario describes proving identity, that's authentication; if it describes what a verified user can access or do, that's authorization</li>
+<li>Check whether a &quot;two-step&quot; login uses genuinely different factor categories before calling it MFA</li>
+<li>Watch for scenarios describing retained access after a role change — that's a least-privilege/recertification failure, often paired with a segregation-of-duties concern</li>
+<li>SSO/federation questions often test the trade-off: better usability and centralized control vs. concentrated risk in a single credential</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 4.2)</h2>
+<ol>
+<li>Authentication vs. authorization identification in a scenario</li>
+<li>Genuine MFA vs. same-factor two-step verification</li>
+<li>Least privilege / access provisioning and recertification scenarios</li>
+<li>SSO and federated identity concepts and their risk trade-offs</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://pages.nist.gov/800-63-3/sp800-63b.html">NIST SP 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final">NIST SP 800-53: Security and Privacy Controls (Access Control family)</a></li>
+<li><a href="https://www.cisa.gov/MFA">CISA Multi-Factor Authentication Guidance</a></li>
+<li><a href="https://pages.nist.gov/800-63-3/sp800-63c.html">NIST SP 800-63C: Digital Identity Guidelines — Federation and Assertions</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-isc-discipline">AICPA CPA Exam Blueprints — ISC Discipline</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 15:</strong> Encryption and Data Protection — Symmetric vs. asymmetric encryption, public key infrastructure (PKI), encryption in transit vs. at rest, and data loss prevention/tokenization (Gleim SU 4.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_14/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_14/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_14/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

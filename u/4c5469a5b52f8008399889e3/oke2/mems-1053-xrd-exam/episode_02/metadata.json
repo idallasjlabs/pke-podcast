@@ -1,0 +1,68 @@
+{
+  "episode_number": 2,
+  "title": "Bragg's Law and the Reciprocal Lattice",
+  "chapter": "3",
+  "hw_questions": ["Q2", "Q3a", "Q3b", "Q3c"],
+  "study_problems": ["i", "ii", "iii", "iv"],
+  "runtime_estimate_min": 35,
+  "key_terms": [
+    "Bragg's Law",
+    "d-spacing",
+    "interplanar spacing",
+    "Miller indices",
+    "reciprocal lattice",
+    "Ewald sphere",
+    "diffraction angle",
+    "2-theta",
+    "order of diffraction",
+    "N value",
+    "constructive interference"
+  ],
+  "created": "2026-03-26",
+  "channel": "oke2",
+  "feed": "mems-1053-xrd-exam",
+  "series": "X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide",
+  "host_persona": "PROFESSOR_T",
+  "format": "solo",
+  "bloom_levels": ["Remember", "Understand", "Apply", "Analyze"],
+  "prerequisites": [
+    "Basic wave physics (wavelength, frequency, constructive/destructive interference)",
+    "Crystal structures (unit cell, lattice parameter, Bravais lattices)",
+    "Miller indices ((hkl) notation, families of planes)",
+    "X-ray generation (Episode 1: characteristic radiation, Cu K-alpha)"
+  ],
+  "cold_open_hook": "Four numbers from a detector sweep can identify a crystal structure, measure a lattice parameter to four decimal places, and confirm a material — all from Bragg's Law",
+  "exam_connection": {
+    "course": "MEMS 1053",
+    "hw_assignment": "HW5",
+    "question_breakdown": {
+      "Q2": {"topic": "State Bragg's Law and define all variables with units"},
+      "Q3a": {"topic": "Calculate d-spacings from four Cu XRD peaks using Bragg's Law"},
+      "Q3b": {"topic": "Assign (hkl) Miller indices to each peak via N-value ratios"},
+      "Q3c": {"topic": "Calculate lattice parameter a from each indexed peak"}
+    }
+  },
+  "further_reading": [
+    {
+      "title": "Elements of X-Ray Diffraction",
+      "authors": "Cullity & Stock",
+      "chapter": "3",
+      "verified": true
+    },
+    {
+      "title": "Crystallography and Crystal Defects",
+      "authors": "Hammond",
+      "verified": true
+    }
+  ],
+  "files": [
+    "curriculum.md",
+    "script.md",
+    "transcript.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "equations.md",
+    "glossary.json",
+    "metadata.json"
+  ]
+}

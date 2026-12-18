@@ -1,0 +1,189 @@
+{
+  "podcast_title": "CPA FAR Exam Prep — Financial Accounting and Reporting",
+  "podcast_description": "CPA exam prep companion for the Financial Accounting and Reporting (FAR) section. Pairs with Gleim CPA Review.",
+  "channel": "oke",
+  "exam_section": "FAR",
+  "episodes": [
+    {
+      "episode_number": 1,
+      "title": "The Conceptual Framework: Objectives and Qualitative Characteristics",
+      "summary": "Master the FASB Conceptual Framework's objective of general purpose financial reporting, the fundamental and enhancing qualitative characteristics, and the elements of financial statements. Covers Gleim Study Unit 1.1.",
+      "gleim_unit": "1.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 2,
+      "title": "The Balance Sheet and Income Statement: Classification Rules",
+      "summary": "Classify balance sheet accounts as current vs. noncurrent, distinguish single-step vs. multiple-step income statements, and identify components of income from continuing operations. Covers Gleim Study Unit 1.2.",
+      "gleim_unit": "1.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 3,
+      "title": "Statement of Cash Flows and Comprehensive Income",
+      "summary": "Classify cash flows as operating, investing, or financing; reconcile net income to operating cash flow under the indirect method; and identify components of OCI and AOCI. Covers Gleim Study Unit 1.3.",
+      "gleim_unit": "1.3",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 4,
+      "title": "Accounting Changes and Error Corrections",
+      "summary": "Distinguish a change in accounting principle from a change in estimate, apply retrospective application under ASC 250, and identify required disclosures for prior-period error corrections. Covers Gleim Study Unit 1.4.",
+      "gleim_unit": "1.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 5,
+      "title": "Cash, Receivables, and the CECL Model",
+      "summary": "Identify components of cash and cash equivalents, apply the current expected credit losses (CECL) model under ASC 326, and account for factoring of receivables. Covers Gleim Study Unit 2.1.",
+      "gleim_unit": "2.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 6,
+      "title": "Inventory: Cost Flow Assumptions and Valuation",
+      "summary": "Apply FIFO, LIFO, and weighted-average cost flow assumptions; apply lower of cost or net realizable value and lower of cost or market rules; and explain dollar-value LIFO. Covers Gleim Study Unit 2.2.",
+      "gleim_unit": "2.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 7,
+      "title": "PP&E: Depreciation, Disposal, and Impairment",
+      "summary": "Calculate depreciation under straight-line, declining-balance, and units-of-production methods, and apply the two-step impairment test for long-lived assets. Covers Gleim Study Unit 2.3.",
+      "gleim_unit": "2.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 8,
+      "title": "Investments: Equity Method and Fair Value Categories",
+      "summary": "Apply the equity method for significant-influence investments, classify debt securities as trading/AFS/HTM, and explain the fair value option under ASC 825. Covers Gleim Study Unit 2.4.",
+      "gleim_unit": "2.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 9,
+      "title": "Current Liabilities and Contingencies",
+      "summary": "Classify obligations as current vs. long-term, apply the probable/reasonably possible/remote thresholds under ASC 450, and account for gain and loss contingencies. Covers Gleim Study Unit 3.1.",
+      "gleim_unit": "3.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 10,
+      "title": "Bonds Payable and Long-Term Debt",
+      "summary": "Calculate bond issuance price, amortize premium/discount using the effective interest method, and distinguish troubled debt restructuring from a standard modification. Covers Gleim Study Unit 3.2.",
+      "gleim_unit": "3.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 11,
+      "title": "Leases Under ASC 842: Lessee and Lessor Accounting",
+      "summary": "Classify leases as finance vs. operating for lessees, calculate the right-of-use asset and lease liability, and classify lessor leases as sales-type, direct financing, or operating. Covers Gleim Study Unit 3.3.",
+      "gleim_unit": "3.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 12,
+      "title": "Stockholders' Equity and Earnings Per Share",
+      "summary": "Account for stock issuance, treasury stock, and dividends; distinguish preferred stock features; and calculate basic and diluted EPS. Covers Gleim Study Unit 3.4.",
+      "gleim_unit": "3.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 13,
+      "title": "Revenue Recognition: The Five-Step Model (ASC 606)",
+      "summary": "Apply the five-step revenue recognition model, identify performance obligations, allocate transaction price, and account for variable consideration. Covers Gleim Study Unit 4.1.",
+      "gleim_unit": "4.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 14,
+      "title": "Income Taxes: Deferred Tax Assets and Liabilities",
+      "summary": "Distinguish permanent vs. temporary book-tax differences, calculate deferred tax assets/liabilities under ASC 740, and apply the valuation allowance test. Covers Gleim Study Unit 4.2.",
+      "gleim_unit": "4.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 15,
+      "title": "Pension Accounting Under ASC 715",
+      "summary": "Distinguish defined benefit from defined contribution plans, calculate net periodic pension cost, and account for actuarial gains/losses. Covers Gleim Study Unit 4.3.",
+      "gleim_unit": "4.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 16,
+      "title": "Business Combinations and Consolidations",
+      "summary": "Apply the acquisition method under ASC 805, calculate goodwill or bargain purchase gain, and account for noncontrolling interest. Covers Gleim Study Unit 4.4.",
+      "gleim_unit": "4.4",
+      "coverage_type": "practice_breakdown"
+    },
+    {
+      "episode_number": 17,
+      "title": "Governmental Fund Types and Measurement Focus",
+      "summary": "Identify the three fund categories, explain current financial resources measurement focus, and distinguish modified accrual from full accrual accounting. Covers Gleim Study Unit 5.1.",
+      "gleim_unit": "5.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 18,
+      "title": "Governmental Fund Financial Statements",
+      "summary": "Prepare governmental fund statements, classify fund balance categories, and account for encumbrances and interfund transfers. Covers Gleim Study Unit 5.2.",
+      "gleim_unit": "5.2",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 19,
+      "title": "Government-Wide Financial Statements and Reconciliation",
+      "summary": "Explain the government-wide statement of net position and activities, and reconcile fund-level to government-wide statements. Covers Gleim Study Unit 5.3.",
+      "gleim_unit": "5.3",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 20,
+      "title": "Budgetary Accounting and Encumbrances",
+      "summary": "Record budgetary journal entries, account for encumbrances at purchase order issuance, and explain budget-to-actual reporting. Covers Gleim Study Unit 5.4.",
+      "gleim_unit": "5.4",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 21,
+      "title": "Not-for-Profit Financial Statements Under ASC 958",
+      "summary": "Classify net assets as with or without donor restrictions, and prepare the statement of financial position, activities, and functional expenses. Covers Gleim Study Unit 6.1.",
+      "gleim_unit": "6.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 22,
+      "title": "NFP Revenue Recognition and Contributions",
+      "summary": "Distinguish conditional from unconditional contributions, account for donor-restricted contributions, and explain in-kind donation recognition. Covers Gleim Study Unit 6.2.",
+      "gleim_unit": "6.2",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 23,
+      "title": "Foreign Currency Translation and Segment Reporting",
+      "summary": "Distinguish functional currency from remeasurement methods, apply the current rate translation method, and identify reportable segments. Covers Gleim Study Unit 6.3.",
+      "gleim_unit": "6.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 24,
+      "title": "FAR Comprehensive Review: Putting It All Together",
+      "summary": "Synthesize key FAR concepts across all study units; apply multi-topic scenarios to exam-style questions; identify high-weight areas and common exam traps. Covers Gleim Study Unit 6.4.",
+      "gleim_unit": "6.4",
+      "coverage_type": "practice_breakdown"
+    }
+  ],
+  "voices": {
+    "host": {
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "name": "George",
+      "description": "Warm, curious guide"
+    },
+    "expert": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "name": "Matilda",
+      "description": "Knowledgeable CPA exam tutor",
+      "persona": "Professor Matilda Reyes, a CPA and former Big Four audit manager with 15 years of experience"
+    }
+  }
+}

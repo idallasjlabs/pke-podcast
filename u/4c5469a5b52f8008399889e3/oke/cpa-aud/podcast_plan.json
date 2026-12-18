@@ -1,0 +1,189 @@
+{
+  "podcast_title": "CPA AUD Exam Prep — Auditing and Attestation",
+  "podcast_description": "CPA exam prep companion for the Auditing and Attestation (AUD) section. Pairs with Gleim CPA Review.",
+  "channel": "oke",
+  "exam_section": "AUD",
+  "episodes": [
+    {
+      "episode_number": 1,
+      "title": "The Foundations of Auditing — GAAS and Engagement Responsibilities",
+      "summary": "Master the ten Generally Accepted Auditing Standards (GAAS), the three-party audit relationship, reasonable vs. absolute assurance, and engagement responsibilities. Covers Gleim Study Unit 1.1.",
+      "gleim_unit": "1.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 2,
+      "title": "Risk Assessment and Audit Planning — The Audit Risk Model",
+      "summary": "Master the Audit Risk Model (AR = IR × CR × DR), materiality vs. performance materiality, risk assessment procedures under AU-C 315, the COSO framework, and nature/timing/extent of audit procedures. Covers Gleim Study Unit 1.2.",
+      "gleim_unit": "1.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 3,
+      "title": "GAAS, PCAOB, and AICPA Standards: What Each One Is",
+      "summary": "Differentiate between GAAS and PCAOB standards; Identify when each set of standards applies; List the 10 Generally Accepted Auditing Standards. Covers Gleim Study Unit 1.3.",
+      "gleim_unit": "1.3",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 4,
+      "title": "Independence Rules, Threats, and Safeguards",
+      "summary": "Define independence in fact vs independence in appearance; Identify the five threat categories to independence; Apply safeguards to common independence scenarios. Covers Gleim Study Unit 1.4.",
+      "gleim_unit": "1.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 5,
+      "title": "The Audit Risk Model: IR, CR, and DR Explained",
+      "summary": "Define audit risk and its components; Calculate detection risk given inherent and control risk; Explain the inverse relationship between risk components. Covers Gleim Study Unit 2.1.",
+      "gleim_unit": "2.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 6,
+      "title": "Understanding the Entity and Its Environment",
+      "summary": "List procedures for understanding the entity; Identify risk factors in different industries; Explain how business risks affect audit procedures. Covers Gleim Study Unit 2.2.",
+      "gleim_unit": "2.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 7,
+      "title": "Internal Controls: COSO and What Auditors Actually Test",
+      "summary": "Describe the five components of COSO internal control; Explain how auditors assess control risk; Distinguish between tests of controls and substantive tests. Covers Gleim Study Unit 2.3.",
+      "gleim_unit": "2.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 8,
+      "title": "Materiality: Setting and Revising Thresholds",
+      "summary": "Define materiality and performance materiality; Calculate materiality benchmarks; Explain when and how materiality is revised. Covers Gleim Study Unit 2.4.",
+      "gleim_unit": "2.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 9,
+      "title": "Audit Evidence: Types, Sufficiency, and Appropriateness",
+      "summary": "Define sufficient and appropriate audit evidence; Classify types of audit evidence by reliability; Explain the relationship between evidence and assertions. Covers Gleim Study Unit 3.1.",
+      "gleim_unit": "3.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 10,
+      "title": "Substantive Procedures: Tests of Details and Analytics",
+      "summary": "Distinguish substantive analytical procedures from tests of details; Design substantive tests for key account balances; Apply analytical procedures in planning and substantive testing. Covers Gleim Study Unit 3.2.",
+      "gleim_unit": "3.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 11,
+      "title": "Sampling: Statistical and Non-Statistical Approaches",
+      "summary": "Differentiate statistical and non-statistical sampling; Calculate sample sizes for tests of controls and substantive tests; Evaluate sampling results and project misstatements. Covers Gleim Study Unit 3.3.",
+      "gleim_unit": "3.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 12,
+      "title": "Audit Documentation: What Goes in the Workpapers",
+      "summary": "List the requirements for audit documentation; Explain the documentation completion date and retention period; Describe workpaper ownership and confidentiality rules. Covers Gleim Study Unit 3.4.",
+      "gleim_unit": "3.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 13,
+      "title": "The Unmodified Audit Report: Anatomy and Key Phrases",
+      "summary": "Identify all sections of a standard unmodified audit report; Explain key phrases and their significance; Describe the auditor's responsibility section. Covers Gleim Study Unit 4.1.",
+      "gleim_unit": "4.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 14,
+      "title": "Modified Opinions: Qualified, Adverse, and Disclaimer",
+      "summary": "Determine when each type of modified opinion is appropriate; Distinguish between scope limitations and misstatements; Draft key paragraphs for modified reports. Covers Gleim Study Unit 4.2.",
+      "gleim_unit": "4.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 15,
+      "title": "Emphasis of Matter, Other Matter, and Going Concern",
+      "summary": "Differentiate emphasis-of-matter from other-matter paragraphs; Apply the going concern evaluation framework; Explain reporting implications of going concern doubts. Covers Gleim Study Unit 4.3.",
+      "gleim_unit": "4.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 16,
+      "title": "Group Audits, Subsequent Events, and Comparative Statements",
+      "summary": "Describe the component auditor framework for group audits; Classify subsequent events and their audit impact; Explain reporting on comparative financial statements. Covers Gleim Study Unit 4.4.",
+      "gleim_unit": "4.4",
+      "coverage_type": "practice_breakdown"
+    },
+    {
+      "episode_number": 17,
+      "title": "Reviews, Compilations, and Preparation Engagements",
+      "summary": "Distinguish reviews from audits in scope and assurance; Describe compilation and preparation engagement requirements; Identify reporting differences across engagement types. Covers Gleim Study Unit 5.1.",
+      "gleim_unit": "5.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 18,
+      "title": "Attestation Engagements and SOC Reports",
+      "summary": "Define attestation engagements under the SSAE framework; Differentiate SOC 1, SOC 2, and SOC 3 reports; Explain the concept of suitable criteria. Covers Gleim Study Unit 5.2.",
+      "gleim_unit": "5.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 19,
+      "title": "Government Auditing and Single Audits",
+      "summary": "Describe Government Auditing Standards (Yellow Book) requirements; Explain the Single Audit Act and Uniform Guidance; Identify compliance and internal control reporting differences. Covers Gleim Study Unit 5.3.",
+      "gleim_unit": "5.3",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 20,
+      "title": "Integrated Audits and PCAOB Requirements",
+      "summary": "Describe integrated audit requirements under AS 2201; Explain PCAOB vs AICPA standards differences; Identify key PCAOB inspection and enforcement processes. Covers Gleim Study Unit 5.4.",
+      "gleim_unit": "5.4",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 21,
+      "title": "Professional Ethics and the AICPA Code of Conduct",
+      "summary": "List the six principles of the AICPA Code of Professional Conduct; Apply independence rules to common scenarios; Identify prohibited non-audit services. Covers Gleim Study Unit 6.1.",
+      "gleim_unit": "6.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 22,
+      "title": "Quality Control and Peer Review",
+      "summary": "Describe SQCS elements of quality control; Explain the peer review process and types; Identify engagement quality review requirements. Covers Gleim Study Unit 6.2.",
+      "gleim_unit": "6.2",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 23,
+      "title": "Legal Liability: Common Law and Statutory",
+      "summary": "Distinguish common law and statutory liability; Apply the Ultramares doctrine and subsequent developments; Identify auditor defenses against liability claims. Covers Gleim Study Unit 6.3.",
+      "gleim_unit": "6.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 24,
+      "title": "AUD Comprehensive Review: Putting It All Together",
+      "summary": "Synthesize key AUD concepts across all study units; Apply multi-topic scenarios to exam-style questions; Identify high-weight areas and common exam traps. Covers Gleim Study Unit 6.4.",
+      "gleim_unit": "6.4",
+      "coverage_type": "practice_breakdown"
+    }
+  ],
+  "voices": {
+    "host": {
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "name": "George",
+      "description": "Warm, curious guide"
+    },
+    "expert": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "name": "Matilda",
+      "description": "Knowledgeable CPA exam tutor",
+      "persona": "Professor Matilda Reyes, a CPA and former Big Four audit manager with 15 years of experience"
+    }
+  }
+}

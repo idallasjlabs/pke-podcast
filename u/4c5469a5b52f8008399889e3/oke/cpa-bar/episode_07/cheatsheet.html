@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Standard Costing and Variance Analysis — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<h1>Episode 7 Cheat Sheet: Standard Costing and Variance Analysis</h1>
+<h2>The Universal Pattern — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Component</th>
+  <th>Formula</th>
+  <th>Question It Answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Price/Rate variance</strong></td>
+  <td>(Actual price/rate − Standard price/rate) × <strong>Actual</strong> quantity/hours</td>
+  <td>Did we pay more or less per unit of input?</td>
+</tr>
+<tr>
+  <td><strong>Quantity/Efficiency variance</strong></td>
+  <td>(Actual quantity/hours − Standard quantity/hours <strong>allowed</strong>) × <strong>Standard</strong> price/rate</td>
+  <td>Did we use more or less input?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;Price variance: actual quantity. Efficiency variance: standard price.&quot; The variance you're NOT measuring uses the actual/standard figure that stays put.</p>
+</blockquote>
+<h2>Formula Reference Table — All Eight Variances</h2>
+<table>
+<thead>
+<tr>
+  <th>Variance</th>
+  <th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Direct Material Price</td>
+  <td>(AP − SP) × AQ purchased</td>
+</tr>
+<tr>
+  <td>Direct Material Quantity (Usage)</td>
+  <td>(AQ used − SQ allowed) × SP</td>
+</tr>
+<tr>
+  <td>Direct Labor Rate</td>
+  <td>(AR − SR) × AH</td>
+</tr>
+<tr>
+  <td>Direct Labor Efficiency</td>
+  <td>(AH − SH allowed) × SR</td>
+</tr>
+<tr>
+  <td>Variable OH Spending</td>
+  <td>Actual VOH − (AH × Standard VOH rate)</td>
+</tr>
+<tr>
+  <td>Variable OH Efficiency</td>
+  <td>(AH − SH allowed) × Standard VOH rate</td>
+</tr>
+<tr>
+  <td>Fixed OH Spending (Budget)</td>
+  <td>Actual FOH − Budgeted FOH</td>
+</tr>
+<tr>
+  <td>Fixed OH Volume</td>
+  <td>Budgeted FOH − Applied FOH (SH allowed × Standard FOH rate)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key:</strong> AP/AQ/AH/AR = Actual Price/Quantity/Hours/Rate. SP/SQ/SH/SR = Standard Price/Quantity/Hours/Rate, where SQ/SH are always based on <strong>actual output achieved</strong>.</p>
+<h2>Worked Example Quick Reference (5,000 units produced)</h2>
+<table>
+<thead>
+<tr>
+  <th>Variance</th>
+  <th>Result</th>
+  <th>F/U</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>DM Price</td>
+  <td>$3,200</td>
+  <td>U</td>
+</tr>
+<tr>
+  <td>DM Quantity</td>
+  <td>$2,000</td>
+  <td>U</td>
+</tr>
+<tr>
+  <td>DL Rate</td>
+  <td>$4,900</td>
+  <td>U</td>
+</tr>
+<tr>
+  <td>DL Efficiency</td>
+  <td>$3,600</td>
+  <td>F</td>
+</tr>
+<tr>
+  <td>VOH Spending</td>
+  <td>$2,000</td>
+  <td>U</td>
+</tr>
+<tr>
+  <td>VOH Efficiency</td>
+  <td>$1,000</td>
+  <td>F</td>
+</tr>
+<tr>
+  <td>FOH Spending/Budget</td>
+  <td>$2,000</td>
+  <td>U</td>
+</tr>
+<tr>
+  <td>FOH Volume</td>
+  <td>$10,000</td>
+  <td>U</td>
+</tr>
+</tbody>
+</table>
+<h2>Mnemonics</h2>
+<ul>
+<li><strong>&quot;Buy it, price it. Use it, quantify it.&quot;</strong> — material price variance ties to the purchase (actual quantity purchased); material quantity variance ties to usage</li>
+<li><strong>&quot;Standard flexes to actual output&quot;</strong> — standard quantity/hours allowed is never the original budget; it's recalculated for what was actually produced</li>
+<li><strong>&quot;Fixed overhead has no efficiency — only spending and volume&quot;</strong></li>
+<li><strong>&quot;F and U describe direction, not verdicts&quot;</strong> — always look at the paired variance for the real story</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Flipping the subtraction order</strong> (standard − actual instead of actual − standard) → WRONG. Produces the right number but the wrong favorable/unfavorable label</li>
+<li><strong>Using quantity purchased for the quantity variance, or quantity used for the price variance</strong> → WRONG. Price variance uses purchased; quantity variance uses used</li>
+<li><strong>Using the original budgeted output instead of actual output</strong> to compute standard quantity/hours allowed → WRONG. Always flex to actual output</li>
+<li><strong>Assuming fixed overhead has an efficiency variance</strong> → WRONG. Fixed overhead only has spending/budget and volume variances</li>
+<li><strong>Treating &quot;favorable&quot; as automatically good news</strong> → WRONG. Check the paired variance for the operational story (e.g., favorable price + unfavorable quantity may mean lower-quality materials)</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting</td>
+</tr>
+<tr>
+  <td>AP / SP</td>
+  <td>Actual Price / Standard Price</td>
+</tr>
+<tr>
+  <td>AQ / SQ</td>
+  <td>Actual Quantity / Standard Quantity</td>
+</tr>
+<tr>
+  <td>AH / SH</td>
+  <td>Actual Hours / Standard Hours</td>
+</tr>
+<tr>
+  <td>AR / SR</td>
+  <td>Actual Rate / Standard Rate</td>
+</tr>
+<tr>
+  <td>VOH / FOH</td>
+  <td>Variable Overhead / Fixed Overhead</td>
+</tr>
+<tr>
+  <td>F / U</td>
+  <td>Favorable / Unfavorable</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.3 MCQ Focus Areas</h2>
+<ol>
+<li>Compute direct material price and quantity variances</li>
+<li>Compute direct labor rate and efficiency variances</li>
+<li>Compute variable and fixed overhead spending, efficiency, and volume variances</li>
+<li>Correctly label variances favorable/unfavorable and interpret likely root causes</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

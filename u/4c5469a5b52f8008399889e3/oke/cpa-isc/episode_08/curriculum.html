@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Continuity and Disaster Recovery Planning — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_07/show_notes.html">← Ep. 7</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_09/show_notes.html">Ep. 9 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — Information Systems and Controls&quot;
+episode: 8
+bloom_levels: [remember, understand, apply, analyze]
+prerequisites: [&quot;Episode 5: IT Infrastructure — Hardware, Software, and Cloud Computing&quot;, &quot;Episode 6: Network Fundamentals and Architecture&quot;, &quot;Episode 7: Cloud Service and Deployment Models&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;2.4&quot;
+coverage_type: gap_fill
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 8 Curriculum: Business Continuity and Disaster Recovery Planning</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 8: Business Continuity and Disaster Recovery Planning&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> ISC IT Infrastructure &amp; Networks (Series 2 of 6, Episode 8 — series finale)
+<strong>Target Audience:</strong> CPA candidate actively studying with Gleim CPA Review
+<strong>Gleim Study Unit:</strong> 2.4 — Business Continuity and Disaster Recovery
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 5: IT Infrastructure — hardware/software stack, cloud basics, RAID/redundancy concepts</li>
+<li>Episode 6: Network Fundamentals — understanding of network architecture supporting distributed/remote operations</li>
+<li>Episode 7: Cloud Service and Deployment Models — shared responsibility model, which affects who owns disaster recovery obligations in cloud environments</li>
+<li>This is a <strong>gap_fill</strong> episode: it targets a commonly under-tested area (the quantitative RTO/RPO calculation) that candidates frequently miss on the exam despite understanding the underlying concepts qualitatively</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Define business continuity planning (BCP) and disaster recovery planning (DRP)</li>
+<li><strong>LO2:</strong> Identify backup strategies: full, incremental, and differential backups</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO3:</strong> Distinguish BCP from DRP in terms of scope and objective</li>
+<li><strong>LO4:</strong> Explain the role of a business impact analysis (BIA) in continuity planning</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>LO5:</strong> Calculate recovery time objective (RTO) and recovery point objective (RPO) from a given disaster scenario</li>
+<li><strong>LO6:</strong> Apply RTO and RPO calculations to evaluate whether a company met its stated recovery objectives</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Ransomware Attack at 2 PM&quot;</p>
+<ul>
+<li>Callback to the series arc — we've covered infrastructure (Episode 5), networks (Episode 6), and cloud models (Episode 7); today's the finale, and it's about what happens when all of that fails</li>
+<li>The question every ISC candidate must answer: when disaster strikes, how much data can you afford to lose, and how long can you afford to be down?</li>
+<li>Set up the tension: this is one of the few areas of the ISC exam with a real numeric calculation, and it trips up candidates who understand the concepts but haven't practiced the math</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>BCP vs. DRP and the Business Impact Analysis</strong></p>
+<ul>
+<li>Business continuity planning (BCP): a broad, organization-wide plan for maintaining or quickly resuming essential business functions during and after a disruption — not just IT, but people, facilities, suppliers, communications</li>
+<li>Disaster recovery planning (DRP): a subset of BCP focused specifically on restoring IT systems, applications, and data after a disruptive event</li>
+<li>Key exam distinction: BCP is the umbrella (the whole business keeps running); DRP is the piece of that umbrella specific to IT infrastructure recovery</li>
+<li>Business impact analysis (BIA): the process of identifying and evaluating the potential effects of a disruption on critical business operations — it identifies which functions and systems are most critical, and it's the analysis that produces the RTO and RPO targets in the first place</li>
+<li>The BIA answers: which processes matter most, how quickly must they be restored, and how much data loss is tolerable — before you can design a DRP, you need a BIA to tell you what to prioritize</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>RTO, RPO, and Backup Strategies — With a Worked Example</strong></p>
+<ul>
+<li>Recovery time objective (RTO): the maximum acceptable length of time that a system or application can be down after a disruption before the business impact becomes unacceptable</li>
+<li>Recovery point objective (RPO): the maximum acceptable amount of data loss, measured in time — i.e., how far back in time the most recent usable recovery point (backup) can be</li>
+<li>Analogy: RTO answers &quot;how long can we be down?&quot; RPO answers &quot;how much data can we afford to lose, measured by how old our last good backup is?&quot;</li>
+<li>Backup strategies:<ul>
+<li>Full backup: a complete copy of all selected data every time it runs — simplest to restore from (only need the one file), but takes the most time/storage each run</li>
+<li>Incremental backup: backs up only the data that has changed since the LAST backup (whether that was a full or another incremental) — fastest to run, smallest storage, but restoration requires the last full backup PLUS every incremental since then, in order</li>
+<li>Differential backup: backs up all data that has changed since the LAST FULL backup — grows larger each day until the next full backup, but restoration only requires the last full backup PLUS the most recent differential (not a chain of multiple files)</li>
+</ul>
+</li>
+<li>Worked scenario: A company's stated recovery objectives are RTO ≤ 4 hours and RPO ≤ 1 hour. The company runs differential backups every 2 hours, with a full backup every Sunday at midnight. A ransomware attack disables the production database at 2:00 PM on a Tuesday. The most recent differential backup completed at 12:00 PM (noon) that same day. IT restores full operations at 6:00 PM that day.<ul>
+<li>RPO calculation: data loss = time between last usable backup (12:00 PM) and the incident (2:00 PM) = 2 hours of data lost. Compared to the stated RPO objective of ≤ 1 hour, the company's ACTUAL RPO of 2 hours EXCEEDED (breached) its objective</li>
+<li>RTO calculation: downtime = time between the incident (2:00 PM) and full restoration (6:00 PM) = 4 hours of downtime. Compared to the stated RTO objective of ≤ 4 hours, the company's ACTUAL RTO of 4 hours MET its objective exactly</li>
+<li>Conclusion: the company met its RTO but breached its RPO — meaning restoration speed was acceptable, but the backup frequency was insufficient to meet the data-loss tolerance, indicating the backup interval should be shortened (e.g., to hourly) if the 1-hour RPO objective is truly required</li>
+</ul>
+</li>
+<li>Why the distinction matters operationally: RTO drives infrastructure/failover investment (how fast can you spin up a replacement); RPO drives backup frequency investment (how often must you capture a recovery point)</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through a CPA exam-style MCQ requiring the candidate to calculate RPO from a given backup schedule and incident time</li>
+<li>Walk through an MCQ distinguishing incremental from differential backup restoration requirements</li>
+<li>Common wrong-answer traps: confusing RTO with RPO, assuming incremental and differential backups are restored the same way, forgetting to account for the time of the LAST backup relative to the incident (not just the backup frequency)</li>
+<li>Exam tip: RTO is about TIME TO RESTORE; RPO is about DATA LOST, measured backward from the incident to the last good backup — always identify the incident time and the last backup time first</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>BCP is the organization-wide umbrella; DRP is the IT-specific subset focused on systems and data recovery</li>
+<li>The business impact analysis (BIA) identifies critical functions and produces the RTO/RPO targets that drive DRP design</li>
+<li>RTO measures acceptable downtime; RPO measures acceptable data loss, both typically set by the BIA and tested against actual incident timelines</li>
+<li>Full, incremental, and differential backups trade off speed/storage during backup versus complexity/time during restoration</li>
+<li>Series wrap: this closes out Series 2 (IT Infrastructure &amp; Networks) — infrastructure, networks, cloud models, and continuity planning are the four pillars of the &quot;how systems run and survive&quot; story</li>
+<li>Preview: Series 3 begins with Episode 9, &quot;IT General Controls: Access, Change Management, and Operations&quot; — shifting from infrastructure concepts to the specific controls auditors test (Gleim Study Unit 3.1)</li>
+<li>Gleim MCQ call-to-action: Study Unit 2.4 MCQs focusing on BCP vs. DRP distinctions, RTO/RPO calculations, and backup strategy restoration requirements</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>Business Continuity Planning (BCP)</strong> — Organization-wide plan for maintaining/resuming essential business functions during and after a disruption</li>
+<li><strong>Disaster Recovery Planning (DRP)</strong> — IT-focused subset of BCP addressing restoration of systems, applications, and data</li>
+<li><strong>Business Impact Analysis (BIA)</strong> — Process identifying critical business functions and the impact of their disruption; produces RTO/RPO targets</li>
+<li><strong>Recovery Time Objective (RTO)</strong> — Maximum acceptable downtime for a system/application after a disruption</li>
+<li><strong>Recovery Point Objective (RPO)</strong> — Maximum acceptable data loss, measured in time, based on the age of the last usable recovery point</li>
+<li><strong>Full Backup</strong> — Complete copy of all selected data on every run</li>
+<li><strong>Incremental Backup</strong> — Backs up only data changed since the last backup of any type (full or incremental)</li>
+<li><strong>Differential Backup</strong> — Backs up all data changed since the last full backup</li>
+<li><strong>Failover</strong> — The process of switching to a redundant or standby system when the primary system fails</li>
+<li><strong>Hot Site / Warm Site / Cold Site</strong> — Alternate processing facilities distinguished by how quickly they can become operational (hot = immediate, warm = partially ready, cold = basic facility only)</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands infrastructure, networks, and cloud shared responsibility from Episodes 5-7</li>
+<li>No prior continuity-planning background required</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can define and distinguish BCP from DRP</li>
+<li>Can explain the role of the BIA in setting RTO/RPO targets</li>
+<li>Can calculate RTO and RPO from a given incident timeline and backup schedule</li>
+<li>Can distinguish full, incremental, and differential backup restoration requirements</li>
+</ul>
+<h3>Short-Term (After Gleim SU 2.4 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on BCP/DRP distinctions with 75%+ accuracy</li>
+<li>Can correctly perform RTO/RPO calculations under exam time pressure</li>
+<li>Can identify which backup type minimizes restoration complexity vs. backup time</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/sp/800/34/r1/final</li>
+<li>Authoritative guidance on business impact analysis, RTO/RPO, and contingency/recovery planning</li>
+</ul>
+</li>
+<li><p><strong>NIST SP 800-184: Guide for Cybersecurity Event Recovery</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/sp/800/184/final</li>
+<li>Guidance on recovery planning and execution following a cybersecurity incident</li>
+</ul>
+</li>
+<li><p><strong>AICPA CPA Exam Blueprints — ISC Section</strong></p>
+<ul>
+<li>https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html</li>
+<li>Official content specification outlining what's tested on the ISC section</li>
+</ul>
+</li>
+<li><p><strong>ISO 22301: Business Continuity Management Systems</strong></p>
+<ul>
+<li>https://www.iso.org/standard/75106.html</li>
+<li>International standard for business continuity management, referenced conceptually for BCP scope</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you define BCP and DRP and explain how they relate to each other?</li>
+<li>What does a business impact analysis produce, and why is it a prerequisite to DRP design?</li>
+<li>What is the difference between an incremental and a differential backup?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given an incident time and a backup schedule, can you calculate the RPO?</li>
+<li>Given an incident time and a restoration completion time, can you calculate the RTO?</li>
+<li>Given a stated RTO/RPO objective and an actual incident timeline, can you determine whether the objective was met or breached?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you avoid confusing RTO (time) with RPO (data) under exam pressure?</li>
+<li>Can you correctly identify which backup files are needed to restore under incremental vs. differential strategies?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 2.4</h2>
+<ol>
+<li><strong>BCP vs. DRP distinctions</strong> — scope and relationship</li>
+<li><strong>RTO/RPO calculations</strong> — computing values from a scenario and evaluating against stated objectives</li>
+<li><strong>Backup strategy restoration requirements</strong> — full vs. incremental vs. differential</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

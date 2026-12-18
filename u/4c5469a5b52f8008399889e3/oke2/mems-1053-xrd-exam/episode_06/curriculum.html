@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Powder XRD Applications — Phase ID, Peak Broadening, and Thermal Effects — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<hr />
+<p>channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+episode: 6
+title: &quot;Powder XRD Applications — Phase ID, Peak Broadening, and Thermal Effects&quot;
+chapter: &quot;10&quot;
+hw_questions:</p>
+<ul>
+<li>HW6_Q3</li>
+<li>HW7_Q1</li>
+<li>study_problem_vi
+runtime_estimate_min: 35
+created: &quot;2026-03-26&quot;
+type: curriculum
+bloom_levels: [remember, understand, apply, analyze]</li>
+</ul>
+<hr />
+<h1>Episode 6 Curriculum: Powder XRD Applications — Phase ID, Peak Broadening, and Thermal Effects</h1>
+<h2>Overview</h2>
+<p>This episode bridges theory and practice. You now know how to generate X-rays (Episode 1), apply Bragg's Law (Episode 2), index cubic patterns (Episode 3), compute structure factors (Episode 4), and calculate relative intensities (Episode 5). Episode 6 puts all of that to work: identifying unknown phases using the ICDD database, extracting crystallite size from peak broadening via the Scherrer equation, separating size and strain broadening with a Williamson-Hall plot, and predicting how thermal expansion shifts peak positions. Two homework problems are worked in full: HW7 Q1 (indexing an unknown cubic sulfur compound) and HW6 Q3 / Study Problem vi (thermal expansion of Al).</p>
+<hr />
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember</h3>
+<ul>
+<li>State the Scherrer equation: B_t = 0.9 lambda / (t cos theta)</li>
+<li>State the strain broadening equation: B_epsilon = 4 epsilon tan(theta)</li>
+<li>State the thermal peak shift equation: delta(2theta) = -2 alpha_L delta_T tan(theta)</li>
+<li>Recall that the ICDD database contains 384,000+ reference PDF cards</li>
+<li>Recall that B_t in the Scherrer equation must be in radians, not degrees</li>
+<li>Recall that heating shifts peaks to lower 2theta (left shift)</li>
+</ul>
+<h3>Understand</h3>
+<ul>
+<li>Explain why smaller crystallites produce broader diffraction peaks</li>
+<li>Distinguish crystallite size (coherent scattering domain) from grain size</li>
+<li>Explain why size broadening scales with 1/cos(theta) while strain broadening scales with tan(theta)</li>
+<li>Explain physically why lattice expansion from heating shifts peaks to lower 2theta</li>
+<li>Explain the search/match procedure for phase identification using ICDD cards</li>
+<li>Explain why the Scherrer equation is valid only for crystallites in the ~5-200 nm range</li>
+</ul>
+<h3>Apply</h3>
+<ul>
+<li>Calculate crystallite size from measured FWHM using the Scherrer equation (with degree-to-radian conversion)</li>
+<li>Calculate the 2theta shift of a specific (hkl) peak due to thermal expansion</li>
+<li>Index an unknown cubic powder pattern and identify the compound using ICDD data</li>
+<li>Construct a Williamson-Hall plot from multi-peak broadening data</li>
+</ul>
+<h3>Analyze</h3>
+<ul>
+<li>Separate size and strain contributions to peak broadening using the Williamson-Hall method</li>
+<li>Determine whether observed broadening is dominated by size or strain effects</li>
+<li>Evaluate whether peak shifts are consistent with expected thermal expansion coefficients</li>
+<li>Critically assess whether Scherrer analysis is applicable to a given sample</li>
+</ul>
+<hr />
+<h2>Episode Outline</h2>
+<h3>Part 1 — Phase Identification with the ICDD Database (~8 min)</h3>
+<ul>
+<li>What is the ICDD and the PDF (Powder Diffraction File)?</li>
+<li>Anatomy of a PDF card: material, formula, crystal system, lattice parameters, 2theta positions, I/I0</li>
+<li>Search/match procedure: measure, search, match</li>
+<li>Real-world examples: failure analysis, quality control, unknown phase ID</li>
+<li><strong>Exam Corner (HW7 Q1):</strong> Index the unknown cubic sulfur compound</li>
+</ul>
+<h3>Part 2 — The Scherrer Equation: Crystallite Size from Peak Broadening (~8 min)</h3>
+<ul>
+<li>Physical origin: finite crystal size limits constructive interference</li>
+<li>Equation narration with full symbol-by-symbol breakdown</li>
+<li>CRITICAL TRAP: B_t must be in radians</li>
+<li>Crystallite size vs. grain size distinction</li>
+<li>Valid range: ~5-200 nm</li>
+<li>Four real-world examples</li>
+</ul>
+<h3>Part 3 — Microstrain Broadening and the Williamson-Hall Plot (~8 min)</h3>
+<ul>
+<li>Physical origin: non-uniform strain from dislocations, vacancies, stacking faults</li>
+<li>Strain broadening equation narration</li>
+<li>Key insight: different angular dependences of size vs. strain broadening</li>
+<li>Williamson-Hall method: plot B cos(theta) vs. sin(theta)</li>
+<li>Intercept gives size, slope gives microstrain</li>
+</ul>
+<h3>Part 4 — Thermal Expansion Effects on Peak Position (~8 min)</h3>
+<ul>
+<li>Physical chain: heating -&gt; lattice expansion -&gt; d increases -&gt; 2theta decreases</li>
+<li>Derivation from differentiating Bragg's Law</li>
+<li>Thermal peak shift equation narration</li>
+<li><strong>Exam Corner (HW6 Q3 / Study Problem vi):</strong> Al (220) peak shift from 293 K to 800 K</li>
+</ul>
+<h3>Wrap-Up and Exam Prep (~3 min)</h3>
+<ul>
+<li>Summary of the three broadening/shift equations</li>
+<li>Top exam traps for this episode</li>
+<li>Connection to Episode 7 (complex structures)</li>
+</ul>
+<hr />
+<h2>Key Equations</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Name</th>
+  <th>Equation</th>
+  <th>Key Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Scherrer Equation</td>
+  <td>B_t = 0.9 lambda / (t cos theta)</td>
+  <td>B_t in RADIANS; t = crystallite size, not grain size</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Strain Broadening</td>
+  <td>B_epsilon = 4 epsilon tan(theta)</td>
+  <td>epsilon = microstrain = delta_d / d</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Williamson-Hall</td>
+  <td>B cos(theta) = 0.9 lambda / t + 4 epsilon sin(theta)</td>
+  <td>Linear plot separates size and strain</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Thermal Peak Shift</td>
+  <td>delta(2theta) = -2 alpha_L delta_T tan(theta)</td>
+  <td>Result in radians; multiply by 180/pi for degrees</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Linear Thermal Expansion</td>
+  <td>delta_a / a = alpha_L delta_T</td>
+  <td>alpha_L in K^-1</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Worked Problems</h2>
+<h3>HW7 Q1 — Unknown Cubic Sulfur Compound</h3>
+<ul>
+<li><strong>Given:</strong> Powder XRD pattern of unknown binary cubic compound, Cu K-alpha (lambda = 1.5418 A)</li>
+<li><strong>Task:</strong> Index peaks, determine hkl, identify Bravais lattice, calculate lattice parameter</li>
+<li><strong>Approach:</strong> Systematic cubic indexing (sin^2 theta ratios), compare to ICDD for pyrite (FeS2) or similar</li>
+</ul>
+<h3>HW6 Q3 / Study Problem vi — Thermal Expansion of Al</h3>
+<ul>
+<li><strong>Given:</strong> Al, alpha_L = 23 x 10^-6 K^-1, a_RT = 0.405 nm, Cu K-alpha, heat from 293 K to 800 K</li>
+<li><strong>Task:</strong> Find the shift of the (220) peak</li>
+<li><strong>Answer:</strong> delta(2theta) = -0.854 degrees (peak shifts from ~65.16 to ~64.31 degrees)</li>
+</ul>
+<hr />
+<h2>Prerequisite Knowledge</h2>
+<ul>
+<li>Bragg's Law and d-spacing calculations (Episode 2)</li>
+<li>Cubic indexing procedure (Episode 3)</li>
+<li>Structure factor and selection rules (Episode 4)</li>
+<li>Relative intensity formula (Episode 5)</li>
+</ul>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

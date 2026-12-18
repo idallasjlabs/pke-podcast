@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Introducing AgentShroud — The Security Proxy for Autonomous AI Agents — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+
+<h1>AgentShroud Security Proxy — Quick Reference</h1>
+
+<h2>What It Is</h2>
+<p>Transparent security proxy for autonomous AI agents. Agent doesn't know it exists, but all traffic flows through security inspection.</p>
+
+<h2>Three Security Pipelines</h2>
+
+<h3>🔵 INBOUND (User → Agent)</h3>
+<ul>
+<li>Rate limiting</li>
+<li>Role resolution  </li>
+<li>Prompt injection detection</li>
+<li>Data redaction</li>
+</ul>
+
+<h3>🔴 OUTBOUND (Agent → User)</h3>
+<ul>
+<li>Strip fake tool calls</li>
+<li>Block credential leaks</li>
+<li>Redact PII</li>
+<li>Detect encoding bypasses</li>
+</ul>
+
+<h3>🟡 EGRESS (Agent → External)</h3>
+<ul>
+<li>Domain allowlist only</li>
+<li>Human approval for new domains</li>
+<li>Complete audit logging</li>
+</ul>
+
+<h2>Security Roles</h2>
+
+<table>
+<thead><tr>
+<th>Role</th>
+<th>Access Level</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Owner</strong></td>
+<td>Full tool access</td>
+</tr>
+<tr>
+<td><strong>Collaborator</strong></td>
+<td>Zero tools, hashed IDs, rate limited</td>
+</tr>
+<tr>
+<td><strong>Unknown</strong></td>
+<td>Blocked entirely</td>
+</tr>
+</tbody></table>
+
+<h2>Common Security Gaps</h2>
+<p>❌ No PII redaction on output  </p>
+<p>❌ No egress control  </p>
+<p>❌ No audit trail  </p>
+<p>❌ No role-based access  </p>
+<p>❌ No prompt injection defense  </p>
+
+<h2>Key Commands</h2>
+
+<p><strong>Check for encoding bypass:</strong></p>
+<pre><code>
+Look for base64 strings &gt;24 chars that decode to printable content
+</code></pre>
+
+<p><strong>Domain allowlist format:</strong></p>
+<pre><code>
+api.openai.com
+github.com
+trusted-service.example.com
+</code></pre>
+
+<p><strong>PII Detection Patterns:</strong></p>
+<ul>
+<li>Phone: <code>\b\d{3}-\d{3}-\d{4}\b</code></li>
+<li>Email: <code>\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b</code></li>
+<li>SSN: <code>\b\d{3}-\d{2}-\d{4}\b</code></li>
+</ul>
+
+<h2>Core Philosophy</h2>
+<p><strong>Fail-Closed by Default</strong>  </p>
+<p>Block unknown → Approve needed → Allow explicitly</p>
+
+<p><strong>Defense in Depth</strong>  </p>
+<p>Multiple independent layers, failure of one doesn't compromise others</p>
+
+<p><strong>Transparent Operation</strong>  </p>
+<p>Agent unaware of security proxy existence</p>
+
+<h2>Quick Security Audit</h2>
+<ol>
+<li>Can your agent leak PII in responses?</li>
+<li>Can your agent reach any URL it wants?</li>
+<li>Do you have logs of all agent actions?</li>
+<li>Do all users have identical agent access?</li>
+<li>Can malicious prompts hijack your agent?</li>
+</ol>
+
+<p>If you answered "yes" to #1, #2, #4, #5 or "no" to #3, you need AgentShroud.</p>
+
+<hr />
+<p><strong>Remember:</strong> Autonomy without oversight = danger</p>
+<p><strong>Version:</strong> 0.8.0 (Private Beta)</p>
+<p><strong>Resources:</strong> OWASP AI Guide, NIST AI RMF</p>
+
+<h2>Become a Collaborator</h2>
+<ol>
+<li>Open Telegram → search <strong>@agentshroud_bot</strong> → send <code>/start</code></li>
+<li>Send your registration info for approval</li>
+<li>Try to break it — bypasses are the whole point</li>
+</ol>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/eke/introducing-agentshroud/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

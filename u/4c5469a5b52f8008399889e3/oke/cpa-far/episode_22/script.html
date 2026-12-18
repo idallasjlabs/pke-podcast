@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 22/24: [Gleim 6.2] NFP Revenue Recognition and Contributions — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_21/script.html">← Ep. 21</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_23/script.html">Ep. 23 →</a></nav>
+<h1>Episode 22: NFP Revenue Recognition and Contributions</h1>
+<p>[HOST]: Welcome back to CPA FAR Prep! I'm your host, joined again by Professor Matilda Reyes, our CPA exam tutor and former Big Four audit manager. Last episode we built the foundation of not-for-profit accounting — net asset classification, the four required statements, program versus supporting services. Today we're going deeper into something that trips up a lot of candidates: how NFPs actually recognize revenue from contributions.</p>
+<p>[EXPERT]: This is a fun one, because it forces you to unlearn something. [laughs] Remember back in Episode 13, we spent a whole episode on the ASC 606 five-step revenue recognition model — identify the contract, identify performance obligations, determine transaction price, allocate the price, recognize revenue as obligations are satisfied?</p>
+<p>[HOST]: Of course, that was a big one. Contracts with customers, performance obligations, all of it.</p>
+<p>[EXPERT]: Right — and here's the twist. Contributions to a not-for-profit are explicitly scoped OUT of ASC 606. Why? Because ASC 606 governs exchange transactions — transactions where each party receives and sacrifices commensurate value. A contribution is fundamentally different. It's a nonreciprocal transfer.</p>
+<p>[HOST]: Nonreciprocal — meaning the donor doesn't get anything of commensurate value back?</p>
+<p>[EXPERT]: Exactly. If I give the American Red Cross a hundred dollars, I don't get a hundred dollars of value back — maybe a thank-you letter, maybe recognition in a newsletter, but nothing commensurate with the cash I gave. That's a contribution. Compare that to, say, a university charging tuition — the student pays money and receives educational services of roughly commensurate value. That's an exchange transaction, and THAT would actually fall under ASC 606.</p>
+<p>[HOST]: So the first fork in the road for any NFP transaction is: is this reciprocal (exchange, use ASC 606) or nonreciprocal (contribution, use a different standard)?</p>
+<p>[EXPERT]: Exactly right. And that different standard is ASC 958-605, <em>Not-for-Profit Entities — Revenue Recognition</em>. This is the framework for today's episode.</p>
+<p>[HOST]: Okay, so within contributions, I understand from last episode that some are restricted and some aren't. But today's learning objectives mention &quot;conditional&quot; contributions. Is that the same thing as &quot;restricted&quot;?</p>
+<p>[EXPERT]: This is THE most commonly confused pair of terms in this entire study unit, and the exam absolutely loves testing the difference. [pauses] A <strong>restriction</strong> is about USE — what the money can be spent on, or when. A <strong>condition</strong> is about WHETHER the contribution is even recognized as revenue in the first place. They're answering completely different questions.</p>
+<p>[HOST]: Okay, break that down further for me. What makes something a condition?</p>
+<p>[EXPERT]: A contribution is conditional if it has BOTH of two elements. Element one: a <strong>barrier</strong> that must be overcome — this is usually a measurable performance-related hurdle, like a matching requirement (&quot;we'll give you fifty thousand dollars if you raise another fifty thousand from other donors&quot;) or reaching a specific milestone. Element two: a <strong>right of return</strong> of the assets to the donor, or a <strong>right of release</strong> of the donor from its obligation to transfer the assets, if that barrier isn't met.</p>
+<p>[HOST]: So both pieces have to be there — the hurdle AND the &quot;or you don't get it, or we take it back&quot; clause?</p>
+<p>[EXPERT]: Both pieces, exactly. If either element is missing, it's not a condition — it might be a restriction instead, or it might even be unrestricted. And here's why this matters so much: if a contribution is conditional, the NFP does NOT recognize it as revenue until the condition is substantially met. Before that, it's essentially treated like a refundable advance — a liability, not revenue.</p>
+<p>[HOST]: Okay, let's contrast that with a merely restricted contribution, because I want to make sure I'm not conflating the two.</p>
+<p>[EXPERT]: Good instinct. A restricted contribution — say, a donor gives one hundred thousand dollars and says &quot;use this only for the new children's wing&quot; — that's a purpose restriction, but there's no barrier and no right of return built into the arrangement. The NFP recognizes the full hundred thousand as contribution revenue immediately, classified as net assets with donor restrictions. It's recognized right away — it's just sitting in the restricted bucket until it's spent on the children's wing, at which point it releases into without donor restrictions, exactly like we discussed in Episode 21.</p>
+<p>[HOST]: So restricted contributions hit revenue immediately, but conditional contributions wait until the condition is substantially met. That's a huge distinction for timing.</p>
+<p>[EXPERT]: Massive distinction, and it's the number one MCQ theme in this unit. The exam will describe a grant agreement in detail and ask you to identify whether it's conditional or merely restricted, based entirely on whether there's a barrier PLUS a right of return or release.</p>
+<p>[HOST]: Let's shift to something I think a lot of people get wrong intuitively — donated labor. If I volunteer at a soup kitchen for free, does the soup kitchen record that as revenue?</p>
+<p>[EXPERT]: This is a great one, because the intuitive answer — &quot;of course, that labor has value!&quot; — is wrong under GAAP, most of the time. Contributed services are only recognized as revenue if they meet specific criteria. Either the services create or enhance a nonfinancial asset — think a volunteer construction crew literally building an addition onto a shelter — OR the services require specialized skills, are provided by someone who possesses those skills, and would typically need to be purchased if they hadn't been donated.</p>
+<p>[HOST]: So a licensed electrician rewiring the building for free — that qualifies?</p>
+<p>[EXPERT]: That qualifies, because it requires a specialized skill, the volunteer possesses that skill, and the organization would otherwise have had to pay a licensed electrician. Same with an attorney providing pro bono legal services — recognized at the fair value of those legal services. But an unskilled volunteer serving soup at a shelter, no matter how valuable that labor is to the mission? Not recognized as contribution revenue under GAAP, because it doesn't require specialized skills that would otherwise be purchased.</p>
+<p>[HOST]: That feels almost counterintuitive from a &quot;measuring the organization's true impact&quot; standpoint, but I get the accounting logic — it needs an objective, measurable, would-have-been-purchased basis.</p>
+<p>[EXPERT]: Exactly, and that's precisely the point the standard-setters were making. GAAP wants revenue recognition to be reasonably objective and measurable, not a subjective guess at the dollar value of goodwill.</p>
+<p>[HOST]: What about donated goods — like, someone donates a truckload of medical supplies to a relief organization?</p>
+<p>[EXPERT]: In-kind donations of goods — supplies, donated securities, even donated use of facilities — are recognized at fair value as of the date of donation. So if a pharmaceutical company donates medical supplies with a fair value of two hundred thousand dollars, the NFP recognizes two hundred thousand dollars of contribution revenue and a corresponding increase in inventory or supplies.</p>
+<p>[HOST]: Okay, now let's talk about something with a slightly more intimidating name — split-interest agreements. What are those?</p>
+<p>[EXPERT]: Split-interest agreements are arrangements where the benefits of donated assets are SPLIT between the not-for-profit and some other beneficiary — often the donor themselves, or the donor's family. Two classic examples the exam tests: <strong>charitable remainder trusts</strong> and <strong>charitable gift annuities</strong>.</p>
+<p>[HOST]: Let's take those one at a time. Charitable remainder trust first?</p>
+<p>[EXPERT]: In a charitable remainder trust, a donor puts assets into a trust. The trust pays an income stream — say, an annuity or a percentage of trust assets — to a designated beneficiary, often the donor, for a period of years or for life. When that income period ends, whatever remains in the trust — the &quot;remainder&quot; — goes to the NFP. So the NFP's interest is in the remainder, not the income stream.</p>
+<p>[HOST]: And charitable gift annuity?</p>
+<p>[EXPERT]: A charitable gift annuity flips the structure a bit. The donor transfers assets directly to the NFP, and in exchange, the NFP promises to pay the donor a fixed amount — an annuity — for the rest of the donor's life. So here, the NFP itself is the one administering the arrangement and making the payments, rather than a separate trust.</p>
+<p>[HOST]: So for the gift annuity, since the NFP is directly holding the assets and directly obligated to make payments, how does it recognize this at the start?</p>
+<p>[EXPERT]: Great question, and this is the recognition principle to remember. At inception, the NFP recognizes the assets received at fair value. It recognizes a <strong>liability</strong> for the present value of the future payments it's obligated to make to the donor. And the difference — assets received minus the liability for future payments — is recognized immediately as <strong>contribution revenue</strong>, specifically the present value of the NFP's beneficial remainder interest.</p>
+<p>[HOST]: So it's split right there on day one: part liability, part revenue, based on present value calculations.</p>
+<p>[EXPERT]: Exactly. And as the annuity payments are made over the years, and as the liability is remeasured for changes in actuarial assumptions or discount rates, those adjustments flow through the statement of activities too. It's a bit more involved than a simple contribution, but the core idea — recognize the present value of your beneficial interest as revenue at inception — is the exam-testable takeaway.</p>
+<p>[HOST]: Great, let's lock all this in with a couple of MCQs.</p>
+<p>[EXPERT]: Let's do it.</p>
+<p>[HOST]: First one. &quot;A foundation grants a not-for-profit organization $200,000, stipulating that the organization must raise an additional $200,000 in matching funds within 18 months. If the matching funds are not raised, the foundation may reclaim the $200,000. How should the not-for-profit initially classify this grant? A) Unconditional contribution revenue without donor restrictions. B) Unconditional contribution revenue with donor restrictions. C) A conditional contribution — recorded as a refundable advance/liability until the match is met. D) Deferred exchange revenue.&quot;</p>
+<p>[EXPERT]: Let's work through it. Option D — deferred exchange revenue — no, this is a nonreciprocal transfer, not an exchange transaction, so ASC 606 exchange concepts don't apply here. Eliminate D. Options A and B both describe this as unconditional — but look at the facts: there's a measurable barrier, the eighteen-month matching requirement, AND a right of return, the foundation can reclaim the funds. That's both elements of a condition. Eliminate A and B. The answer is C — this is a conditional contribution, and it sits as a liability, essentially a refundable advance, until the matching condition is substantially met.</p>
+<p>[HOST]: That's a clean two-part test — barrier plus right of return equals condition, equals not-yet-revenue.</p>
+<p>[EXPERT]: Exactly the pattern. Let's do one more, testing contributed services.</p>
+<p>[HOST]: &quot;A not-for-profit hospital receives volunteer services from two individuals during the year: (1) a licensed architect who donates 40 hours designing a new wing addition at no charge, and (2) a retired teacher who volunteers 200 hours reading to pediatric patients. Which of these services, if any, should the hospital recognize as contribution revenue? A) Both. B) Only the architect's services. C) Only the retired teacher's services. D) Neither.&quot;</p>
+<p>[EXPERT]: Let's think through the criteria — specialized skill, possessed by the provider, and would the hospital have had to purchase this service otherwise? The architect's design work requires a specialized, licensed skill, and the hospital would otherwise have had to pay an architect. That qualifies. The retired teacher reading to patients — valuable, meaningful, but it doesn't require a specialized skill that the hospital would otherwise purchase; reading to patients isn't a licensed or specialized professional service. That does NOT qualify under the contributed services criteria. So the answer is B — only the architect's services are recognized as contribution revenue.</p>
+<p>[HOST]: I can see how that would catch people off guard — the reading program probably has enormous value to those kids, but GAAP just doesn't recognize it as revenue.</p>
+<p>[EXPERT]: Right, and that's an important distinction between &quot;valuable to the mission&quot; and &quot;recognizable under GAAP.&quot; The exam tests the GAAP recognition criteria specifically, not a subjective sense of importance.</p>
+<p>[HOST]: As we wrap up, what are the essential takeaways from today?</p>
+<p>[EXPERT]: Four things. First: contributions are nonreciprocal transfers governed by ASC 958-605, not the ASC 606 exchange model. Second: a conditional contribution requires BOTH a barrier and a right of return or release — if either is missing, it's not a condition, and it's recognized immediately (possibly as a restriction). Third: contributed services are only recognized if they create or enhance an asset, or require specialized skills that would otherwise be purchased — general volunteer labor doesn't qualify. And fourth: split-interest agreements like gift annuities require recognizing the present value of the NFP's beneficial interest as revenue at inception, alongside a liability for amounts owed to other beneficiaries.</p>
+<p>[HOST]: Excellent. What's next in Episode 23?</p>
+<p>[EXPERT]: Episode 23 moves away from not-for-profit accounting specifically and covers foreign currency translation and segment reporting — how to distinguish the functional currency method from remeasurement, apply the current rate method, and identify reportable segments. It's Gleim Study Unit 6.3, and it's actually a reinforcement episode pulling together concepts you've touched on earlier in the course.</p>
+<p>[HOST]: And homework before we go?</p>
+<p>[EXPERT]: Open Gleim and work through Study Unit 6.2 MCQs. Focus on three themes: applying the barrier-plus-right-of-return test to distinguish conditional from restricted contributions, correctly identifying which contributed services qualify for revenue recognition, and understanding the revenue-and-liability split at inception of a charitable gift annuity or similar split-interest agreement.</p>
+<p>[HOST]: Perfect. Listeners, check the show notes for the ASC 958-605 references and the ASU that clarified the conditional contribution framework. Until next time — remember, a barrier alone isn't a condition, and a restriction alone isn't a condition either. You need both a barrier AND a right of return or release. See you in Episode 23!</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

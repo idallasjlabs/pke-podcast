@@ -1,0 +1,189 @@
+{
+  "podcast_title": "CPA BAR Exam Prep — Business Analysis and Reporting",
+  "podcast_description": "CPA exam prep companion for the Business Analysis and Reporting (BAR) Discipline section. Pairs with Gleim CPA Review.",
+  "channel": "oke",
+  "exam_section": "BAR",
+  "episodes": [
+    {
+      "episode_number": 1,
+      "title": "Financial Statement Analysis: Horizontal and Vertical Analysis",
+      "summary": "Apply horizontal and vertical (common-size) analysis to identify trends, compare financial statement components, and spot red flags of earnings manipulation. Covers Gleim Study Unit 1.1.",
+      "gleim_unit": "1.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 2,
+      "title": "Liquidity and Solvency Ratios",
+      "summary": "Calculate the current ratio, quick ratio, debt-to-equity, and times-interest-earned, and apply the cash conversion cycle to working capital efficiency. Covers Gleim Study Unit 1.2.",
+      "gleim_unit": "1.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 3,
+      "title": "Profitability and Efficiency Ratios",
+      "summary": "Calculate margin ratios, apply DuPont analysis to decompose ROE, and calculate turnover ratios for inventory, receivables, and assets. Covers Gleim Study Unit 1.3.",
+      "gleim_unit": "1.3",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 4,
+      "title": "Earnings Quality and Non-GAAP Measures",
+      "summary": "Distinguish high- from low-quality earnings using accrual analysis, and identify non-GAAP measures and their SEC reconciliation requirements. Covers Gleim Study Unit 1.4.",
+      "gleim_unit": "1.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 5,
+      "title": "Cost Behavior and Cost-Volume-Profit Analysis",
+      "summary": "Classify costs using the high-low method, calculate contribution margin, and apply CVP analysis to find break-even and margin of safety. Covers Gleim Study Unit 2.1.",
+      "gleim_unit": "2.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 6,
+      "title": "Job Order and Process Costing",
+      "summary": "Distinguish job order from process costing, apply predetermined overhead rates, and calculate equivalent units under the weighted-average method. Covers Gleim Study Unit 2.2.",
+      "gleim_unit": "2.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 7,
+      "title": "Standard Costing and Variance Analysis",
+      "summary": "Calculate material, labor, and overhead variances, and interpret favorable/unfavorable results to identify root causes. Covers Gleim Study Unit 2.3.",
+      "gleim_unit": "2.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 8,
+      "title": "Activity-Based Costing and Overhead Allocation",
+      "summary": "Apply activity-based costing with multiple cost drivers, compare it to traditional allocation, and identify the cost hierarchy. Covers Gleim Study Unit 2.4.",
+      "gleim_unit": "2.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 9,
+      "title": "Capital Budgeting: NPV, IRR, and Payback",
+      "summary": "Calculate NPV, IRR, and payback period for capital investment decisions, and compare the strengths and weaknesses of each method. Covers Gleim Study Unit 3.1.",
+      "gleim_unit": "3.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 10,
+      "title": "Cost of Capital and WACC",
+      "summary": "Calculate after-tax cost of debt, cost of equity via CAPM, and the weighted average cost of capital used as a discount/hurdle rate. Covers Gleim Study Unit 3.2.",
+      "gleim_unit": "3.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 11,
+      "title": "Financial Risk Management: Derivatives and Hedging",
+      "summary": "Identify interest rate, currency, and commodity risk, and explain how forwards, futures, options, and swaps hedge financial exposure. Covers Gleim Study Unit 3.3.",
+      "gleim_unit": "3.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 12,
+      "title": "Working Capital Management",
+      "summary": "Apply economic order quantity to inventory decisions, explain cash management techniques, and evaluate accounts receivable credit policy. Covers Gleim Study Unit 3.4.",
+      "gleim_unit": "3.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 13,
+      "title": "Revenue Recognition: Advanced Topics and Contract Modifications",
+      "summary": "Apply ASC 606 contract modification treatment, variable consideration constraints, principal vs. agent assessment, and IP licensing recognition. Covers Gleim Study Unit 4.1.",
+      "gleim_unit": "4.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 14,
+      "title": "Stock Compensation Under ASC 718",
+      "summary": "Calculate stock compensation expense at grant-date fair value, apply graded vesting attribution, and distinguish equity- from liability-classified awards. Covers Gleim Study Unit 4.2.",
+      "gleim_unit": "4.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 15,
+      "title": "Derivatives and Hedge Accounting Under ASC 815",
+      "summary": "Identify derivative criteria under ASC 815, apply fair value and cash flow hedge accounting, and explain hedge effectiveness testing. Covers Gleim Study Unit 4.3.",
+      "gleim_unit": "4.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 16,
+      "title": "Business Combinations: Advanced Topics and Pushdown Accounting",
+      "summary": "Apply measurement period adjustments, account for contingent consideration, and explain pushdown accounting elections and step acquisitions. Covers Gleim Study Unit 4.4.",
+      "gleim_unit": "4.4",
+      "coverage_type": "practice_breakdown"
+    },
+    {
+      "episode_number": 17,
+      "title": "Government-Wide vs. Fund Financial Statements: Advanced Reconciliation",
+      "summary": "Prepare the fund-to-government-wide reconciliation, apply capital asset/long-term debt adjustments, and distinguish major from nonmajor funds. Covers Gleim Study Unit 5.1.",
+      "gleim_unit": "5.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 18,
+      "title": "Proprietary and Fiduciary Fund Accounting",
+      "summary": "Apply full accrual accounting to proprietary funds and distinguish the four fiduciary fund types and their exclusion from government-wide statements. Covers Gleim Study Unit 5.2.",
+      "gleim_unit": "5.2",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 19,
+      "title": "Component Units and the Financial Reporting Entity",
+      "summary": "Apply financial accountability criteria for component units and distinguish blended from discretely presented component units. Covers Gleim Study Unit 5.3.",
+      "gleim_unit": "5.3",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 20,
+      "title": "Government Budgeting and Performance Measurement",
+      "summary": "Explain the governmental budgeting cycle, prepare a budget-to-actual schedule, and apply service efforts and accomplishments concepts. Covers Gleim Study Unit 5.4.",
+      "gleim_unit": "5.4",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 21,
+      "title": "Financial Forecasting and Pro Forma Statements",
+      "summary": "Prepare pro forma statements using the percentage-of-sales method and calculate additional funds needed (AFN). Covers Gleim Study Unit 6.1.",
+      "gleim_unit": "6.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 22,
+      "title": "Data Analytics in Financial Reporting",
+      "summary": "Explain descriptive, diagnostic, predictive, and prescriptive analytics, and identify data governance considerations in analytics-driven reporting. Covers Gleim Study Unit 6.2.",
+      "gleim_unit": "6.2",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 23,
+      "title": "Economic Concepts for Business Analysis",
+      "summary": "Explain how interest rates and inflation affect valuation and financial statement analysis, and identify relevant macroeconomic indicators. Covers Gleim Study Unit 6.3.",
+      "gleim_unit": "6.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 24,
+      "title": "BAR Comprehensive Review: Putting It All Together",
+      "summary": "Synthesize key BAR concepts across all study units; apply multi-topic scenarios to exam-style questions; identify high-weight areas and common exam traps. Covers Gleim Study Unit 6.4.",
+      "gleim_unit": "6.4",
+      "coverage_type": "practice_breakdown"
+    }
+  ],
+  "voices": {
+    "host": {
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "name": "George",
+      "description": "Warm, curious guide"
+    },
+    "expert": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "name": "Matilda",
+      "description": "Knowledgeable CPA exam tutor",
+      "persona": "Professor Matilda Reyes, a CPA and former Big Four audit manager with 15 years of experience"
+    }
+  }
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOC 1 Engagements: ICFR-Relevant Controls — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_16/show_notes.html">← Ep. 16</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_18/show_notes.html">Ep. 18 →</a></nav>
+<h1>Episode 17 Cheat Sheet: SOC 1 Engagements — ICFR-Relevant Controls</h1>
+<h2>The Governing Standard — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Standard</td>
+  <td>Statement on Standards for Attestation Engagements (SSAE) 18</td>
+</tr>
+<tr>
+  <td>Codified as</td>
+  <td>AT-C Section 320</td>
+</tr>
+<tr>
+  <td>Full title</td>
+  <td><em>Reporting on an Examination of Controls at a Service Organization Relevant to User Entities' Internal Control Over Financial Reporting</em></td>
+</tr>
+<tr>
+  <td>Scope anchor</td>
+  <td>Internal Control over Financial Reporting (ICFR) — SOC 1's defining boundary</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> SOC <strong>1</strong> = <strong>1</strong> thing matters: ICFR (financial reporting controls). If you see &quot;1,&quot; think &quot;financials.&quot;</p>
+</blockquote>
+<h2>Type 1 vs. Type 2 — The Core Distinction</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Type 1</th>
+  <th>Type 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Opinion covers</td>
+  <td>Fair presentation of system description + suitable design</td>
+  <td>Fair presentation + suitable design + <strong>operating effectiveness</strong></td>
+</tr>
+<tr>
+  <td>Timeframe</td>
+  <td>Point in time (a specific date)</td>
+  <td>Period of time (typically 6-12 months)</td>
+</tr>
+<tr>
+  <td>Evidence strength</td>
+  <td>Weaker — &quot;looked right on paper&quot;</td>
+  <td>Stronger — &quot;actually worked over time&quot;</td>
+</tr>
+<tr>
+  <td>Exam signal words</td>
+  <td>&quot;as of,&quot; &quot;point in time&quot;</td>
+  <td>&quot;throughout the period,&quot; &quot;operated effectively&quot;</td>
+</tr>
+</tbody>
+</table>
+<h2>SOC 1 Three-Party Relationship</h2>
+<table>
+<thead>
+<tr>
+  <th>Party</th>
+  <th>Role</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Service Organization</td>
+  <td>Entity being examined</td>
+  <td>The <strong>vendor</strong></td>
+</tr>
+<tr>
+  <td>Service Auditor</td>
+  <td>Examines the vendor's controls</td>
+  <td>The vendor's <strong>CPA</strong></td>
+</tr>
+<tr>
+  <td>User Auditor</td>
+  <td>Audits the client's financial statements</td>
+  <td><strong>You</strong></td>
+</tr>
+<tr>
+  <td>User Entity</td>
+  <td>The client who outsourced the process</td>
+  <td>The <strong>client</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Complementary User Entity Controls (CUECs)</h2>
+<ul>
+<li>Controls the SOC 1 report assumes the <strong>user entity</strong> (not the service organization) has implemented</li>
+<li>Example: payroll processor assumes user entity reviews/approves payroll registers before submission</li>
+<li><strong>The SOC 1 report gives ZERO assurance over CUECs</strong></li>
+<li>Testing CUECs is <strong>always</strong> the user auditor's responsibility — never the service auditor's</li>
+</ul>
+<h2>User Auditor Reliance Checklist</h2>
+<ol>
+<li>Evaluate the service auditor's professional competence and independence</li>
+<li>Read the report and evaluate its <strong>scope</strong> (does it cover relevant controls?)</li>
+<li>Check the <strong>time period</strong> — does it align with the audit period?</li>
+<li>If there's a gap, consider a <strong>bridge letter (gap letter)</strong></li>
+<li>Identify and test <strong>CUECs</strong> at the user entity</li>
+<li>Consider <strong>subservice organizations</strong> — inclusive vs. carve-out method (full detail in Episode 20)</li>
+</ol>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;A clean SOC 1 report means no further procedures needed&quot;</strong> → WRONG. CUECs must still be tested</li>
+<li><strong>&quot;Type 1 gives the same evidence as Type 2&quot;</strong> → WRONG. Type 1 is design only; Type 2 adds operating effectiveness</li>
+<li><strong>&quot;SOC 1 covers security and availability&quot;</strong> → WRONG. That's SOC 2. SOC 1 = ICFR only</li>
+<li><strong>&quot;The report period never matters if it's a Type 2&quot;</strong> → WRONG. Always check period alignment; consider a bridge letter</li>
+<li><strong>&quot;CUECs are tested by the service auditor&quot;</strong> → WRONG. They're tested by the user auditor, at the user entity</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>SOC</td>
+  <td>Service Organization Control</td>
+</tr>
+<tr>
+  <td>SSAE</td>
+  <td>Statement on Standards for Attestation Engagements</td>
+</tr>
+<tr>
+  <td>AT-C</td>
+  <td>Attestation Standards — Clarified (codification prefix)</td>
+</tr>
+<tr>
+  <td>ICFR</td>
+  <td>Internal Control over Financial Reporting</td>
+</tr>
+<tr>
+  <td>CUEC</td>
+  <td>Complementary User Entity Control</td>
+</tr>
+<tr>
+  <td>AICPA</td>
+  <td>American Institute of Certified Public Accountants</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 5.1 MCQ Focus Areas</h2>
+<ol>
+<li>Type 1 vs. Type 2 report content — what each does and does not cover</li>
+<li>Identifying CUECs in a system description and whose job it is to test them</li>
+<li>The user auditor's reliance checklist — competence, scope, period, bridge letters</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bonds Payable and Long-Term Debt — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-far/episode_09/show_notes.html">← Ep. 9</a> <a href="https://idallasj.github.io/pke/oke/cpa-far/episode_11/show_notes.html">Ep. 11 →</a></nav>
+<h1>Episode 10 Cheat Sheet: Bonds Payable and Long-Term Debt</h1>
+<h2>The Two Rates — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Rate</th>
+  <th>Also Called</th>
+  <th>Determines</th>
+  <th>Changes Over Time?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Stated Rate</strong></td>
+  <td>Coupon / Nominal Rate</td>
+  <td>Actual cash interest paid</td>
+  <td>Never — fixed at issuance</td>
+</tr>
+<tr>
+  <td><strong>Market Rate</strong></td>
+  <td>Effective / Yield Rate</td>
+  <td>Discount rate for pricing AND expense recognition</td>
+  <td>Reflects rate at issuance; used throughout the bond's life for amortization</td>
+</tr>
+</tbody>
+</table>
+<h2>Bond Pricing Outcomes</h2>
+<table>
+<thead>
+<tr>
+  <th>Comparison</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Stated Rate = Market Rate</td>
+  <td>Issued at PAR (face value)</td>
+</tr>
+<tr>
+  <td>Stated Rate &lt; Market Rate</td>
+  <td>Issued at a DISCOUNT (below face value)</td>
+</tr>
+<tr>
+  <td>Stated Rate &gt; Market Rate</td>
+  <td>Issued at a PREMIUM (above face value)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;SAM&quot; backwards check — if Stated is below market, investors want a discount to boost their yield.</p>
+</blockquote>
+<h2>Worked Example: Bond Issuance Price Calculation</h2>
+<p><strong>Facts:</strong> $1,000,000 face value | 8% stated annual (4% semiannual) | 10% market annual (5% semiannual) | 5-year term | 10 semiannual periods</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Formula</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. PV of principal</td>
+  <td>$1,000,000 ÷ (1.05)^10</td>
+  <td>$613,913.25</td>
+</tr>
+<tr>
+  <td>2. PV of interest annuity</td>
+  <td>$40,000 × [(1 − (1.05)^-10) ÷ 0.05]</td>
+  <td>$308,869.40</td>
+</tr>
+<tr>
+  <td>3. Issuance price</td>
+  <td>Step 1 + Step 2</td>
+  <td><strong>$922,782.65</strong></td>
+</tr>
+<tr>
+  <td>4. Discount</td>
+  <td>$1,000,000 − $922,782.65</td>
+  <td><strong>$77,217.35</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Effective Interest Amortization Schedule</h2>
+<table>
+<thead>
+<tr>
+  <th>Period</th>
+  <th>Beginning Carrying Value</th>
+  <th>Cash Interest (4% × $1M)</th>
+  <th>Interest Expense (5% × Beg. Carrying)</th>
+  <th>Discount Amortized</th>
+  <th>Ending Carrying Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>$922,782.65</td>
+  <td>$40,000.00</td>
+  <td>$46,139.13</td>
+  <td>$6,139.13</td>
+  <td>$928,921.78</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>$928,921.78</td>
+  <td>$40,000.00</td>
+  <td>$46,446.09</td>
+  <td>$6,446.09</td>
+  <td>$935,367.87</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>$935,367.87</td>
+  <td>$40,000.00</td>
+  <td>$46,768.39</td>
+  <td>$6,768.39</td>
+  <td>$942,136.26</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>$942,136.26</td>
+  <td>$40,000.00</td>
+  <td>$47,106.81</td>
+  <td>$7,106.81</td>
+  <td>$949,243.07</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Pattern check:</strong> Discount bond → Interest Expense &gt; Cash Interest → Carrying Value grows toward $1,000,000 face value by maturity (period 10).
+<strong>Premium bond (mirror image):</strong> Interest Expense &lt; Cash Interest → Carrying Value shrinks toward face value.</p>
+</blockquote>
+<h2>Bond Issuance Costs (ASU 2015-03)</h2>
+<table>
+<thead>
+<tr>
+  <th>Old Treatment (pre-2015)</th>
+  <th>Current Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Deferred asset, amortized separately</td>
+  <td>Direct deduction from carrying amount of debt</td>
+</tr>
+<tr>
+  <td>Separate line item</td>
+  <td>Folded into effective interest calculation, like an additional discount</td>
+</tr>
+</tbody>
+</table>
+<h2>Early Extinguishment of Debt</h2>
+<table>
+<thead>
+<tr>
+  <th>Condition</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Reacquisition price &lt; Net carrying amount</td>
+  <td>GAIN</td>
+</tr>
+<tr>
+  <td>Reacquisition price &gt; Net carrying amount</td>
+  <td>LOSS</td>
+</tr>
+<tr>
+  <td>Classification</td>
+  <td>Recognized in current income — NOT an extraordinary item</td>
+</tr>
+</tbody>
+</table>
+<h2>Troubled Debt Restructuring vs. Ordinary Modification</h2>
+<table>
+<thead>
+<tr>
+  <th>Requirement</th>
+  <th>TDR (ASC 470-60)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Creditor concession</td>
+  <td>REQUIRED</td>
+</tr>
+<tr>
+  <td>Debtor financial difficulty</td>
+  <td>REQUIRED</td>
+</tr>
+<tr>
+  <td>Both must be present?</td>
+  <td>YES — missing either = ordinary modification</td>
+</tr>
+<tr>
+  <td>If ordinary modification</td>
+  <td>Apply the 10% cash flow test to determine extinguishment vs. modification accounting</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Discount bond cash flows at the stated rate&quot;</strong> → WRONG. Always discount at the MARKET rate</li>
+<li><strong>&quot;Cash interest paid changes each period&quot;</strong> → WRONG. Cash interest is flat (face × stated rate); only interest EXPENSE changes</li>
+<li><strong>&quot;Issuance costs are expensed immediately&quot;</strong> → WRONG. They reduce the carrying amount and amortize over the bond's life</li>
+<li><strong>&quot;Any debt modification is a TDR&quot;</strong> → WRONG. TDR requires BOTH a concession AND financial difficulty</li>
+<li><strong>&quot;Gain/loss on extinguishment is extraordinary&quot;</strong> → WRONG. Recognized in current income, not as an extraordinary item</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ASC</td>
+  <td>Accounting Standards Codification</td>
+</tr>
+<tr>
+  <td>ASU</td>
+  <td>Accounting Standards Update</td>
+</tr>
+<tr>
+  <td>FASB</td>
+  <td>Financial Accounting Standards Board</td>
+</tr>
+<tr>
+  <td>GAAP</td>
+  <td>Generally Accepted Accounting Principles</td>
+</tr>
+<tr>
+  <td>PV</td>
+  <td>Present Value</td>
+</tr>
+<tr>
+  <td>TDR</td>
+  <td>Troubled Debt Restructuring</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 3.2 MCQ Focus Areas</h2>
+<ol>
+<li>Classify bonds as premium, discount, or par given stated vs. market rate</li>
+<li>Build an effective interest amortization schedule and compute expense/amortization for a given period</li>
+<li>Calculate gain or loss on early extinguishment of debt</li>
+<li>Distinguish troubled debt restructuring from an ordinary modification using the concession + financial difficulty test</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

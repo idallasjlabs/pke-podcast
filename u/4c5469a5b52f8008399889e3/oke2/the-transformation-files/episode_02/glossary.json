@@ -1,0 +1,106 @@
+[
+  {
+    "term": "Entropy of fusion",
+    "symbol": "ΔS_f",
+    "units": "J/mol·K",
+    "technical_def": "The change in entropy per mole of substance when it transitions from liquid to solid at the equilibrium melting temperature T_m. Derived from the thermodynamic equilibrium condition ΔG = 0 at T_m, giving ΔS_f = L_f / T_m, where L_f is the molar latent heat of fusion.",
+    "layman_def": "A number that measures how much more 'ordered' a material becomes when it solidifies. Big number means the liquid was very disordered compared to the solid — a lot of ordering happens on freezing. Small number means the liquid and solid were already fairly similar.",
+    "examples": [
+      "Aluminum: ΔS_f = 11.4 J/mol·K — close to R, meaning Al liquid and solid are not very different in disorder",
+      "Silicon: ΔS_f = 27.5 J/mol·K — much larger than R, because silicon's covalent bond network is destroyed on melting and reformed on solidification",
+      "Bismuth: ΔS_f = 20.8 J/mol·K — intermediate, explaining its tendency toward hopper crystal formation",
+      "Water (ice): ΔS_f ≈ 22 J/mol·K — higher than simple metals, consistent with the directional hydrogen-bond network in ice crystals"
+    ]
+  },
+  {
+    "term": "Latent heat of fusion",
+    "symbol": "L_f",
+    "units": "J/mol (molar) or J/kg (gravimetric)",
+    "technical_def": "The enthalpy change per unit amount when a substance transitions between solid and liquid phases at constant temperature and pressure. Released on solidification, absorbed on melting. Used in two distinct unit systems: J/mol for thermodynamic calculations (ΔS_f) and J/kg for heat transfer calculations (solidification front heat balance).",
+    "layman_def": "The hidden energy stored in the difference between solid and liquid. When ice melts, it absorbs energy without changing temperature — that is latent heat. When water freezes, it releases that same energy as heat. It is why ponds freeze slowly on cold nights — the water releases enormous amounts of latent heat as it solidifies.",
+    "examples": [
+      "Aluminum: L_f = 10,670 J/mol = 398,000 J/kg — the energy released per kilogram when molten Al solidifies in a casting",
+      "Silicon: L_f = 46,440 J/mol — roughly 4× higher than Al per mole, reflecting silicon's stronger bonding",
+      "Water: L_f = 6,010 J/mol = 334,000 J/kg — ice packs work because this energy is absorbed from the food as ice melts",
+      "Steel (iron): L_f ≈ 13,800 J/mol = 247,000 J/kg — released as the shell solidifies in a continuous casting mold, heating the cooling water in the mold"
+    ]
+  },
+  {
+    "term": "Richard's Rule",
+    "symbol": "ΔS_f ≈ R",
+    "units": "J/mol·K",
+    "technical_def": "An empirical rule stating that the entropy of fusion for simple metals (FCC, BCC, HCP crystal structures) is approximately equal to the universal gas constant R = 8.314 J/mol·K. This holds because metallic bonding is non-directional — melting destroys only translational positional order, contributing approximately R of entropy per mole.",
+    "layman_def": "A rule of thumb that says: for ordinary metals like aluminum, copper, and iron, the 'ordering on solidification' is always about the same size — roughly equal to a fundamental physical constant R. Covalent materials like silicon break this rule because they have much more complex ordering to do when they solidify.",
+    "examples": [
+      "Aluminum: ΔS_f = 11.4 J/mol·K ≈ 1.37R — follows Richard's Rule as a simple FCC metal",
+      "Copper: ΔS_f ≈ 9.6 J/mol·K ≈ 1.15R — close to R, consistent with FCC close-packed structure",
+      "Iron (δ-BCC): ΔS_f ≈ 8.5 J/mol·K ≈ 1.02R — almost exactly R, textbook example of Richard's Rule",
+      "Silicon: ΔS_f = 27.5 J/mol·K = 3.31R — violates Richard's Rule; covalent bonding requires far more ordering on solidification"
+    ]
+  },
+  {
+    "term": "Jackson alpha factor",
+    "symbol": "α",
+    "units": "dimensionless",
+    "technical_def": "A dimensionless parameter defined as α = ΔS_f / R, where ΔS_f is the entropy of fusion and R is the universal gas constant. Originally derived by K.A. Jackson (1958) from a statistical mechanical model of the solid-liquid interface, where α represents the ratio of the energy cost of interface ordering to the entropic driving force for interface disorder. The critical threshold is α ≈ 2: below this value the interface is thermodynamically rough; above it the interface is faceted.",
+    "layman_def": "Think of alpha as a dial that controls how 'picky' the solid-liquid interface is. Low alpha (below 2): the interface is sloppy — atoms can land anywhere, growth goes in all directions, you get branching snowflake shapes. High alpha (above 2): the interface is very picky — atoms can only attach at special spots, growth is directional, you get flat geometric crystal faces. One number predicts the whole microstructure.",
+    "examples": [
+      "Aluminum: α = 1.37 → rough interface → dendritic solidification in all Al castings worldwide",
+      "Silicon: α = 3.31 → faceted interface → flat {111} faces on Czochralski-grown semiconductor wafers",
+      "Bismuth: α = 2.50 → borderline faceted → hopper crystals with stepped cubic faces, growable at home from a hot plate",
+      "Gallium: α = 2.21 → borderline faceted → unusual faceted droplets in gallium-based liquid metal electronics"
+    ]
+  },
+  {
+    "term": "Rough interface",
+    "symbol": "α < ~2",
+    "units": "N/A (morphological descriptor)",
+    "technical_def": "A solid-liquid interface in which the transition between solid and liquid occurs over multiple atomic layers, with a statistically disordered arrangement of atoms at the boundary. On a rough interface, essentially any site is energetically available for atomic attachment. Growth is isotropic (equal rate in all crystallographic directions), producing dendritic or equiaxed grain morphologies. Characteristic of materials with α < ~2.",
+    "layman_def": "Imagine the interface between the solid and liquid as a brick wall where some bricks are missing randomly — atoms can stick to any open spot, so growth happens equally fast in all directions. The result looks like a branching tree or snowflake rather than a flat surface.",
+    "examples": [
+      "Aluminum (α=1.37): classic rough interface — every Al casting shows dendritic microstructure with primary and secondary dendrite arms",
+      "Steel solidification: rough interface produces columnar dendrites that grow perpendicular to the mold wall in continuous casting",
+      "Copper welding: rough interface solidification in the weld pool produces characteristic columnar dendritic grains visible in weld metallography",
+      "Nickel superalloy casting: rough interface allows directional solidification into single-crystal turbine blades by thermal gradient control"
+    ]
+  },
+  {
+    "term": "Faceted interface",
+    "symbol": "α > ~2",
+    "units": "N/A (morphological descriptor)",
+    "technical_def": "A solid-liquid interface that is atomically flat at the equilibrium scale, with atoms attaching preferentially at surface steps and kinks (ledge-kink-site mechanism). Growth is strongly anisotropic — the rate depends heavily on crystallographic direction — because atoms cannot easily nucleate new atomic layers on a flat face. Results in geometric crystal faces and angular morphologies. Characteristic of materials with α > ~2.",
+    "layman_def": "Imagine the interface as a perfectly flat floor with only a few ramps along the edges where atoms can walk on. Atoms can only join the crystal at those ramps, so growth is slow and highly directional — you get flat faces, sharp corners, geometric shapes. Like building a pyramid one brick at a time where new layers can only start at the edges.",
+    "examples": [
+      "Silicon (α=3.31): flat {111} and {100} faces in Czochralski crystal growth — the physical basis of semiconductor wafer manufacturing",
+      "Bismuth (α=2.50): hopper crystals with characteristic stepped cubic faces — corners grow faster than face centers, leaving hollow staircase-like forms",
+      "Ice (α≈2.7): flat hexagonal prismatic faces in snowflakes — each snowflake face is a faceted interface, explaining the six-fold symmetry",
+      "Diamond (α>>2): cubic and octahedral faces in natural diamond crystals and CVD-grown diamond films — extremely faceted due to very strong covalent bonding"
+    ]
+  },
+  {
+    "term": "Temperature gradient",
+    "symbol": "G = dT/dx",
+    "units": "K/m or K/mm",
+    "technical_def": "The spatial derivative of temperature with respect to position in the solid at the solid-liquid interface, oriented in the direction of heat flow (away from the interface into the solid). In the context of solidification, G drives Fourier's law heat conduction: q = K_S · G [W/m²]. The heat balance at the solidification front requires K_S · G = ρ · L_f · v, linking the process parameters (v, ρ, L_f) to the required thermal field (G) via the material property K_S.",
+    "layman_def": "How steeply the temperature changes as you move away from the solidification front into the solid. Think of it as the slope of the temperature hill that the latent heat has to 'roll down' to escape from the interface. Steeper hill = more heat removed per second = can sustain a faster-moving solidification front.",
+    "examples": [
+      "Sand casting of aluminum: G ≈ 0.1–1 K/mm → slow heat removal → coarse dendrite arm spacing (100–500 µm) → lower fatigue strength",
+      "Directional solidification of Ni turbine blades: G ≈ 5–10 K/mm imposed by radiation baffle → controls grain orientation → enables single-crystal blades for high-temperature service",
+      "HW7 Q5 answer: G = 4,776 K/m = 4.78 K/mm for Al solidifying at 0.001 m/s — physically between sand casting and directional solidification",
+      "Laser powder bed fusion (metal 3D printing): G ≈ 10^4–10^6 K/mm at melt pool edge → ultra-fine solidification cells (sub-micron) and non-equilibrium solute trapping"
+    ]
+  },
+  {
+    "term": "Solidification velocity",
+    "symbol": "v",
+    "units": "m/s",
+    "technical_def": "The speed at which the solid-liquid interface advances into the liquid. Together with the temperature gradient G, it determines the solidification microstructure: the ratio G/v controls constitutional supercooling tendency, and v alone controls dendrite tip radius and arm spacing. Appears in the heat balance as the rate at which latent heat is generated per unit interface area: latent heat flux = ρ · L_f · v [W/m²].",
+    "layman_def": "How fast the freezing front is moving — like the speed at which ice is growing across a pond. Faster front means more latent heat released per second, which means you need a steeper temperature gradient in the solid to carry that heat away. Slow it down and you need less gradient — but you also get coarser microstructure.",
+    "examples": [
+      "HW7 Q5: v = 0.001 m/s = 1 mm/s — a realistic velocity for controlled laboratory directional solidification of aluminum",
+      "Continuous casting of steel: v ≈ 0.02–0.05 m/s for slab casting — the strand is withdrawn from the mold at this speed",
+      "Laser powder bed fusion: v can exceed 1 m/s at the melt pool edge — extremely rapid solidification producing non-equilibrium microstructures",
+      "Welding solidification: v ranges from ~0.001 to ~0.1 m/s depending on heat input and travel speed, controlling weld bead grain size"
+    ]
+  }
+]

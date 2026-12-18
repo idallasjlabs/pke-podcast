@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Network Fundamentals and Architecture</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<h1>Episode 6 Show Notes: Network Fundamentals and Architecture</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes walks through how networks move data and how they're secured. We cover the seven-layer Open Systems Interconnection (OSI) model and how security controls map to specific layers, the distinctions between Local Area Networks (LANs), Wide Area Networks (WANs), and Virtual Private Networks (VPNs), the difference between firewalls, Intrusion Detection Systems (IDS), and Intrusion Prevention Systems (IPS), and how network segmentation reduces the attack surface of critical systems.</p>
+<p><strong>Gleim Study Unit:</strong> 2.2 — Networks
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>The OSI model has seven layers:</strong> Physical, Data Link, Network, Transport, Session, Presentation, Application — mnemonic: &quot;Please Do Not Throw Sausage Pizza Away&quot;</li>
+<li><strong>Security controls map to specific OSI layers</strong> — firewalls typically at Network/Transport, encryption at Presentation, application attacks target Application</li>
+<li><strong>LAN, WAN, and VPN serve different purposes</strong> — LAN is small/local, WAN connects LANs over distance, VPN provides secure (encrypted) access over a public network</li>
+<li><strong>IDS detects and alerts (passive); IPS detects and blocks (active)</strong> — the single most commonly tested distinction in this unit</li>
+<li><strong>Network segmentation isolates critical systems</strong> — limiting lateral movement and reducing attack surface even if another segment is compromised</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>The OSI Model — Seven Layers</h3>
+<table>
+<thead>
+<tr>
+  <th>Layer #</th>
+  <th>Name</th>
+  <th>Function</th>
+  <th>Security Relevance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>7</td>
+  <td>Application</td>
+  <td>Interface applications use to access network services</td>
+  <td>Target of application-layer attacks (e.g., SQL injection)</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Presentation</td>
+  <td>Formatting, translation, encryption</td>
+  <td>Encryption often applied here</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Session</td>
+  <td>Manages sessions between devices</td>
+  <td>Session hijacking risks</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Transport</td>
+  <td>End-to-end communication (TCP/UDP)</td>
+  <td>Firewalls often filter here (ports)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Network</td>
+  <td>Routing, logical addressing (IP)</td>
+  <td>Firewalls often filter here (IP addresses)</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Data Link</td>
+  <td>Node-to-node transfer, MAC addresses</td>
+  <td>MAC spoofing risks</td>
+</tr>
+<tr>
+  <td>1</td>
+  <td>Physical</td>
+  <td>Raw bit transmission over physical media</td>
+  <td>Physical tampering/wiretapping risks</td>
+</tr>
+</tbody>
+</table>
+<h3>Network Types</h3>
+<table>
+<thead>
+<tr>
+  <th>Type</th>
+  <th>Scope</th>
+  <th>Typical Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>LAN (Local Area Network)</strong></td>
+  <td>Single building/campus</td>
+  <td>Office network</td>
+</tr>
+<tr>
+  <td><strong>WAN (Wide Area Network)</strong></td>
+  <td>Large geographic area</td>
+  <td>Connecting branch offices across cities/countries</td>
+</tr>
+<tr>
+  <td><strong>VPN (Virtual Private Network)</strong></td>
+  <td>Encrypted tunnel over a public network</td>
+  <td>Secure remote access; site-to-site or remote-access</td>
+</tr>
+</tbody>
+</table>
+<h3>Firewalls vs. IDS vs. IPS</h3>
+<table>
+<thead>
+<tr>
+  <th>Device</th>
+  <th>Function</th>
+  <th>Control Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Firewall</strong></td>
+  <td>Monitors/controls traffic based on security rules</td>
+  <td>Preventive (rule-based barrier)</td>
+</tr>
+<tr>
+  <td><strong>IDS (Intrusion Detection System)</strong></td>
+  <td>Monitors traffic, alerts on suspicious activity</td>
+  <td>Detective (passive)</td>
+</tr>
+<tr>
+  <td><strong>IPS (Intrusion Prevention System)</strong></td>
+  <td>Monitors traffic, actively blocks threats</td>
+  <td>Preventive (active)</td>
+</tr>
+</tbody>
+</table>
+<h3>Network Segmentation</h3>
+<p>Dividing a network into isolated segments (via firewalls or Virtual Local Area Networks — VLANs) so a breach in one segment doesn't automatically expose the entire network. Critical systems (e.g., payment processing, financial reporting) are isolated from general user traffic to reduce attack surface and limit lateral movement.</p>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>&quot;Blocked/prevented&quot; = IPS; &quot;flagged/alerted&quot; = IDS</strong> — the exam's favorite distinction in this unit</li>
+<li>Know the OSI layer order cold — &quot;Please Do Not Throw Sausage Pizza Away&quot; (Physical, Data Link, Network, Transport, Session, Presentation, Application)</li>
+<li>Site-to-site VPN connects two networks; remote-access VPN connects one user to a network — don't conflate them</li>
+<li>Signature-based automatic blocking = IPS, even if the scenario doesn't use the word &quot;IPS&quot; directly</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 2.2)</h2>
+<ol>
+<li>OSI model layer identification — matching a function to its layer</li>
+<li>LAN vs. WAN vs. VPN — use cases and defining characteristics</li>
+<li>IDS vs. IPS vs. firewall — detection, prevention, and traffic control distinctions</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/41/r1/final">NIST SP 800-41 Rev. 1: Guidelines on Firewalls and Firewall Policy</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/94/final">NIST SP 800-94: Guide to Intrusion Detection and Prevention Systems (IDPS)</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final">NIST SP 800-53 Rev. 5: Security and Privacy Controls (SC Family)</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — ISC</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 7:</strong> Cloud Service and Deployment Models — IaaS, PaaS, SaaS, and the shared responsibility model (Gleim SU 2.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_06/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_06/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_06/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 2.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

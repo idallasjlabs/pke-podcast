@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retrieval-Augmented Generation (RAG) — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<h1>Episode 4 Curriculum: "Retrieval-Augmented Generation (RAG)"</h1>
+
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Episodes 1-3: LLM fundamentals, prompt engineering, and function calling</li>
+<li>Understanding of JSON data structures and API interactions</li>
+<li>Basic familiarity with databases and search concepts</li>
+<li>Experience with text processing and file handling</li>
+<li>Understanding of the tool-use layer from Episode 3</li>
+</ul>
+
+<h2>Learning Objectives</h2>
+
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>Define</strong> RAG as a technique to ground LLM responses in external knowledge without retraining</li>
+<li><strong>List</strong> the seven steps of the RAG pipeline: ingest, chunk, embed, index, retrieve, augment, generate</li>
+<li><strong>Identify</strong> the difference between dense vectors (embeddings) and sparse vectors (keywords)</li>
+<li><strong>Recall</strong> that embedding models convert text into numerical vectors that capture semantic meaning</li>
+</ul>
+
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>Explain</strong> why RAG solves the knowledge cutoff and hallucination problems inherent in base LLMs</li>
+<li><strong>Describe</strong> how chunking strategies affect retrieval quality and generation accuracy</li>
+<li><strong>Summarize</strong> the trade-offs between vector search (semantic) and keyword search (lexical)</li>
+<li><strong>Paraphrase</strong> why RAG is preferred over fine-tuning for frequently changing factual knowledge</li>
+</ul>
+
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>Implement</strong> a basic RAG pipeline using open-source tools (embeddings + vector store + retrieval)</li>
+<li><strong>Configure</strong> chunking parameters (size, overlap, strategy) based on document characteristics</li>
+<li><strong>Execute</strong> hybrid search combining semantic similarity with keyword matching</li>
+<li><strong>Use</strong> evaluation metrics (precision, recall, faithfulness) to measure RAG system performance</li>
+</ul>
+
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>Compare</strong> fixed-size vs semantic chunking strategies for different document types</li>
+<li><strong>Evaluate</strong> when to choose vector databases vs traditional search engines for retrieval</li>
+<li><strong>Differentiate</strong> between RAG and fine-tuning based on use case requirements</li>
+<li><strong>Examine</strong> how retrieval quality impacts final generation accuracy</li>
+</ul>
+
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>Assess</strong> RAG system performance using precision, recall, and faithfulness metrics</li>
+<li><strong>Justify</strong> embedding model selection based on domain, language, and performance requirements</li>
+<li><strong>Critique</strong> chunking strategies that break semantic coherence or lose important context</li>
+</ul>
+
+<h3>Create (Synthesis)</h3>
+<ul>
+<li><strong>Design</strong> a RAG architecture that balances retrieval speed with answer quality</li>
+<li><strong>Construct</strong> evaluation frameworks to measure both retrieval and generation quality</li>
+<li><strong>Develop</strong> chunking strategies optimized for specific document types (code, legal, technical)</li>
+</ul>
+
+<h2>Episode Arc (20-25 minutes)</h2>
+
+<h3>Part 1: Hook - The Knowledge Problem (3-4 minutes)</h3>
+<p><strong>"Your LLM doesn't know your data"</strong></p>
+<ul>
+<li>Open with a concrete scenario: asking GPT-4 about your company's internal policies</li>
+<li>Demonstrate the knowledge cutoff problem with a real example</li>
+<li>Introduce RAG as the "knowledge layer" that sits between your data and the LLM</li>
+<li>Position RAG in the agentic stack: builds on tool use (Episode 3) to access external knowledge</li>
+</ul>
+
+<h3>Part 2: Foundation - RAG Pipeline Overview (5-6 minutes)</h3>
+<p><strong>"Seven steps from documents to answers"</strong></p>
+<ul>
+<li>Walk through the complete RAG pipeline with a concrete example</li>
+<li><strong>Ingest</strong>: Load documents (PDFs, web pages, databases)</li>
+<li><strong>Chunk</strong>: Break documents into searchable pieces</li>
+<li><strong>Embed</strong>: Convert chunks to numerical vectors using embedding models</li>
+<li><strong>Index</strong>: Store vectors in a searchable database</li>
+<li><strong>Retrieve</strong>: Find relevant chunks for a user query</li>
+<li><strong>Augment</strong>: Add retrieved context to the LLM prompt</li>
+<li><strong>Generate</strong>: Produce grounded, factual responses</li>
+<li>Connect to Episode 3: retrieval as a specialized "tool" the LLM can use</li>
+</ul>
+
+<h3>Part 3: Deep Dive - Chunking and Retrieval Strategies (8-10 minutes)</h3>
+<p><strong>"The art and science of breaking up text"</strong></p>
+
+<p><strong>Chunking Strategies:</strong></p>
+<pre><code class="language-python">
+# Fixed-size chunking (simple but crude)
+def fixed_chunk(text, chunk_size=512, overlap=50):
+    chunks = []
+    for i in range(0, len(text), chunk_size - overlap):
+        chunks.append(text[i:i + chunk_size])
+    return chunks
+
+# Semantic chunking (preserves meaning)
+def semantic_chunk(text, model="sentence-transformers/all-MiniLM-L6-v2"):
+    # Split by sentences, group by semantic similarity
+    # More complex but preserves context
+</code></pre>
+
+<p><strong>Embedding Models and Vector Stores:</strong></p>
+<ul>
+<li>OpenAI's text-embedding-ada-002 vs open-source alternatives (sentence-transformers)</li>
+<li>Vector databases: Chroma (local), Pinecone (managed), pgvector (PostgreSQL extension)</li>
+<li>Build vs Buy decision framework for vector storage</li>
+</ul>
+
+<p><strong>Retrieval Quality:</strong></p>
+<ul>
+<li>Precision vs recall trade-offs</li>
+<li>Hybrid search: combining semantic (vector) + lexical (keyword) search</li>
+<li>Re-ranking retrieved results for better relevance</li>
+</ul>
+
+<h3>Part 4: Application - RAG vs Fine-Tuning Decision Framework (4-5 minutes)</h3>
+<p><strong>"When to retrieve vs when to retrain"</strong></p>
+
+<pre><code>
+Decision Tree:
+├── Need new FACTS? → RAG
+├── Need new BEHAVIOR? → Fine-tuning  
+├── Data changes frequently? → RAG
+├── Latency critical? → Fine-tuning
+└── Need both facts + behavior? → Hybrid approach
+</code></pre>
+
+<p><strong>Concrete Examples:</strong></p>
+<ul>
+<li>Customer support chatbot with product docs → RAG</li>
+<li>Code assistant that follows company style → Fine-tuning</li>
+<li>Legal document analysis with current regulations → RAG</li>
+<li>Creative writing in specific voice/tone → Fine-tuning</li>
+</ul>
+
+<p><strong>Cost and Complexity Analysis:</strong></p>
+<ul>
+<li>RAG: Higher inference cost, lower training cost, real-time updates</li>
+<li>Fine-tuning: Higher training cost, lower inference cost, static knowledge</li>
+</ul>
+
+<h3>Part 5: Synthesis - Building Production RAG Systems (3-4 minutes)</h3>
+<p><strong>"From prototype to production"</strong></p>
+<ul>
+<li>Evaluation metrics that matter: faithfulness, answer relevancy, retrieval precision</li>
+<li>Common failure modes: poor chunking, irrelevant retrieval, context overflow</li>
+<li>Monitoring and debugging RAG systems in production</li>
+<li>Preview Episode 5: How agents orchestrate multiple RAG queries and tools</li>
+</ul>
+
+<h2>Key Concepts</h2>
+
+<ol>
+<li><strong>Retrieval-Augmented Generation (RAG)</strong>: Technique that enhances LLM responses by retrieving relevant information from external knowledge sources</li>
+<li><strong>Chunking</strong>: Process of breaking documents into smaller, searchable segments while preserving semantic meaning</li>
+<li><strong>Embedding Model</strong>: Neural network that converts text into dense numerical vectors capturing semantic relationships</li>
+<li><strong>Vector Database</strong>: Specialized database optimized for storing and searching high-dimensional embedding vectors</li>
+<li><strong>Semantic Search</strong>: Information retrieval based on meaning and context rather than exact keyword matching</li>
+<li><strong>Hybrid Search</strong>: Combination of semantic (vector) and lexical (keyword) search for improved retrieval accuracy</li>
+<li><strong>Faithfulness</strong>: Metric measuring whether generated answers actually use and accurately reflect retrieved context</li>
+<li><strong>Context Window</strong>: Maximum amount of text (in tokens) an LLM can process in a single request, limiting RAG context size</li>
+</ol>
+
+<h2>Stack Connection</h2>
+
+<p>RAG represents the <strong>Knowledge Layer</strong> in our agentic stack:</p>
+
+<pre><code>
+Episode 4: Knowledge Layer (RAG)
+├── Retrieves relevant information from external sources
+├── Grounds LLM responses in factual data
+└── Builds on Episodes 1-3: LLM fundamentals + prompting + tool use
+
+Previous Layers:
+├── Episode 3: Action Layer (Function Calling)
+├── Episode 2: Reasoning Layer (Prompt Engineering)  
+└── Episode 1: Foundation Layer (LLM Fundamentals)
+</code></pre>
+
+<h2>Practical Examples</h2>
+
+<h3>Basic RAG Implementation</h3>
+<pre><code class="language-python">
+# Simple RAG pipeline using open-source tools
+from sentence_transformers import SentenceTransformer
+import chromadb
+import openai
+
+# 1. Embed and index documents
+model = SentenceTransformer('all-MiniLM-L6-v2')
+client = chromadb.Client()
+collection = client.create_collection("docs")
+
+# 2. Retrieve relevant context
+def retrieve(query, top_k=3):
+    query_embedding = model.encode([query])
+    results = collection.query(
+        query_embeddings=query_embedding,
+        n_results=top_k
+    )
+    return results['documents'][0]
+
+# 3. Augment prompt with context
+def rag_query(question):
+    context = retrieve(question)
+    prompt = f"""
+    Context: {context}
+    
+    Question: {question}
+    
+    Answer based only on the provided context:
+    """
+    return openai.chat.completions.create(
+        model="gpt-3.5-turbo",
+        messages=[{"role": "user", "content": prompt}]
+    )
+</code></pre>
+
+<h3>Chunking Strategy Comparison</h3>
+<pre><code class="language-python">
+# Document-structure aware chunking for technical docs
+def structure_aware_chunk(markdown_text):
+    chunks = []
+    current_section = ""
+    
+    for line in markdown_text.split('\n'):
+        if line.startswith('#'):  # New section
+            if current_section:
+                chunks.append(current_section.strip())
+            current_section = line + '\n'
+        else:
+            current_section += line + '\n'
+    
+    return chunks
+</code></pre>
+
+<h2>Free Resources</h2>
+
+<ol>
+<li><strong>LangChain RAG Tutorial</strong>: <a href="https://python.langchain.com/docs/use_cases/question_answering/">https://python.langchain.com/docs/use_cases/question_answering/</a> - Comprehensive guide to building RAG systems with open-source tools</li>
+<li><strong>Chroma Vector Database Documentation</strong>: <a href="https://docs.trychroma.com/">https://docs.trychroma.com/</a> - Open-source vector database with Python integration and local deployment options</li>
+<li><strong>Sentence Transformers Documentation</strong>: <a href="https://www.sbert.net/">https://www.sbert.net/</a> - Open-source embedding models for semantic search and similarity tasks</li>
+<li><strong>OpenAI Embeddings Guide</strong>: <a href="https://platform.openai.com/docs/guides/embeddings">https://platform.openai.com/docs/guides/embeddings</a> - Official documentation for OpenAI's embedding models and best practices</li>
+<li><strong>RAG Evaluation Framework (RAGAS)</strong>: <a href="https://docs.ragas.io/">https://docs.ragas.io/</a> - Open-source framework for evaluating RAG system performance with metrics like faithfulness and answer relevancy</li>
+</ol>
+
+<h2>Success Metrics</h2>
+
+<p>By the end of this episode, listeners should be able to:</p>
+<ul>
+<li>Implement a basic RAG pipeline using free, open-source tools</li>
+<li>Choose appropriate chunking strategies based on document characteristics</li>
+<li>Evaluate RAG system performance using precision, recall, and faithfulness metrics</li>
+<li>Make informed Build vs Buy decisions for vector storage and embedding models</li>
+<li>Debug common RAG failures like poor retrieval or context overflow</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

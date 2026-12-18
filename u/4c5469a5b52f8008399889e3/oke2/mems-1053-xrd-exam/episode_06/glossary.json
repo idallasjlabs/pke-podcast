@@ -1,0 +1,134 @@
+[
+  {
+    "term": "icdd",
+    "display": "ICDD (International Centre for Diffraction Data)",
+    "technical_def": "The international organization that maintains the Powder Diffraction File (PDF) database, containing over 384,000 reference X-ray diffraction patterns. Each entry (PDF card) provides a material's chemical formula, crystal system, lattice parameters, and a complete list of 2theta peak positions with relative intensities (I/I0). The ICDD database is the primary tool for phase identification in powder XRD.",
+    "layman_def": "The FBI fingerprint database for crystals. Every known material has a unique diffraction pattern filed in the ICDD database. When you get an unknown powder XRD pattern, you search this database to identify what material you have — just like running a fingerprint through a criminal database.",
+    "examples": [
+      "Failure analysis of a corroded turbine blade: XRD pattern matched to ICDD card for Fe2O3 (hematite), confirming high-temperature oxidation as the failure mechanism",
+      "Pharmaceutical quality control: confirming that aspirin crystallized in Form I (the stable polymorph) by matching its XRD pattern to the corresponding ICDD entry",
+      "Geological survey: unknown mineral identified as pyrite (FeS2) by matching its cubic diffraction pattern to ICDD card #42-1340",
+      "Cement chemistry: quantitative phase analysis of Portland cement clinker using Rietveld refinement against multiple ICDD reference patterns simultaneously"
+    ]
+  },
+  {
+    "term": "pdf_card",
+    "display": "PDF Card (Powder Diffraction File Card)",
+    "technical_def": "A single entry in the ICDD database containing the complete diffraction fingerprint of one material. Each card lists the material name, chemical formula, crystal system, space group, lattice parameters (a, b, c, alpha, beta, gamma), and a table of 2theta peak positions with their relative intensities I/I0 (strongest peak normalized to 100). Originally printed on physical index cards; now electronic records in the PDF-4+ database.",
+    "layman_def": "A recipe card for a crystal. It tells you exactly where every diffraction peak should appear and how strong each peak should be. If your unknown pattern matches a card, you have identified your material.",
+    "examples": [
+      "PDF card for copper (Cu): cubic cF, a = 3.6149 A, strongest peak at 2theta = 43.30 deg (111), I/I0 = 100",
+      "PDF card for pyrite (FeS2): cubic cP, a = 5.418 A, with characteristic peak positions distinguishing it from marcasite (orthorhombic FeS2)",
+      "PDF card for silicon: cubic cF (diamond), a = 5.4309 A, used as a standard reference material for instrument calibration",
+      "PDF card for NaCl: cubic cF (rock salt), a = 5.6402 A, all-odd and all-even hkl reflections present due to f_Na != f_Cl"
+    ]
+  },
+  {
+    "term": "phase_identification",
+    "display": "Phase Identification (Search/Match)",
+    "technical_def": "The procedure of identifying an unknown crystalline material by measuring its powder XRD pattern and comparing the peak positions and relative intensities against the ICDD database. The search/match algorithm ranks candidate phases by how well their reference patterns match the measured data. Modern software (e.g., Jade, HighScore, EVA) automates this, but the principle is manual comparison of d-spacings and intensities.",
+    "layman_def": "Crystal detective work. You measure the diffraction pattern of your mystery sample, then flip through the ICDD database looking for materials that produce the same pattern. When the peaks line up, you have your match.",
+    "examples": [
+      "Identifying corrosion products on a steel pipe: the XRD pattern matches Fe3O4 (magnetite) rather than Fe2O3 (hematite), indicating a low-oxygen corrosion environment",
+      "Confirming the identity of a drug substance before tableting: search/match confirms the correct polymorph",
+      "Identifying the mineral composition of a moon rock returned by Apollo missions: multiple phases identified by decomposing the composite pattern",
+      "Quality control of ceramic powders: verifying that alumina (Al2O3) is in the alpha phase (corundum) rather than gamma phase before sintering"
+    ]
+  },
+  {
+    "term": "scherrer_equation",
+    "display": "Scherrer Equation",
+    "technical_def": "B_t = 0.9 lambda / (t cos theta). Relates the full width at half maximum (FWHM) of a diffraction peak to the crystallite size t (coherent scattering domain size). B_t must be in radians. The constant 0.9 is the Scherrer shape factor for approximately spherical crystallites. Valid for crystallite sizes ~5-200 nm. Above 200 nm, instrumental broadening dominates. Named after Paul Scherrer (1918).",
+    "layman_def": "A formula that tells you how tiny your crystals are by measuring how wide the XRD peaks are. Tiny crystals make broad peaks; big crystals make sharp peaks. The wider the peak, the smaller the crystal.",
+    "examples": [
+      "Ball-milled iron powder: FWHM of (110) peak = 0.8 deg = 0.0140 rad at 2theta = 44.67 deg, giving t = 0.9 x 1.5418 / (0.0140 x cos(22.34)) = ~11 nm",
+      "Platinum nanoparticle catalyst: Scherrer analysis of the (111) peak gives t = 3.5 nm, consistent with TEM images showing ~4 nm particles",
+      "Thin film TiN coating: broad (200) peak indicates columnar crystallites of ~15 nm diameter",
+      "Pharmaceutical nanocrystal drug formulation: Scherrer size of 80 nm confirms successful nano-milling"
+    ]
+  },
+  {
+    "term": "fwhm",
+    "display": "FWHM (Full Width at Half Maximum)",
+    "technical_def": "The width of a diffraction peak measured at half its maximum intensity, typically reported in degrees 2theta or radians. FWHM is the standard measure of peak breadth used in the Scherrer equation and Williamson-Hall analysis. Total observed FWHM includes contributions from instrumental resolution, crystallite size, and microstrain. Instrumental broadening must be subtracted (typically in quadrature) before size/strain analysis.",
+    "layman_def": "How fat a peak is halfway up. Draw a horizontal line at half the peak height and measure how wide the peak is at that level. Fatter peaks mean smaller crystals or more strain.",
+    "examples": [
+      "NIST SRM 660b (LaB6) standard: FWHM values represent pure instrumental broadening at each 2theta position",
+      "Heavily deformed copper after cold rolling: FWHM increases from 0.10 deg to 0.35 deg due to dislocations introducing microstrain",
+      "Annealed silicon powder: FWHM approaches the instrument limit (~0.06 deg), indicating large strain-free crystallites",
+      "Nanocrystalline ceria (CeO2): FWHM of 1.5 deg at (111) peak indicates crystallites of ~6 nm"
+    ]
+  },
+  {
+    "term": "crystallite_size",
+    "display": "Crystallite Size (Coherent Scattering Domain)",
+    "technical_def": "The linear dimension of a single, coherently diffracting volume within a polycrystalline material. All unit cells within one crystallite are in perfect or near-perfect alignment, so they scatter X-rays coherently. Crystallite size t is measured by the Scherrer equation from peak broadening. Crystallite size is NOT equivalent to grain size: a single metallographic grain may contain multiple crystallites separated by low-angle boundaries, twin boundaries, or stacking faults.",
+    "layman_def": "The size of one tiny perfect-crystal block inside a bigger grain. A grain you see under the microscope might actually be made of many smaller crystallites that are slightly tilted relative to each other. The Scherrer equation measures these smaller blocks, not the whole grain.",
+    "examples": [
+      "A 10 um grain of cold-worked copper may contain crystallites of only 50-100 nm due to dislocation cell walls subdividing the grain",
+      "A single-crystal silicon wafer: crystallite size = wafer size (centimeters), far above the Scherrer detection limit",
+      "Nanocrystalline nickel from electrodeposition: grain size ~ crystallite size ~ 20 nm because grains are too small to contain substructure",
+      "Ball-milled tungsten carbide: crystallite size from Scherrer is 8 nm; TEM shows grains of 10-15 nm with occasional twins"
+    ]
+  },
+  {
+    "term": "grain_size_vs_crystallite_size",
+    "display": "Grain Size vs. Crystallite Size",
+    "technical_def": "Grain size is the dimension of a region bounded by high-angle grain boundaries, measured by optical or electron microscopy (e.g., EBSD, TEM). Crystallite size is the dimension of a coherently diffracting domain, measured by X-ray peak broadening (Scherrer equation). For well-annealed, defect-free materials, they may be equal. For deformed or nanostructured materials, crystallite size is typically smaller than grain size because intragranular defects (dislocations, twins, stacking faults) break coherence.",
+    "layman_def": "Grain size is what you see under the microscope. Crystallite size is what X-rays measure. They are often different. A big grain can contain many tiny crystallites, like a jigsaw puzzle that looks like one piece from far away but is actually many pieces slightly misaligned.",
+    "examples": [
+      "Cold-rolled steel: grain size ~20 um (optical microscopy), crystallite size ~100 nm (Scherrer) due to dislocation cell structure",
+      "Annealed gold foil: grain size ~50 um (EBSD), crystallite size >200 nm (too large for Scherrer, peaks are instrument-limited)",
+      "Severe plastic deformation (ECAP) of aluminum: grain and crystallite sizes converge to ~200-500 nm",
+      "Electrodeposited nanocrystalline cobalt: grain and crystallite sizes both ~15 nm because grains are too small for substructure"
+    ]
+  },
+  {
+    "term": "microstrain",
+    "display": "Microstrain",
+    "technical_def": "Non-uniform (heterogeneous) strain within a crystal caused by lattice defects such as dislocations, point defect clusters, vacancies, and stacking faults. Microstrain epsilon = delta_d/d represents the local fractional variation in interplanar spacing. Unlike macrostrain (which shifts peak position uniformly), microstrain broadens peaks because different regions of the crystal have slightly different d-spacings and therefore diffract at slightly different angles. Strain broadening follows B_epsilon = 4 epsilon tan(theta).",
+    "layman_def": "The crystal lattice is not perfectly uniform everywhere. Some spots are slightly squished, others slightly stretched, because of defects like dislocations. This variation in spacing makes the diffraction peaks wider — like a choir where some singers are slightly off-pitch.",
+    "examples": [
+      "Cold-worked copper: dislocation density ~10^15 /m^2 creates microstrain epsilon ~ 2 x 10^-3, broadening peaks by ~0.3 deg at 2theta = 75 deg",
+      "Shot-peened steel surface: compressive residual stress plus microstrain from plastic deformation both broaden XRD peaks",
+      "Ion-implanted silicon: implantation damage creates point defects and microstrain in the near-surface region, broadening the (400) reflection",
+      "Rapidly solidified metallic glass partially crystallized: nanocrystals nucleating in the amorphous matrix have high microstrain from lattice mismatch with the surrounding glass"
+    ]
+  },
+  {
+    "term": "williamson_hall_plot",
+    "display": "Williamson-Hall Plot",
+    "technical_def": "A graphical method to separate crystallite size and microstrain contributions to XRD peak broadening. Based on the equation B cos(theta) = 0.9 lambda/t + 4 epsilon sin(theta). Plotting B cos(theta) vs. sin(theta) for multiple peaks yields a straight line whose y-intercept gives the crystallite size t (via 0.9 lambda / intercept) and whose slope gives the microstrain epsilon (via slope / 4). Assumes isotropic size and strain. Named after Williamson & Hall (1953).",
+    "layman_def": "A graph that separates two causes of peak broadening. You plot data from several peaks and draw a line through them. Where the line hits the y-axis tells you the crystal size. How steeply the line rises tells you how much strain is in the crystal. One graph, two answers.",
+    "examples": [
+      "Ball-milled iron: Williamson-Hall plot shows intercept giving t = 12 nm and slope giving epsilon = 0.003, both consistent with severe plastic deformation",
+      "Annealed copper standard: nearly flat line (slope ~ 0), confirming no significant microstrain; intercept gives t > 200 nm (instrument-limited)",
+      "Sputter-deposited TiN film: positive slope indicates significant compressive microstrain from the deposition process; intercept gives columnar crystallite size of 25 nm",
+      "Battery cathode material (LiFePO4): Williamson-Hall analysis after cycling shows increased microstrain from repeated lithium insertion/extraction"
+    ]
+  },
+  {
+    "term": "thermal_expansion",
+    "display": "Thermal Expansion (Effect on XRD Peak Position)",
+    "technical_def": "The increase in lattice parameters and d-spacings when a material is heated, described by the linear coefficient of thermal expansion alpha_L = (1/L)(dL/dT) with units K^-1. In XRD, thermal expansion shifts peak positions to lower 2theta (larger d requires smaller diffraction angle via Bragg's Law). The peak shift is delta(2theta) = -2 alpha_L delta_T tan(theta) in radians. High-angle peaks shift more than low-angle peaks because of the tan(theta) dependence.",
+    "layman_def": "When you heat a crystal, the atoms spread apart. The lattice parameter gets bigger. Bigger spacing means X-rays diffract at a smaller angle. So all the peaks slide to the left on the diffractogram. The hotter you go, the further left they slide.",
+    "examples": [
+      "Aluminum heated from 293 K to 800 K: the (220) peak shifts from 65.16 deg to 64.31 deg 2theta, a shift of -0.85 deg",
+      "In-situ XRD of steel: tracking the BCC-to-FCC phase transformation by monitoring peak positions and intensities as temperature increases through the austenite transformation",
+      "Thermal barrier coating characterization: measuring thermal expansion mismatch between yttria-stabilized zirconia coating and Ni-superalloy substrate",
+      "Negative thermal expansion in ZrW2O8: peaks shift to HIGHER 2theta upon heating because the lattice actually contracts — one of the rare exceptions"
+    ]
+  },
+  {
+    "term": "debye_scherrer_camera",
+    "display": "Debye-Scherrer Camera",
+    "technical_def": "A powder diffraction instrument in which a thin cylindrical sample is placed at the center of a cylindrical film strip. Monochromatic X-rays enter through a collimator, diffract from the randomly oriented crystallites, and expose the film at positions corresponding to 2theta angles. The developed film shows pairs of arcs whose positions give d-spacings via Bragg's Law and whose widths give information about crystallite size (via the Scherrer equation). Largely superseded by modern diffractometers but important historically and conceptually.",
+    "layman_def": "An old-school XRD setup where you wrap photographic film in a circle around your powdered sample. X-rays hit the powder, diffract in all directions, and leave curved lines on the film. Each line corresponds to a set of crystal planes. It is the ancestor of the modern powder diffractometer.",
+    "examples": [
+      "Original crystallite size measurements by Scherrer (1918) were made using a Debye-Scherrer camera — peak width on the film gave crystallite size",
+      "Geology field labs: Debye-Scherrer cameras were portable enough for mineral identification in remote field stations before digital diffractometers existed",
+      "Teaching labs: still used in some universities because the physical film makes the connection between diffraction geometry and peak position tangible",
+      "Historical: the Debye-Scherrer method was one of the first techniques to determine crystal structures of simple metals and salts"
+    ]
+  }
+]

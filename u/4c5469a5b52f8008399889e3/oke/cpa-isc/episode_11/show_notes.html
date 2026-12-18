@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Segregation of Duties in IT Environments</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_10/show_notes.html">← Ep. 10</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_12/show_notes.html">Ep. 12 →</a></nav>
+<h1>Episode 11 Show Notes: Segregation of Duties in IT Environments</h1>
+<h2>Episode Summary</h2>
+<p>In this reinforcement episode, Professor Matilda Reyes threads together the access concepts from Episode 9 (IT General Controls) and the application-control concepts from Episode 10 (Input, Processing, and Output Controls) through the lens of segregation of duties (SoD). We cover the classic IT incompatible-role triad, toxic access combinations, compensating controls for small IT shops, and how role-based access control (RBAC) makes SoD auditable — with two full CPA exam-style MCQ walkthroughs.</p>
+<p><strong>Gleim Study Unit:</strong> 3.3 — Segregation of Duties
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)
+<strong>Coverage Type:</strong> Reinforcement (builds on Episodes 9 and 10)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>The classic IT incompatible-role triad:</strong> systems development/programming, computer operations, and security administration — no one person should hold all three</li>
+<li><strong>This maps directly to the transaction-cycle SoD triad:</strong> authorization, custody, and recordkeeping — same fraud-triangle logic, different assets</li>
+<li><strong>Toxic combinations are pairings, not single rights:</strong> e.g., create-vendor + approve-payment, or modify-access + approve-own-access</li>
+<li><strong>Compensating controls address residual risk when full SoD isn't achievable:</strong> supervisory review, logging with independent review, exception reports, restricted emergency (&quot;break glass&quot;) access, job rotation, mandatory vacation, independent reconciliation</li>
+<li><strong>Role-based access control (RBAC) enforces SoD at the design level</strong> and makes it auditable — auditors review role definitions instead of every individual's accumulated access</li>
+<li><strong>Periodic access recertification (Episode 9) verifies RBAC assignments stay correct over time</strong> — RBAC is the design control; recertification is the operating-effectiveness check</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>The IT Incompatible-Role Triad</h3>
+<ul>
+<li><strong>Systems Development/Programming</strong> — writes and modifies application code</li>
+<li><strong>Computer Operations</strong> — runs production processing, batch jobs, job scheduling</li>
+<li><strong>Security Administration/Access Control</strong> — grants and administers access rights</li>
+</ul>
+<p>A single person holding all three could write malicious or erroneous code, deploy it unsupervised, and cover their tracks by altering logs or access — no independent party is ever in the loop.</p>
+<h3>Incompatible Combinations and Their Risks</h3>
+<table>
+<thead>
+<tr>
+  <th>Combination</th>
+  <th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Programmer + unsupervised production deployment access</td>
+  <td>Malicious/erroneous code deployed with no independent review</td>
+</tr>
+<tr>
+  <td>Create/modify vendor master file + approve vendor payments</td>
+  <td>Fictitious vendor fraud</td>
+</tr>
+<tr>
+  <td>Modify user access rights + approve own access requests</td>
+  <td>Defeats the access provisioning workflow entirely (self-approval)</td>
+</tr>
+<tr>
+  <td>Initiate/authorize a transaction + modify the code that processes it</td>
+  <td>Toxic combination — transaction-cycle SoD violated via code access</td>
+</tr>
+<tr>
+  <td>DBA with unrestricted, unmonitored direct data-change access</td>
+  <td>Bypasses application controls (edit checks, three-way match) — requires compensating controls, not automatically toxic</td>
+</tr>
+</tbody>
+</table>
+<h3>SoD Roles vs. Compensating Controls</h3>
+<table>
+<thead>
+<tr>
+  <th>When SoD Can't Be Fully Achieved</th>
+  <th>Compensating Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>One person develops and deploys code</td>
+  <td>Independent supervisory review/approval before deployment</td>
+</tr>
+<tr>
+  <td>Broad DBA access</td>
+  <td>Logging + independent log review</td>
+</tr>
+<tr>
+  <td>Limited IT headcount</td>
+  <td>Exception reports reviewed by an independent party</td>
+</tr>
+<tr>
+  <td>Emergency/urgent changes needed</td>
+  <td>Restricted &quot;break glass&quot; access with mandatory after-the-fact review</td>
+</tr>
+<tr>
+  <td>Long-tenured single role holder</td>
+  <td>Mandatory job rotation</td>
+</tr>
+<tr>
+  <td>Ongoing fraud concealment risk</td>
+  <td>Mandatory vacation policy</td>
+</tr>
+<tr>
+  <td>Unverified output accuracy</td>
+  <td>Independent reconciliation</td>
+</tr>
+</tbody>
+</table>
+<h3>Role-Based Access Control (RBAC)</h3>
+<p>Access rights are assigned to defined roles matching job function; individuals are assigned to roles rather than accumulating discretionary, ad hoc permissions. This makes SoD auditable — auditors can review role definitions for conflicting permissions instead of auditing every individual's access history. Periodic access recertification (Episode 9) is the follow-up control that confirms role assignments remain appropriate over time.</p>
+<h2>Exam Tips</h2>
+<ul>
+<li>If a scenario describes one person who can write code AND deploy it AND control access — that's the toxic triad</li>
+<li>Don't assume every IT role overlap is automatically a deficiency — look for a genuine compensating control before concluding there's a material weakness</li>
+<li>Small company size does not excuse the auditor from looking for a compensating control — it just changes what that control looks like</li>
+<li>DBA broad access is a risk requiring compensating controls, not automatically a toxic combination</li>
+<li>RBAC question stems usually test whether you understand access is bound to roles, not individuals</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 3.3)</h2>
+<ol>
+<li>Identifying incompatible IT role combinations</li>
+<li>Compensating controls for unavoidable SoD conflicts</li>
+<li>Toxic combinations of access rights</li>
+<li>RBAC application and its connection to periodic access recertification</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 315: Understanding the Entity and Its Environment and Assessing the Risks of Material Misstatement</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201">PCAOB Auditing Standard AS 2201: An Audit of Internal Control Over Financial Reporting</a></li>
+<li><a href="https://www.isaca.org/resources/cobit">COBIT 2019 Framework Overview — ISACA</a></li>
+<li><a href="https://www.isaca.org/resources/isaca-journal">ISACA — Segregation of Duties Control Matrix Guidance</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — ISC Section</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 12:</strong> Testing IT Controls — Design vs. Operating Effectiveness. How auditors test the controls built in Episodes 9-11, and how control deficiencies are classified (Gleim SU 3.4).</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_11/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_11/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_11/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.3</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

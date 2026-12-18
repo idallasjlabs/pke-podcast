@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Government-Wide vs. Fund Financial Statements: Advanced Reconciliation — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_16/show_notes.html">← Ep. 16</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_18/show_notes.html">Ep. 18 →</a></nav>
+<h1>Episode 17 Cheat Sheet: Government-Wide vs. Fund Financial Statements — Advanced Reconciliation</h1>
+<h2>The Basic Reconciliation Items (Prerequisite — Know Before Today)</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Item</th>
+  <th>Direction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Capital assets, net of accumulated depreciation</td>
+  <td><strong>Add</strong></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Long-term liabilities (bonds, compensated absences, net pension liability)</td>
+  <td><strong>Subtract</strong></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Capital outlay expenditures vs. depreciation expense</td>
+  <td>Add back capital outlay / subtract depreciation</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Bond issuance proceeds (Other Financing Source at fund level)</td>
+  <td><strong>Subtract</strong></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Principal repayment on long-term debt</td>
+  <td><strong>Add back</strong></td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Revenue earned (full accrual) but not &quot;available&quot; at fund level</td>
+  <td><strong>Add back</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>If any of these six feel unfamiliar, that's introductory material — review it before layering on today's advanced content.</p>
+</blockquote>
+<h2>NEW at the Advanced Level: Internal Service Fund Adjustment</h2>
+<table>
+<thead>
+<tr>
+  <th>Concept</th>
+  <th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Which column?</td>
+  <td>Rolls into <strong>governmental activities</strong> if it predominantly serves governmental departments (business-type activities if it predominantly serves enterprise funds)</td>
+</tr>
+<tr>
+  <td>Elimination</td>
+  <td>Internal billings between the internal service fund and the governmental funds it serves are <strong>eliminated</strong> to avoid double-counting</td>
+</tr>
+<tr>
+  <td>&quot;Profit&quot; adjustment</td>
+  <td>If internal service fund charged <strong>above cost</strong> → adjustment removes the overstatement of governmental fund expenditures</td>
+</tr>
+<tr>
+  <td>&quot;Loss&quot; adjustment</td>
+  <td>If internal service fund charged <strong>below cost</strong> → adjustment increases governmental activities expense to reflect true cost</td>
+</tr>
+<tr>
+  <td>Reconciliation line</td>
+  <td>Internal service fund <strong>net income/loss</strong> typically layers into governmental activities net position as its own item</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory cue:</strong> Internal service funds are &quot;already dressed&quot; (full accrual) but still need to be &quot;seated at the right table&quot; (eliminate double-billing, true-up the markup).</p>
+</blockquote>
+<h2>GASB Statement No. 34 Major Fund Tests</h2>
+<h3>The Two-Test Rule (BOTH Required)</h3>
+<table>
+<thead>
+<tr>
+  <th>Test</th>
+  <th>Threshold</th>
+  <th>Measured Against</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>10% test</strong></td>
+  <td>Fund ≥ 10%</td>
+  <td>Total of its OWN category (all governmental funds, or all enterprise funds)</td>
+</tr>
+<tr>
+  <td><strong>5% test</strong></td>
+  <td>Fund ≥ 5%</td>
+  <td>COMBINED total (governmental + enterprise funds together)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A fund is major only if it clears BOTH tests on the SAME criterion.</strong></p>
+<h3>The Four Criteria (Pass on ANY ONE Is Enough)</h3>
+<ol>
+<li>Total assets + deferred outflows of resources</li>
+<li>Total liabilities + deferred inflows of resources</li>
+<li>Total revenues</li>
+<li>Total expenditures (governmental) / total expenses (proprietary)</li>
+</ol>
+<h3>Automatic and Discretionary Major Funds</h3>
+<table>
+<thead>
+<tr>
+  <th>Path to Major Status</th>
+  <th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>General Fund</strong></td>
+  <td>Always major — no calculation needed</td>
+</tr>
+<tr>
+  <td><strong>Quantitative test</strong></td>
+  <td>Passes 10% (own category) AND 5% (combined), on ≥1 of 4 criteria</td>
+</tr>
+<tr>
+  <td><strong>Discretionary election</strong></td>
+  <td>Management may elect ANY fund as major, regardless of test results, if of particular public interest</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;10 at home, 5 combined.&quot; A fund needs double digits against its own family (10%) and still shows up at 5% against the whole neighborhood (combined governmental + enterprise).</p>
+</blockquote>
+<h2>Worked Reconciliation Skeleton (Advanced Example Pattern)</h2>
+<table>
+<thead>
+<tr>
+  <th>Line Item</th>
+  <th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Governmental fund balance (starting point)</td>
+  <td>—</td>
+</tr>
+<tr>
+  <td>+ Capital assets, net of depreciation</td>
+  <td>Add</td>
+</tr>
+<tr>
+  <td>− Long-term liabilities</td>
+  <td>Subtract</td>
+</tr>
+<tr>
+  <td>+ Revenue earned but not available at fund level</td>
+  <td>Add</td>
+</tr>
+<tr>
+  <td><strong>+/− Internal service fund net income/loss</strong></td>
+  <td><strong>Add (profit) or subtract (loss)</strong></td>
+</tr>
+<tr>
+  <td>= Governmental activities net position</td>
+  <td>Ending point</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Passes the 10% test, so it's major&quot;</strong> → WRONG. Must ALSO pass the 5% combined test</li>
+<li><strong>&quot;General Fund needs to pass the tests too&quot;</strong> → WRONG. General Fund is automatically major</li>
+<li><strong>&quot;Internal service fund is already full accrual, so no reconciliation adjustment needed&quot;</strong> → WRONG. Its net income/loss and elimination mechanics still matter</li>
+<li><strong>&quot;Only the quantitative test determines major status&quot;</strong> → WRONG. Discretionary election is a separate, valid path</li>
+<li><strong>&quot;A fund must pass all four criteria to be major&quot;</strong> → WRONG. Passing ANY ONE of the four criteria (both tests on that criterion) is sufficient</li>
+<li><strong>&quot;Internal service fund profit is a real economic gain to the government&quot;</strong> → WRONG. It's an overcharge to other governmental funds that must be adjusted out to reflect true cost</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>GASB</td>
+  <td>Governmental Accounting Standards Board</td>
+</tr>
+<tr>
+  <td>GAAP</td>
+  <td>Generally Accepted Accounting Principles</td>
+</tr>
+<tr>
+  <td>FASB</td>
+  <td>Financial Accounting Standards Board</td>
+</tr>
+<tr>
+  <td>ASC</td>
+  <td>Accounting Standards Codification</td>
+</tr>
+<tr>
+  <td>CPA</td>
+  <td>Certified Public Accountant</td>
+</tr>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting (CPA Evolution Discipline section)</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 5.1 MCQ Focus Areas</h2>
+<ol>
+<li>Rebuild the advanced reconciliation, including the internal service fund net income/loss adjustment, not just the basic six items</li>
+<li>Apply the 10% and 5% major fund tests fund-by-fund with real dollar figures</li>
+<li>Distinguish the quantitative major fund test from the discretionary major fund election</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

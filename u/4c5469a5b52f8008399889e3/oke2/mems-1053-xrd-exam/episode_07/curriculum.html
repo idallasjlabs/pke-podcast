@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complex Structures — Perovskites, Ordered Alloys, and Superlattices — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasj.github.io/pke/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<hr />
+<p>channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+episode: 7
+title: &quot;Complex Structures — Perovskites, Ordered Alloys, and Superlattices&quot;
+chapter: &quot;5, 10&quot;
+hw_questions:</p>
+<ul>
+<li>HW7_Q2</li>
+<li>HW7_Q3</li>
+<li>HW6_Q3d</li>
+<li>StudyProb_iv</li>
+<li>StudyProb_v
+runtime_estimate_min: 40
+created: &quot;2026-03-26&quot;
+type: curriculum
+bloom_levels: [remember, understand, apply, analyze]</li>
+</ul>
+<hr />
+<h1>Episode 7 Curriculum: Complex Structures — Perovskites, Ordered Alloys, and Superlattices</h1>
+<h2>Overview</h2>
+<p>This episode extends the structure factor formalism from simple cubic, BCC, and FCC lattices to multi-species crystal structures where the motif contains atoms of different types. Three canonical systems are treated in full: BaTiO3 perovskite (cubic and tetragonal phases), FePt L1_0 ordered alloy (superstructure reflections and their physical origin), and polymer-nanoparticle superlattices (interstitial site analysis and emergent crystal symmetry). Each system demonstrates how motif complexity produces intensity modulation, partial cancellation, and superstructure peaks that go beyond simple lattice-type selection rules.</p>
+<hr />
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember</h3>
+<ul>
+<li>State the atomic positions in the cubic perovskite structure (ABX3): A at (0,0,0), B at (1/2,1/2,1/2), X at three face-center positions</li>
+<li>State the structure factor for BaTiO3 cubic: F = f_Ba + f_Ti × exp(iπ(h+k+l)) + f_O × [exp(iπ(h+k)) + exp(iπ(h+l)) + exp(iπ(k+l))]</li>
+<li>State the d-spacing formula for tetragonal crystals: 1/d² = (h²+k²)/a² + l²/c²</li>
+<li>Recall the FePt L1_0 atom positions: Fe at (0,0,0), (1/2,1/2,0); Pt at (0,1/2,1/2), (1/2,0,1/2)</li>
+<li>Recall interstitial site radius ratios: tetrahedral r/R = 0.225; octahedral r/R = 0.414</li>
+</ul>
+<h3>Understand</h3>
+<ul>
+<li>Explain why a primitive cubic lattice has no systematic absences but the motif can still cause partial intensity cancellation</li>
+<li>Explain the physical origin of superstructure reflections in ordered alloys: f_A ≠ f_B breaks the destructive interference that exists in the disordered state</li>
+<li>Explain why superstructure reflections vanish when f_A = f_B (disordered alloy mimics higher-symmetry FCC)</li>
+<li>Explain the tolerance factor concept and why ionic radii estimates deviate from experimental lattice parameters</li>
+<li>Distinguish between lattice-type extinctions and motif-dependent intensity modulation</li>
+</ul>
+<h3>Apply</h3>
+<ul>
+<li>Calculate the structure factor F_hkl for BaTiO3 in the cubic phase for any given (hkl)</li>
+<li>Calculate d-spacings and 2θ positions for tetragonal BaTiO3 using the tetragonal d-spacing formula</li>
+<li>Calculate relative intensities I(peak 1)/I(peak 2) using |F|² × p × LP</li>
+<li>Write and evaluate the structure factor for FePt L1_0 for arbitrary (hkl)</li>
+<li>Determine extinction conditions for FePt by analyzing when all terms in F vanish</li>
+<li>Calculate FCC lattice parameters from sphere diameters and assess interstitial site capacity</li>
+</ul>
+<h3>Analyze</h3>
+<ul>
+<li>Compare cubic vs. tetragonal BaTiO3 diffraction patterns: identify peak splitting from tetragonal distortion</li>
+<li>Analyze which reflections are superstructure peaks in FePt and which are fundamental (shared with disordered FCC)</li>
+<li>Evaluate whether a nanoparticle fits in a tetrahedral or octahedral interstitial site given size ratios</li>
+<li>Assess the validity of ionic radius estimates for perovskite lattice parameters</li>
+</ul>
+<hr />
+<h2>Topics and Sequencing</h2>
+<h3>Part 1 — BaTiO3 Perovskite: Cubic Phase (15 min)</h3>
+<ol>
+<li>Perovskite ABX3 structure: Ba at corners, Ti at body center, O at face centers</li>
+<li>Space group Pm-3m: primitive cubic lattice, 5-atom motif</li>
+<li>Structure factor derivation term by term</li>
+<li>Evaluation for specific (hkl): show no systematic absences but intensity variation</li>
+<li>Lattice parameter from ionic radii: a = 2(R_Ba + R_O), tolerance factor discussion</li>
+</ol>
+<h3>Part 2 — BaTiO3 Perovskite: Tetragonal Phase (10 min)</h3>
+<ol>
+<li>Phase transition at 125°C: cubic → tetragonal (ferroelectric)</li>
+<li>Tetragonal parameters: a = 3.992 Å, c = 4.036 Å</li>
+<li>d-spacing formula for tetragonal: 1/d² = (h²+k²)/a² + l²/c²</li>
+<li>First two peaks: (001) at d = 4.036 Å, (100)/(010) at d = 3.992 Å</li>
+<li>2θ calculation with Cu Kα: 22.0° and 22.3°</li>
+<li>Relative intensity: |F|² × p × LP for both peaks</li>
+</ol>
+<h3>Part 3 — FePt L1_0 Ordered Alloy (10 min)</h3>
+<ol>
+<li>L1_0 structure: alternating Fe and Pt layers along c-axis</li>
+<li>Four-atom unit cell: Fe at (0,0,0), (1/2,1/2,0); Pt at (0,1/2,1/2), (1/2,0,1/2)</li>
+<li>Structure factor derivation and simplification</li>
+<li>Extinction conditions: when do all four terms cancel?</li>
+<li>Superstructure vs. fundamental reflections</li>
+<li>What happens when f_Fe = f_Pt: recover FCC pattern</li>
+<li>Physical significance: perpendicular magnetic anisotropy for data storage</li>
+</ol>
+<h3>Part 4 — Polymer-Nanoparticle Superlattice (5 min)</h3>
+<ol>
+<li>FCC polymer spheres: diameter 0.707 nm → a = 1.000 nm</li>
+<li>Interstitial site analysis: tetrahedral and octahedral radius ratios</li>
+<li>0.5 nm nanoparticles: too large for both sites → lattice expansion</li>
+<li>One nanoparticle per formula unit → rocksalt-type superlattice</li>
+</ol>
+<h3>Part 5 — Exam Corner (remainder)</h3>
+<ol>
+<li>HW7 Q2 complete (a, b, c, d): BaTiO3 structure factor, first two peaks, relative intensity, ionic radii estimate</li>
+<li>HW7 Q3 complete (a, b, c): FePt structure factor, extinctions, f_A = f_B limit</li>
+<li>Study Problem iv: FePt sub-parts</li>
+<li>HW6 Q3d: polymer superlattice structure type</li>
+</ol>
+<hr />
+<h2>Prerequisite Knowledge (from Episodes 1-6)</h2>
+<ul>
+<li>Atomic scattering factors and their dependence on sin(θ)/λ (Episode 4)</li>
+<li>Structure factor formalism for simple structures: cP, cI, cF (Episode 4)</li>
+<li>Multiplicity, LP factor, and relative intensity formula (Episode 5)</li>
+<li>d-spacing formula for cubic systems (Episode 2)</li>
+<li>Bragg's Law and 2θ calculation (Episode 2)</li>
+</ul>
+<hr />
+<h2>Assessment Alignment</h2>
+<table>
+<thead>
+<tr>
+  <th>Problem</th>
+  <th>Topic</th>
+  <th>Bloom Level</th>
+  <th>Part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>HW7 Q2a</td>
+  <td>BaTiO3 cubic structure factor, systematic absences</td>
+  <td>Apply</td>
+  <td>1</td>
+</tr>
+<tr>
+  <td>HW7 Q2b</td>
+  <td>Tetragonal d-spacing and first two 2θ values</td>
+  <td>Apply</td>
+  <td>2</td>
+</tr>
+<tr>
+  <td>HW7 Q2c</td>
+  <td>Relative intensity ratio I(#1)/I(#2)</td>
+  <td>Analyze</td>
+  <td>2</td>
+</tr>
+<tr>
+  <td>HW7 Q2d</td>
+  <td>Lattice parameter from ionic radii</td>
+  <td>Analyze</td>
+  <td>1</td>
+</tr>
+<tr>
+  <td>HW7 Q3a</td>
+  <td>FePt L1_0 structure factor derivation</td>
+  <td>Apply</td>
+  <td>3</td>
+</tr>
+<tr>
+  <td>HW7 Q3b</td>
+  <td>FePt extinction conditions</td>
+  <td>Apply</td>
+  <td>3</td>
+</tr>
+<tr>
+  <td>HW7 Q3c</td>
+  <td>FePt when f_A = f_B</td>
+  <td>Analyze</td>
+  <td>3</td>
+</tr>
+<tr>
+  <td>Study Prob iv</td>
+  <td>FePt superstructure analysis</td>
+  <td>Analyze</td>
+  <td>3</td>
+</tr>
+<tr>
+  <td>HW6 Q3d</td>
+  <td>Polymer-nanoparticle superlattice type</td>
+  <td>Apply</td>
+  <td>4</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

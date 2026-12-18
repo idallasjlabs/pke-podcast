@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Derivatives and Hedge Accounting Under ASC 815 — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_14/show_notes.html">← Ep. 14</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_16/show_notes.html">Ep. 16 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA BAR — Business Analysis and Reporting&quot;
+episode: 15
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;Gleim SU 3.3 — Financial Risk Management: Derivatives and Hedging (Episode 11)&quot;]
+channel: oke
+exam: CPA
+section: BAR
+gleim_unit: &quot;4.3&quot;
+coverage_type: reinforcement
+exam_weight_pct: 65
+created: 2026-07-11</h2>
+<h1>Episode 15 Curriculum: Derivatives and Hedge Accounting Under ASC 815</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA BAR Episode 15: Derivatives and Hedge Accounting Under ASC 815 (Accounting Standards Codification Topic 815, Derivatives and Hedging)&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> BAR Advanced Technical Accounting (Series 4 of 6, Episode 3 of 4 — Episodes 13-16)
+<strong>Target Audience:</strong> CPA (Certified Public Accountant) candidate actively studying with Gleim CPA Review, who has already covered basic derivative instruments
+<strong>Gleim Study Unit:</strong> 4.3 — Derivatives and Hedge Accounting
+<strong>Exam Section:</strong> Business Analysis and Reporting (BAR)
+<strong>Coverage Type:</strong> Reinforcement — builds on the introductory derivatives/hedging overview from Episode 11 (Gleim SU 3.3)</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Gleim SU 3.3 (Episode 11): Financial Risk Management — Derivatives and Hedging. Candidates should already be comfortable identifying forwards, futures, options, and swaps, and understand at a high level that these instruments are used to manage interest rate, currency, and commodity risk.</li>
+<li>Gleim SU 4.1 (Episode 13): Revenue Recognition Advanced Topics — general familiarity with reading Accounting Standards Codification (ASC) topic structure</li>
+<li>Basic understanding of fair value measurement (ASC 820) and Other Comprehensive Income (OCI) as a financial statement concept</li>
+<li>No prior exposure to ASC 815 hedge accounting mechanics is assumed — that is the subject of this episode</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Identify the criteria for a contract to qualify as a derivative under Accounting Standards Codification (ASC) Topic 815, Derivatives and Hedging: (1) one or more underlyings and one or more notional amounts or payment provisions, (2) no initial net investment or an initial net investment smaller than required for other contract types with a similar response to market factors, and (3) a net settlement provision (or an asset readily convertible to cash, or a market mechanism that facilitates net settlement)</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO4:</strong> Explain hedge effectiveness documentation and testing requirements — contemporaneous documentation at hedge inception (risk management objective and strategy, identification of the hedging instrument, identification of the hedged item or transaction, and how effectiveness will be assessed), ongoing effectiveness assessment methods (qualitative approaches such as critical terms match, and quantitative approaches such as regression analysis or the dollar-offset method), the &quot;highly effective&quot; threshold, and the Accounting Standards Update (ASU) 2017-12 simplifications to effectiveness testing</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>LO2:</strong> Apply fair value hedge accounting to a hedge of exposure to changes in the fair value of a recognized asset, liability, or firm commitment — both the derivative and the hedged item are remeasured to fair value each period, with the resulting gains and losses on both sides recognized currently in earnings (ideally offsetting)</li>
+<li><strong>LO3:</strong> Apply cash flow hedge accounting to a hedge of exposure to variability in cash flows attributable to a forecasted transaction — the effective portion of the derivative's gain or loss is recorded in Other Comprehensive Income (OCI) and reclassified into earnings when the hedged forecasted transaction affects earnings, while the ineffective portion is recognized in earnings immediately</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>LO2a:</strong> Distinguish fair value hedges from cash flow hedges based on the nature of the exposure being hedged (recognized asset/liability/firm commitment vs. forecasted transaction) and the resulting location of gain/loss recognition (earnings for both sides of a fair value hedge vs. OCI-then-earnings for the effective portion of a cash flow hedge)</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>LO4a:</strong> Assess, given a fact pattern describing a hedging relationship's documentation and effectiveness testing approach, whether the hedge qualifies for hedge accounting and which testing method (shortcut, critical terms match, regression/dollar-offset, or qualitative assessment under ASU 2017-12) is appropriate — a heavily tested CPA exam MCQ (Multiple Choice Question) pattern on BAR</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (2-3 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;From 'What Is a Derivative' to 'How Do You Book It'&quot;</p>
+<ul>
+<li>Quick callback to Episode 14 (Stock Compensation Under ASC 718) as the prior episode in this Advanced Technical Accounting series</li>
+<li>Quick callback to Episode 11's derivatives and hedging overview (Gleim SU 3.3) — candidates already know forwards, futures, options, and swaps exist and why companies use them</li>
+<li>Reframe the question for this episode: not &quot;what is a derivative,&quot; but &quot;once you've got one, how does it actually hit the financial statements?&quot;</li>
+<li>Set up the central tension: the CPA exam does not ask you to re-derive what a swap is — it asks you to correctly route the gain or loss to earnings or to OCI, and that routing decision is the single highest-yield distinction in this study unit</li>
+</ul>
+<h3>2. Foundation (4-5 minutes)</h3>
+<p><strong>What Makes a Contract a Derivative Under ASC 815</strong></p>
+<ul>
+<li>The three-part definition: underlying + notional amount or payment provision, little-to-no initial net investment, net settlement (or equivalent)</li>
+<li>Quick worked check: does a forward contract to buy 10,000 bushels of wheat at a fixed price meet all three criteria? Walk through each prong</li>
+<li>Why this matters: if a contract fails the definition, it doesn't get derivative accounting at all — it may just be an executory contract</li>
+<li>Bridge back to Episode 11: same instruments (forwards, futures, options, swaps), but now asking whether they clear the ASC 815 threshold for on-balance-sheet fair value accounting</li>
+</ul>
+<h3>3. Deep Dive (9-10 minutes)</h3>
+<p><strong>Fair Value Hedges vs. Cash Flow Hedges — The Core Distinction</strong></p>
+<ul>
+<li>Fair value hedge: hedges exposure to changes in fair value of a recognized asset/liability or an unrecognized firm commitment. Both the derivative AND the hedged item are remeasured to fair value each period; both gains/losses hit earnings currently, ideally offsetting</li>
+<li>Cash flow hedge: hedges exposure to variability in cash flows from a forecasted transaction. The derivative is marked to fair value each period; the EFFECTIVE portion of the gain/loss goes to Other Comprehensive Income (OCI) and sits in Accumulated Other Comprehensive Income (AOCI) until the hedged transaction affects earnings, at which point it's reclassified; the INEFFECTIVE portion goes to earnings immediately</li>
+<li>The classic exam distinction: interest rate swap hedging FIXED-rate debt's fair value exposure = fair value hedge; interest rate swap hedging VARIABLE-rate debt's cash flow exposure = cash flow hedge</li>
+<li>Full worked numeric example: $1,000,000 notional interest rate swap, $15,000 fair value change, shown both ways — as a fair value hedge of fixed-rate debt (both sides to earnings) and as a cash flow hedge of variable-rate debt (effective portion to OCI, then reclassified)</li>
+<li>Hedge effectiveness: contemporaneous documentation requirement at inception (risk management objective/strategy, hedging instrument ID, hedged item/transaction ID, effectiveness assessment method), the &quot;highly effective&quot; standard, and ongoing testing methods — critical terms match (qualitative), regression analysis and dollar-offset method (quantitative)</li>
+<li>ASU 2017-12 (Targeted Improvements to Accounting for Hedging Activities): relaxed strict quantitative effectiveness testing for many straightforward hedges, expanded eligible hedging strategies, and eliminated separate measurement/reporting of hedge ineffectiveness for most cash flow and net investment hedges</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Full CPA-exam-style MCQ: given a swap hedging variable-rate debt, where does the effective portion of the gain/loss go? Walk through all four answer choices with wrong-answer elimination</li>
+<li>Exam tip: when the fact pattern says &quot;forecasted transaction&quot; or &quot;variable cash flows,&quot; think cash flow hedge and OCI; when it says &quot;firm commitment&quot; or &quot;recognized asset/liability&quot; with fair value exposure, think fair value hedge and earnings</li>
+<li>Practice distinguishing shortcut method eligibility (post-ASU 2017-12) from cases still requiring quantitative testing</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>The single most important takeaway: fair value hedge = both sides to earnings; cash flow hedge = effective portion to OCI, then reclassified</li>
+<li>Documentation at inception is not optional — no contemporaneous documentation, no hedge accounting, period</li>
+<li>ASU 2017-12 made qualifying easier but did not change the core fair-value-vs-cash-flow routing logic</li>
+<li>Preview: Episode 16 will cover Business Combinations: Advanced Topics and Pushdown Accounting (Gleim SU 4.4), the final episode of the Advanced Technical Accounting series</li>
+<li>Gleim MCQ call-to-action: Study Unit 4.3 MCQs focusing on the ASC 815 derivative definition, fair value vs. cash flow hedge classification, and effectiveness testing/documentation requirements</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>Accounting Standards Codification (ASC) Topic 815, Derivatives and Hedging</strong> — The Financial Accounting Standards Board (FASB) codification topic governing recognition, measurement, and hedge accounting for derivative instruments</li>
+<li><strong>Derivative (ASC 815 definition)</strong> — A contract with (1) one or more underlyings and notional amounts/payment provisions, (2) no or a comparatively small initial net investment, and (3) terms requiring or permitting net settlement</li>
+<li><strong>Underlying</strong> — A specified interest rate, security price, commodity price, foreign exchange rate, index, or other variable whose changes drive the settlement amount of a derivative</li>
+<li><strong>Notional Amount</strong> — A number of currency units, shares, bushels, or other units specified in a derivative contract, used with the underlying to determine the settlement amount</li>
+<li><strong>Fair Value Hedge</strong> — A hedge of exposure to changes in the fair value of a recognized asset/liability or an unrecognized firm commitment; both the derivative and the hedged item are remeasured to fair value with gains/losses recognized currently in earnings</li>
+<li><strong>Cash Flow Hedge</strong> — A hedge of exposure to variability in cash flows attributable to a forecasted transaction; the effective portion of the derivative's fair value change goes to Other Comprehensive Income (OCI) and is reclassified to earnings when the hedged transaction affects earnings</li>
+<li><strong>Other Comprehensive Income (OCI)</strong> — Revenues, expenses, gains, and losses excluded from net income but included in comprehensive income; the temporary holding location for the effective portion of a cash flow hedge's gain/loss</li>
+<li><strong>Accumulated Other Comprehensive Income (AOCI)</strong> — The cumulative balance of OCI items reported as a component of stockholders' equity; cash flow hedge gains/losses accumulate here until reclassified</li>
+<li><strong>Hedge Effectiveness</strong> — The degree to which changes in the fair value or cash flows of the hedging instrument offset changes in the fair value or cash flows of the hedged item; must be &quot;highly effective&quot; both at inception and on an ongoing basis to qualify for hedge accounting</li>
+<li><strong>Firm Commitment</strong> — A binding agreement for the exchange of a specified quantity of resources at a specified price on a specified future date, not yet recognized on the balance sheet, that can qualify as a fair value hedge's hedged item</li>
+<li><strong>ASU 2017-12 (Targeted Improvements to Accounting for Hedging Activities)</strong> — FASB Accounting Standards Update that simplified hedge effectiveness testing (more qualitative assessment permitted), expanded eligible hedged risks and strategies, and eliminated separately measuring/reporting hedge ineffectiveness for most cash flow and net investment hedges</li>
+<li><strong>Critical Terms Match</strong> — A qualitative method of assessing hedge effectiveness by confirming that the critical terms of the hedging instrument and hedged item (notional, maturity, underlying, etc.) match</li>
+<li><strong>Dollar-Offset Method / Regression Analysis</strong> — Quantitative methods of assessing hedge effectiveness by statistically or numerically comparing changes in value/cash flows of the hedging instrument to the hedged item</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Already knows what a forward, future, option, and swap are (from Episode 11 / Gleim SU 3.3)</li>
+<li>Understands generally that derivatives are used to manage interest rate, currency, and commodity risk</li>
+<li>Has not yet learned the accounting mechanics for recognizing and measuring hedges</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can apply the three-part ASC 815 derivative definition to a fact pattern</li>
+<li>Can apply fair value hedge accounting, remeasuring both the derivative and the hedged item to earnings</li>
+<li>Can apply cash flow hedge accounting, routing the effective portion through OCI/AOCI and reclassifying to earnings on schedule</li>
+<li>Can distinguish fair value hedges from cash flow hedges based on the nature of the hedged exposure</li>
+<li>Can describe the documentation and effectiveness testing requirements, including the ASU 2017-12 simplifications</li>
+</ul>
+<h3>Short-Term (After Gleim SU 4.3 MCQs)</h3>
+<ul>
+<li>Can answer MCQs distinguishing fair value from cash flow hedge treatment with 75%+ accuracy</li>
+<li>Can correctly identify where a hedge gain/loss is recognized (earnings vs. OCI) given a fact pattern</li>
+<li>Can identify whether a hedge's documentation and effectiveness testing satisfy ASC 815 requirements</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>FASB Accounting Standards Codification Topic 815, Derivatives and Hedging</strong></p>
+<ul>
+<li>https://asc.fasb.org/815/tableOfContent</li>
+<li>The authoritative codification topic covering derivative recognition, measurement, and hedge accounting</li>
+</ul>
+</li>
+<li><p><strong>FASB ASU 2017-12, Targeted Improvements to Accounting for Hedging Activities</strong></p>
+<ul>
+<li>https://www.fasb.org/page/document?pdf=ASU%202017-12.pdf&amp;title=ASU%202017-12%E2%80%94Derivatives%20and%20Hedging%20(Topic%20815)</li>
+<li>The update that simplified effectiveness testing and expanded eligible hedging strategies</li>
+</ul>
+</li>
+<li><p><strong>AICPA (American Institute of Certified Public Accountants) CPA Exam Blueprints — BAR Section</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-bar</li>
+<li>Official content specification outlining what's tested on the BAR Discipline section</li>
+</ul>
+</li>
+<li><p><strong>FASB Accounting Standards Codification Topic 820, Fair Value Measurement</strong></p>
+<ul>
+<li>https://asc.fasb.org/820/tableOfContent</li>
+<li>Background fair value measurement guidance referenced throughout ASC 815 hedge accounting</li>
+</ul>
+</li>
+<li><p><strong>SEC (Securities and Exchange Commission) Staff Guidance on Derivative and Hedging Disclosures</strong></p>
+<ul>
+<li>https://www.sec.gov/divisions/corpfin/guidance/cfguidance.htm</li>
+<li>Public company disclosure expectations for derivative and hedging activity</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you state the three criteria for a contract to qualify as a derivative under ASC 815?</li>
+<li>What must be documented at hedge inception, and when must that documentation exist?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a fact pattern with an interest rate swap hedging fixed-rate debt, can you correctly apply fair value hedge accounting to both the swap and the debt?</li>
+<li>Given a fact pattern with a swap hedging variable-rate debt's interest payments, can you correctly route the effective portion to OCI and reclassify it later?</li>
+<li>Can you distinguish a fair value hedge from a cash flow hedge based solely on the nature of the exposure described?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you eliminate wrong answers on MCQs that route a fair value hedge's gain/loss to OCI, or a cash flow hedge's effective portion to earnings?</li>
+<li>Can you identify which effectiveness testing method applies given a described hedging relationship, including whether ASU 2017-12 permits a simplified qualitative approach?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 4.3</h2>
+<ol>
+<li><strong>ASC 815 derivative definition</strong> — Does a given contract meet all three criteria?</li>
+<li><strong>Fair value hedge vs. cash flow hedge classification</strong> — Where does the gain/loss go: earnings or OCI?</li>
+<li><strong>Hedge effectiveness and documentation</strong> — What must exist at inception, and how is ongoing effectiveness tested (including ASU 2017-12 simplifications)?</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

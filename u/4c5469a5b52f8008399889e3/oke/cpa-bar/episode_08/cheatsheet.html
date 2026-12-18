@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activity-Based Costing and Overhead Allocation — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_07/show_notes.html">← Ep. 7</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_09/show_notes.html">Ep. 9 →</a></nav>
+<h1>Episode 8 Cheat Sheet: Activity-Based Costing and Overhead Allocation</h1>
+<h2>The Cost Hierarchy — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Level</th>
+  <th>Varies With</th>
+  <th>Example</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Unit-level</strong></td>
+  <td>Each unit produced</td>
+  <td>Machining</td>
+  <td><strong>1 unit = 1 dose of cost</strong></td>
+</tr>
+<tr>
+  <td><strong>Batch-level</strong></td>
+  <td>Number of batches</td>
+  <td>Setups</td>
+  <td><strong>1 batch = 1 dose, no matter the batch size</strong></td>
+</tr>
+<tr>
+  <td><strong>Product-level</strong></td>
+  <td>Existence of the product line</td>
+  <td>Engineering support</td>
+  <td><strong>1 product line = 1 dose, forever</strong></td>
+</tr>
+<tr>
+  <td><strong>Facility-level</strong></td>
+  <td>Nothing product-specific</td>
+  <td>Plant management, property taxes</td>
+  <td><strong>Whole plant, no clean driver</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;U-B-P-F: Unit, Batch, Product, Facility — the further up, the less it has to do with any single unit made.&quot;</p>
+</blockquote>
+<h2>Formula Reference Table</h2>
+<table>
+<thead>
+<tr>
+  <th>Formula</th>
+  <th>Equation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Traditional overhead rate</td>
+  <td>Total overhead ÷ Total allocation base (e.g., total DLH)</td>
+</tr>
+<tr>
+  <td>Traditional overhead applied to a product</td>
+  <td>Product's allocation base usage × Traditional rate</td>
+</tr>
+<tr>
+  <td>ABC activity rate</td>
+  <td>Activity cost pool total ÷ Total cost driver volume</td>
+</tr>
+<tr>
+  <td>ABC overhead allocated to a product (per activity)</td>
+  <td>Product's driver quantity × Activity rate</td>
+</tr>
+<tr>
+  <td>Total ABC overhead for a product</td>
+  <td>Sum of that product's allocated cost across all activity pools</td>
+</tr>
+<tr>
+  <td>Reconciliation check</td>
+  <td>Total overhead under traditional = Total overhead under ABC (same $, different distribution)</td>
+</tr>
+</tbody>
+</table>
+<h2>Worked Example Quick Reference</h2>
+<h3>Traditional Costing (single rate, DLH = Direct Labor Hours)</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Standard (8,000 units)</th>
+  <th>Custom (2,000 units)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>DLH used</td>
+  <td>20,000</td>
+  <td>5,000</td>
+</tr>
+<tr>
+  <td>Overhead applied ($20/DLH)</td>
+  <td>$400,000</td>
+  <td>$100,000</td>
+</tr>
+<tr>
+  <td><strong>Overhead/unit</strong></td>
+  <td><strong>$50.00</strong></td>
+  <td><strong>$50.00</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>ABC Rates</h3>
+<table>
+<thead>
+<tr>
+  <th>Pool</th>
+  <th>Total Cost</th>
+  <th>Driver Volume</th>
+  <th>Rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Setups (batch)</td>
+  <td>$150,000</td>
+  <td>100 setups</td>
+  <td>$1,500/setup</td>
+</tr>
+<tr>
+  <td>Machining (unit)</td>
+  <td>$250,000</td>
+  <td>50,000 MH</td>
+  <td>$5/MH</td>
+</tr>
+<tr>
+  <td>Engineering (product)</td>
+  <td>$100,000</td>
+  <td>2,000 eng. hrs</td>
+  <td>$50/eng. hr</td>
+</tr>
+</tbody>
+</table>
+<h3>ABC Allocation</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Standard</th>
+  <th>Custom</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Setups (20 / 80)</td>
+  <td>$30,000</td>
+  <td>$120,000</td>
+</tr>
+<tr>
+  <td>Machining (42,000 / 8,000 MH)</td>
+  <td>$210,000</td>
+  <td>$40,000</td>
+</tr>
+<tr>
+  <td>Engineering (400 / 1,600 hrs)</td>
+  <td>$20,000</td>
+  <td>$80,000</td>
+</tr>
+<tr>
+  <td><strong>Total ABC OH</strong></td>
+  <td><strong>$260,000</strong></td>
+  <td><strong>$240,000</strong></td>
+</tr>
+<tr>
+  <td><strong>Overhead/unit</strong></td>
+  <td><strong>$32.50</strong></td>
+  <td><strong>$120.00</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Distortion under traditional costing:</strong> Standard over-costed by $17.50/unit; Custom under-costed by $70.00/unit.</p>
+<h2>Mnemonics</h2>
+<ul>
+<li><strong>&quot;ABC slices the same pie differently&quot;</strong> — total overhead never changes between traditional and ABC; only the distribution does</li>
+<li><strong>&quot;High volume gets over-costed, low volume/high complexity gets under-costed&quot;</strong> — the typical traditional-costing distortion pattern</li>
+<li><strong>&quot;Ask what causes it, not how big it is&quot;</strong> — the cost hierarchy classification rule</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Classifying setup costs as unit-level</strong> → WRONG. Setups are batch-level — cost doesn't depend on units per batch</li>
+<li><strong>Allocating a product's overhead using another product's driver quantity</strong> → WRONG. Always use <em>that specific product's</em> driver usage</li>
+<li><strong>Assuming ABC changes total overhead</strong> → WRONG. ABC only changes the distribution across products, not the total dollar amount</li>
+<li><strong>Classifying a cost by dollar size instead of cause</strong> → WRONG. A large facility-level cost is still facility-level; classification depends on what drives it</li>
+<li><strong>Assuming ABC is always worth implementing</strong> → WRONG. It's most useful when overhead is a large share of cost and products have diverse consumption patterns — not a universal upgrade</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting</td>
+</tr>
+<tr>
+  <td>ABC</td>
+  <td>Activity-Based Costing</td>
+</tr>
+<tr>
+  <td>DLH</td>
+  <td>Direct Labor Hours</td>
+</tr>
+<tr>
+  <td>MH</td>
+  <td>Machine Hours</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.4 MCQ Focus Areas</h2>
+<ol>
+<li>Classify costs into the cost hierarchy (unit, batch, product, facility level)</li>
+<li>Compute ABC rates (cost pool ÷ driver volume) and allocate overhead to a specific product</li>
+<li>Compare ABC results to traditional costing and explain the direction/cause of distortion</li>
+<li>Identify when ABC provides the most decision-useful information</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

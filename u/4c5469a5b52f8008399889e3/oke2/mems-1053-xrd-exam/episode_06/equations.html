@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Powder XRD Applications — Phase ID, Peak Broadening, and Thermal Effects — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<hr />
+<h2>channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+episode: 6
+title: &quot;Equations Reference — Powder XRD Applications&quot;
+format: equations
+created: &quot;2026-03-26&quot;</h2>
+<h1>Episode 6 Equations Reference</h1>
+<h2>Powder XRD Applications — Phase ID, Peak Broadening, and Thermal Effects | MEMS 1053</h2>
+<hr />
+<h2>Equation 1 — Scherrer Equation (Crystallite Size from Peak Broadening)</h2>
+<h3>LaTeX</h3>
+<p>$$B_t = \frac{0.9 , \lambda}{t , \cos\theta}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;B sub t equals 0.9 times lambda, divided by, t times cosine theta.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>B_t</td>
+  <td>Full Width at Half Maximum (FWHM)</td>
+  <td><strong>radians</strong></td>
+  <td>Measured peak width at half the peak height</td>
+</tr>
+<tr>
+  <td>0.9</td>
+  <td>Scherrer constant (shape factor)</td>
+  <td>dimensionless</td>
+  <td>Assumes approximately spherical crystallites</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>nm or Angstroms</td>
+  <td>Must match units used for t</td>
+</tr>
+<tr>
+  <td>t</td>
+  <td>Crystallite size</td>
+  <td>nm or Angstroms</td>
+  <td>Size of the coherent scattering domain (NOT grain size)</td>
+</tr>
+<tr>
+  <td>theta</td>
+  <td>Bragg angle</td>
+  <td>radians or degrees</td>
+  <td>Half the measured 2theta diffraction angle</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<ul>
+<li>Valid for crystallites in the range ~5-200 nm</li>
+<li>Above ~200 nm, peak broadening is dominated by instrument resolution, not crystallite size</li>
+<li>Below ~5 nm, the concept of a crystal lattice begins to break down</li>
+</ul>
+<h3>Critical Trap</h3>
+<p><strong>B_t must be in radians.</strong> If the FWHM is measured in degrees (as most instruments report), convert before using: B_rad = B_deg x (pi / 180).</p>
+<h3>Rearranged for Crystallite Size</h3>
+<p>$$t = \frac{0.9 , \lambda}{B_t , \cos\theta}$$</p>
+<hr />
+<h2>Equation 2 — Microstrain Broadening</h2>
+<h3>LaTeX</h3>
+<p>$$B_\varepsilon = 4 , \varepsilon , \tan\theta$$</p>
+<h3>Alternate Form</h3>
+<p>$$B_\varepsilon = 2 , \frac{\Delta d}{d} , \tan\theta$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;B sub epsilon equals 4 times epsilon times tangent theta.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>B_epsilon</td>
+  <td>Strain-induced broadening</td>
+  <td>radians</td>
+  <td>Additional peak width due to microstrain</td>
+</tr>
+<tr>
+  <td>epsilon</td>
+  <td>Microstrain</td>
+  <td>dimensionless</td>
+  <td>Non-uniform strain = delta_d / d; arises from dislocations, vacancies, stacking faults</td>
+</tr>
+<tr>
+  <td>theta</td>
+  <td>Bragg angle</td>
+  <td>degrees or radians</td>
+  <td>Half the measured 2theta diffraction angle</td>
+</tr>
+<tr>
+  <td>delta_d / d</td>
+  <td>Fractional change in d-spacing</td>
+  <td>dimensionless</td>
+  <td>Local variation in interplanar spacing</td>
+</tr>
+</tbody>
+</table>
+<h3>Key Distinction from Size Broadening</h3>
+<ul>
+<li><strong>Size broadening</strong> scales with <strong>1/cos(theta)</strong> — relatively constant across all angles</li>
+<li><strong>Strain broadening</strong> scales with <strong>tan(theta)</strong> — increases significantly at high angles</li>
+<li>This different angular dependence is the basis of the Williamson-Hall separation method</li>
+</ul>
+<hr />
+<h2>Equation 3 — Williamson-Hall Equation (Separating Size and Strain)</h2>
+<h3>LaTeX</h3>
+<p>$$B \cos\theta = \frac{0.9 , \lambda}{t} + 4 , \varepsilon , \sin\theta$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;B times cosine theta equals 0.9 times lambda divided by t, plus 4 times epsilon times sine theta.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>B</td>
+  <td>Total measured broadening (FWHM)</td>
+  <td>radians</td>
+  <td>Combined size + strain broadening</td>
+</tr>
+<tr>
+  <td>cos(theta)</td>
+  <td>Cosine of Bragg angle</td>
+  <td>dimensionless</td>
+  <td>Projection factor</td>
+</tr>
+<tr>
+  <td>0.9 lambda / t</td>
+  <td>Size contribution</td>
+  <td>radians</td>
+  <td>y-intercept of the plot</td>
+</tr>
+<tr>
+  <td>4 epsilon sin(theta)</td>
+  <td>Strain contribution</td>
+  <td>radians</td>
+  <td>Slope term</td>
+</tr>
+</tbody>
+</table>
+<h3>Plotting Procedure</h3>
+<ol>
+<li>Measure B (FWHM in radians) and theta for multiple peaks</li>
+<li>Plot B cos(theta) on the y-axis vs. sin(theta) on the x-axis</li>
+<li>Fit a straight line</li>
+<li><strong>Intercept</strong> = 0.9 lambda / t --&gt; solve for crystallite size t</li>
+<li><strong>Slope</strong> = 4 epsilon --&gt; solve for microstrain epsilon</li>
+</ol>
+<h3>Applicability</h3>
+<ul>
+<li>Requires multiple well-resolved peaks across a range of 2theta</li>
+<li>Assumes isotropic size and strain (anisotropic materials need modified methods)</li>
+<li>Instrument broadening must be subtracted before applying</li>
+</ul>
+<hr />
+<h2>Equation 4 — Thermal Peak Shift (from Lattice Expansion)</h2>
+<h3>LaTeX</h3>
+<p>$$\Delta(2\theta) = -2 , \alpha_L , \Delta T , \tan\theta$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;Delta 2-theta equals negative 2 times alpha sub L times delta T times tangent theta.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>delta(2theta)</td>
+  <td>Shift in diffraction angle</td>
+  <td><strong>radians</strong> (convert to degrees: multiply by 180/pi)</td>
+  <td>How far the peak moves on the diffractometer</td>
+</tr>
+<tr>
+  <td>-2</td>
+  <td>Sign and geometric factor</td>
+  <td>—</td>
+  <td>Negative sign means heating shifts peaks LEFT (lower 2theta)</td>
+</tr>
+<tr>
+  <td>alpha_L</td>
+  <td>Linear coefficient of thermal expansion</td>
+  <td>K^-1</td>
+  <td>Fractional length change per degree</td>
+</tr>
+<tr>
+  <td>delta_T</td>
+  <td>Temperature change</td>
+  <td>K</td>
+  <td>T_final - T_initial</td>
+</tr>
+<tr>
+  <td>tan(theta)</td>
+  <td>Tangent of Bragg angle</td>
+  <td>dimensionless</td>
+  <td>High-angle peaks shift more than low-angle peaks</td>
+</tr>
+</tbody>
+</table>
+<h3>Derivation Chain</h3>
+<ol>
+<li>Start with Bragg's Law: 2d sin(theta) = lambda</li>
+<li>Differentiate: 2 delta_d sin(theta) + 2d cos(theta) delta_theta = 0</li>
+<li>Rearrange: delta(2theta) = -2 (delta_d / d) tan(theta)</li>
+<li>Substitute delta_d / d = alpha_L delta_T</li>
+<li>Result: delta(2theta) = -2 alpha_L delta_T tan(theta)</li>
+</ol>
+<h3>Sign Convention</h3>
+<ul>
+<li><strong>Heating (delta_T &gt; 0):</strong> delta(2theta) is NEGATIVE --&gt; peaks shift to LOWER 2theta (LEFT)</li>
+<li><strong>Cooling (delta_T &lt; 0):</strong> delta(2theta) is POSITIVE --&gt; peaks shift to HIGHER 2theta (RIGHT)</li>
+</ul>
+<hr />
+<h2>Equation 5 — Linear Coefficient of Thermal Expansion</h2>
+<h3>LaTeX</h3>
+<p>$$\alpha_L = \frac{1}{L}\frac{\Delta L}{\Delta T}$$</p>
+<h3>For Cubic Crystals</h3>
+<p>$$\frac{\Delta a}{a} = \alpha_L , \Delta T$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;Alpha sub L equals one over L times delta L over delta T.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>alpha_L</td>
+  <td>Linear coefficient of thermal expansion</td>
+  <td>K^-1</td>
+  <td>Fractional length change per kelvin</td>
+</tr>
+<tr>
+  <td>L</td>
+  <td>Original length (or lattice parameter)</td>
+  <td>m or nm</td>
+  <td>Reference dimension at initial temperature</td>
+</tr>
+<tr>
+  <td>delta_L</td>
+  <td>Change in length</td>
+  <td>m or nm</td>
+  <td>Expansion (positive) or contraction (negative)</td>
+</tr>
+<tr>
+  <td>delta_T</td>
+  <td>Temperature change</td>
+  <td>K</td>
+  <td>T_final - T_initial</td>
+</tr>
+</tbody>
+</table>
+<h3>Representative Values</h3>
+<table>
+<thead>
+<tr>
+  <th>Material</th>
+  <th>alpha_L (x 10^-6 K^-1)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Aluminum</td>
+  <td>23</td>
+</tr>
+<tr>
+  <td>Copper</td>
+  <td>17</td>
+</tr>
+<tr>
+  <td>Iron (alpha)</td>
+  <td>12</td>
+</tr>
+<tr>
+  <td>Silicon</td>
+  <td>2.6</td>
+</tr>
+<tr>
+  <td>Alumina (Al2O3)</td>
+  <td>8</td>
+</tr>
+<tr>
+  <td>Tungsten</td>
+  <td>4.5</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Equation 6 — d-Spacing (Cubic, for Reference)</h2>
+<h3>LaTeX</h3>
+<p>$$d_{hkl} = \frac{a}{\sqrt{h^2 + k^2 + l^2}}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;d sub h-k-l equals a divided by the square root of h-squared plus k-squared plus l-squared.&quot;</p>
+<h3>Used In This Episode</h3>
+<ul>
+<li>Calculating d_220 for the Al thermal expansion problem</li>
+<li>Indexing the unknown sulfur compound in HW7 Q1</li>
+</ul>
+<hr />
+<h2>Quick Reference Card</h2>
+<table>
+<thead>
+<tr>
+  <th>Equation</th>
+  <th>What It Gives You</th>
+  <th>Watch Out For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Scherrer</td>
+  <td>Crystallite size from FWHM</td>
+  <td>B_t must be in RADIANS</td>
+</tr>
+<tr>
+  <td>Strain broadening</td>
+  <td>Microstrain from FWHM</td>
+  <td>Different angular dependence than size</td>
+</tr>
+<tr>
+  <td>Williamson-Hall</td>
+  <td>Separate size AND strain</td>
+  <td>Need multiple peaks; subtract instrument broadening</td>
+</tr>
+<tr>
+  <td>Thermal shift</td>
+  <td>Peak movement from heating</td>
+  <td>Result in radians; convert to degrees</td>
+</tr>
+<tr>
+  <td>Thermal expansion</td>
+  <td>Lattice parameter change</td>
+  <td>alpha_L units are K^-1, NOT per degree C (but numerically same)</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

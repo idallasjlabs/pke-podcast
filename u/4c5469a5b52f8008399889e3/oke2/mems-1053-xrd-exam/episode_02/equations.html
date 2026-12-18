@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bragg's Law and the Reciprocal Lattice — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasj.github.io/pke/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<h1>Episode 2 — Bragg's Law and the Reciprocal Lattice | Equations</h1>
+<hr />
+<h2>1. Bragg's Law</h2>
+<h3>LaTeX</h3>
+<p>$$2d\sin\theta = n\lambda$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;2 times d sub h-k-l... times sine theta... equals n times lambda.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>d</td>
+  <td>Interplanar spacing</td>
+  <td>A or nm</td>
+  <td>Perpendicular distance between adjacent (hkl) planes</td>
+</tr>
+<tr>
+  <td>theta</td>
+  <td>Bragg angle</td>
+  <td>degrees</td>
+  <td>Angle between incident beam and diffracting plane surface</td>
+</tr>
+<tr>
+  <td>n</td>
+  <td>Diffraction order</td>
+  <td>dimensionless (integer)</td>
+  <td>Usually set to 1; higher orders fold into Miller indices</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>A or nm (same as d)</td>
+  <td>For Cu K-alpha: 1.5406 A</td>
+</tr>
+</tbody>
+</table>
+<h3>Key Constraints</h3>
+<ul>
+<li>sin(theta) &lt;= 1, therefore d &gt;= lambda/2</li>
+<li>Diffractometer measures 2-theta; divide by 2 before applying this equation</li>
+</ul>
+<hr />
+<h2>2. D-Spacing for Cubic Crystals</h2>
+<h3>LaTeX</h3>
+<p>$$d_{hkl} = \frac{a}{\sqrt{h^2 + k^2 + l^2}}$$</p>
+<h3>Alternative Form (LaTeX)</h3>
+<p>$$\frac{1}{d_{hkl}^2} = \frac{h^2 + k^2 + l^2}{a^2}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;d sub h-k-l... equals a... divided by... the square root of... h squared plus k squared plus l squared.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>d_hkl</td>
+  <td>Interplanar spacing for (hkl)</td>
+  <td>A or nm</td>
+  <td>Spacing of a specific family of planes</td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>Lattice parameter</td>
+  <td>A or nm</td>
+  <td>Edge length of cubic unit cell</td>
+</tr>
+<tr>
+  <td>h, k, l</td>
+  <td>Miller indices</td>
+  <td>dimensionless (integers)</td>
+  <td>Identify the crystallographic plane family</td>
+</tr>
+<tr>
+  <td>N = h^2+k^2+l^2</td>
+  <td>Sum of squared indices</td>
+  <td>dimensionless</td>
+  <td>Shorthand; N = 7 is impossible for cubic</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. Combined Bragg + D-Spacing (Cubic)</h2>
+<h3>LaTeX</h3>
+<p>$$\sin\theta = \frac{\lambda\sqrt{h^2 + k^2 + l^2}}{2a}$$</p>
+<h3>Alternative Form (LaTeX)</h3>
+<p>$$\sin\theta = \frac{\lambda\sqrt{N}}{2a}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;sine theta... equals lambda... times the square root of... h squared plus k squared plus l squared... divided by... 2 times a.&quot;</p>
+<h3>Variable Definitions</h3>
+<p>All variables as defined in Equations 1 and 2.</p>
+<h3>Usage</h3>
+<ul>
+<li><strong>Forward:</strong> Given a and lambda, predict 2-theta for any (hkl)</li>
+<li><strong>Reverse:</strong> Given measured 2-theta and lambda, determine a (after assigning N)</li>
+</ul>
+<hr />
+<h2>4. Minimum Detectable Spacing</h2>
+<h3>LaTeX</h3>
+<p>$$d \geq \frac{\lambda}{2}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;d... is greater than or equal to... lambda divided by 2.&quot;</p>
+<h3>Derivation</h3>
+<p>From sin(theta) &lt;= 1 applied to Bragg's Law: 2d sin(theta) = lambda implies d &gt;= lambda/(2 sin(theta)) &gt;= lambda/2.</p>
+<h3>Practical Value</h3>
+<p>For Cu K-alpha (lambda = 1.5406 A): d_min = 0.770 A</p>
+<hr />
+<h2>5. Reciprocal Lattice Parameter (Cubic)</h2>
+<h3>LaTeX</h3>
+<p>$$a^* = \frac{1}{a}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;a-star... equals 1... divided by a.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>a*</td>
+  <td>Reciprocal lattice parameter</td>
+  <td>A^-1 or nm^-1</td>
+  <td>Spacing of reciprocal lattice points</td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>Real-space lattice parameter</td>
+  <td>A or nm</td>
+  <td>Edge length of cubic unit cell</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>6. Ewald Sphere Radius</h2>
+<h3>LaTeX</h3>
+<p>$$R = \frac{1}{\lambda}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;R... equals 1... divided by lambda.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>R</td>
+  <td>Ewald sphere radius</td>
+  <td>A^-1 or nm^-1</td>
+  <td>Radius of the Ewald construction sphere</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>A or nm</td>
+  <td>Wavelength of incident radiation</td>
+</tr>
+</tbody>
+</table>
+<h3>Practical Values</h3>
+<table>
+<thead>
+<tr>
+  <th>Radiation</th>
+  <th>lambda</th>
+  <th>R = 1/lambda</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cu K-alpha</td>
+  <td>1.5406 A</td>
+  <td>0.649 A^-1</td>
+</tr>
+<tr>
+  <td>Mo K-alpha</td>
+  <td>0.7107 A</td>
+  <td>1.407 A^-1</td>
+</tr>
+<tr>
+  <td>Fe K-alpha</td>
+  <td>1.9373 A</td>
+  <td>0.516 A^-1</td>
+</tr>
+<tr>
+  <td>200 kV electrons</td>
+  <td>0.0251 A</td>
+  <td>39.8 A^-1</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. Lattice Parameter from Indexed Peak</h2>
+<h3>LaTeX</h3>
+<p>$$a = d_{hkl}\sqrt{h^2 + k^2 + l^2} = d_{hkl}\sqrt{N}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;a... equals d sub h-k-l... times the square root of N.&quot;</p>
+<h3>Usage</h3>
+<p>After indexing each peak (assigning N), compute a from each and average for best estimate.</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

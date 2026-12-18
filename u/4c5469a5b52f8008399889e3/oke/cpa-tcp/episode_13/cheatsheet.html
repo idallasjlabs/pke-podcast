@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choice of Entity: Tax Planning Considerations — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_12/show_notes.html">← Ep. 12</a> <a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_14/show_notes.html">Ep. 14 →</a></nav>
+<h1>Episode 13 Cheat Sheet: Choice of Entity — Tax Planning Considerations</h1>
+<h2>Entity Tax DNA — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Entity</th>
+  <th>Entity-Level Tax?</th>
+  <th>Tax Layers</th>
+  <th>SE Tax / FICA</th>
+  <th>Liability Shield</th>
+  <th>Section 199A?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Sole Proprietorship</strong></td>
+  <td>No</td>
+  <td>1</td>
+  <td>SE tax on all net earnings</td>
+  <td>No</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td><strong>Partnership</strong></td>
+  <td>No</td>
+  <td>1</td>
+  <td>SE tax on GP distributive share</td>
+  <td>No (LP varies)</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td><strong>S Corporation</strong></td>
+  <td>No (generally)</td>
+  <td>1</td>
+  <td>FICA on reasonable wages only</td>
+  <td>Yes</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td><strong>C Corporation</strong></td>
+  <td>Yes (§11, flat 21%)</td>
+  <td>2 (entity + dividend)</td>
+  <td>N/A</td>
+  <td>Yes</td>
+  <td>No</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;SPS-C&quot; — <strong>S</strong>ole prop and <strong>P</strong>artnership pay SE tax on everything; <strong>S</strong> corp splits wages vs. distributions; <strong>C</strong> corp is the only one taxed twice.</p>
+</blockquote>
+<h2>Entity-Choice Tax Comparison — Worked Numbers ($100 of profit)</h2>
+<table>
+<thead>
+<tr>
+  <th>Path</th>
+  <th>Calculation</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C corp entity-level tax</td>
+  <td>$100 × 21%</td>
+  <td>$21.00</td>
+</tr>
+<tr>
+  <td>After-tax corporate earnings</td>
+  <td>$100 − $21.00</td>
+  <td>$79.00</td>
+</tr>
+<tr>
+  <td>Shareholder dividend tax (top qualified rate)</td>
+  <td>$79.00 × 20%</td>
+  <td>$15.80</td>
+</tr>
+<tr>
+  <td><strong>Total C corp combined tax</strong></td>
+  <td>$21.00 + $15.80</td>
+  <td><strong>$36.80 (36.8%)</strong></td>
+</tr>
+<tr>
+  <td>Pass-through QBI deduction</td>
+  <td>$100 × 20%</td>
+  <td>$20.00</td>
+</tr>
+<tr>
+  <td>Pass-through taxable income</td>
+  <td>$100 − $20.00</td>
+  <td>$80.00</td>
+</tr>
+<tr>
+  <td>Pass-through tax (37% bracket)</td>
+  <td>$80.00 × 37%</td>
+  <td><strong>$29.60</strong></td>
+</tr>
+<tr>
+  <td><strong>Tax savings vs. C corp</strong></td>
+  <td>$36.80 − $29.60</td>
+  <td><strong>$7.20 per $100</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Section 199A QBI Deduction — Decision Tree</h2>
+<ol>
+<li><strong>Is taxable income below the threshold?</strong> → Deduction generally available in full (up to 20% of QBI), regardless of business type.</li>
+<li><strong>Above the threshold — is it an SSTB (specified service trade or business: health, law, accounting, consulting, financial services, etc.)?</strong> → Deduction phases out and can be fully eliminated.</li>
+<li><strong>Above the threshold — NOT an SSTB?</strong> → Deduction limited to the GREATER of:<ul>
+<li>50% of W-2 wages paid, OR</li>
+<li>25% of W-2 wages + 2.5% of UBIA (unadjusted basis immediately after acquisition) of qualified property</li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p><strong>Mnemonic — &quot;TSW&quot;:</strong> <strong>T</strong>hreshold first, then <strong>S</strong>STB check, then <strong>W</strong>-2 wages/UBIA limitation.</p>
+</blockquote>
+<h2>Entity Conversion Triggers (S Corp → C Corp, or Choosing C Corp Upfront)</h2>
+<table>
+<thead>
+<tr>
+  <th>Trigger</th>
+  <th>Why It Favors C Corporation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Raising venture capital / institutional funding</td>
+  <td>Investors typically require C corp structure</td>
+</tr>
+<tr>
+  <td>QSBS planning (IRC §1202)</td>
+  <td>Gain exclusion only available for C corp stock, 5-year hold</td>
+</tr>
+<tr>
+  <td>Reinvesting earnings rather than distributing</td>
+  <td>Defers the second (dividend) layer of tax indefinitely</td>
+</tr>
+<tr>
+  <td>Planning for IPO / large-scale expansion</td>
+  <td>Corporate form standard for public markets</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;All pass-through income avoids self-employment tax&quot;</strong> → WRONG. General partners and sole proprietors pay SE tax on net earnings; only S corp distributions (beyond reasonable wages) escape it.</li>
+<li><strong>&quot;Section 199A applies to C corporations too&quot;</strong> → WRONG. C corps already get the flat 21% rate instead.</li>
+<li><strong>&quot;199A is available regardless of income level&quot;</strong> → WRONG. Threshold, SSTB phase-out, and W-2 wages/UBIA limitation all apply above the threshold.</li>
+<li><strong>Fabricated exemptions (e.g., &quot;exempt if reinvested within 90 days&quot;)</strong> → WRONG. If you don't recognize the rule, it probably doesn't exist.</li>
+<li><strong>&quot;S corporations have no restrictions on shareholders&quot;</strong> → WRONG. 100-shareholder limit, one class of stock, generally individuals/certain trusts/estates only.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>QBI</td>
+  <td>Qualified Business Income</td>
+</tr>
+<tr>
+  <td>SSTB</td>
+  <td>Specified Service Trade or Business</td>
+</tr>
+<tr>
+  <td>UBIA</td>
+  <td>Unadjusted Basis Immediately After Acquisition</td>
+</tr>
+<tr>
+  <td>SE Tax</td>
+  <td>Self-Employment Tax</td>
+</tr>
+<tr>
+  <td>SECA</td>
+  <td>Self-Employed Contributions Act</td>
+</tr>
+<tr>
+  <td>FICA</td>
+  <td>Federal Insurance Contributions Act</td>
+</tr>
+<tr>
+  <td>IRC</td>
+  <td>Internal Revenue Code</td>
+</tr>
+<tr>
+  <td>QSBS</td>
+  <td>Qualified Small Business Stock</td>
+</tr>
+<tr>
+  <td>TCP</td>
+  <td>Tax Compliance and Planning</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 4.1 MCQ Focus Areas</h2>
+<ol>
+<li>Matching entity types to their correct tax treatment (pass-through vs. entity-level, SE tax vs. FICA)</li>
+<li>Section 199A mechanics — threshold, SSTB phase-out, W-2 wages/UBIA limitation</li>
+<li>Identifying business scenarios that favor entity conversion</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cost of Capital and WACC</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_09/show_notes.html">← Ep. 9</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_11/show_notes.html">Ep. 11 →</a></nav>
+<h1>Episode 10 Show Notes: Cost of Capital and WACC</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes builds the discount rate that Episode 9 simply assumed. We calculate the after-tax cost of debt (accounting for the interest tax shield), the cost of equity using the Capital Asset Pricing Model (CAPM), and combine both into the Weighted Average Cost of Capital (WACC). We work through a full numeric example — 8% pre-tax cost of debt, 25% tax rate, CAPM inputs of a 3% risk-free rate, 1.2 beta, and 10% market return, and a 40%/60% debt/equity capital structure — and walk through two CPA exam-style MCQs.</p>
+<p><strong>Gleim Study Unit:</strong> 3.2 — Cost of Capital
+<strong>Exam Section:</strong> Business Analysis and Reporting (BAR)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>After-tax cost of debt = pre-tax cost of debt × (1 − tax rate)</strong> — always tax-affect the cost of debt before using it in WACC.</li>
+<li><strong>Cost of equity (CAPM) = risk-free rate + beta × market risk premium</strong>, where market risk premium = market return − risk-free rate.</li>
+<li><strong>WACC = (weight of debt × after-tax cost of debt) + (weight of equity × cost of equity)</strong> — weights should be based on market values when available and must sum to 100%.</li>
+<li><strong>WACC always falls between the cost of debt and the cost of equity</strong> — a fast sanity check for exam day.</li>
+<li><strong>WACC serves double duty</strong>: it's the discount rate used in NPV and the hurdle rate compared against IRR (ties directly back to Episode 9).</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>After-Tax Cost of Debt</h3>
+<p>Interest expense is tax-deductible, so a company's effective cost of debt is lower than its stated interest rate. Worked example: 8% pre-tax cost of debt, 25% tax rate → after-tax cost of debt = 8% × (1 − 0.25) = <strong>6%</strong>.</p>
+<h3>Cost of Equity via CAPM</h3>
+<p>CAPM estimates the return equity holders require: Ke = Rf + β × (Rm − Rf). Worked example: risk-free rate 3%, beta 1.2, market return 10% → market risk premium = 10% − 3% = 7% → cost of equity = 3% + (1.2 × 7%) = <strong>11.4%</strong>.</p>
+<h3>Weighted Average Cost of Capital (WACC)</h3>
+<p>Blends the after-tax cost of debt and the cost of equity, weighted by capital structure proportions. Worked example: 40% debt, 60% equity → WACC = (0.40 × 6%) + (0.60 × 11.4%) = 2.4% + 6.84% = <strong>9.24%</strong>.</p>
+<h3>Cost of Debt vs. Cost of Equity</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Cost of Debt</th>
+  <th>Cost of Equity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Directly observable?</strong></td>
+  <td>Yes — stated interest rate</td>
+  <td>No — must be estimated (CAPM)</td>
+</tr>
+<tr>
+  <td><strong>Tax effect?</strong></td>
+  <td>Tax-deductible → must tax-affect</td>
+  <td>No tax deduction on dividends</td>
+</tr>
+<tr>
+  <td><strong>Relative cost</strong></td>
+  <td>Typically lower</td>
+  <td>Typically higher (more risk borne by equity holders)</td>
+</tr>
+<tr>
+  <td><strong>Priority in liquidation</strong></td>
+  <td>Senior to equity</td>
+  <td>Residual claim, last in line</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>Always tax-affect the cost of debt</strong> — using the pre-tax rate directly in WACC is the single most common error (e.g., 10.04% instead of 9.24% in our worked example).</li>
+<li><strong>Write out all three CAPM terms</strong> (Rf, β × market risk premium, and the addition back of Rf) every time — skipping any one step produces a wrong-but-plausible answer.</li>
+<li><strong>Check that capital structure weights sum to 100%</strong> before computing WACC.</li>
+<li><strong>Use market value weights</strong>, not book value weights, when market values are given.</li>
+<li><strong>Sanity check:</strong> WACC must fall between the cost of debt and the cost of equity — never outside that range.</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 3.2)</h2>
+<ol>
+<li>After-tax cost of debt computation (tax shield adjustment)</li>
+<li>CAPM cost of equity computation, including market risk premium identification</li>
+<li>Full WACC computation from raw inputs, with correct weighting</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://corporatefinanceinstitute.com/resources/valuation/what-is-wacc-formula/">Corporate Finance Institute — Weighted Average Cost of Capital (WACC)</a></li>
+<li><a href="https://corporatefinanceinstitute.com/resources/valuation/capital-asset-pricing-model-capm/">Corporate Finance Institute — Capital Asset Pricing Model (CAPM)</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-bar">AICPA CPA Exam Blueprints — BAR Discipline Section</a></li>
+<li><a href="https://www.gleim.com/cpa-review/">Gleim CPA Review — BAR Study Unit 3: Financial Management</a></li>
+<li><a href="https://www.investopedia.com/terms/w/wacc.asp">Investopedia — Weighted Average Cost of Capital (WACC)</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 11:</strong> Financial Risk Management: Derivatives and Hedging — Interest rate, currency, and commodity risk, and how forwards, futures, options, and swaps hedge financial exposure (Gleim SU 3.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_10/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_10/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_10/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>
