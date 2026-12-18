@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>100 Essential AI Terms for 2026, Categorized by Domain</title>
+    <description>A technical PKE series that builds AI expertise layer-by-layer across 9 domains, from model foundations to multimodal systems, safety, and industry strategy.</description>
+    <link>https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/feed.xml</link>
+    <language>en-us</language>
+    <atom:link href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Isaiah Jefferson</itunes:author>
+    <itunes:owner>
+      <itunes:name>Isaiah Jefferson</itunes:name>
+      <itunes:email>idallasj@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+
+    <item>
+      <title>Ep. 1/10: Kickoff: The 100-Term AI Stack for 2026</title>
+      <description>Master map of all 100 terms and how the 9 domains connect into one production architecture.</description>
+      <itunes:summary>Master map of all 100 terms and how the 9 domains connect into one production architecture.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Ep 1/1: Kickoff — The 100-Term AI Stack for 2026</h1>
+<h2>Executive Summary</h2>
+<p>This kickoff episode maps 100 essential AI terms into 9 engineering domains, from Transformer internals and training dynamics to agent orchestration, safety controls, multimodal systems, and ecosystem strategy. The focus is implementation fluency: what each term means, where it appears in production, and which system tradeoffs it controls.</p>
+<h2>Domain Walkthrough</h2>
+<h3>1) Foundations &amp; Architecture (1–15)</h3>
+<p>Transformer, Self-Attention, Multi-Head Attention, Parameters, Weights &amp; Biases, Layers, Encoder, Decoder, Feed-Forward Network, Activation Function, Backpropagation, Residual Connections, Latent Space, Embeddings, Positional Encoding.</p>
+<h3>2) Training &amp; Optimization (16–30)</h3>
+<p>Pre-training, Fine-tuning, Instruction Tuning, RLHF, DPO, Gradient Descent, Learning Rate, Epoch, Batch Size, Overfitting, Underfitting, Catastrophic Forgetting, LoRA, QLoRA, Scaling Laws.</p>
+<h3>3) Model Efficiency &amp; Deployment (31–40)</h3>
+<p>Inference, Quantization, Distillation, Pruning, FP16/BF16/INT8, VRAM, Throughput, Latency, Speculative Decoding, KV Cache.</p>
+<h3>4) Tokens &amp; Context (41–48)</h3>
+<p>Token, Tokenization, Context Window, Context Overflow, YaRN/RoPE, Needle In A Haystack (NIAH), Sliding Window Attention, Context Density.</p>
+<h3>5) Advanced LLM Concepts (49–60)</h3>
+<p>Frontier Model, Mixture of Experts (MoE), Retrieval-Augmented Generation (RAG), Vector Database, Semantic Search, Hallucination, Grounding, Temperature, Top-P, Top-K, System Prompt, Chain-of-Thought.</p>
+<h3>6) Agents &amp; Orchestration (61–70)</h3>
+<p>Agentic AI, Model Context Protocol (MCP), Tool Use/Function Calling, ReAct, Multi-Agent Systems, Agent Scaffolding, Plan-and-Execute, Orchestrator, Long-term Memory, Autonomous Loops.</p>
+<h3>7) Safety, Ethics &amp; Evaluation (71–80)</h3>
+<p>Alignment, Constitutional AI, Guardrails, Red Teaming, Prompt Injection, Bias, Perplexity, MMLU/GSM8K/HumanEval, Elo Rating (LMSYS), Explainability (XAI).</p>
+<h3>8) Multi-modal &amp; Emerging Tech (81–90)</h3>
+<p>Multimodal, Diffusion Model, Latent Diffusion, Vision-Language Model (VLM), Text-to-Speech (TTS), Speech-to-Text (STT), World Model, Neural Radiance Fields (NeRF), Sora/Veo, Compute (FLOPs).</p>
+<h3>9) Industry &amp; Trends (91–100)</h3>
+<p>Artificial General Intelligence (AGI), Artificial Superintelligence (ASI), AI Slop, Stochastic Parrot, GPU Cluster, Closed-Source/Proprietary, Open-Weights, Edge AI, Scaling Law Denier, The Year of the Agent.</p>
+<h2>Practical Architecture Checklist</h2>
+<ol>
+<li>Confirm tokenizer/model compatibility and context budget limits.</li>
+<li>Select adaptation strategy (prompting vs LoRA/QLoRA vs full fine-tune).</li>
+<li>Define inference SLOs (service-level objectives): latency, throughput, cost.</li>
+<li>Add grounding path (RAG + citations) before autonomous actions.</li>
+<li>Enforce tool permission boundaries and prompt-injection controls.</li>
+<li>Track benchmark + task metrics with red-team replay set.</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li>Attention Is All You Need: https://arxiv.org/abs/1706.03762</li>
+<li>LoRA: https://arxiv.org/abs/2106.09685</li>
+<li>QLoRA: https://arxiv.org/abs/2305.14314</li>
+<li>ReAct: https://arxiv.org/abs/2210.03629</li>
+<li>Model Context Protocol: https://modelcontextprotocol.io/</li>
+<li>LMSYS Chatbot Arena: https://lmarena.ai/</li>
+</ul>
+<h2>Next Step</h2>
+<p>If you want, the next production step is a 4-week “study path mini-series” where each week maps to one domain cluster with implementation labs and benchmark checkpoints.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_01/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_01/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_01/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_01/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 01:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_01.mp3#v3-1773140303</guid>
+      <itunes:duration>11:08</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_01.mp3" length="10701887" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 2/10: Domain 1: Foundations &amp; Architecture</title>
+      <description>Deep dive into transformer internals, attention mechanics, latent representations, and sequence modeling foundations.</description>
+      <itunes:summary>Deep dive into transformer internals, attention mechanics, latent representations, and sequence modeling foundations.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 2: Domain 1: Foundations &amp; Architecture</h1>
+<h2>Core Terms</h2>
+<ul>
+<li><strong>Transformer:</strong> Backbone architecture of modern large language models.</li>
+<li><strong>Self-Attention:</strong> Mechanism that scores relevance between tokens in a sequence.</li>
+<li><strong>Multi-Head Attention:</strong> Parallel attention projections capturing multiple relation types.</li>
+<li><strong>Parameters:</strong> Learned numeric variables controlling model behavior.</li>
+<li><strong>Weights &amp; Biases:</strong> Core values adjusted during optimization.</li>
+<li><strong>Layers (Hidden Layers):</strong> Stacked processing stages between input and output.</li>
+<li><strong>Encoder:</strong> Transformer block family that builds contextual representations.</li>
+<li><strong>Decoder:</strong> Autoregressive block family that generates next tokens.</li>
+<li><strong>Feed-Forward Network:</strong> Position-wise multilayer perceptron after attention blocks.</li>
+<li><strong>Activation Function (ReLU/Softmax):</strong> Non-linear transformations and probability normalization steps.</li>
+<li><strong>Backpropagation:</strong> Gradient propagation used to update parameters.</li>
+<li><strong>Residual Connections:</strong> Skip paths that preserve signal flow in deep networks.</li>
+<li><strong>Latent Space:</strong> Continuous representation manifold for concepts.</li>
+<li><strong>Embeddings:</strong> Dense vectors encoding token meaning and relation.</li>
+<li><strong>Positional Encoding:</strong> Signal that injects token order into attention models.</li>
+</ul>
+<h2>Build Checklist</h2>
+<ol>
+<li>Define objective metrics tied to this domain.</li>
+<li>Add evaluation gates before deployment.</li>
+<li>Record cost, latency, and reliability changes for every iteration.</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_02/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_02/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_02/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_02/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 02:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_02.mp3#v3-1773141596</guid>
+      <itunes:duration>3:26</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_02.mp3" length="3306101" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 3/10: Domain 2: Training &amp; Optimization</title>
+      <description>How modern models are trained, adapted, and aligned using optimization methods from gradient descent to DPO and QLoRA.</description>
+      <itunes:summary>How modern models are trained, adapted, and aligned using optimization methods from gradient descent to DPO and QLoRA.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 3: Domain 2: Training &amp; Optimization</h1>
+<h2>Core Terms</h2>
+<ul>
+<li><strong>Pre-training:</strong> Large-scale unsupervised training on broad corpora.</li>
+<li><strong>Fine-tuning:</strong> Task/domain adaptation with targeted datasets.</li>
+<li><strong>Instruction Tuning:</strong> Supervised tuning for instruction-following behavior.</li>
+<li><strong>RLHF:</strong> Reinforcement Learning from Human Feedback for preference alignment.</li>
+<li><strong>DPO:</strong> Direct Preference Optimization without full reinforcement loops.</li>
+<li><strong>Gradient Descent:</strong> Iterative loss minimization via gradient updates.</li>
+<li><strong>Learning Rate:</strong> Step size controlling parameter update magnitude.</li>
+<li><strong>Epoch:</strong> One full pass over training data.</li>
+<li><strong>Batch Size:</strong> Samples processed per optimizer step.</li>
+<li><strong>Overfitting:</strong> Memorization that harms out-of-sample performance.</li>
+<li><strong>Underfitting:</strong> Insufficient model capacity or training to learn patterns.</li>
+<li><strong>Catastrophic Forgetting:</strong> Loss of prior skills during new-task adaptation.</li>
+<li><strong>LoRA:</strong> Low-Rank Adaptation updates compact adapter matrices.</li>
+<li><strong>QLoRA:</strong> Quantized LoRA enabling memory-efficient fine-tuning.</li>
+<li><strong>Scaling Laws:</strong> Empirical relations linking compute/data/model size to quality.</li>
+</ul>
+<h2>Build Checklist</h2>
+<ol>
+<li>Define objective metrics tied to this domain.</li>
+<li>Add evaluation gates before deployment.</li>
+<li>Record cost, latency, and reliability changes for every iteration.</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_03/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_03/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_03/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_03/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 03:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_03.mp3#v3-1773141667</guid>
+      <itunes:duration>3:15</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_03.mp3" length="3135991" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 4/10: Domain 3: Model Efficiency &amp; Deployment</title>
+      <description>Inference architecture, precision formats, memory constraints, and decoding strategies for production serving.</description>
+      <itunes:summary>Inference architecture, precision formats, memory constraints, and decoding strategies for production serving.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 4: Domain 3: Model Efficiency &amp; Deployment</h1>
+<h2>Core Terms</h2>
+<ul>
+<li><strong>Inference:</strong> Runtime generation using trained weights.</li>
+<li><strong>Quantization:</strong> Reducing numeric precision to lower memory/compute costs.</li>
+<li><strong>Distillation:</strong> Training smaller student models from larger teacher outputs.</li>
+<li><strong>Pruning:</strong> Removing low-importance parameters or structures.</li>
+<li><strong>FP16 / BF16 / INT8:</strong> Numeric formats with different precision-performance tradeoffs.</li>
+<li><strong>VRAM:</strong> Video Random Access Memory capacity on graphics processors.</li>
+<li><strong>Throughput:</strong> Tokens generated per second under load.</li>
+<li><strong>Latency:</strong> Time to first token and full response completion.</li>
+<li><strong>Speculative Decoding:</strong> Draft-and-verify generation using small+large model pairing.</li>
+<li><strong>KV Cache:</strong> Stored key-value attention states for faster continuation.</li>
+</ul>
+<h2>Build Checklist</h2>
+<ol>
+<li>Define objective metrics tied to this domain.</li>
+<li>Add evaluation gates before deployment.</li>
+<li>Record cost, latency, and reliability changes for every iteration.</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_04/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_04/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_04/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_04/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 04:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_04.mp3#v3-1773141730</guid>
+      <itunes:duration>2:51</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_04.mp3" length="2743946" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 5/10: Domain 4: Tokens &amp; Context</title>
+      <description>Tokenization mechanics, context window limits, long-context extension methods, and prompt density engineering.</description>
+      <itunes:summary>Tokenization mechanics, context window limits, long-context extension methods, and prompt density engineering.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 5: Domain 4: Tokens &amp; Context</h1>
+<h2>Core Terms</h2>
+<ul>
+<li><strong>Token:</strong> Atomic unit processed by the model.</li>
+<li><strong>Tokenization:</strong> Algorithm mapping text to model vocabulary pieces.</li>
+<li><strong>Context Window:</strong> Maximum token history available per request.</li>
+<li><strong>Context Overflow:</strong> Loss of earlier context when limits are exceeded.</li>
+<li><strong>YaRN / RoPE:</strong> Techniques that extend or stabilize long-context behavior.</li>
+<li><strong>Needle In A Haystack:</strong> Long-context benchmark for sparse fact retrieval.</li>
+<li><strong>Sliding Window Attention:</strong> Attention over recent chunks for linear scalability.</li>
+<li><strong>Context Density:</strong> Relevant signal per token in a prompt.</li>
+</ul>
+<h2>Build Checklist</h2>
+<ol>
+<li>Define objective metrics tied to this domain.</li>
+<li>Add evaluation gates before deployment.</li>
+<li>Record cost, latency, and reliability changes for every iteration.</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_05/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_05/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_05/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_05/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 05:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_05.mp3#v3-1773141790</guid>
+      <itunes:duration>2:37</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_05.mp3" length="2519919" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 6/10: Domain 5: Advanced LLM Concepts</title>
+      <description>MoE routing, RAG systems, grounding patterns, sampling controls, and reliability boundaries of large language models.</description>
+      <itunes:summary>MoE routing, RAG systems, grounding patterns, sampling controls, and reliability boundaries of large language models.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 6: Domain 5: Advanced LLM Concepts</h1>
+<h2>Core Terms</h2>
+<ul>
+<li><strong>Frontier Model:</strong> State-of-the-art model at capability boundary.</li>
+<li><strong>MoE:</strong> Mixture of Experts sparse activation architecture.</li>
+<li><strong>RAG:</strong> Retrieval-Augmented Generation grounding with external documents.</li>
+<li><strong>Vector Database:</strong> Storage/query engine for embedding similarity search.</li>
+<li><strong>Semantic Search:</strong> Meaning-based retrieval beyond exact keyword match.</li>
+<li><strong>Hallucination:</strong> Confident but incorrect model outputs.</li>
+<li><strong>Grounding:</strong> Constraining answers to verifiable source context.</li>
+<li><strong>Temperature:</strong> Randomness control in token sampling.</li>
+<li><strong>Top-P:</strong> Nucleus sampling over cumulative probability mass.</li>
+<li><strong>Top-K:</strong> Sampling among K highest-probability tokens.</li>
+<li><strong>System Prompt:</strong> Highest-priority behavior instruction layer.</li>
+<li><strong>Chain-of-Thought:</strong> Intermediate reasoning decomposition for complex tasks.</li>
+</ul>
+<h2>Build Checklist</h2>
+<ol>
+<li>Define objective metrics tied to this domain.</li>
+<li>Add evaluation gates before deployment.</li>
+<li>Record cost, latency, and reliability changes for every iteration.</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_06/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_06/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_06/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_06/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 06:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_06.mp3#v3-1773141852</guid>
+      <itunes:duration>3:00</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_06.mp3" length="2896501" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 7/10: Domain 6: Agents &amp; Orchestration</title>
+      <description>Agent runtimes, tool protocols, planning frameworks, multi-agent coordination, and orchestrator design.</description>
+      <itunes:summary>Agent runtimes, tool protocols, planning frameworks, multi-agent coordination, and orchestrator design.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 7: Domain 6: Agents &amp; Orchestration</h1>
+<h2>Core Terms</h2>
+<ul>
+<li><strong>Agentic AI:</strong> Goal-directed systems that decide and act with tools.</li>
+<li><strong>MCP:</strong> Model Context Protocol for model-tool-data interoperability.</li>
+<li><strong>Tool Use / Function Calling:</strong> Structured invocation of external code/APIs.</li>
+<li><strong>ReAct:</strong> Reason + Act execution pattern with observation loops.</li>
+<li><strong>Multi-Agent Systems:</strong> Specialized agents collaborating on shared goals.</li>
+<li><strong>Agent Scaffolding:</strong> Runtime code managing prompts, state, tools, retries.</li>
+<li><strong>Plan-and-Execute:</strong> Explicit planning pass followed by action phase.</li>
+<li><strong>Orchestrator:</strong> Coordinator managing task routing and dependencies.</li>
+<li><strong>Long-term Memory:</strong> Persistent stores beyond immediate context window.</li>
+<li><strong>Autonomous Loops:</strong> Repeated observe-think-act cycles until objective completion.</li>
+</ul>
+<h2>Build Checklist</h2>
+<ol>
+<li>Define objective metrics tied to this domain.</li>
+<li>Add evaluation gates before deployment.</li>
+<li>Record cost, latency, and reliability changes for every iteration.</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_07/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_07/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_07/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_07/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 07:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_07.mp3#v3-1773141934</guid>
+      <itunes:duration>2:55</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_07.mp3" length="2802878" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 8/10: Domain 7: Safety, Ethics &amp; Evaluation</title>
+      <description>Alignment, guardrails, adversarial testing, benchmark interpretation, and explainability constraints in production AI.</description>
+      <itunes:summary>Alignment, guardrails, adversarial testing, benchmark interpretation, and explainability constraints in production AI.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 8: Domain 7: Safety, Ethics &amp; Evaluation</h1>
+<h2>Core Terms</h2>
+<ul>
+<li><strong>Alignment:</strong> Matching model behavior with intended human values and constraints.</li>
+<li><strong>Constitutional AI:</strong> Rule-guided training and critique framework.</li>
+<li><strong>Guardrails:</strong> Runtime policies filtering unsafe inputs/outputs/actions.</li>
+<li><strong>Red Teaming:</strong> Adversarial testing for vulnerabilities and misuse paths.</li>
+<li><strong>Prompt Injection:</strong> Malicious instructions that attempt policy override.</li>
+<li><strong>Bias:</strong> Systematic performance inequity across groups or contexts.</li>
+<li><strong>Perplexity:</strong> Token prediction uncertainty metric.</li>
+<li><strong>MMLU / GSM8K / HumanEval:</strong> Benchmark suites for knowledge, reasoning, coding.</li>
+<li><strong>Elo Rating (LMSYS):</strong> Pairwise preference ranking system for model comparisons.</li>
+<li><strong>Explainability (XAI):</strong> Methods for understanding model decision drivers.</li>
+</ul>
+<h2>Build Checklist</h2>
+<ol>
+<li>Define objective metrics tied to this domain.</li>
+<li>Add evaluation gates before deployment.</li>
+<li>Record cost, latency, and reliability changes for every iteration.</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_08/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_08/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_08/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_08/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 08:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_08.mp3#v3-1773141993</guid>
+      <itunes:duration>2:53</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_08.mp3" length="2779890" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 9/10: Domain 8: Multi-modal &amp; Emerging Tech</title>
+      <description>Vision, audio, diffusion, world models, and frontier multimodal system design under compute constraints.</description>
+      <itunes:summary>Vision, audio, diffusion, world models, and frontier multimodal system design under compute constraints.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 9: Domain 8: Multi-modal &amp; Emerging Tech</h1>
+<h2>Core Terms</h2>
+<ul>
+<li><strong>Multimodal:</strong> Unified processing across text, image, audio, and video.</li>
+<li><strong>Diffusion Model:</strong> Generative denoising process for image/video synthesis.</li>
+<li><strong>Latent Diffusion:</strong> Diffusion in compressed representation space.</li>
+<li><strong>VLM:</strong> Vision-Language Model combining visual and textual reasoning.</li>
+<li><strong>TTS:</strong> Text-to-Speech voice generation systems.</li>
+<li><strong>STT:</strong> Speech-to-Text transcription systems.</li>
+<li><strong>World Model:</strong> Internal simulation of environment dynamics and causality.</li>
+<li><strong>NeRF:</strong> Neural Radiance Fields for 3D scene reconstruction from 2D views.</li>
+<li><strong>Sora / Veo:</strong> High-fidelity video generation model families.</li>
+<li><strong>Compute (FLOPs):</strong> Floating point operation budget driving capability and cost.</li>
+</ul>
+<h2>Build Checklist</h2>
+<ol>
+<li>Define objective metrics tied to this domain.</li>
+<li>Add evaluation gates before deployment.</li>
+<li>Record cost, latency, and reliability changes for every iteration.</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_09/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_09/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_09/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_09/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 09:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_09.mp3#v3-1773142065</guid>
+      <itunes:duration>2:49</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_09.mp3" length="2705911" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 10/10: Domain 9: Industry &amp; Trends</title>
+      <description>Strategic landscape of AGI/ASI discourse, open vs closed ecosystems, infrastructure economics, and agent adoption trends.</description>
+      <itunes:summary>Strategic landscape of AGI/ASI discourse, open vs closed ecosystems, infrastructure economics, and agent adoption trends.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Show Notes — Episode 10: Domain 9: Industry &amp; Trends</h1>
+<h2>Core Terms</h2>
+<ul>
+<li><strong>AGI:</strong> Artificial General Intelligence across broad human tasks.</li>
+<li><strong>ASI:</strong> Artificial Superintelligence beyond human capability levels.</li>
+<li><strong>AI Slop:</strong> Low-quality mass AI-generated content.</li>
+<li><strong>Stochastic Parrot:</strong> Critique that models remix patterns without grounded understanding.</li>
+<li><strong>GPU Cluster:</strong> Large-scale graphics processing infrastructure for training/inference.</li>
+<li><strong>Closed-Source / Proprietary:</strong> Model weights and internals kept private.</li>
+<li><strong>Open-Weights:</strong> Publicly downloadable model parameters.</li>
+<li><strong>Edge AI:</strong> On-device inference with minimal cloud dependency.</li>
+<li><strong>Scaling Law Denier:</strong> View that transformer scaling alone will plateau.</li>
+<li><strong>The Year of the Agent:</strong> Industry shift from chatbots to autonomous workflow systems.</li>
+</ul>
+<h2>Build Checklist</h2>
+<ol>
+<li>Define objective metrics tied to this domain.</li>
+<li>Add evaluation gates before deployment.</li>
+<li>Record cost, latency, and reliability changes for every iteration.</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_10/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_10/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_10/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_10/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 10:04:30 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_10.mp3#v3-1773142137</guid>
+      <itunes:duration>2:53</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/audio/episode_10.mp3" length="2772367" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
