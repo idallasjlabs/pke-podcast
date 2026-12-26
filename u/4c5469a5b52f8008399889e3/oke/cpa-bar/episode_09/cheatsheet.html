@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capital Budgeting: NPV, IRR, and Payback — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_08/show_notes.html">← Ep. 8</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_10/show_notes.html">Ep. 10 →</a></nav>
+<h1>Episode 9 Cheat Sheet: Capital Budgeting — NPV, IRR, and Payback</h1>
+<h2>Formula Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Net Present Value (NPV)</strong></td>
+  <td>NPV = Σ [CFₜ ÷ (1+r)ᵗ] − Initial Investment</td>
+</tr>
+<tr>
+  <td><strong>PV of Level Annuity (shortcut)</strong></td>
+  <td>PV = CF × PVIFA(r, n)</td>
+</tr>
+<tr>
+  <td><strong>Internal Rate of Return (IRR)</strong></td>
+  <td>The rate r such that NPV = 0</td>
+</tr>
+<tr>
+  <td><strong>Payback Period (level CF)</strong></td>
+  <td>Payback = Initial Investment ÷ Annual Cash Flow</td>
+</tr>
+<tr>
+  <td><strong>Discounted Payback Period</strong></td>
+  <td>Same as payback, but using discounted (PV) cash flows</td>
+</tr>
+</tbody>
+</table>
+<h2>Worked Example — Memorize the Pattern</h2>
+<p><strong>Facts:</strong> $500,000 initial investment; $150,000/year for 5 years; discount rate 10%</p>
+<table>
+<thead>
+<tr>
+  <th>Year</th>
+  <th>Cash Flow</th>
+  <th>PV Factor (10%)</th>
+  <th>Present Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>$150,000</td>
+  <td>0.9091</td>
+  <td>$136,364</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>$150,000</td>
+  <td>0.8264</td>
+  <td>$123,967</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>$150,000</td>
+  <td>0.7513</td>
+  <td>$112,697</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>$150,000</td>
+  <td>0.6830</td>
+  <td>$102,452</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>$150,000</td>
+  <td>0.6209</td>
+  <td>$93,138</td>
+</tr>
+<tr>
+  <td><strong>Total PV of Inflows</strong></td>
+  <td></td>
+  <td></td>
+  <td><strong>$568,618</strong></td>
+</tr>
+<tr>
+  <td>Less: Initial Investment</td>
+  <td></td>
+  <td></td>
+  <td>($500,000)</td>
+</tr>
+<tr>
+  <td><strong>NPV</strong></td>
+  <td></td>
+  <td></td>
+  <td><strong>$68,618</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>IRR ≈ 15.24%</strong> (rate where NPV = 0) → exceeds 10% hurdle rate → <strong>Accept</strong></li>
+<li><strong>Simple Payback = $500,000 ÷ $150,000 = 3.33 years</strong></li>
+<li><strong>Discounted Payback ≈ 4.26 years</strong> (cumulative PV crosses $500,000 partway through Year 5)</li>
+</ul>
+<blockquote>
+<p><strong>Memory trick:</strong> NPV = dollars. IRR = a rate. Payback = time. Three different units, three different questions — but for one conventional project, they should all point the same direction.</p>
+</blockquote>
+<h2>Decision Rules — Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Accept If...</th>
+  <th>Reject If...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>NPV</td>
+  <td>NPV ≥ 0</td>
+  <td>NPV &lt; 0</td>
+</tr>
+<tr>
+  <td>IRR</td>
+  <td>IRR ≥ hurdle rate</td>
+  <td>IRR &lt; hurdle rate</td>
+</tr>
+<tr>
+  <td>Mutually exclusive projects</td>
+  <td>Highest positive NPV wins</td>
+  <td>—</td>
+</tr>
+</tbody>
+</table>
+<h2>Strengths &amp; Weaknesses at a Glance</h2>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Strength</th>
+  <th>Weakness</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>NPV</td>
+  <td>Measures actual value created; realistic reinvestment assumption (at discount rate)</td>
+  <td>Needs an accurate discount rate</td>
+</tr>
+<tr>
+  <td>IRR</td>
+  <td>Intuitive percentage return</td>
+  <td>Assumes reinvestment at IRR; multiple IRRs possible with non-conventional cash flows</td>
+</tr>
+<tr>
+  <td>Payback</td>
+  <td>Simple; flags liquidity/risk</td>
+  <td>Ignores time value of money; ignores cash flows after cutoff</td>
+</tr>
+<tr>
+  <td>Discounted Payback</td>
+  <td>Respects time value of money</td>
+  <td>Still ignores cash flows after cutoff</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Reporting PV of inflows instead of NPV</strong> → WRONG. Always subtract the initial investment (e.g., $568,618 is NOT the NPV; $68,618 is)</li>
+<li><strong>&quot;IRR exceeds hurdle rate → reject&quot;</strong> → WRONG. IRR ≥ hurdle rate means ACCEPT</li>
+<li><strong>Trusting IRR over NPV for mutually exclusive projects</strong> → WRONG. NPV is theoretically superior when the two disagree</li>
+<li><strong>Simple payback = profitability measure</strong> → WRONG. Payback ignores everything after the cutoff and ignores time value of money</li>
+<li><strong>Assuming every project has exactly one IRR</strong> → WRONG. Non-conventional cash flows (more than one sign change) can produce multiple IRRs</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>NPV</td>
+  <td>Net Present Value</td>
+</tr>
+<tr>
+  <td>IRR</td>
+  <td>Internal Rate of Return</td>
+</tr>
+<tr>
+  <td>PV</td>
+  <td>Present Value</td>
+</tr>
+<tr>
+  <td>PVIFA</td>
+  <td>Present Value Interest Factor of an Annuity</td>
+</tr>
+<tr>
+  <td>CF</td>
+  <td>Cash Flow</td>
+</tr>
+<tr>
+  <td>WACC</td>
+  <td>Weighted Average Cost of Capital</td>
+</tr>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 3.1 MCQ Focus Areas</h2>
+<ol>
+<li>Compute NPV from a multi-year cash flow schedule and discount rate</li>
+<li>Compute or interpret IRR and compare to a stated hurdle rate</li>
+<li>Compute payback period and discounted payback period, and identify their limitations</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

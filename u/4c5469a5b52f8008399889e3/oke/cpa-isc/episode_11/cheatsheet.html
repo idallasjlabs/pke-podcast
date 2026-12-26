@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Segregation of Duties in IT Environments — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_10/show_notes.html">← Ep. 10</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_12/show_notes.html">Ep. 12 →</a></nav>
+<h1>Episode 11 Cheat Sheet: Segregation of Duties in IT Environments</h1>
+<h2>The Classic IT Incompatible-Role Triad — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Role</th>
+  <th>Function</th>
+  <th>Why It's Incompatible With the Others</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Systems Development/Programming</td>
+  <td>Writes and modifies application code</td>
+  <td>Can introduce malicious/erroneous code</td>
+</tr>
+<tr>
+  <td>Computer Operations</td>
+  <td>Runs production processing, batch jobs</td>
+  <td>Can execute/deploy without independent check</td>
+</tr>
+<tr>
+  <td>Security Administration/Access Control</td>
+  <td>Grants and administers access rights</td>
+  <td>Can grant self-access and cover tracks</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick: DOS</strong> — <strong>D</strong>evelopment, <strong>O</strong>perations, <strong>S</strong>ecurity administration. One person holding all three = the toxic IT triad. Maps directly to the classic transaction-cycle triad: <strong>Authorization, Custody, Recordkeeping.</strong></p>
+</blockquote>
+<h2>Transaction-Cycle SoD → IT SoD Mapping</h2>
+<table>
+<thead>
+<tr>
+  <th>Transaction-Cycle Role</th>
+  <th>IT Analog</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Authorization</td>
+  <td>Initiating/approving a transaction in the system</td>
+</tr>
+<tr>
+  <td>Custody</td>
+  <td>Operating/deploying the program that processes the asset</td>
+</tr>
+<tr>
+  <td>Recordkeeping</td>
+  <td>Controlling the code or data that records the transaction</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>A person who can both <strong>authorize a transaction</strong> and <strong>modify the code that processes it</strong> = toxic combination.</p>
+</blockquote>
+<h2>Toxic Combinations — Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Access Right A</th>
+  <th>Access Right B</th>
+  <th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Modify application code</td>
+  <td>Unsupervised production deployment</td>
+  <td>Undetected malicious/erroneous change</td>
+</tr>
+<tr>
+  <td>Create/modify vendor master file</td>
+  <td>Approve vendor payments</td>
+  <td>Fictitious vendor fraud</td>
+</tr>
+<tr>
+  <td>Modify user access rights</td>
+  <td>Approve own access requests</td>
+  <td>Self-approval defeats provisioning workflow</td>
+</tr>
+<tr>
+  <td>Write software</td>
+  <td>Test own software</td>
+  <td>Loss of independent QA check</td>
+</tr>
+<tr>
+  <td>Initiate transaction</td>
+  <td>Modify code that processes it</td>
+  <td>Transaction-cycle SoD violated via code access</td>
+</tr>
+</tbody>
+</table>
+<h2>Related Roles — Not the Core Triad, But Testable</h2>
+<table>
+<thead>
+<tr>
+  <th>Role</th>
+  <th>Risk Profile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Database Administrator (DBA)</td>
+  <td>Broad, direct data-change access — risk requiring compensating controls, not automatically toxic</td>
+</tr>
+<tr>
+  <td>Network Administrator</td>
+  <td>Infrastructure-level access — separate risk profile, still needs monitoring</td>
+</tr>
+<tr>
+  <td>Help Desk/End-User Support</td>
+  <td>Elevated troubleshooting access (e.g., password resets) — needs its own controls</td>
+</tr>
+<tr>
+  <td>Systems/Business Analyst</td>
+  <td>Bridges business and IT — should not have production deployment rights</td>
+</tr>
+<tr>
+  <td>Quality Assurance (QA)/Testing</td>
+  <td>Must be independent of the developer whose code is tested</td>
+</tr>
+</tbody>
+</table>
+<h2>Compensating Controls — When Full SoD Isn't Achievable</h2>
+<table>
+<thead>
+<tr>
+  <th>Compensating Control</th>
+  <th>What It Addresses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Supervisory review/approval</td>
+  <td>Independent sign-off before/after a conflicting action</td>
+</tr>
+<tr>
+  <td>Audit trails + independent log review</td>
+  <td>Someone outside the role checks what was actually done</td>
+</tr>
+<tr>
+  <td>Exception reports (independently reviewed)</td>
+  <td>Flags unusual activity for an independent party</td>
+</tr>
+<tr>
+  <td>Restricted &quot;break glass&quot; emergency access</td>
+  <td>Logged, mandatory after-the-fact independent review</td>
+</tr>
+<tr>
+  <td>Mandatory job rotation</td>
+  <td>Prevents entrenchment in a conflicting role</td>
+</tr>
+<tr>
+  <td>Mandatory vacation policy</td>
+  <td>Forces coverage by another person; classic fraud-detection control</td>
+</tr>
+<tr>
+  <td>Independent reconciliation</td>
+  <td>Verifies outputs against an independent source</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Exam trap:</strong> Full SoD unavailable ≠ automatic deficiency. Look for a genuine, independent compensating control before concluding there's a material weakness.</p>
+</blockquote>
+<h2>RBAC vs. Discretionary Access</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Role-Based Access Control (RBAC)</th>
+  <th>Discretionary/Ad Hoc Assignment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Access assigned to</td>
+  <td>Defined roles matching job function</td>
+  <td>Individuals, one permission at a time</td>
+</tr>
+<tr>
+  <td>Auditability</td>
+  <td>Review role definitions for conflicts</td>
+  <td>Must review every individual's accumulated access</td>
+</tr>
+<tr>
+  <td>SoD drift over time</td>
+  <td>Prevented by design</td>
+  <td>Accumulates silently (permission creep)</td>
+</tr>
+<tr>
+  <td>Verified over time by</td>
+  <td>Periodic access recertification (Ep. 9)</td>
+  <td>No systematic check</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>RBAC + Recertification:</strong> RBAC gets the <em>design</em> right. Periodic access recertification (Episode 9) confirms the <em>operating effectiveness</em> — that people are still in the right roles.</p>
+</blockquote>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>SoD</td>
+  <td>Segregation of Duties</td>
+</tr>
+<tr>
+  <td>ITGC</td>
+  <td>IT General Control</td>
+</tr>
+<tr>
+  <td>RBAC</td>
+  <td>Role-Based Access Control</td>
+</tr>
+<tr>
+  <td>DBA</td>
+  <td>Database Administrator</td>
+</tr>
+<tr>
+  <td>QA</td>
+  <td>Quality Assurance</td>
+</tr>
+<tr>
+  <td>COBIT</td>
+  <td>Control Objectives for Information and Related Technologies</td>
+</tr>
+<tr>
+  <td>ISACA</td>
+  <td>Information Systems Audit and Control Association</td>
+</tr>
+<tr>
+  <td>AU-C</td>
+  <td>Clarified Statements on Auditing Standards</td>
+</tr>
+<tr>
+  <td>PCAOB</td>
+  <td>Public Company Accounting Oversight Board</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Any IT role overlap is a deficiency&quot;</strong> → WRONG. Compensating controls can adequately address it</li>
+<li><strong>&quot;DBA broad access is automatically toxic&quot;</strong> → WRONG. It's a risk requiring compensating controls (logging + independent review), not an automatic violation</li>
+<li><strong>&quot;Small company size excuses the lack of SoD&quot;</strong> → WRONG. It changes what the compensating control looks like; it doesn't eliminate the need for one</li>
+<li><strong>&quot;A self-maintained log is a compensating control&quot;</strong> → WRONG. It must be reviewed independently to count</li>
+<li><strong>&quot;RBAC is about individuals&quot;</strong> → WRONG. RBAC binds access to roles; individuals are assigned to roles</li>
+</ol>
+<h2>Homework: Gleim SU 3.3 MCQ Focus Areas</h2>
+<ol>
+<li>Identify incompatible IT role combinations (the DOS triad)</li>
+<li>Recognize toxic combinations vs. broad-but-monitored access</li>
+<li>Distinguish a real compensating control from a fake one</li>
+<li>Apply RBAC concepts, including the link to periodic access recertification (Episode 9)</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

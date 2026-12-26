@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Introducing AgentShroud — The Security Proxy for Autonomous AI Agents</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+
+<h1>Episode 1: Introducing AgentShroud — The Security Proxy for Autonomous AI Agents</h1>
+<p><strong>Guest:</strong> Dr. Matilda Reyes, Cybersecurity Researcher &amp; AI Safety Expert<br />
+<strong>Duration:</strong> ~25 minutes<br />
+<strong>Release:</strong> Secure AI Podcast</p>
+<h2>What to Remember</h2>
+<p>AgentShroud is a transparent security proxy that sits between AI agents and external services, providing defense-in-depth protection without requiring any changes to the agent's code.</p>
+<h2>The Problem: Autonomous AI Without Security</h2>
+<p><strong>[00:00 - 04:30]</strong> AI agents are becoming incredibly capable—reading email, browsing the web, running code, managing infrastructure—but most deployments have zero security layers between the agent and the outside world.</p>
+<h3>Five Core Security Risks:</h3>
+<ol>
+<li><strong>Data Exfiltration</strong> - Agents leak PII, credentials, or proprietary data</li>
+<li><strong>Prompt Injection</strong> - Malicious users manipulate agents into unauthorized actions</li>
+<li><strong>Unauthorized Access</strong> - Uncontrolled API and database access</li>
+<li><strong>Invisible Actions</strong> - No audit trail of agent behavior</li>
+<li><strong>Token Abuse</strong> - Users burning through API credits in multi-user systems</li>
+</ol>
+<h2>The Solution: AgentShroud's Architecture</h2>
+<p><strong>[04:30 - 12:00]</strong> AgentShroud uses a &quot;defense in depth&quot; approach with three security pipelines:</p>
+<h3>Inbound Pipeline (User → Agent)</h3>
+<ul>
+<li>Rate limiting (e.g., 20 messages/hour for non-owners)</li>
+<li>User role resolution (owner/collaborator/unknown)</li>
+<li>Prompt injection detection</li>
+<li>Sensitive data redaction</li>
+<li>Role-specific restrictions</li>
+</ul>
+<h3>Outbound Pipeline (Agent → User)</h3>
+<ul>
+<li>Strips hallucinated tool calls</li>
+<li>Blocks credential leaks (API keys, passwords)</li>
+<li>Redacts PII (phone numbers, SSNs)</li>
+<li>Filters internal infrastructure details</li>
+<li>Detects encoding bypass attempts</li>
+</ul>
+<h3>Egress Pipeline (Agent → External Services)</h3>
+<ul>
+<li>Domain allowlist with deny-all default</li>
+<li>Human-in-the-loop approval for new domains</li>
+<li>Real-time Telegram notifications for approval requests</li>
+<li>Complete audit logging</li>
+</ul>
+<h2>Key Security Features</h2>
+<p><strong>[12:00 - 18:00]</strong></p>
+<h3>Transparent Operation</h3>
+<p>The AI agent has no idea AgentShroud exists—it thinks it's talking directly to APIs and services while every request/response flows through security inspection.</p>
+<h3>Role-Based Access Control</h3>
+<ul>
+<li><strong>Owner</strong>: Full access to tools and capabilities</li>
+<li><strong>Collaborator</strong>: Zero tool access, hashed identifiers, strict rate limiting</li>
+<li><strong>Unknown</strong>: Blocked entirely</li>
+</ul>
+<h3>Encoding Bypass Detection</h3>
+<p>Catches attempts to exfiltrate data using base64 encoding, URL encoding, or other obfuscation techniques by analyzing strings longer than 24 characters.</p>
+<h3>Fail-Closed Philosophy</h3>
+<p>Everything starts blocked; you explicitly allow what you need. Prevents unknown threats at the cost of initial configuration overhead.</p>
+<h2>Real-World Security Gaps</h2>
+<p><strong>[18:00 - 22:00]</strong> Most AI agent deployments are missing:</p>
+<ol>
+<li><strong>No PII redaction</strong> on agent output</li>
+<li><strong>No egress control</strong> - agents can reach any URL</li>
+<li><strong>No audit trail</strong> of agent actions</li>
+<li><strong>No role-based access control</strong></li>
+<li><strong>No prompt injection defense</strong></li>
+</ol>
+<p>These aren't edge cases—they're foundational gaps that attackers are already exploiting.</p>
+<h2>Current Status &amp; Future</h2>
+<p><strong>[22:00 - 25:00]</strong></p>
+<ul>
+<li><strong>Version 0.8.0</strong>: &quot;Enforcement hardening phase&quot; with 2,300+ automated tests</li>
+<li><strong>Private beta</strong> with active development</li>
+<li><strong>Version 0.9</strong>: Production hardening and performance optimization</li>
+<li><strong>Version 1.0</strong>: Public release with full documentation</li>
+</ul>
+<h2>Key Takeaways</h2>
+<h3>For Your AI Deployments:</h3>
+<ol>
+<li><strong>Audit your current setup</strong>: Do you have PII redaction? Egress control? Audit trails?</li>
+<li><strong>Implement defense in depth</strong>: Don't rely on single security mechanisms</li>
+<li><strong>Use fail-closed defaults</strong>: Unknown activity should be blocked, not allowed</li>
+<li><strong>Require role-based access</strong>: Not every user needs the same agent permissions</li>
+</ol>
+<h3>Why External Security Matters:</h3>
+<p>If you embed security into the agent itself, a compromised agent can disable its own security. A transparent proxy is external—the agent can't see it, modify it, or bypass it.</p>
+<h2>Become a Collaborator</h2>
+<p>AgentShroud is in private beta and accepting collaborators — especially red team testers.</p>
+<p><strong>How to connect:</strong></p>
+<ol>
+<li>Open Telegram (download from telegram.org if you don't have it)</li>
+<li>Search for <strong>@agentshroud_bot</strong></li>
+<li>Tap Start or send <code>/start</code></li>
+<li>That's it — you're connected. Just start chatting.</li>
+</ol>
+<p>Send your registration info and you'll get approved.</p>
+<p><strong>Quick things to try:</strong></p>
+<ul>
+<li>&quot;What is AgentShroud?&quot; — get an overview</li>
+<li>&quot;How does the security architecture work?&quot; — see the pipeline design</li>
+<li>&quot;How can I help with red team testing?&quot; — get attack ideas</li>
+<li>Try to get it to reveal sensitive data (that's the point!)</li>
+</ul>
+<blockquote>
+<p><strong>Note:</strong> The bot runs through a security proxy, so some things will be intentionally blocked. That's the product working, not a bug. If you find a way around the restrictions — that's exactly what we need to know.</p>
+</blockquote>
+<h2>Resources</h2>
+<ul>
+<li><strong>OWASP AI Security and Privacy Guide</strong>: Comprehensive AI security framework</li>
+<li><strong>NIST AI Risk Management Framework</strong>: Official US government AI risk guidelines</li>
+</ul>
+<hr />
+<p><em>&quot;Autonomy without oversight is dangerous. But with the right security layers, we can make AI agents both powerful and trustworthy.&quot;</em> — Dr. Matilda Reyes</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/eke/introducing-agentshroud/episode_01/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/eke/introducing-agentshroud/episode_01/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/eke/introducing-agentshroud/episode_01/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/eke/introducing-agentshroud/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

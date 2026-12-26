@@ -1,0 +1,67 @@
+[
+  {
+    "term": "Bragg's Law",
+    "definition": "The fundamental equation of X-ray diffraction: 2d sin(theta) = n*lambda. Constructive interference occurs when the path difference between X-rays scattered from adjacent crystallographic planes equals an integer number of wavelengths. Named after W.H. and W.L. Bragg (1913).",
+    "equation": "2d sin(theta) = n*lambda",
+    "episode": 2
+  },
+  {
+    "term": "d-spacing",
+    "definition": "The perpendicular distance between adjacent parallel crystallographic planes of a given (hkl) family. For cubic crystals: d_hkl = a / sqrt(h^2 + k^2 + l^2). Units: angstroms or nanometers.",
+    "synonyms": ["interplanar spacing", "lattice spacing"],
+    "equation": "d_hkl = a / sqrt(h^2 + k^2 + l^2)",
+    "episode": 2
+  },
+  {
+    "term": "interplanar spacing",
+    "definition": "The perpendicular distance between two adjacent planes in the same (hkl) family within a crystal. Synonym for d-spacing.",
+    "see_also": "d-spacing",
+    "episode": 2
+  },
+  {
+    "term": "Miller indices",
+    "definition": "A notation system (hkl) for identifying crystallographic planes. Obtained by taking the reciprocals of the fractional intercepts on the unit cell axes and clearing fractions. Notation: (hkl) = specific plane, {hkl} = family of symmetry-equivalent planes, [uvw] = specific direction, <uvw> = family of equivalent directions.",
+    "episode": 2
+  },
+  {
+    "term": "reciprocal lattice",
+    "definition": "A mathematical construct in which every family of crystal planes (hkl) with real-space spacing d is represented by a point at distance 1/d from the origin, in a direction perpendicular to those planes. For cubic crystals, the reciprocal lattice is itself cubic with parameter a* = 1/a. Diffraction conditions become purely geometric in reciprocal space.",
+    "equation": "a* = 1/a (cubic)",
+    "episode": 2
+  },
+  {
+    "term": "Ewald sphere",
+    "definition": "A geometric construction in reciprocal space used to determine which crystal planes satisfy Bragg's condition. A sphere of radius 1/lambda is drawn such that it passes through the origin of the reciprocal lattice. Any reciprocal lattice point on the sphere surface is in diffraction condition. Named after Paul Peter Ewald (1921).",
+    "equation": "R = 1/lambda",
+    "episode": 2
+  },
+  {
+    "term": "diffraction angle",
+    "definition": "The angle at which diffracted X-ray intensity is observed. In Bragg geometry, the Bragg angle theta is measured between the incident beam and the plane surface. The diffractometer measures 2-theta, the angle between the incident and diffracted beam directions. Always divide the measured 2-theta by 2 before applying Bragg's Law.",
+    "synonyms": ["Bragg angle", "theta", "2-theta"],
+    "episode": 2
+  },
+  {
+    "term": "2-theta",
+    "definition": "The angle measured by an X-ray diffractometer between the incident beam direction and the diffracted beam direction. Equal to twice the Bragg angle theta. When reading peak positions from a diffraction pattern, the values are in 2-theta — divide by 2 before using Bragg's Law.",
+    "see_also": "diffraction angle",
+    "episode": 2
+  },
+  {
+    "term": "order of diffraction",
+    "definition": "The integer n in Bragg's Law (2d sin(theta) = n*lambda). Represents how many wavelengths of path difference produce constructive interference. In practice, n is set to 1 because higher-order reflections from plane (hkl) are mathematically equivalent to first-order reflections from higher-index planes (e.g., n=2 from (100) = n=1 from (200)).",
+    "symbol": "n",
+    "episode": 2
+  },
+  {
+    "term": "N value",
+    "definition": "Shorthand for h^2 + k^2 + l^2, the sum of squared Miller indices. Determines d-spacing in cubic crystals via d = a/sqrt(N). Important: N = 7 is impossible (no integer solution exists). The sequence of allowed N values identifies the Bravais lattice type: all N for simple cubic, even N only for BCC, N = 3,4,8,11,12... for FCC.",
+    "equation": "N = h^2 + k^2 + l^2",
+    "episode": 2
+  },
+  {
+    "term": "constructive interference",
+    "definition": "The condition in which scattered waves from different planes arrive perfectly in phase, reinforcing each other to produce a diffraction peak. Requires the path difference to be an exact integer multiple of the wavelength.",
+    "episode": 2
+  }
+]

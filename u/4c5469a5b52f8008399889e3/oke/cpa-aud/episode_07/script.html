@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 7/24: [Gleim 2.3] Internal Controls: COSO and What Auditors Actually Test — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_06/script.html">← Ep. 6</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_08/script.html">Ep. 8 →</a></nav>
+<h1>Episode 7 Script: Internal Controls — COSO and What Auditors Actually Test</h1>
+<p>[HOST]: Welcome back to CPA AUD Exam Prep! I'm your host, and we're diving into Episode 7 today. We've covered a lot of ground so far — GAAS, risk assessment, independence rules, the audit risk model. But today we're getting into something that I think might be the most practical topic yet: internal controls. And joining me as always is our audit expert. Welcome back!</p>
+<p>[EXPERT]: Thanks for having me back! You're absolutely right that this is practical stuff. Internal controls are where the rubber meets the road in auditing. Every single audit engagement involves evaluating and testing controls.</p>
+<p>[HOST]: Before we jump in, I want to start with a story that really caught my attention. Wells Fargo — the fake accounts scandal. Can you walk us through what happened there from an internal controls perspective?</p>
+<p>[EXPERT]: [pauses] Oh, Wells Fargo is a perfect example of what happens when internal controls completely break down. So between 2002 and 2016, employees created millions of unauthorized deposit and credit card accounts. We're talking about 3.5 million fake accounts! The pressure to meet sales targets was so intense that employees were opening accounts without customer knowledge, transferring money without permission, creating fake email addresses. It was systemic.</p>
+<p>[HOST]: That's insane. But how does that relate to what we're studying? I mean, wasn't that more of a fraud issue?</p>
+<p>[EXPERT]: Here's the thing — this was fundamentally a control environment failure. Remember, control environment is one of the five COSO components we'll talk about today. Wells Fargo had what we call &quot;tone at the top&quot; problems. Management was incentivizing the wrong behaviors, there was inadequate oversight, and the organizational culture actually encouraged this misconduct. The controls that should have prevented or detected this fraud either didn't exist or weren't working.</p>
+<p>[HOST]: So when auditors were looking at Wells Fargo, they should have been testing these controls?</p>
+<p>[EXPERT]: Exactly! And here's what's really interesting — this scandal led to billions in fines and regulatory action. It shows why auditors need to understand and test internal controls. If controls are weak, audit risk goes up dramatically. That's the connection to everything we've covered in previous episodes about the audit risk model.</p>
+<p>[HOST]: Okay, so let's back up and start with the fundamentals. When we talk about internal controls, we're really talking about the COSO framework, right?</p>
+<p>[EXPERT]: Right. COSO stands for the Committee of Sponsoring Organizations of the Treadway Commission. It's the gold standard framework for internal controls. COSO defines internal control as a process — and I want to emphasize that word &quot;process&quot; — designed to provide reasonable assurance regarding the achievement of objectives in three categories: operations, reporting, and compliance.</p>
+<p>[HOST]: Reasonable assurance — not absolute assurance?</p>
+<p>[EXPERT]: Exactly! This is crucial for the exam. Internal controls can't prevent all errors or fraud. They provide reasonable assurance. There are inherent limitations — human error, management override, collusion. Controls are designed by humans and operated by humans, so they're not perfect.</p>
+<p>[HOST]: Got it. So what are these five components of COSO that you mentioned?</p>
+<p>[EXPERT]: [pauses] Okay, let me walk you through them. First is Control Environment — this is the foundation. It's the tone at the top, organizational structure, how authority and responsibility are assigned. Think company culture, ethics, competence of people. Wells Fargo failed here.</p>
+<p>[HOST]: So that's like... the company's personality, in a way?</p>
+<p>[EXPERT]: [laughs] That's actually not a bad way to think about it! The control environment sets the tone for everything else. Second component is Risk Assessment — this is how the entity identifies, analyzes, and manages risks that could prevent it from achieving objectives.</p>
+<p>[HOST]: Wait, this sounds familiar from our risk assessment episode.</p>
+<p>[EXPERT]: Good connection! But this is the entity's risk assessment process, not the auditor's. The company needs to identify what could go wrong and design controls to address those risks. Third component is Control Activities — these are the actual policies and procedures. Think segregation of duties, authorization requirements, physical controls.</p>
+<p>[HOST]: Okay, so those are the actual &quot;controls&quot; that people usually think of?</p>
+<p>[EXPERT]: Exactly. Fourth is Information and Communication — reliable information systems and effective communication channels. And fifth is Monitoring — ongoing evaluations to ensure controls are working effectively over time.</p>
+<p>[HOST]: And there are 17 principles within these five components?</p>
+<p>[EXPERT]: Yes! Each component has multiple principles. For example, under Control Environment, you have principles like &quot;demonstrates commitment to integrity and ethical values&quot; and &quot;establishes structure, authority, and responsibility.&quot; The exam loves to test these principles, so you need to know them.</p>
+<p>[HOST]: Now, when auditors are testing these controls, what exactly are they doing? I mean, how do you &quot;test&quot; a control?</p>
+<p>[EXPERT]: Great question. There are really two levels of controls that auditors focus on. First are entity-level controls — these operate at the organizational level and have a pervasive effect. Think management's philosophy, organizational structure, board oversight. Then you have transaction-level controls — these operate at the process level for specific transactions.</p>
+<p>[HOST]: Can you give me an example of the difference?</p>
+<p>[EXPERT]: Sure! An entity-level control might be the company's code of conduct and how it's communicated and enforced. A transaction-level control would be requiring a manager's approval for purchases over $5,000. The entity-level control affects everything; the transaction-level control affects specific purchase transactions.</p>
+<p>[HOST]: And auditors test both?</p>
+<p>[EXPERT]: They do, but differently. For transaction-level controls, auditors often start with walkthroughs. This is where you literally trace a transaction from initiation to recording in the financial statements. You're trying to understand the process and identify the controls.</p>
+<p>[HOST]: So you're following a sale from when the customer places the order all the way to when it hits the revenue account?</p>
+<p>[EXPERT]: Exactly! You'd look at the sales order, credit approval, shipping documents, invoice, recording in the general ledger. At each step, you're asking: what could go wrong here? What controls prevent or detect errors or fraud?</p>
+<p>[HOST]: And then you test whether those controls actually work?</p>
+<p>[EXPERT]: Right! Those are called tests of controls. There are four main types of procedures: inquiry, observation, inspection, and reperformance. Inquiry is asking people about the controls. Observation is watching them perform the control. Inspection is looking at documents that show the control operated. And reperformance is actually doing the control yourself.</p>
+<p>[HOST]: Wait, so if there's a control that says &quot;manager must approve all purchases over $1,000,&quot; how would you test that?</p>
+<p>[EXPERT]: [pauses] Perfect example! You might inquire with the purchasing manager about the approval process. You could observe them actually reviewing and approving a purchase. You'd inspect a sample of purchase orders over $1,000 to see if they have approval signatures. And for reperformance, you might take a purchase and verify that it truly required approval based on the company's policy.</p>
+<p>[HOST]: That makes sense. But what happens when you find problems with controls?</p>
+<p>[EXPERT]: This is where control deficiency classification comes in. There are three levels: deficiency, significant deficiency, and material weakness. A deficiency is when a control doesn't operate as designed or is missing entirely. A significant deficiency is more severe — it's less severe than a material weakness but important enough that those charged with governance should know about it.</p>
+<p>[HOST]: And material weakness is the most severe?</p>
+<p>[EXPERT]: Right. A material weakness is a deficiency or combination of deficiencies where there's a reasonable possibility that a material misstatement won't be prevented or detected on a timely basis. This is the most serious level.</p>
+<p>[HOST]: So if you find a material weakness, what happens?</p>
+<p>[EXPERT]: For public companies, it has to be disclosed. The auditor has to report it, and management has to disclose it in their assessment of internal controls. It's a big deal. For private companies, the auditor communicates it to management and those charged with governance, but there's no public disclosure requirement.</p>
+<p>[HOST]: Let me ask you about something that's been confusing me. In previous episodes, we talked about control risk as part of the audit risk model. How does that connect to what we're discussing today?</p>
+<p>[EXPERT]: [laughs] Great question! Control risk is the auditor's assessment of the risk that material misstatements won't be prevented or detected by the entity's controls. When auditors test controls like we're discussing today, they're trying to assess control risk. If controls are strong and operating effectively, control risk is low. If controls are weak, control risk is high.</p>
+<p>[HOST]: And that affects how much substantive testing they need to do?</p>
+<p>[EXPERT]: Exactly! Low control risk means you can reduce substantive testing. High control risk means you need to do more substantive testing. It's all connected to the audit risk model: Audit Risk equals Inherent Risk times Control Risk times Detection Risk.</p>
+<p>[HOST]: Okay, let me test my understanding with a real example. Let's say I'm auditing a company's revenue cycle. What controls might I test?</p>
+<p>[EXPERT]: Good! In the revenue cycle, you might test credit approval controls — is someone reviewing customer creditworthiness before extending credit? You might test shipping controls — are goods only shipped when there's a valid sales order? You might test billing controls — are invoices only generated for goods actually shipped?</p>
+<p>[HOST]: And I'd do walkthroughs for each of these?</p>
+<p>[EXPERT]: You'd typically do one walkthrough that covers the entire revenue cycle, but yes. You'd trace a sale from order to cash collection, identifying all the controls along the way. Then you'd test the key controls you identified.</p>
+<p>[HOST]: What about on the expense side?</p>
+<p>[EXPERT]: [pauses] For expenditures, a classic control is the three-way match. Before paying a vendor invoice, someone should match the purchase order, receiving report, and vendor invoice. This ensures you're only paying for goods you ordered and actually received, at the price you agreed to.</p>
+<p>[HOST]: So you'd test whether that three-way match is actually happening?</p>
+<p>[EXPERT]: Right! You'd select a sample of payments and verify that all three documents exist and were properly matched before payment was authorized. You're testing both the design and operating effectiveness of the control.</p>
+<p>[HOST]: Now, what about IT controls? I imagine those are becoming more important.</p>
+<p>[EXPERT]: Absolutely! IT general controls are huge. Think about access controls — who can access the accounting system? Change management — how are system changes authorized and tested? Data backup and recovery procedures. These controls often support many different business processes, so they're critical.</p>
+<p>[HOST]: And you test those the same way?</p>
+<p>[EXPERT]: Similar approach, but the procedures might be different. You might inspect user access reports, test password requirements, review change management documentation. For IT controls, inspection and inquiry are often the primary procedures.</p>
+<p>[HOST]: Let me ask about something I'm not clear on. When do auditors actually have to test controls? Is it always required?</p>
+<p>[EXPERT]: Great question! For integrated audits — that's audits of public companies where you're auditing both the financial statements and internal controls — control testing is required. For financial statement only audits, control testing is optional unless the auditor plans to rely on controls to reduce substantive testing.</p>
+<p>[HOST]: So for private companies, auditors might skip control testing?</p>
+<p>[EXPERT]: They might, especially for smaller companies with limited segregation of duties. If controls are weak anyway, it might be more efficient to just do extensive substantive testing rather than test controls you know you can't rely on.</p>
+<p>[HOST]: That makes sense from an efficiency standpoint. But how do auditors document all this control testing?</p>
+<p>[EXPERT]: [sighs] Lots of documentation! You need to document your understanding of controls, your testing procedures, the results of testing, and any deficiencies identified. Working papers need to show what you did, what you found, and what conclusions you reached.</p>
+<p>[HOST]: And this all gets communicated to the client?</p>
+<p>[EXPERT]: Yes. Significant deficiencies and material weaknesses must be communicated in writing to management and those charged with governance. Lesser deficiencies are often communicated in a management letter with recommendations for improvement.</p>
+<p>[HOST]: Speaking of recommendations, how do you decide what to recommend? I mean, not every control deficiency is worth fixing, right?</p>
+<p>[EXPERT]: [laughs] Exactly! You have to consider cost-benefit. If it would cost $100,000 to implement a control that might prevent a $10,000 error, that doesn't make sense. You also consider the likelihood and magnitude of potential misstatements. It's about risk-based decision making.</p>
+<p>[HOST]: This is all starting to come together. Let me see if I can summarize what we've covered. We have the COSO framework with five components and 17 principles. Auditors perform walkthroughs to understand processes and identify controls. They test controls using inquiry, observation, inspection, and reperformance. Control deficiencies are classified as deficiency, significant deficiency, or material weakness. And all of this feeds into the auditor's assessment of control risk in the audit risk model.</p>
+<p>[EXPERT]: That's a perfect summary! You've really grasped how all these pieces fit together. The key insight is that internal controls aren't just a compliance exercise — they're fundamental to how auditors assess risk and plan their audit procedures.</p>
+<p>[HOST]: And going back to our Wells Fargo example, we can see how control environment failures can have massive consequences.</p>
+<p>[EXPERT]: Absolutely. When the tone at the top is wrong, when there's inadequate oversight, when people are incentivized to do the wrong things — controls break down and bad things happen. It's why auditors spend so much time evaluating the control environment.</p>
+<p>[HOST]: Before we wrap up, I want to make sure our listeners understand the practical importance of this. If someone's studying for the CPA exam, what should they really focus on with internal controls?</p>
+<p>[EXPERT]: Know the COSO framework cold — the five components and what each includes. Understand how control deficiencies are classified and what the communication requirements are. Be able to identify examples of entity-level versus transaction-level controls. And understand how control testing connects to the audit risk model we covered in earlier episodes.</p>
+<p>[HOST]: And for the IT professionals who might be listening, how does this apply to their world?</p>
+<p>[EXPERT]: [pauses] The concepts are very similar! Whether you're doing a SOC 2 examination, implementing cybersecurity frameworks like NIST, or setting up DevOps controls, you're still thinking about control environment, risk assessment, control activities, monitoring. The frameworks might have different names, but the underlying concepts are the same.</p>
+<p>[HOST]: That's a great point. So what's coming up in our next episode?</p>
+<p>[EXPERT]: Next time we're diving into substantive testing and audit evidence. We'll talk about the different types of substantive procedures, how auditors gather and evaluate evidence, and how all of this connects to forming an audit opinion. It's where we'll see how everything we've covered so far comes together in the actual audit work.</p>
+<p>[HOST]: Perfect! So the big takeaway from today is that internal controls are a systematic framework for managing risk, and auditors test these controls to assess control risk and determine how much additional testing they need to do.</p>
+<p>[EXPERT]: Exactly. Controls aren't just about compliance — they're about managing risk and providing reasonable assurance that objectives will be achieved. When controls work well, everybody wins. When they don't... well, just ask Wells Fargo about that.</p>
+<p>[HOST]: [laughs] Fair enough! Thanks for another great episode. For everyone studying for the CPA exam, make sure you understand COSO inside and out. It's foundational to everything else we'll cover. We'll see you next time for substantive testing and audit evidence!</p>
+<p>[EXPERT]: Thanks for having me. Good luck with your studies, everyone!</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

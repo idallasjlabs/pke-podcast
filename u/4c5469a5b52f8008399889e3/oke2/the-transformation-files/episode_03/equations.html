@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Partition Coefficient — How Solute Gets Trapped — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<hr />
+<h2>channel: oke2
+series: The Transformation Files
+episode_number: 3
+title: &quot;Equations Reference — The Partition Coefficient&quot;
+created: 2026-03-24</h2>
+<h1>Equations Reference: Episode 3 — The Partition Coefficient</h1>
+<hr />
+<h2>Equation 1: Definition of the Partition Coefficient</h2>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">K = \frac{C_S}{C_L}
+</code></pre>
+<h3>Rendered</h3>
+<p>$$K = \frac{C_S}{C_L}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;K equals C-sub-S divided by C-sub-L.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>K</td>
+  <td>Partition coefficient (segregation coefficient)</td>
+  <td>dimensionless</td>
+  <td>Ratio of solute concentration in solid to liquid at the interface</td>
+</tr>
+<tr>
+  <td>C_S</td>
+  <td>Solute concentration in solid at interface</td>
+  <td>wt% or mol fraction</td>
+  <td>How much solute is in the solid phase right at the freezing front</td>
+</tr>
+<tr>
+  <td>C_L</td>
+  <td>Solute concentration in liquid at interface</td>
+  <td>wt% or mol fraction</td>
+  <td>How much solute is in the liquid phase right at the freezing front</td>
+</tr>
+</tbody>
+</table>
+<h3>Conditions</h3>
+<ul>
+<li>Evaluated at LOCAL EQUILIBRIUM at the solid–liquid interface</li>
+<li>Both C_S and C_L are at the same temperature T and the same physical location (the interface)</li>
+<li>Compositions read from the equilibrium phase diagram (solidus gives C_S, liquidus gives C_L)</li>
+</ul>
+<h3>Physical Interpretation</h3>
+<ul>
+<li>K &lt; 1: Solid is depleted in solute relative to liquid. Solute is rejected into the liquid during solidification.</li>
+<li>K = 1: No partitioning. Solid and liquid have the same composition at the interface.</li>
+<li>K &gt; 1: Solid is enriched in solute relative to liquid. Solute is absorbed into the solid preferentially.</li>
+</ul>
+<hr />
+<h2>Equation 2: K from Phase Diagram Geometric Reading</h2>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">K = \frac{C_\alpha}{C_l}
+</code></pre>
+<h3>Rendered</h3>
+<p>$$K = \frac{C_\alpha}{C_l}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;K equals C-sub-alpha divided by C-sub-l.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C_alpha (C_α)</td>
+  <td>Solidus composition at temperature T</td>
+  <td>wt%</td>
+  <td>Equilibrium solid composition read from the solidus at temperature T by constructing a horizontal tie line</td>
+</tr>
+<tr>
+  <td>C_l</td>
+  <td>Liquidus composition at temperature T</td>
+  <td>wt%</td>
+  <td>Equilibrium liquid composition read from the liquidus at temperature T by the same tie line</td>
+</tr>
+</tbody>
+</table>
+<h3>How to Read Values from the Phase Diagram</h3>
+<ol>
+<li>Identify temperature T in the two-phase (solid + liquid) region</li>
+<li>Draw a horizontal tie line at temperature T</li>
+<li>The LEFT intersection of the tie line with the solidus = C_alpha</li>
+<li>The RIGHT intersection of the tie line with the liquidus = C_l</li>
+<li>K = C_alpha / C_l</li>
+</ol>
+<hr />
+<h2>Equation 3: Liquidus Line Equation (Straight-Line Approximation)</h2>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">T = T_m + m_L \cdot C_L \quad \Rightarrow \quad C_L = \frac{T - T_m}{m_L}
+</code></pre>
+<h3>Rendered</h3>
+<p>$$T = T_m + m_L \cdot C_L \qquad \Rightarrow \qquad C_L = \frac{T - T_m}{m_L}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;Temperature equals T-m plus m-sub-L times C-sub-L. Rearranged: C-sub-L equals the quantity T minus T-m, all divided by m-sub-L.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>T</td>
+  <td>Current temperature</td>
+  <td>°C or K</td>
+  <td>The temperature at which we are evaluating compositions</td>
+</tr>
+<tr>
+  <td>T_m</td>
+  <td>Melting point of pure solvent A</td>
+  <td>°C or K</td>
+  <td>The temperature at which C = 0 (pure A melts); the y-intercept of both liquidus and solidus</td>
+</tr>
+<tr>
+  <td>m_L</td>
+  <td>Slope of the liquidus</td>
+  <td>°C / wt%</td>
+  <td>Rate at which the liquidus temperature changes per unit composition; negative for solute-depressing elements</td>
+</tr>
+<tr>
+  <td>C_L</td>
+  <td>Equilibrium liquid composition at T</td>
+  <td>wt%</td>
+  <td>Solute content of the liquid at temperature T under equilibrium</td>
+</tr>
+</tbody>
+</table>
+<h3>Note</h3>
+<p>m_L is negative for typical systems where the solute lowers the melting point (eutectic-forming systems). (T - T_m) is also negative because T &lt; T_m during solidification. Negative divided by negative = positive composition. Physically consistent.</p>
+<hr />
+<h2>Equation 4: Solidus Line Equation (Straight-Line Approximation)</h2>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">T = T_m + m_S \cdot C_S \quad \Rightarrow \quad C_S = \frac{T - T_m}{m_S}
+</code></pre>
+<h3>Rendered</h3>
+<p>$$T = T_m + m_S \cdot C_S \qquad \Rightarrow \qquad C_S = \frac{T - T_m}{m_S}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;Temperature equals T-m plus m-sub-S times C-sub-S. Rearranged: C-sub-S equals the quantity T minus T-m, all divided by m-sub-S.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>m_S</td>
+  <td>Slope of the solidus</td>
+  <td>°C / wt%</td>
+  <td>Rate at which the solidus temperature changes per unit composition; negative and larger in magnitude than m_L for K &lt; 1 systems</td>
+</tr>
+<tr>
+  <td>C_S</td>
+  <td>Equilibrium solid composition at T</td>
+  <td>wt%</td>
+  <td>Solute content of the solid at temperature T under equilibrium</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Equation 5: K from Slope Ratio (HW7 Q2 Final Result)</h2>
+<h3>LaTeX — Derivation</h3>
+<pre><code class="language-latex">K = \frac{C_S}{C_L}
+  = \frac{\dfrac{T - T_m}{m_S}}{\dfrac{T - T_m}{m_L}}
+  = \frac{m_L}{m_S}
+</code></pre>
+<h3>Rendered</h3>
+<p>$$K = \frac{C_S}{C_L} = \frac{\dfrac{T - T_m}{m_S}}{\dfrac{T - T_m}{m_L}} = \frac{m_L}{m_S}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;K equals C-sub-S over C-sub-L. Substituting the line equations: K equals the fraction with (T minus T-m) over m-sub-S in the numerator, and (T minus T-m) over m-sub-L in the denominator. The (T minus T-m) terms cancel. Final result: K equals m-sub-L divided by m-sub-S.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>m_L</td>
+  <td>Slope of liquidus</td>
+  <td>°C / wt%</td>
+  <td>Gentle negative slope — how fast the liquidus drops per wt% solute added</td>
+</tr>
+<tr>
+  <td>m_S</td>
+  <td>Slope of solidus</td>
+  <td>°C / wt%</td>
+  <td>Steep negative slope (larger magnitude than m_L for K&lt;1) — how fast the solidus drops per wt% solute added</td>
+</tr>
+<tr>
+  <td>(T - T_m)</td>
+  <td>Temperature below T_m</td>
+  <td>°C or K</td>
+  <td>Cancels algebraically — K is temperature-independent for straight-line diagrams</td>
+</tr>
+</tbody>
+</table>
+<h3>Key Insight</h3>
+<p>The (T - T_m) factor cancels, which means <strong>K is constant at all temperatures</strong> in the two-phase region for straight-line liquidus and solidus. This is a special property of the straight-line approximation. For curved lines, K varies with temperature.</p>
+<h3>Conditions for This Form</h3>
+<ul>
+<li>Both liquidus and solidus are straight lines</li>
+<li>Both lines pass through T_m at composition C = 0</li>
+<li>Valid for the two-phase alpha + liquid region only (between T_m and T_e)</li>
+</ul>
+<hr />
+<h2>Equation 6: First Solid Composition</h2>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">C_{S,\text{first}} = K \cdot C_0
+</code></pre>
+<h3>Rendered</h3>
+<p>$$C_{S,\text{first}} = K \cdot C_0$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;C-sub-S-first equals K times C-sub-zero.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C_{S,first}</td>
+  <td>Composition of first solid to form</td>
+  <td>wt%</td>
+  <td>Solute content of the very first solid nucleus; lowest solute content solid in a K&lt;1 alloy</td>
+</tr>
+<tr>
+  <td>K</td>
+  <td>Partition coefficient</td>
+  <td>dimensionless</td>
+  <td>As defined above</td>
+</tr>
+<tr>
+  <td>C_0</td>
+  <td>Nominal alloy composition</td>
+  <td>wt%</td>
+  <td>Overall alloy composition before solidification begins</td>
+</tr>
+</tbody>
+</table>
+<h3>Example</h3>
+<p>Al-4%Cu: C_{S,first} = 0.17 × 4% = 0.68% Cu. The first dendrite cores are almost entirely aluminum with only 0.68% copper.</p>
+<hr />
+<h2>Summary of All Equations</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Equation</th>
+  <th>Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>K = C_S / C_L</td>
+  <td>Definition; apply whenever you have both interface compositions</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>K = C_alpha / C_l</td>
+  <td>Read directly from tie line at temperature T on the phase diagram</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>C_L = (T - T_m) / m_L</td>
+  <td>Compute liquidus composition algebraically from temperature</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>C_S = (T - T_m) / m_S</td>
+  <td>Compute solidus composition algebraically from temperature</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>K = m_L / m_S</td>
+  <td><strong>HW7 Q2 answer</strong> — straight-line diagrams, slopes cancel T term</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>C_{S,first} = K·C_0</td>
+  <td>Compute composition of first solid in a casting</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

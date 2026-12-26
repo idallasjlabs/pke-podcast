@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leases Under ASC 842: Lessee and Lessor Accounting — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-far/episode_10/show_notes.html">← Ep. 10</a> <a href="https://idallasj.github.io/pke/oke/cpa-far/episode_12/show_notes.html">Ep. 12 →</a></nav>
+<h1>Episode 11 Cheat Sheet: Leases Under ASC 842</h1>
+<h2>Five Finance Lease Criteria — Meet ANY ONE = Finance Lease</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Criterion</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Ownership transfers by end of lease term</td>
+  <td><strong>Own</strong></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Reasonably certain purchase option (bargain purchase)</td>
+  <td><strong>Buy</strong></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Lease term = major part of remaining economic life (rule of thumb ~75%+)</td>
+  <td><strong>Time</strong></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>PV of payments ≈ substantially all of fair value (rule of thumb ~90%+)</td>
+  <td><strong>Value</strong></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Specialized asset, no alternative use to lessor</td>
+  <td><strong>Unique</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;OBTVU&quot; — Own, Buy, Time, Value, Unique. ANY ONE triggers finance lease. NONE triggers operating.</p>
+</blockquote>
+<h2>Discount Rate Selection</h2>
+<table>
+<thead>
+<tr>
+  <th>Rate</th>
+  <th>Use When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Rate implicit in the lease</td>
+  <td>Readily determinable by the lessee</td>
+</tr>
+<tr>
+  <td>Incremental borrowing rate</td>
+  <td>Implicit rate NOT readily determinable (most common in practice)</td>
+</tr>
+</tbody>
+</table>
+<h2>Worked Example: Lease Liability / ROU Asset at Commencement</h2>
+<p><strong>Facts:</strong> 4-year lease | $30,000/year, paid at BEGINNING of year (annuity due) | 6% incremental borrowing rate</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Formula</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. PV as ordinary annuity</td>
+  <td>$30,000 × [(1 − 1.06⁻⁴) ÷ 0.06]</td>
+  <td>$103,953.17</td>
+</tr>
+<tr>
+  <td>2. Convert to annuity due</td>
+  <td>$103,953.17 × 1.06</td>
+  <td><strong>$110,190.36</strong></td>
+</tr>
+<tr>
+  <td>3. ROU asset (no adjustments)</td>
+  <td>= Lease liability</td>
+  <td><strong>$110,190.36</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Lease Liability Amortization Schedule</h2>
+<table>
+<thead>
+<tr>
+  <th>Year</th>
+  <th>Beginning Balance</th>
+  <th>Payment (start of year)</th>
+  <th>Balance After Payment</th>
+  <th>Interest (6%)</th>
+  <th>Ending Balance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>$110,190.36</td>
+  <td>$30,000.00</td>
+  <td>$80,190.36</td>
+  <td>$4,811.42</td>
+  <td>$85,001.78</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>$85,001.78</td>
+  <td>$30,000.00</td>
+  <td>$55,001.78</td>
+  <td>$3,300.11</td>
+  <td>$58,301.89</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>$58,301.89</td>
+  <td>$30,000.00</td>
+  <td>$28,301.89</td>
+  <td>$1,698.11</td>
+  <td>$30,000.00</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>$30,000.00</td>
+  <td>$30,000.00</td>
+  <td>$0.00</td>
+  <td>$0.00</td>
+  <td>$0.00</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Self-check:</strong> Ending balance after the final payment = $0.00. Always verify your schedule closes to zero.</p>
+</blockquote>
+<h2>Expense Recognition Comparison</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Finance Lease</th>
+  <th>Operating Lease</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Expense line items</td>
+  <td>Interest expense + ROU amortization</td>
+  <td>Single lease expense</td>
+</tr>
+<tr>
+  <td>ROU amortization method</td>
+  <td>Straight-line: $110,190.36 ÷ 4 = $27,547.59/yr</td>
+  <td>Plug (not separately tracked)</td>
+</tr>
+<tr>
+  <td>Total expense pattern</td>
+  <td>Front-loaded (declines over time)</td>
+  <td>Level (straight-line)</td>
+</tr>
+<tr>
+  <td>Year 1 total expense (this example)</td>
+  <td>$4,811.42 + $27,547.59 = <strong>$32,359.01</strong></td>
+  <td><strong>$30,000.00</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Lessor Classification</h2>
+<table>
+<thead>
+<tr>
+  <th>Classification</th>
+  <th>Criteria</th>
+  <th>Collectibility Required?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Sales-Type</strong></td>
+  <td>Meets ≥1 of the finance-lease-equivalent criteria</td>
+  <td>Yes — probable</td>
+</tr>
+<tr>
+  <td><strong>Direct Financing</strong></td>
+  <td>Criteria met only via 3rd-party residual guarantee</td>
+  <td>Yes — probable</td>
+</tr>
+<tr>
+  <td><strong>Operating</strong></td>
+  <td>None of the criteria met</td>
+  <td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Operating leases are off-balance-sheet&quot;</strong> → WRONG under ASC 842. Both finance and operating leases create an ROU asset and lease liability</li>
+<li><strong>&quot;No ownership transfer + no purchase option = automatically operating&quot;</strong> → WRONG. Must check ALL FIVE criteria before concluding operating</li>
+<li><strong>&quot;Lease payments are always an ordinary annuity&quot;</strong> → WRONG. Most lease payments occur at the START of the period (annuity due) — multiply the ordinary annuity PV by (1 + rate)</li>
+<li><strong>&quot;Finance and operating lease expense are calculated the same way&quot;</strong> → WRONG. Finance = 2 line items, front-loaded. Operating = 1 line item, level</li>
+<li><strong>&quot;Direct financing lease is common&quot;</strong> → Overstated — it's a narrow classification requiring a third-party residual guarantee; most non-finance lessor leases are operating</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ASC</td>
+  <td>Accounting Standards Codification</td>
+</tr>
+<tr>
+  <td>ROU</td>
+  <td>Right-of-Use (asset)</td>
+</tr>
+<tr>
+  <td>PV</td>
+  <td>Present Value</td>
+</tr>
+<tr>
+  <td>GAAP</td>
+  <td>Generally Accepted Accounting Principles</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 3.3 MCQ Focus Areas</h2>
+<ol>
+<li>Apply all five finance lease classification criteria to lessee fact patterns — don't stop early</li>
+<li>Calculate the lease liability and ROU asset, distinguishing ordinary annuity from annuity due</li>
+<li>Distinguish finance lease expense recognition (2 lines, front-loaded) from operating lease expense recognition (1 line, level)</li>
+<li>Classify lessor leases as sales-type, direct financing, or operating</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Structure Factor — What Controls Whether a Peak Exists — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasj.github.io/pke/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<hr />
+<p>topic: &quot;The Structure Factor — What Controls Whether a Peak Exists&quot;
+episode: 4
+channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+feed: mems-1053-xrd-exam
+chapter: &quot;4-5&quot;
+hw_questions: [&quot;Q2a&quot;, &quot;Q2b&quot;, &quot;Q2c&quot;]
+bloom_levels: [&quot;Remember&quot;, &quot;Understand&quot;, &quot;Apply&quot;, &quot;Analyze&quot;]
+prerequisites:</p>
+<ul>
+<li>&quot;Bragg's Law and d-spacing calculations (Episode 2)&quot;</li>
+<li>&quot;Miller index notation and cubic crystal systems (Episode 3)&quot;</li>
+<li>&quot;Complex number arithmetic (magnitude, conjugate, Euler's formula)&quot;</li>
+<li>&quot;Indexing cubic powder patterns — N = h^2+k^2+l^2 method (Episode 3)&quot;</li>
+<li>&quot;14 Bravais lattices and the distinction between lattice and basis&quot;
+created: &quot;2026-03-26&quot;</li>
+</ul>
+<hr />
+<h1>Curriculum: Episode 4 — The Structure Factor — What Controls Whether a Peak Exists</h1>
+<h2>Learning Objectives</h2>
+<p>By the end of this episode, the listener will be able to:</p>
+<p>| # | Objective | Bloom Level |
+|---|-----------|-------------|
+| LO1 | Define the atomic scattering factor f, explain its dependence on Z and sin(theta)/lambda, and look up values from tabulated data | Remember / Understand |
+| LO2 | Derive the structure factor F_hkl from first principles for an arbitrary unit cell and express it in both exponential and trigonometric form | Understand / Apply |
+| LO3 | Calculate |F_hkl|^2 from F = a + ib and explain why intensity is proportional to |F|^2 | Apply |
+| LO4 | Derive the selection rules (systematic absences) for cP, cI, cF, and diamond cubic structures directly from the structure factor | Analyze |
+| LO5 | Compute F_hkl and |F|^2 for real multi-atom structures: Al (cF), Ta (cI), GaAs (zinc-blende), CaF2 (fluorite) | Apply / Analyze |
+| LO6 | Explain the NaCl vs KCl extinction paradox and connect it to nearly-equal scattering factors | Analyze |
+| LO7 | Work through all parts of HW6 Q2 and Study Problem 5 from scratch | Apply |</p>
+<hr />
+<h2>Episode Arc</h2>
+<p>| Part | Title | Time (approx.) | Content |
+|------|-------|----------------|---------|
+| 1 | Cold Open + Hook | 0:00 – 2:30 | Why some peaks vanish — the hidden hand of the structure factor |
+| 2 | Atomic Scattering Factor | 2:30 – 8:00 | Definition of f, Z-dependence, angular falloff, tabulated values |
+| 3 | Structure Factor Derivation | 8:00 – 18:00 | F_hkl summation, exponential and trigonometric forms, |F|^2, the e^(n<em>pi</em>i) identity |
+| 4 | Selection Rules | 18:00 – 28:00 | Systematic absences for cP, cI (BCC), cF (FCC), diamond cubic — full derivation of each |
+| 5 | Exam Corner — HW6 Q2 | 28:00 – 38:00 | Al, Ta, GaAs, CaF2 structure factors; Study Problem 5 NaCl vs KCl |
+| 6 | Summary + Outro | 38:00 – 40:00 | Recap of all LOs, preview of Episode 5 |</p>
+<hr />
+<h2>Skill Progression</h2>
+<pre><code>RECALL atomic scattering factor definition and Z-dependence
+  → DERIVE structure factor F_hkl from atom positions
+    → EVALUATE exponential terms using e^(n*pi*i) = (-1)^n
+      → DETERMINE systematic absence conditions for each Bravais lattice
+        → CALCULATE |F|^2 for real crystal structures (Al, Ta, GaAs, CaF2)
+          → EXPLAIN why KCl appears simple cubic while NaCl does not
+            → SOLVE HW6 Q2 and Study Problem 5 completely
+</code></pre>
+<hr />
+<h2>Key Equations Introduced</h2>
+<table>
+<thead>
+<tr>
+  <th>Equation</th>
+  <th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>f = Z at sin(theta)/lambda = 0</td>
+  <td>Forward-scattering limit of atomic scattering factor</td>
+</tr>
+<tr>
+  <td>F_hkl = sum_m f_m * exp(2<em>pi</em>i<em>(h</em>u_m + k<em>v_m + l</em>w_m))</td>
+  <td>Structure factor definition</td>
+</tr>
+<tr>
+  <td>F = sum f_m [cos(2pi(hu+kv+lw)) + i*sin(2pi(hu+kv+lw))]</td>
+  <td>Trigonometric form</td>
+</tr>
+<tr>
+  <td>|F|^2 = a^2 + b^2 = F * F*</td>
+  <td>Intensity proportionality</td>
+</tr>
+<tr>
+  <td>e^(n<em>pi</em>i) = (-1)^n</td>
+  <td>Key identity for simplifying structure factor</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>HW6 Q2 Coverage Map</h2>
+<table>
+<thead>
+<tr>
+  <th>Sub-part</th>
+  <th>Structure</th>
+  <th>Key Result</th>
+  <th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Q2a</td>
+  <td>Al (cF)</td>
+  <td>F = 4f_Al (unmixed); 0 (mixed)</td>
+  <td>Structure factor derivation</td>
+</tr>
+<tr>
+  <td>Q2a</td>
+  <td>Ta (cI)</td>
+  <td>F = 2f_Ta (h+k+l even); 0 (odd)</td>
+  <td>Structure factor derivation</td>
+</tr>
+<tr>
+  <td>Q2a</td>
+  <td>GaAs (zinc-blende)</td>
+  <td>F = (f_Ga + f_As * e^(i<em>pi</em>(h+k+l)/2)) * FCC factor</td>
+  <td>Two-species derivation</td>
+</tr>
+<tr>
+  <td>Q2a</td>
+  <td>CaF2 (fluorite)</td>
+  <td>F = FCC_Ca + 8-fluorine contribution</td>
+  <td>Multi-sublattice</td>
+</tr>
+<tr>
+  <td>Q2b</td>
+  <td>All</td>
+  <td>|F|^2 for N = h^2+k^2+l^2 up to 12</td>
+  <td>Numerical evaluation</td>
+</tr>
+<tr>
+  <td>Q2c</td>
+  <td>All</td>
+  <td>Algebraic rules for forbidden reflections</td>
+  <td>Selection rules</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Study Problem 5 Coverage</h2>
+<table>
+<thead>
+<tr>
+  <th>Aspect</th>
+  <th>NaCl</th>
+  <th>KCl</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cation Z_eff</td>
+  <td>Na+: 10 electrons</td>
+  <td>K+: 18 electrons</td>
+</tr>
+<tr>
+  <td>Anion Z_eff</td>
+  <td>Cl-: 18 electrons</td>
+  <td>Cl-: 18 electrons</td>
+</tr>
+<tr>
+  <td>f_cation vs f_anion</td>
+  <td>Very different</td>
+  <td>Nearly equal</td>
+</tr>
+<tr>
+  <td>All-odd hkl peaks</td>
+  <td>Present (weak)</td>
+  <td>Absent (appear extinct)</td>
+</tr>
+<tr>
+  <td>Apparent lattice</td>
+  <td>FCC (NaCl type, a ~ 5.64 A)</td>
+  <td>Simple cubic (a ~ 3.15 A)</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

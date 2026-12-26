@@ -1,0 +1,3075 @@
+[
+  {
+    "term": "action_items",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02"
+    ]
+  },
+  {
+    "term": "adapt_plan",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "agent_endpoint",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "agent_overhead",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "agent_workspace",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_07",
+    "episode_slug": "episode_07",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_07"
+    ]
+  },
+  {
+    "term": "Agentic Loop",
+    "expanded_form": "",
+    "definition": "The core execution cycle of an AI agent: Observe (read state) -> Think (plan next action) -> Act (execute tool call) -> Observe (check result) -> repeat.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "AI",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "AM",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02"
+    ]
+  },
+  {
+    "term": "analyzer_agent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "API",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "apollo_agent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "AST",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "athena_agent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "atlas_agent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "audit_content",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "AutoGen",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "Autonomous Agent",
+    "expanded_form": "",
+    "definition": "An AI system that can pursue multi-step goals with minimal human intervention, making decisions about which tools to use, when to ask for clarification, and how to recover from errors.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "AutonomousAgent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "benefits_from_specialization",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "calculate_compound_interest",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01"
+    ]
+  },
+  {
+    "term": "calculate_cost",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "CD",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "chunk_size",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "Chunking",
+    "expanded_form": "",
+    "definition": "The process of splitting documents into smaller segments for embedding and retrieval in a RAG pipeline. Chunk size and overlap strategy significantly affect retrieval quality.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "CI",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "circuit_breaker",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "CircuitBreaker",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "cleaner_agent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "CLI",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02",
+      "episode_03",
+      "episode_05",
+      "episode_07"
+    ]
+  },
+  {
+    "term": "Coding Agent",
+    "expanded_form": "",
+    "definition": "An LLM-powered system that can read, write, and execute code autonomously — progressing from single-file edits to multi-step repository-wide changes.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "consensus_reached",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "Context Window",
+    "expanded_form": "",
+    "definition": "The maximum number of tokens an LLM can process in a single request. Ranges from 4K to 1M+ tokens depending on the model.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "cost_estimate",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01"
+    ]
+  },
+  {
+    "term": "cost_limit",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "CoT",
+    "expanded_form": "Chain-of-Thought",
+    "definition": "A prompting technique where the model is asked to show its reasoning step-by-step before giving a final answer, improving accuracy on complex tasks.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "create_collection",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "current_section",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "DataPipeline",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "DB",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_07",
+    "episode_slug": "episode_07",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "DBA",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02"
+    ]
+  },
+  {
+    "term": "DebateAgent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "decompose_goal",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "design_curriculum",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "DevOps",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "discussion_history",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "EDIT",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "Embedding",
+    "expanded_form": "",
+    "definition": "A fixed-length numeric vector that represents the semantic meaning of text. Used for similarity search in RAG systems.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "escalate_to_human",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "estimated_tokens",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01"
+    ]
+  },
+  {
+    "term": "Evaluation",
+    "expanded_form": "",
+    "definition": "The practice of measuring agent performance through benchmarks, human ratings, and automated test suites. Critical for production deployment.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "execute_action",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "execute_step",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "execute_task",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "execute_tool_with_retry",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_03",
+    "episode_slug": "episode_03",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_03"
+    ]
+  },
+  {
+    "term": "execute_with_recovery",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "EXPERT",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "extract_insights",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "FACTS",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "fallback_llm",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "fallback_strategy",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "FAQ",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "Fine-Tuning",
+    "expanded_form": "",
+    "definition": "Updating an LLM's weights on domain-specific data to improve performance on particular tasks. More expensive than prompting but can improve quality and reduce token costs.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "fixed_chunk",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "formulate_position",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "Function Calling",
+    "expanded_form": "",
+    "definition": "A structured protocol where an LLM outputs JSON matching a predefined schema to invoke an external tool, rather than generating free-form text.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "generate_content",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "generate_report",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "get_calendar",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_03",
+    "episode_slug": "episode_03",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_03"
+    ]
+  },
+  {
+    "term": "get_weather",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_03",
+    "episode_slug": "episode_03",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_03"
+    ]
+  },
+  {
+    "term": "GitHub",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05",
+      "episode_06",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "goal_achieved",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "goal_tracker",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "GoalTracker",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "GPS",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "GPT",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_04",
+      "episode_05",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "Grounding",
+    "expanded_form": "",
+    "definition": "Techniques that anchor LLM outputs in verifiable source material — RAG, tool use for fact-checking, and citation requirements.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "Guardrails",
+    "expanded_form": "",
+    "definition": "Safety mechanisms that constrain agent behavior — input validation, output filtering, action whitelisting, budget limits, and human-in-the-loop checkpoints.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "Hallucination",
+    "expanded_form": "",
+    "definition": "When an LLM generates text that is fluent and confident but factually incorrect or fabricated. A key failure mode that RAG and grounding techniques aim to mitigate.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "has_strict_latency_requirements",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "HITL",
+    "expanded_form": "Human-in-the-Loop",
+    "definition": "A design pattern where critical agent decisions require human approval before execution, balancing autonomy with safety.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "HOST",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "HTTP",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03"
+    ]
+  },
+  {
+    "term": "ICL",
+    "expanded_form": "In-Context Learning",
+    "definition": "An LLM's ability to learn new tasks from examples provided in the prompt, without updating model weights.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "IDE",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "insight_agent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "is_simple_and_deterministic",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "JSON",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_07"
+    ]
+  },
+  {
+    "term": "LangChain",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "LangGraph",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "LangSmith",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "Latency Budget",
+    "expanded_form": "",
+    "definition": "The maximum acceptable response time for an agent action, which constrains architecture choices like model size, caching strategy, and parallel vs. sequential tool calls.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "latency_ms",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "LlamaIndex",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "LLM",
+    "expanded_form": "Large Language Model",
+    "definition": "A neural network trained on large text corpora that predicts the next token in a sequence. Examples: GPT-4, Claude, Llama.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "LSP",
+    "expanded_form": "Language Server Protocol",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "markdown_text",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "max_iterations",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "max_retries",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_03",
+    "episode_slug": "episode_03",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_03"
+    ]
+  },
+  {
+    "term": "max_tokens_per_hour",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "MCP",
+    "expanded_form": "Model Context Protocol",
+    "definition": "An open standard for connecting LLMs to external data sources and tools through a unified client-server protocol. Developed by Anthropic.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "Memory",
+    "expanded_form": "",
+    "definition": "Mechanisms for agents to retain information across interactions — short-term (conversation context), working (scratchpad), and long-term (persistent storage/vector DB).",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "model_io",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02"
+    ]
+  },
+  {
+    "term": "Multi-Agent System",
+    "expanded_form": "",
+    "definition": "An architecture where multiple specialized agents collaborate on a task, each with distinct roles, tools, and expertise. Communication can be peer-to-peer or orchestrator-mediated.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "my_position",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "n_results",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "needs_revision",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "OpenTelemetry",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_07",
+    "episode_slug": "episode_07",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_07"
+    ]
+  },
+  {
+    "term": "Orchestrator",
+    "expanded_form": "",
+    "definition": "A control layer that coordinates multiple agents or pipeline stages, managing task routing, state, and inter-agent communication.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "other_agents",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "participate_in_discussion",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "PII",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "pipeline_runner",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "PLAN",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "plan_execute",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "Planning",
+    "expanded_form": "",
+    "definition": "An agent's ability to decompose a complex goal into a sequence of sub-tasks, often using techniques like task decomposition, tree-of-thought, or explicit plan-then-execute patterns.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "PodcastPipeline",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "primary_llm",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "produce_audio",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "Prompt Engineering",
+    "expanded_form": "",
+    "definition": "The practice of designing input text to elicit desired behavior from an LLM, including techniques like few-shot examples, chain-of-thought, and system prompts.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "prompt_best_practices",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02"
+    ]
+  },
+  {
+    "term": "pursue_goal",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "query_embedding",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "query_embeddings",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "question_answering",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "RAG",
+    "expanded_form": "Retrieval-Augmented Generation",
+    "definition": "A pattern that retrieves relevant documents from an external knowledge base and includes them in the LLM prompt, grounding responses in specific data.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "rag_query",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "RAGAS",
+    "expanded_form": "RAG Evaluation Framework",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "RAM",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_07",
+    "episode_slug": "episode_07",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_07"
+    ]
+  },
+  {
+    "term": "rate_limit",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "raw_data",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "ReAct",
+    "expanded_form": "Reasoning + Acting",
+    "definition": "An agent pattern where the LLM alternates between reasoning traces (thinking about what to do) and actions (tool calls), with each step informed by previous observations.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "react_loop",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "README",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "REPORT",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "reporter_agent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "request_id",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "requests_per_minute",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "requires_goal_decomposition",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "RobustAgent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "root_cause",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02"
+    ]
+  },
+  {
+    "term": "run_episode",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "Scaffolding",
+    "expanded_form": "",
+    "definition": "The non-LLM code that wraps an agent — prompt templates, state management, tool definitions, error handling, and orchestration logic.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "semantic_chunk",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "sentence_transformers",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "SentenceTransformer",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "should_retry",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "should_use_agents",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "simplified_request",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "SLA",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_07",
+    "episode_slug": "episode_07",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_07"
+    ]
+  },
+  {
+    "term": "socrates_agent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "SRE",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02"
+    ]
+  },
+  {
+    "term": "structure_aware_chunk",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "SWE",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "System Prompt",
+    "expanded_form": "",
+    "definition": "A privileged message that sets the LLM's persona, rules, and behavior for the entire conversation. Processed before user messages.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "Temperature",
+    "expanded_form": "",
+    "definition": "A parameter (0.0-2.0) controlling randomness in LLM output. Lower values produce more deterministic, focused text; higher values increase creativity and variation.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "TemporaryError",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_03",
+    "episode_slug": "episode_03",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_03"
+    ]
+  },
+  {
+    "term": "test_main",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "Token",
+    "expanded_form": "",
+    "definition": "The atomic unit of text processing in an LLM — typically a word fragment of 3-4 characters. 1,000 tokens is roughly 750 words.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "tokens_used",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "Tool Use",
+    "expanded_form": "",
+    "definition": "The ability for an LLM to invoke external functions (APIs, databases, code execution) as part of its response generation, also called function calling.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "tool_call",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_03",
+    "episode_slug": "episode_03",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_03"
+    ]
+  },
+  {
+    "term": "tool_choice",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_03",
+    "episode_slug": "episode_03",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_03"
+    ]
+  },
+  {
+    "term": "tool_registry",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_03",
+    "episode_slug": "episode_03",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_03"
+    ]
+  },
+  {
+    "term": "top_k",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "total_tokens",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "Transformer",
+    "expanded_form": "",
+    "definition": "The neural network architecture behind modern LLMs, introduced in 2017's 'Attention Is All You Need' paper. Uses self-attention to process all tokens in parallel.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "UI",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_08",
+    "episode_slug": "episode_08",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_08"
+    ]
+  },
+  {
+    "term": "update_position",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "use_cases",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_04",
+    "episode_slug": "episode_04",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_04"
+    ]
+  },
+  {
+    "term": "user_location",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_03",
+    "episode_slug": "episode_03",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_03"
+    ]
+  },
+  {
+    "term": "Vector Database",
+    "expanded_form": "",
+    "definition": "A database optimized for storing and querying high-dimensional embedding vectors using approximate nearest neighbor (ANN) search. Examples: Pinecone, Weaviate, pgvector.",
+    "domain": "tech",
+    "first_used": "episode_01",
+    "episode_slug": "episode_01",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_01",
+      "episode_02",
+      "episode_03",
+      "episode_04",
+      "episode_05",
+      "episode_06",
+      "episode_07",
+      "episode_08"
+    ]
+  },
+  {
+    "term": "VERIFY",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  },
+  {
+    "term": "vulcan_agent",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_06",
+    "episode_slug": "episode_06",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_06"
+    ]
+  },
+  {
+    "term": "YAML",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_02",
+    "episode_slug": "episode_02",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_02",
+      "episode_07"
+    ]
+  },
+  {
+    "term": "your_key",
+    "expanded_form": "",
+    "definition": "",
+    "domain": "tech",
+    "first_used": "episode_05",
+    "episode_slug": "episode_05",
+    "series_id": "the-agentic-stack",
+    "cpa_relevance": "",
+    "common_mistake": "",
+    "exam_section": "",
+    "gleim_unit": "",
+    "episodes_used": [
+      "episode_05"
+    ]
+  }
+]

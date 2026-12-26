@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Continuity and Disaster Recovery Planning — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_07/show_notes.html">← Ep. 7</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_09/show_notes.html">Ep. 9 →</a></nav>
+<h1>Episode 8 Cheat Sheet: Business Continuity and Disaster Recovery Planning</h1>
+<h2>BCP vs. DRP — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>BCP</th>
+  <th>DRP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Scope</td>
+  <td>Whole organization</td>
+  <td>IT systems/data only</td>
+</tr>
+<tr>
+  <td>Relationship</td>
+  <td>Umbrella</td>
+  <td>Subset of BCP</td>
+</tr>
+<tr>
+  <td>Sets targets via</td>
+  <td>Business Impact Analysis (BIA)</td>
+  <td>Same BIA output (RTO/RPO)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> BCP = &quot;Business Carries on Period.&quot; DRP = &quot;Data/systems Recovery Plan.&quot; DRP lives inside BCP.</p>
+</blockquote>
+<h2>RTO vs. RPO — The Core Formula</h2>
+<table>
+<thead>
+<tr>
+  <th>Metric</th>
+  <th>Measures</th>
+  <th>Formula</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>RTO</strong> (Recovery Time Objective)</td>
+  <td>Downtime</td>
+  <td>Restoration complete time − Incident time</td>
+  <td>&quot;<strong>T</strong>ime to get back up&quot;</td>
+</tr>
+<tr>
+  <td><strong>RPO</strong> (Recovery Point Objective)</td>
+  <td>Data loss</td>
+  <td>Incident time − Last usable backup time</td>
+  <td>&quot;<strong>P</strong>oint you can recover data <strong>to</strong>&quot;</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> RTO = clock forward from disaster to fix. RPO = clock backward from disaster to last good backup.</p>
+</blockquote>
+<h2>Worked Example — Reference Calculation</h2>
+<p><strong>Given:</strong> RTO objective ≤ 4 hrs; RPO objective ≤ 1 hr. Differential backups every 2 hrs. Incident at 2:00 PM. Last backup 12:00 PM. Restored 6:00 PM.</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Math</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>RPO</td>
+  <td>2:00 PM − 12:00 PM</td>
+  <td>2 hrs → <strong>Breached</strong> (objective was ≤ 1 hr)</td>
+</tr>
+<tr>
+  <td>RTO</td>
+  <td>6:00 PM − 2:00 PM</td>
+  <td>4 hrs → <strong>Met</strong> (objective was ≤ 4 hrs)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Fix for RPO breach:</strong> increase backup frequency (e.g., hourly). <strong>Fix for RTO:</strong> faster failover/hotter site — a different lever entirely.</p>
+<h2>Backup Strategy Comparison</h2>
+<table>
+<thead>
+<tr>
+  <th>Type</th>
+  <th>Captures</th>
+  <th>Backup Time/Storage</th>
+  <th>Restore Requires</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Full</td>
+  <td>Everything, every run</td>
+  <td>Highest</td>
+  <td>Just the full backup</td>
+</tr>
+<tr>
+  <td>Incremental</td>
+  <td>Changes since LAST backup (any type)</td>
+  <td>Lowest</td>
+  <td>Full + every incremental since, in order</td>
+</tr>
+<tr>
+  <td>Differential</td>
+  <td>Changes since LAST FULL backup</td>
+  <td>Grows until next full</td>
+  <td>Full + most recent differential only</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;Incremental = many small steps to rebuild. Differential = one big step plus the last stride.&quot;</p>
+</blockquote>
+<h2>Alternate Site Comparison</h2>
+<table>
+<thead>
+<tr>
+  <th>Site</th>
+  <th>Readiness</th>
+  <th>RTO Achievable</th>
+  <th>Relative Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Hot</td>
+  <td>Fully equipped, near real-time replication</td>
+  <td>Minutes–hours</td>
+  <td>$$$</td>
+</tr>
+<tr>
+  <td>Warm</td>
+  <td>Partial equipment, needs setup</td>
+  <td>Hours–days</td>
+  <td>$$</td>
+</tr>
+<tr>
+  <td>Cold</td>
+  <td>Facility only</td>
+  <td>Days–weeks</td>
+  <td>$</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;RTO measures data loss&quot;</strong> → WRONG. RTO measures downtime; RPO measures data loss.</li>
+<li><strong>&quot;Incremental and differential restore the same way&quot;</strong> → WRONG. Incremental needs the full chain; differential needs only the full + latest differential.</li>
+<li><strong>&quot;Meeting RTO means the DRP is fully successful&quot;</strong> → WRONG. RTO and RPO are independent — a company can meet one and breach the other, as in the worked example.</li>
+<li><strong>&quot;A cold site can deliver a 4-hour RTO&quot;</strong> → WRONG. Cold sites take days to weeks to become operational.</li>
+<li><strong>&quot;Backup frequency doesn't need to match the RPO target&quot;</strong> → WRONG. If backups run every 2 hours, you cannot reliably guarantee a 1-hour RPO.</li>
+<li><strong>Forgetting to check the LAST backup time relative to the incident</strong> (not just the general frequency) when computing RPO → always use the actual timestamps given.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>BCP</td>
+  <td>Business Continuity Planning</td>
+</tr>
+<tr>
+  <td>DRP</td>
+  <td>Disaster Recovery Planning</td>
+</tr>
+<tr>
+  <td>BIA</td>
+  <td>Business Impact Analysis</td>
+</tr>
+<tr>
+  <td>RTO</td>
+  <td>Recovery Time Objective</td>
+</tr>
+<tr>
+  <td>RPO</td>
+  <td>Recovery Point Objective</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.4 MCQ Focus Areas</h2>
+<ol>
+<li>Distinguish BCP from DRP and identify the role of the BIA</li>
+<li>Practice RTO/RPO calculations from scenario timestamps until automatic</li>
+<li>Identify restoration requirements for full, incremental, and differential backups</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

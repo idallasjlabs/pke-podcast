@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complex Structures — Perovskites, Ordered Alloys, and Superlattices</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<h1>Episode 7 Show Notes</h1>
+<h2>Complex Structures — Perovskites, Ordered Alloys, and Superlattices</h2>
+<p><strong>Series:</strong> X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide
+<strong>Chapters:</strong> 5, 10 | <strong>Runtime:</strong> ~40 min | <strong>Date:</strong> 2026-03-26</p>
+<hr />
+<h2>Episode Summary</h2>
+<p>This episode extends the structure factor formalism to multi-species crystal structures: BaTiO3 perovskite (cubic and tetragonal phases), FePt L1₀ ordered alloy with superstructure reflections, and polymer-nanoparticle superlattices with interstitial site analysis. Every structure factor is derived term by term, extinction conditions are identified, and relative intensities are calculated including multiplicity and LP corrections. HW7 Q2 and Q3 are worked in full.</p>
+<hr />
+<h2>Core Equations</h2>
+<h3>Equation 1 — BaTiO3 Cubic Structure Factor</h3>
+<p>$$F_{hkl} = f_{Ba} + f_{Ti} e^{i\pi(h+k+l)} + f_O \left[ e^{i\pi(h+k)} + e^{i\pi(h+l)} + e^{i\pi(k+l)} \right]$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>F_hkl</td>
+  <td>Structure factor for reflection (hkl)</td>
+  <td>electron units</td>
+</tr>
+<tr>
+  <td>f_Ba, f_Ti, f_O</td>
+  <td>Atomic scattering factors for Ba, Ti, O</td>
+  <td>electrons</td>
+</tr>
+<tr>
+  <td>h, k, l</td>
+  <td>Miller indices</td>
+  <td>dimensionless</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key result:</strong> No systematic absences (primitive cubic lattice), but motif causes strong intensity variation.</p>
+<hr />
+<h3>Equation 2 — Tetragonal d-Spacing</h3>
+<p>$$\frac{1}{d^2} = \frac{h^2 + k^2}{a^2} + \frac{l^2}{c^2}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>d</td>
+  <td>Interplanar spacing</td>
+  <td>Å or nm</td>
+</tr>
+<tr>
+  <td>a, c</td>
+  <td>Tetragonal lattice parameters</td>
+  <td>Å or nm</td>
+</tr>
+<tr>
+  <td>h, k, l</td>
+  <td>Miller indices</td>
+  <td>dimensionless</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Applied to BaTiO3:</strong> a = 3.992 Å, c = 4.036 Å → first peak (001) at 2θ = 22.0°, second peak (100) at 2θ = 22.3°.</p>
+<hr />
+<h3>Equation 3 — FePt L1₀ Structure Factor</h3>
+<p>$$F_{hkl} = f_{Fe}\left[1 + e^{i\pi(h+k)}\right] + f_{Pt}\left[e^{i\pi(k+l)} + e^{i\pi(h+l)}\right]$$</p>
+<table>
+<thead>
+<tr>
+  <th>Condition</th>
+  <th>F_hkl</th>
+  <th>Reflection Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>h+k odd</td>
+  <td>0</td>
+  <td>Extinct</td>
+</tr>
+<tr>
+  <td>h+k even, h+k+l even</td>
+  <td>2f_Fe + 2f_Pt</td>
+  <td>Fundamental</td>
+</tr>
+<tr>
+  <td>h+k even, h+k+l odd</td>
+  <td>2f_Fe − 2f_Pt</td>
+  <td>Superstructure</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Equation 4 — Relative Intensity Ratio</h3>
+<p>$$\frac{I_1}{I_2} = \frac{|F_1|^2 \cdot p_1 \cdot LP_1}{|F_2|^2 \cdot p_2 \cdot LP_2}$$</p>
+<p><strong>Applied to tetragonal BaTiO3:</strong> I(001)/I(100) ≈ 0.51 (controlled by multiplicity: p₀₀₁ = 2, p₁₀₀ = 4).</p>
+<hr />
+<h3>Equation 5 — Goldschmidt Tolerance Factor</h3>
+<p>$$t = \frac{R_A + R_X}{\sqrt{2}(R_B + R_X)}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>R_A</td>
+  <td>Radius of A-site cation (Ba²⁺)</td>
+</tr>
+<tr>
+  <td>R_B</td>
+  <td>Radius of B-site cation (Ti⁴⁺)</td>
+</tr>
+<tr>
+  <td>R_X</td>
+  <td>Radius of anion (O²⁻)</td>
+</tr>
+<tr>
+  <td>t</td>
+  <td>Tolerance factor (ideal cubic: t = 1)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Equation 6 — Interstitial Site Radius Ratios</h3>
+<table>
+<thead>
+<tr>
+  <th>Site Type</th>
+  <th>r/R Ratio</th>
+  <th>Max Nanoparticle Radius (R = 0.354 nm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Tetrahedral</td>
+  <td>0.225</td>
+  <td>0.080 nm</td>
+</tr>
+<tr>
+  <td>Octahedral</td>
+  <td>0.414</td>
+  <td>0.147 nm</td>
+</tr>
+</tbody>
+</table>
+<p>Nanoparticle radius = 0.25 nm → too large for either site → lattice expansion required.</p>
+<hr />
+<h2>Worked Homework Problems</h2>
+<h3>HW7 Q2 — BaTiO3 Perovskite</h3>
+<table>
+<thead>
+<tr>
+  <th>Part</th>
+  <th>Problem</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>(a)</td>
+  <td>Structure factor for cubic BaTiO3; systematic absences?</td>
+  <td>F derived with 5 atoms; no systematic absences from cP lattice</td>
+</tr>
+<tr>
+  <td>(b)</td>
+  <td>First two 2θ values for tetragonal phase, Cu Kα</td>
+  <td>(001): 22.0°; (100): 22.3°</td>
+</tr>
+<tr>
+  <td>(c)</td>
+  <td>Relative intensity I(001)/I(100)</td>
+  <td>≈ 0.51 (multiplicity-dominated)</td>
+</tr>
+<tr>
+  <td>(d)</td>
+  <td>Estimate a from ionic radii</td>
+  <td>a = √2 × (R_Ba + R_O) = 3.90 Å vs. experimental 4.00 Å</td>
+</tr>
+</tbody>
+</table>
+<h3>HW7 Q3 — FePt L1₀ Ordered Alloy</h3>
+<table>
+<thead>
+<tr>
+  <th>Part</th>
+  <th>Problem</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>(a)</td>
+  <td>Structure factor for L1₀ FePt</td>
+  <td>F = f_Fe[1 + e^(iπ(h+k))] + f_Pt[e^(iπ(k+l)) + e^(iπ(h+l))]</td>
+</tr>
+<tr>
+  <td>(b)</td>
+  <td>Extinction conditions</td>
+  <td>Absent when h+k = odd</td>
+</tr>
+<tr>
+  <td>(c)</td>
+  <td>What if f_Fe = f_Pt?</td>
+  <td>Superstructure peaks vanish; pattern matches disordered FCC</td>
+</tr>
+</tbody>
+</table>
+<h3>Study Problem iv — FePt Reflection Classification</h3>
+<table>
+<thead>
+<tr>
+  <th>Type</th>
+  <th>Condition</th>
+  <th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Fundamental</td>
+  <td>h+k even, h+k+l even</td>
+  <td>(111), (200), (220), (311)</td>
+</tr>
+<tr>
+  <td>Superstructure</td>
+  <td>h+k even, h+k+l odd</td>
+  <td>(001), (110), (201), (112)</td>
+</tr>
+<tr>
+  <td>Absent</td>
+  <td>h+k odd</td>
+  <td>(100), (010), (011), (210)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Real-World Applications</h2>
+<ol>
+<li><strong>BaTiO3 capacitors</strong> — Cubic-to-tetragonal phase transition detected by XRD peak splitting; ferroelectric phase used in multilayer ceramic capacitors (MLCCs)</li>
+<li><strong>FePt thin films for HAMR</strong> — L1₀ ordering confirmed by superstructure reflections; critical for heat-assisted magnetic recording in next-gen hard disk drives</li>
+<li><strong>Gold nanoparticle superlattices</strong> — Self-assembled FCC or BCC arrangements characterized by small-angle XRD for photonic and catalytic applications</li>
+<li><strong>Pharmaceutical cocrystals</strong> — New crystal structures with two molecular species identified by appearance of new diffraction peaks distinct from either pure component</li>
+</ol>
+<hr />
+<h2>Key Takeaways</h2>
+<ol>
+<li>Multi-species crystals need full structure factors with different f values per atom type — cannot factor out a single f</li>
+<li>Primitive cubic lattice → no systematic absences, but motif causes intensity variation</li>
+<li>Tetragonal distortion splits cubic peaks: use 1/d² = (h²+k²)/a² + l²/c²</li>
+<li>Superstructure reflections ∝ (f_A − f_B)² vanish when f_A = f_B → ordering invisible</li>
+<li>Interstitial site capacity: r_tet/R = 0.225, r_oct/R = 0.414; oversized guests expand the lattice</li>
+</ol>
+<hr />
+<h2>Connections to Previous Episodes</h2>
+<table>
+<thead>
+<tr>
+  <th>Episode</th>
+  <th>Topic</th>
+  <th>Connection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>4</td>
+  <td>Structure Factor Basics</td>
+  <td>Extended from single-species to multi-species motifs</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>NaCl vs KCl</td>
+  <td>Same f_A ≈ f_B concept explains KCl looking simple cubic</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Multiplicity and LP</td>
+  <td>Applied to tetragonal BaTiO3 intensity ratio</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Bragg's Law</td>
+  <td>Used with tetragonal d-spacing to find 2θ values</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Study Resources</h2>
+<ul>
+<li><strong>Cullity &amp; Stock</strong> — Chapter 5 (structure factor for complex crystals), Chapter 10 (powder methods)</li>
+<li><strong>DeGraef &amp; McHenry</strong> — Chapters 11-12 (diffraction from multi-atom bases)</li>
+<li><strong>Appendix 3</strong> — Atomic scattering factor tables (needed for numerical F calculations)</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_07/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_07/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_07/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_07/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_07/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exam 2 Full Review — The Transformation Files: Final Session — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_06/show_notes.html">← Ep. 6</a></nav>
+<h1>Full Equation Reference — The Transformation Files (Episodes 1-7)</h1>
+<hr />
+<h2>1. Interfacial Free Energy</h2>
+<p><strong>LaTeX:</strong> $$\gamma = \frac{\Delta G_{\text{interface}}}{A}$$</p>
+<p><strong>Plain text:</strong> gamma = excess free energy per unit area of interface</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>γ (gamma): interfacial free energy (J/m²)</li>
+<li>ΔG_interface: excess Gibbs free energy due to interface (J)</li>
+<li>A: interfacial area (m²)</li>
+</ul>
+<p><strong>Physical meaning:</strong> The energy penalty the system pays for each square meter of interface. Systems minimize total interfacial area to reduce total energy, driving precipitate coarsening and grain growth.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 3, Section 3.1</p>
+<p><strong>Episode:</strong> Episode 1 — Crystal Interfaces and Microstructure</p>
+<hr />
+<h2>2. Read-Shockley Model (Low-Angle Grain Boundary Energy)</h2>
+<p><strong>LaTeX:</strong> $$\gamma_{GB} = \gamma_0 \theta (A - \ln \theta)$$</p>
+<p><strong>Plain text:</strong> gamma_GB = gamma_0 times theta times (A minus natural log of theta)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>γ_GB: grain boundary energy per unit area (J/m²)</li>
+<li>γ₀: material-dependent constant related to elastic properties (J/m²)</li>
+<li>θ (theta): misorientation angle (radians)</li>
+<li>A: dimensionless core energy parameter</li>
+</ul>
+<p><strong>Physical meaning:</strong> For low-angle grain boundaries (θ &lt; ~15°), the boundary is an array of dislocations. Energy increases roughly linearly at small angles, then saturates as the boundary transitions to a high-angle structure where the dislocation model breaks down.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 3, Section 3.3</p>
+<p><strong>Episode:</strong> Episode 1 — Crystal Interfaces and Microstructure</p>
+<hr />
+<h2>3. Dihedral Angle at a Triple Junction</h2>
+<p><strong>LaTeX:</strong> $$\cos\left(\frac{\theta}{2}\right) = \frac{\gamma_{GB}}{2\gamma_{SL}}$$</p>
+<p><strong>Plain text:</strong> cosine of (theta / 2) = gamma_GB / (2 times gamma_SL)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>θ (theta): dihedral angle at the triple junction (degrees or radians)</li>
+<li>γ_GB: grain boundary energy (J/m²)</li>
+<li>γ_SL: solid-liquid or solid-solid interfacial energy (J/m²)</li>
+</ul>
+<p><strong>Physical meaning:</strong> At a triple junction where three interfaces meet, surface tension forces must balance. The dihedral angle reveals the ratio of grain boundary energy to interfacial energy. A small dihedral angle (approaching 0°) indicates the second phase wets the grain boundary. A large angle (approaching 180°) means the second phase forms compact particles that do not spread along boundaries.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 3, Section 3.4</p>
+<p><strong>Episode:</strong> Episode 1 — Crystal Interfaces and Microstructure</p>
+<hr />
+<h2>4. Jackson Alpha Factor</h2>
+<p><strong>LaTeX:</strong> $$\alpha = \frac{\xi \Delta H_f}{R T_m}$$</p>
+<p><strong>Plain text:</strong> alpha = xi times delta H_f divided by (R times T_m)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>α (alpha): Jackson alpha factor (dimensionless)</li>
+<li>ξ (xi): crystallographic factor, typically ~1 for close-packed planes (dimensionless)</li>
+<li>ΔH_f: molar enthalpy of fusion (J/mol)</li>
+<li>R: universal gas constant = 8.314 J/(mol·K)</li>
+<li>T_m: equilibrium melting temperature (K)</li>
+</ul>
+<p><strong>Physical meaning:</strong> Predicts the atomic structure of the solid-liquid interface. If α &lt; 2, the interface is atomically rough with many available attachment sites — growth is non-faceted (dendritic), typical of metals like Al, Cu, Fe. If α &gt; 2, the interface is atomically smooth — growth is faceted, typical of Si, Bi, and intermetallics.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 4, Section 4.2</p>
+<p><strong>Episode:</strong> Episode 2 — Solidification Fundamentals</p>
+<hr />
+<h2>5. Entropy of Fusion</h2>
+<p><strong>LaTeX:</strong> $$\Delta S_f = \frac{L_f}{T_m} = \frac{\Delta H_f}{T_m}$$</p>
+<p><strong>Plain text:</strong> delta S_f = L_f / T_m = delta H_f / T_m</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>ΔS_f: entropy of fusion (J/(mol·K))</li>
+<li>L_f (or ΔH_f): latent heat of fusion (J/mol)</li>
+<li>T_m: equilibrium melting temperature (K)</li>
+</ul>
+<p><strong>Physical meaning:</strong> Quantifies the disorder gained when a solid melts. High ΔS_f materials (like Si) have highly ordered solid structures relative to their liquid — they tend to solidify with smooth, faceted interfaces. Low ΔS_f materials (like most metals) have relatively similar solid and liquid structures — they solidify with rough interfaces.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 4, Section 4.2</p>
+<p><strong>Episode:</strong> Episode 2 — Solidification Fundamentals</p>
+<hr />
+<h2>6. Equilibrium Partition Coefficient</h2>
+<p><strong>LaTeX:</strong> $$k_0 = \frac{C_S}{C_L}$$</p>
+<p><strong>Plain text:</strong> k_0 = C_S / C_L</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>k₀: equilibrium partition coefficient (dimensionless)</li>
+<li>C_S: composition of solid at the solidus (wt% or at%)</li>
+<li>C_L: composition of liquid at the liquidus (wt% or at%)</li>
+</ul>
+<p><strong>Physical meaning:</strong> Read directly from the phase diagram at any temperature where solid and liquid coexist. For most binary systems where solute depresses the melting point, k₀ &lt; 1, meaning the solid accepts less solute than the liquid — the solid rejects solute into the liquid during solidification. This is the origin of segregation.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 4, Section 4.3</p>
+<p><strong>Episode:</strong> Episode 3 — The Partition Coefficient</p>
+<hr />
+<h2>7. Lever Rule (Equilibrium Solidification)</h2>
+<p><strong>LaTeX:</strong> $$f_S = \frac{C_L - C_0}{C_L - C_S}$$</p>
+<p><strong>Plain text:</strong> f_S = (C_L - C_0) / (C_L - C_S)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>f_S: fraction of solid (dimensionless, 0 to 1)</li>
+<li>C_L: liquid composition at current temperature (wt%)</li>
+<li>C₀: overall alloy composition (wt%)</li>
+<li>C_S: solid composition at current temperature (wt%)</li>
+</ul>
+<p><strong>Physical meaning:</strong> Gives the mass fraction of solid at any temperature during equilibrium solidification. Assumes complete diffusion in both solid and liquid phases — full thermodynamic equilibrium maintained at every temperature. This is the idealized case; real solidification rarely achieves this because solid-state diffusion is too slow.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 4, Section 4.3</p>
+<p><strong>Episode:</strong> Episode 3 — The Partition Coefficient</p>
+<hr />
+<h2>8. Scheil Equation (Non-Equilibrium Solidification)</h2>
+<p><strong>LaTeX:</strong> $$C_S^* = k_0 C_0 (1 - f_S)^{k_0 - 1}$$</p>
+<p><strong>Plain text:</strong> C_S* = k_0 times C_0 times (1 - f_S) raised to the power (k_0 - 1)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>C_S*: composition of solid forming at the interface at fraction solid f_S (wt%)</li>
+<li>k₀: equilibrium partition coefficient (dimensionless)</li>
+<li>C₀: initial alloy composition (wt%)</li>
+<li>f_S: fraction of solid that has formed (dimensionless, 0 to 1)</li>
+</ul>
+<p><strong>Physical meaning:</strong> Describes microsegregation during solidification when there is no diffusion in the solid and complete mixing in the liquid. As f_S approaches 1, C_S* diverges — physically, the last liquid reaches the eutectic composition and solidifies as eutectic. This equation predicts coring (center of grain is solute-lean, edges are solute-rich) and the formation of non-equilibrium eutectic in off-eutectic alloys.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 4, Section 4.3</p>
+<p><strong>Episode:</strong> Episode 3 — The Partition Coefficient</p>
+<hr />
+<h2>9. Constitutional Supercooling Criterion</h2>
+<p><strong>LaTeX:</strong> $$\frac{G}{v} \geq \frac{-m_L C_0 (1 - k_0)}{D_L k_0}$$</p>
+<p><strong>Plain text:</strong> G / v greater than or equal to (-m_L times C_0 times (1 - k_0)) / (D_L times k_0)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>G: actual temperature gradient in liquid ahead of front (K/m)</li>
+<li>v: solidification velocity (m/s)</li>
+<li>m_L: slope of the liquidus line (K/wt%) — negative when solute depresses melting point</li>
+<li>C₀: initial alloy composition (wt%)</li>
+<li>k₀: equilibrium partition coefficient (dimensionless)</li>
+<li>D_L: diffusivity of solute in the liquid (m²/s)</li>
+</ul>
+<p><strong>Physical meaning:</strong> Defines the boundary between stable planar solidification and unstable (cellular/dendritic) solidification. When G/v drops below the critical value, the liquid ahead of the front is constitutionally supercooled — its actual temperature is below the local liquidus temperature due to solute enrichment. The planar front breaks down, first into cells, then into dendrites as the instability strengthens.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 4, Section 4.4</p>
+<p><strong>Episode:</strong> Episode 4 — Constitutional Supercooling</p>
+<hr />
+<h2>10. Steady-State Solute Profile Ahead of Planar Front</h2>
+<p><strong>LaTeX:</strong> $$C_L(x) = \frac{C_0}{k_0}\left[1 - (1 - k_0)\exp\left(-\frac{vx}{D_L}\right)\right]$$</p>
+<p><strong>Plain text:</strong> C_L(x) = (C_0 / k_0) times [1 - (1 - k_0) times exp(-v times x / D_L)]</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>C_L(x): liquid composition at distance x ahead of the interface (wt%)</li>
+<li>x: distance from the solidification front into the liquid (m); x = 0 at the interface</li>
+<li>C₀: initial alloy composition (wt%)</li>
+<li>k₀: equilibrium partition coefficient (dimensionless)</li>
+<li>v: solidification velocity (m/s)</li>
+<li>D_L: diffusivity of solute in the liquid (m²/s)</li>
+</ul>
+<p><strong>Physical meaning:</strong> At steady state, solute rejected by the advancing planar front builds up an exponential profile in the liquid. At x = 0 (the interface), C_L = C₀/k₀. Far from the front (x → ∞), C_L → C₀. The characteristic decay length of the solute boundary layer is D_L/v.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 4, Section 4.4</p>
+<p><strong>Episode:</strong> Episode 4 — Constitutional Supercooling</p>
+<hr />
+<h2>11. Fick's First Law of Diffusion</h2>
+<p><strong>LaTeX:</strong> $$J = -D \frac{dC}{dx}$$</p>
+<p><strong>Plain text:</strong> J = -D times dC/dx</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>J: diffusive flux (atoms/m²/s or mol/m²/s)</li>
+<li>D: diffusivity or diffusion coefficient (m²/s)</li>
+<li>dC/dx: concentration gradient (atoms/m⁴ or mol/m⁴)</li>
+</ul>
+<p><strong>Physical meaning:</strong> Under steady-state conditions (concentration profile does not change with time), the flux of atoms is proportional to the negative concentration gradient. Atoms flow from regions of high concentration to low concentration. The negative sign enforces this directionality.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 2, Section 2.2</p>
+<p><strong>Episode:</strong> Episode 6 — Diffusion</p>
+<hr />
+<h2>12. Fick's Second Law of Diffusion</h2>
+<p><strong>LaTeX:</strong> $$\frac{\partial C}{\partial t} = D \frac{\partial^2 C}{\partial x^2}$$</p>
+<p><strong>Plain text:</strong> partial C / partial t = D times partial squared C / partial x squared</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>C: concentration (atoms/m³ or mol/m³ or wt%)</li>
+<li>t: time (s)</li>
+<li>x: position (m)</li>
+<li>D: diffusivity (m²/s), assumed constant</li>
+</ul>
+<p><strong>Physical meaning:</strong> For non-steady-state diffusion, the rate of concentration change at any point equals the diffusivity times the curvature (second spatial derivative) of the concentration profile. Where the profile is concave up, concentration increases over time. Where concave down, concentration decreases. This is the fundamental equation governing how concentration profiles evolve.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 2, Section 2.2</p>
+<p><strong>Episode:</strong> Episode 6 — Diffusion</p>
+<hr />
+<h2>13. Error Function Solution (Semi-Infinite Solid)</h2>
+<p><strong>LaTeX:</strong> $$C(x,t) = C_s - (C_s - C_0),\text{erf}!\left(\frac{x}{2\sqrt{Dt}}\right)$$</p>
+<p><strong>Plain text:</strong> C(x,t) = C_s - (C_s - C_0) times erf(x / (2 times square root of (D times t)))</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>C(x,t): concentration at position x and time t (wt% or at%)</li>
+<li>C_s: constant surface concentration (wt% or at%)</li>
+<li>C₀: initial uniform concentration of the solid (wt% or at%)</li>
+<li>x: distance from the surface (m)</li>
+<li>t: time (s)</li>
+<li>D: diffusivity (m²/s)</li>
+<li>erf: the error function, a standard mathematical function ranging from 0 to 1</li>
+</ul>
+<p><strong>Physical meaning:</strong> Solves Fick's Second Law for a semi-infinite solid with a constant surface concentration. At x = 0 (surface), erf(0) = 0, so C = C_s. Deep in the bulk (x → ∞), erf → 1, so C → C₀. The characteristic penetration depth is 2√(Dt). This solution is used for carburization, decarburization, and similar diffusion-controlled surface treatments.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 2, Section 2.2</p>
+<p><strong>Episode:</strong> Episode 6 — Diffusion</p>
+<hr />
+<h2>14. Arrhenius Equation for Diffusivity</h2>
+<p><strong>LaTeX:</strong> $$D = D_0 \exp!\left(-\frac{Q}{RT}\right)$$</p>
+<p><strong>Plain text:</strong> D = D_0 times exp(-Q / (R times T))</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>D: diffusivity at temperature T (m²/s)</li>
+<li>D₀: pre-exponential factor (m²/s) — captures jump frequency and geometry</li>
+<li>Q: activation energy for diffusion (J/mol)</li>
+<li>R: universal gas constant = 8.314 J/(mol·K)</li>
+<li>T: absolute temperature (K) — NOT Celsius</li>
+</ul>
+<p><strong>Physical meaning:</strong> Diffusivity increases exponentially with temperature because more atoms have sufficient thermal energy to overcome the activation barrier Q for a diffusive jump. Plotting ln(D) vs. 1/T gives a straight line with slope -Q/R, which is how activation energies are measured experimentally. Always use Kelvin for temperature.</p>
+<p><strong>Source:</strong> Porter, Easterling &amp; Sherif (2022), Chapter 2, Section 2.3</p>
+<p><strong>Episode:</strong> Episode 6 — Diffusion</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

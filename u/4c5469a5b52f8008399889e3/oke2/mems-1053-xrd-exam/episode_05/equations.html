@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diffraction Intensities — Multiplicity, LP Factor, and Ideal Powder Patterns — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasj.github.io/pke/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<hr />
+<h2>channel: oke2
+series: &quot;X-Ray Diffraction Unlocked&quot;
+episode: 5
+title: &quot;Equations Reference — Diffraction Intensities&quot;
+format: equations
+created: &quot;2026-03-26&quot;</h2>
+<h1>Episode 5 Equations Reference</h1>
+<h2>Diffraction Intensities — Chapters 4-5 | MEMS 1053 XRD Exam</h2>
+<hr />
+<h2>Equation 1 — Complete Relative Intensity Formula</h2>
+<h3>LaTeX</h3>
+<p>$$I_{hkl} \propto |F_{hkl}|^2 \cdot p_{hkl} \cdot \frac{1 + \cos^2(2\theta)}{\sin^2(\theta) \cdot \cos(\theta)} \cdot e^{-2M}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;I sub hkl is proportional to the absolute value of F sub hkl, squared, times p sub hkl, times the quantity one plus cosine squared two-theta, divided by sine squared theta times cosine theta, times e to the power of negative two M.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>I_hkl</td>
+  <td>Integrated intensity</td>
+  <td>arbitrary</td>
+  <td>Total area under the diffraction peak for reflection hkl</td>
+</tr>
+<tr>
+  <td>|F_hkl|^2</td>
+  <td>Structure factor squared</td>
+  <td>electrons^2</td>
+  <td>Encodes atom positions and scattering power in the unit cell</td>
+</tr>
+<tr>
+  <td>p_hkl</td>
+  <td>Multiplicity factor</td>
+  <td>dimensionless</td>
+  <td>Number of equivalent planes {hkl} contributing to the same powder peak</td>
+</tr>
+<tr>
+  <td>(1+cos^2(2theta))/(sin^2(theta)*cos(theta))</td>
+  <td>Lorentz-polarization factor</td>
+  <td>dimensionless</td>
+  <td>Combined geometric and polarization correction</td>
+</tr>
+<tr>
+  <td>e^(-2M)</td>
+  <td>Debye-Waller factor</td>
+  <td>dimensionless</td>
+  <td>Thermal vibration attenuation</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p><strong>Powder diffractometer with flat-plate geometry.</strong> The absorption factor A is constant and cancels in relative intensity calculations. For monochromatic X-rays from a standard lab source (no monochromator polarization correction needed).</p>
+<h3>Notes</h3>
+<ul>
+<li>For a beam monochromator, the polarization factor becomes (1 + cos^2(2theta_M) * cos^2(2theta)) / (1 + cos^2(2theta_M)), where theta_M is the monochromator Bragg angle</li>
+<li>This formula gives RELATIVE intensities only — absolute intensity requires knowledge of incident beam flux, sample volume, etc.</li>
+</ul>
+<hr />
+<h2>Equation 2 — Lorentz-Polarization Factor</h2>
+<h3>LaTeX</h3>
+<p>$$\text{LP}(\theta) = \frac{1 + \cos^2(2\theta)}{\sin^2(\theta) \cdot \cos(\theta)}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;L-P equals open parenthesis one plus cosine squared of two-theta close parenthesis, divided by sine squared of theta times cosine of theta.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1 + cos^2(2theta)</td>
+  <td>Polarization factor (numerator)</td>
+  <td>dimensionless</td>
+  <td>Partial polarization of X-rays upon scattering from electrons</td>
+</tr>
+<tr>
+  <td>sin^2(theta)</td>
+  <td>Part of Lorentz factor (denominator)</td>
+  <td>dimensionless</td>
+  <td>Related to fraction of crystallites satisfying Bragg condition</td>
+</tr>
+<tr>
+  <td>cos(theta)</td>
+  <td>Part of Lorentz factor (denominator)</td>
+  <td>dimensionless</td>
+  <td>Related to angular range and detector sweep rate</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p>Standard powder diffractometer geometry (Bragg-Brentano). No monochromator correction included.</p>
+<h3>Derivation Note</h3>
+<ul>
+<li><strong>Polarization factor</strong> alone: (1 + cos^2(2theta)) / 2. Arises from Thomson scattering: unpolarized incident beam becomes partially polarized after scattering.</li>
+<li><strong>Lorentz factor</strong> alone: 1 / (2 * sin^2(theta) * cos(theta)). Accounts for (a) fraction of crystallites within angular acceptance of Bragg condition and (b) rate at which reciprocal lattice point passes through Ewald sphere.</li>
+<li>Combined: LP = polarization * Lorentz = [(1 + cos^2(2theta))/2] * [1/(2 sin^2(theta) cos(theta))] — the constant 1/4 cancels in relative calculations.</li>
+</ul>
+<hr />
+<h2>Equation 3 — Debye-Waller (Temperature) Factor</h2>
+<h3>LaTeX</h3>
+<p>$$e^{-2M}, \quad M = \frac{8\pi^2 \langle u^2 \rangle \sin^2(\theta)}{\lambda^2}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;e to the power of negative two M, where M equals eight pi squared, times angle-bracket u squared angle-bracket, times sine squared of theta, divided by lambda squared.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>M</td>
+  <td>Temperature factor exponent argument</td>
+  <td>dimensionless</td>
+  <td>Combines thermal vibration amplitude with diffraction geometry</td>
+</tr>
+<tr>
+  <td>&lt;u^2&gt;</td>
+  <td>Mean square atomic displacement</td>
+  <td>Angstroms^2 or nm^2</td>
+  <td>Thermal average of squared displacement from equilibrium position</td>
+</tr>
+<tr>
+  <td>theta</td>
+  <td>Bragg angle</td>
+  <td>degrees or radians</td>
+  <td>Half the diffraction angle 2theta</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>Angstroms or nm</td>
+  <td>Must match units of &lt;u^2&gt;</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p>All diffraction experiments. More significant at high temperatures and high angles. Often omitted in simplified room-temperature calculations unless specifically requested.</p>
+<h3>Derivation Note</h3>
+<p>Arises from treating each atom as a harmonic oscillator about its equilibrium lattice position. The time-averaged scattering amplitude is reduced by the Fourier transform of the probability distribution of atomic positions, which for isotropic vibrations is a Gaussian with variance &lt;u^2&gt;. The result is an exponential damping factor that depends on sin^2(theta)/lambda^2.</p>
+<hr />
+<h2>Equation 4 — Multiplicity (Cubic System, Key Families)</h2>
+<h3>No closed-form equation — determined by symmetry counting</h3>
+<h3>Spoken Form</h3>
+<p>&quot;The multiplicity p of a family curly-brace hkl in the cubic system equals the number of distinct planes generated by all permutations and sign changes of the indices h, k, and l.&quot;</p>
+<h3>Counting Rule</h3>
+<p>$$p = \frac{48}{n_{\text{repeat}}}$$</p>
+<p>where 48 is the order of the cubic point group (m-3m) and n_repeat accounts for repeated indices and zeros.</p>
+<table>
+<thead>
+<tr>
+  <th>Condition</th>
+  <th>n_repeat</th>
+  <th>p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>All different, all nonzero (e.g., {321})</td>
+  <td>1</td>
+  <td>48</td>
+</tr>
+<tr>
+  <td>Two equal, one different, all nonzero (e.g., {211})</td>
+  <td>2</td>
+  <td>24</td>
+</tr>
+<tr>
+  <td>Two nonzero different, one zero (e.g., {210})</td>
+  <td>2</td>
+  <td>24</td>
+</tr>
+<tr>
+  <td>Two equal nonzero, one zero (e.g., {110})</td>
+  <td>4</td>
+  <td>12</td>
+</tr>
+<tr>
+  <td>All equal (e.g., {111})</td>
+  <td>6</td>
+  <td>8</td>
+</tr>
+<tr>
+  <td>One nonzero, two zeros (e.g., {100})</td>
+  <td>8</td>
+  <td>6</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p>Cubic system only. Tetragonal, hexagonal, orthorhombic, etc. have smaller point group orders and different multiplicity tables.</p>
+<hr />
+<h2>Equation 5 — Lattice Parameter from Indexed Peak (Cubic)</h2>
+<h3>LaTeX</h3>
+<p>$$a = d_{hkl} \sqrt{h^2 + k^2 + l^2} = d_{hkl} \sqrt{N}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;a equals d sub hkl times the square root of h squared plus k squared plus l squared, which equals d sub hkl times the square root of N.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>a</td>
+  <td>Lattice parameter</td>
+  <td>Angstroms</td>
+  <td>Edge length of the cubic unit cell</td>
+</tr>
+<tr>
+  <td>d_hkl</td>
+  <td>Interplanar spacing</td>
+  <td>Angstroms</td>
+  <td>Distance between adjacent (hkl) planes</td>
+</tr>
+<tr>
+  <td>N</td>
+  <td>h^2 + k^2 + l^2</td>
+  <td>dimensionless</td>
+  <td>Sum of squared Miller indices</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p>Cubic crystals only. For non-cubic systems, use the appropriate d-spacing formula (e.g., tetragonal: 1/d^2 = (h^2+k^2)/a^2 + l^2/c^2).</p>
+<hr />
+<h2>Equation 6 — d-Spacing from Bragg's Law</h2>
+<h3>LaTeX</h3>
+<p>$$d_{hkl} = \frac{\lambda}{2\sin(\theta)}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;d sub hkl equals lambda divided by two sine theta.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>d_hkl</td>
+  <td>Interplanar spacing</td>
+  <td>Angstroms</td>
+  <td>Spacing between diffracting planes</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>Angstroms</td>
+  <td>Wavelength of incident radiation</td>
+</tr>
+<tr>
+  <td>theta</td>
+  <td>Bragg angle</td>
+  <td>degrees</td>
+  <td>Half of the measured diffraction angle 2theta</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p>First-order diffraction (n=1). Derived from 2d sin(theta) = n*lambda with n=1.</p>
+<hr />
+<h2>Equation 7 — sin^2(theta) Ratio Method for Indexing</h2>
+<h3>LaTeX</h3>
+<p>$$\frac{\sin^2(\theta_i)}{\sin^2(\theta_1)} = \frac{N_i}{N_1}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;Sine squared of theta sub i divided by sine squared of theta sub 1 equals N sub i divided by N sub 1.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>theta_i</td>
+  <td>Bragg angle of peak i</td>
+  <td>Measured from diffraction pattern</td>
+</tr>
+<tr>
+  <td>theta_1</td>
+  <td>Bragg angle of first peak</td>
+  <td>Reference (lowest-angle) peak</td>
+</tr>
+<tr>
+  <td>N_i</td>
+  <td>h^2+k^2+l^2 for peak i</td>
+  <td>To be determined by indexing</td>
+</tr>
+<tr>
+  <td>N_1</td>
+  <td>h^2+k^2+l^2 for first peak</td>
+  <td>To be determined by indexing</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p>Cubic crystals only. The ratios of sin^2(theta) values are in the same ratio as the N values.</p>
+<h3>Procedure</h3>
+<ol>
+<li>Calculate sin^2(theta) for each peak</li>
+<li>Divide each by the smallest sin^2(theta)</li>
+<li>If ratios are integers → those are the N values (check N=7 is absent)</li>
+<li>If ratios are not integers → multiply by common factor (2 or 3) until all are valid N values</li>
+<li>Match N sequence to known lattice types: cP, cI, cF</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

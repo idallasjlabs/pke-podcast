@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alternative Minimum Tax (AMT) for Individuals</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<h1>Episode 3 Show Notes: Alternative Minimum Tax (AMT) for Individuals</h1>
+<h2>Episode Summary</h2>
+<p>This gap-fill episode focuses on where the Alternative Minimum Tax (AMT) diverges from the regular individual income tax computation candidates already know from REG (Regulation). Professor Matilda Reyes walks through building alternative minimum taxable income (AMTI) from regular taxable income, the mechanism of the AMT exemption and its phase-out, the two-tier AMT rate structure, and the minimum tax credit (MTC) carryforward. A full worked numeric example and a formal MCQ walkthrough anchor the computational mechanics.</p>
+<p><strong>Gleim Study Unit:</strong> 1.3 — Alternative Minimum Tax (AMT) for Individuals
+<strong>Exam Section:</strong> Tax Compliance and Planning (TCP)
+<strong>Coverage Type:</strong> Gap-fill (assumes working knowledge of regular taxable income computation)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>AMT is a floor, not a replacement</strong> — Taxpayers pay regular tax plus any excess of tentative minimum tax (TMT) over regular tax; if TMT is lower, no additional AMT is owed</li>
+<li><strong>AMTI = regular taxable income + adjustments + preferences</strong> — The state and local tax (SALT) deduction addback is the single most commonly tested item</li>
+<li><strong>Incentive stock option (ISO) bargain elements are an AMT preference only in the exercise-and-hold year</strong> — A same-year disqualifying disposition converts the item to ordinary income instead</li>
+<li><strong>The AMT exemption phases out 25 cents per dollar of AMTI above a threshold</strong> — Both the exemption amount and the phase-out threshold are inflation-indexed annually; know the mechanism, use figures provided in the question</li>
+<li><strong>The minimum tax credit (MTC) only arises from &quot;deferral&quot; preferences</strong> (e.g., ISOs) — &quot;Exclusion&quot; preferences (e.g., SALT, private activity bond interest) never generate an MTC carryforward</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Adjustments vs. Preferences</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Adjustments</th>
+  <th>Preferences</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Definition</strong></td>
+  <td>Items with different timing/amount between regular tax and AMT</td>
+  <td>Items receiving favorable regular-tax treatment that AMT strips away</td>
+</tr>
+<tr>
+  <td><strong>Common examples</strong></td>
+  <td>SALT deduction addback; standard deduction addback (if not itemizing)</td>
+  <td>Private activity bond interest; ISO bargain element (exercised and held)</td>
+</tr>
+<tr>
+  <td><strong>MTC-eligible?</strong></td>
+  <td>Generally no (mostly exclusion-type)</td>
+  <td>Depends — ISOs (deferral) generate MTC; private activity bond interest (exclusion) does not</td>
+</tr>
+</tbody>
+</table>
+<h3>The AMT Computation Sequence</h3>
+<ol>
+<li>Start with regular taxable income</li>
+<li>Add back adjustments and preference items → Alternative Minimum Taxable Income (AMTI)</li>
+<li>Subtract the AMT exemption (phased out 25 cents per dollar of AMTI above the threshold)</li>
+<li>Apply the two-tier AMT rate (26% / 28%, split at an inflation-adjusted breakpoint) → Tentative Minimum Tax (TMT)</li>
+<li>AMT liability = TMT − regular tax liability (if positive; otherwise $0)</li>
+<li>Total tax paid = regular tax + AMT liability = the greater of TMT or regular tax</li>
+</ol>
+<h3>Deferral vs. Exclusion Preferences</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Deferral Preferences</th>
+  <th>Exclusion Preferences</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Nature</strong></td>
+  <td>Timing difference — reverses in a future year</td>
+  <td>Permanent difference — never reverses</td>
+</tr>
+<tr>
+  <td><strong>Examples</strong></td>
+  <td>ISO bargain element; excess accelerated depreciation</td>
+  <td>SALT deduction; private activity bond interest</td>
+</tr>
+<tr>
+  <td><strong>Generates Minimum Tax Credit (MTC)?</strong></td>
+  <td>Yes</td>
+  <td>No</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li>The exam will typically <strong>provide the current-year exemption amount, phase-out threshold, and rate breakpoint directly</strong> in the question stem — don't try to memorize a specific dollar figure that changes annually</li>
+<li>Watch for <strong>&quot;exercised and held&quot; vs. &quot;exercised and sold&quot;</strong> language in ISO fact patterns — it changes whether the bargain element is an AMT preference at all</li>
+<li>Remember the <strong>self-check</strong>: total tax liability always equals the greater of TMT or regular tax — use this to verify your computation</li>
+<li>Distinguish <strong>deferral preferences (generate MTC)</strong> from <strong>exclusion preferences (do not)</strong> — this is a frequent MCQ theme</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 1.3)</h2>
+<ol>
+<li>Building AMTI correctly from a list of adjustments and preference items</li>
+<li>Computing tentative minimum tax using the exemption and rate structure</li>
+<li>Identifying which preferences generate a minimum tax credit carryforward</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.irs.gov/instructions/i6251">IRS Instructions for Form 6251 — Alternative Minimum Tax—Individuals</a></li>
+<li><a href="https://www.irs.gov/taxtopics/tc556">IRS Topic No. 556 — Alternative Minimum Tax</a></li>
+<li><a href="https://www.law.cornell.edu/uscode/text/26/55">IRC Sections 55-59 — Alternative Minimum Tax (Cornell LII)</a></li>
+<li><a href="https://www.irs.gov/instructions/i8801">IRS Instructions for Form 8801 — Credit for Prior Year Minimum Tax</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — TCP</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 4:</strong> Net Investment Income Tax (NIIT) and Additional Medicare Tax — The two individual surtaxes under IRC Section 1411 and IRC Sections 3101/1401, their MAGI thresholds, and how they're commonly confused (Gleim SU 1.4)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_03/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_03/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_03/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 1.3</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

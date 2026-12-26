@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Combinations: Advanced Topics and Pushdown Accounting</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_15/show_notes.html">← Ep. 15</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_17/show_notes.html">Ep. 17 →</a></nav>
+<h1>Episode 16 Show Notes: Business Combinations — Advanced Topics and Pushdown Accounting</h1>
+<h2>Episode Summary</h2>
+<p>In this series finale for &quot;BAR Advanced Technical Accounting,&quot; Professor Matilda Reyes walks through the advanced corners of Accounting Standards Codification (ASC) Topic 805, <em>Business Combinations</em>: measurement period adjustments, contingent consideration classification, pushdown accounting elections, and step acquisitions. As a practice-breakdown episode, this one includes TWO full CPA (Certified Public Accountant) exam-style multiple-choice question (MCQ) walkthroughs with complete wrong-answer elimination reasoning, plus a fully worked, balance-verified measurement period adjustment example.</p>
+<p><strong>Gleim Study Unit:</strong> 4.4 — Business Combinations: Advanced Topics
+<strong>Exam Section:</strong> Business Analysis and Reporting (BAR)
+<strong>Series:</strong> BAR Advanced Technical Accounting (Series 4 of 6) — Episode 16 of 24 overall, final episode of this series</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Measurement period = up to one year from the acquisition date</strong> — Provisional amounts may be retrospectively adjusted for new information about facts and circumstances that existed AS OF the acquisition date; the period ends at the earlier of one year or when the acquirer has all necessary information</li>
+<li><strong>The &quot;as of acquisition date&quot; test governs everything</strong> — If new information relates to acquisition-date facts, adjust retrospectively (to goodwill); if it's a post-acquisition event, recognize it prospectively (in earnings) — being inside the measurement period window alone is NOT sufficient</li>
+<li><strong>Contingent consideration classification drives remeasurement</strong> — Liability-classified (cash or variable-share settlement) is remeasured to fair value every period through earnings; equity-classified (fixed-for-fixed) is never remeasured</li>
+<li><strong>Pushdown accounting is the ACQUIREE's election, not the acquirer's</strong> — Optional under ASC 805-50, triggered by a change-in-control event, available at the transaction date or in a later reporting period, but irrevocable once elected</li>
+<li><strong>Step acquisitions remeasure the previously held interest exactly once</strong> — At the date control is obtained, with gain/loss in earnings; after control, ownership changes without loss of control are equity transactions (no income statement impact); loss of control triggers deconsolidation with gain/loss and remeasurement of any retained interest</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Measurement Period Adjustments — Retrospective vs. Prospective</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Retrospective (Measurement Period Adjustment)</th>
+  <th>Prospective (Post-Acquisition Event)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Trigger</strong></td>
+  <td>New information about facts/circumstances existing AS OF the acquisition date</td>
+  <td>An event occurring AFTER the acquisition date</td>
+</tr>
+<tr>
+  <td><strong>Treatment</strong></td>
+  <td>Restate provisional amounts; offsetting adjustment to goodwill</td>
+  <td>Recognize in current-period earnings</td>
+</tr>
+<tr>
+  <td><strong>Goodwill impact</strong></td>
+  <td>Yes — moves inversely to the adjusted asset/liability</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td><strong>Time limit</strong></td>
+  <td>Must occur within the measurement period (max 1 year)</td>
+  <td>No special time limit; ordinary period recognition</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked Example: Measurement Period Adjustment</h3>
+<p>Acquirer buys Target for <strong>$10,000,000 cash</strong>. Provisional fair value of identifiable net assets at acquisition date = <strong>$7,500,000</strong>, so provisional goodwill = $10,000,000 − $7,500,000 = <strong>$2,500,000</strong>. (Check: $7,500,000 + $2,500,000 = $10,000,000.)</p>
+<p>Nine months later, within the measurement period, an appraisal finalizes the acquisition-date fair value of a piece of equipment at <strong>$200,000 higher</strong> than originally estimated.</p>
+<ul>
+<li>Revised identifiable net assets: $7,500,000 + $200,000 = <strong>$7,700,000</strong></li>
+<li>Revised goodwill: $10,000,000 − $7,700,000 = <strong>$2,300,000</strong></li>
+<li>Verification: $7,700,000 + $2,300,000 = <strong>$10,000,000</strong> ✓ (reconciles exactly to original consideration transferred)</li>
+</ul>
+<p>No income statement impact — this is a pure balance sheet reallocation between the identifiable asset and goodwill, recognized as if known at the acquisition date.</p>
+<h3>Contingent Consideration Classification</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Liability-Classified</th>
+  <th>Equity-Classified</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Settlement terms</strong></td>
+  <td>Variable shares, or cash</td>
+  <td>Fixed number of shares for a fixed dollar amount</td>
+</tr>
+<tr>
+  <td><strong>Subsequent remeasurement</strong></td>
+  <td>Yes — every reporting period, through earnings</td>
+  <td>No — recognized once, never remeasured</td>
+</tr>
+<tr>
+  <td><strong>Measurement-period-related change</strong></td>
+  <td>Adjusts goodwill (if tied to acquisition-date facts)</td>
+  <td>N/A (not remeasured)</td>
+</tr>
+<tr>
+  <td><strong>Post-acquisition-event-related change</strong></td>
+  <td>Recognized in earnings, not goodwill</td>
+  <td>N/A (not remeasured)</td>
+</tr>
+</tbody>
+</table>
+<h3>Pushdown Accounting (ASC 805-50)</h3>
+<ul>
+<li><strong>Who elects:</strong> The ACQUIRED entity (acquiree), for its own separate financial statements — not the acquirer's consolidated statements</li>
+<li><strong>Trigger:</strong> A change-in-control event</li>
+<li><strong>Timing:</strong> At the time of the transaction, OR in a subsequent reporting period</li>
+<li><strong>Revocability:</strong> Irrevocable once elected</li>
+</ul>
+<h3>Step Acquisition Lifecycle</h3>
+<table>
+<thead>
+<tr>
+  <th>Stage</th>
+  <th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Control is obtained</strong></td>
+  <td>Previously held equity interest remeasured to acquisition-date fair value; gain/loss in earnings</td>
+</tr>
+<tr>
+  <td><strong>After control, no loss of control</strong></td>
+  <td>Ownership changes treated as equity transactions; no gain/loss; adjust additional paid-in capital / noncontrolling interest</td>
+</tr>
+<tr>
+  <td><strong>Loss of control</strong></td>
+  <td>Deconsolidation; gain/loss recognized; any retained interest remeasured to fair value</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li>The &quot;as of acquisition date&quot; question is the single most important gating question in this study unit — ask it every time, regardless of how much time has passed</li>
+<li>Being inside the twelve-month measurement period window is necessary but NOT sufficient for a measurement period adjustment — the fact must also relate back to the acquisition date</li>
+<li>Cash-settleable contingent consideration is always liability-classified, even if shares are also part of the arrangement</li>
+<li>Pushdown accounting is elected by the acquiree, not the acquirer — a frequently reversed exam trap</li>
+<li>Previously held equity interest remeasurement in a step acquisition happens exactly ONCE — at the moment control is obtained, never again afterward</li>
+<li>Ownership changes that don't affect control never touch the income statement — they're equity transactions</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 4.4)</h2>
+<ol>
+<li>Measurement period adjustment identification — retrospective vs. prospective treatment</li>
+<li>Contingent consideration classification — liability vs. equity, and remeasurement consequence</li>
+<li>Pushdown accounting election mechanics — who, when, and irrevocability</li>
+<li>Step acquisition remeasurement — previously held interest, equity transactions, and deconsolidation</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://asc.fasb.org/805/">FASB ASC 805: Business Combinations</a></li>
+<li><a href="https://asc.fasb.org/805/10/25">FASB ASC 805-10-25: Measurement Period</a></li>
+<li><a href="https://asc.fasb.org/805/50">FASB ASC 805-50: Pushdown Accounting</a></li>
+<li><a href="https://asc.fasb.org/810/10/45">FASB ASC 810-10-45: Consolidation — Changes in a Parent's Ownership Interest</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — BAR Section</a></li>
+</ul>
+<h2>Series 4 Recap: BAR Advanced Technical Accounting</h2>
+<ul>
+<li><strong>Episode 13:</strong> Revenue Recognition Advanced Topics (ASC 606) — Contract modifications, variable consideration, principal vs. agent, IP licensing (Gleim SU 4.1)</li>
+<li><strong>Episode 14:</strong> Stock Compensation (ASC 718) — Grant-date fair value, graded vesting, equity vs. liability classification (Gleim SU 4.2)</li>
+<li><strong>Episode 15:</strong> Derivatives and Hedge Accounting (ASC 815) — Fair value hedges, cash flow hedges, hedge effectiveness testing (Gleim SU 4.3)</li>
+<li><strong>Episode 16:</strong> Business Combinations (ASC 805) — Measurement period adjustments, contingent consideration, pushdown accounting, step acquisitions (Gleim SU 4.4)</li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 17:</strong> Government-Wide vs. Fund Financial Statements: Advanced Reconciliation — Beginning Series 5, a shift into governmental accounting (Gleim SU 5.1)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_16/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_16/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_16/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.4</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

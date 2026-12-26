@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Continuity and Disaster Recovery Planning</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_07/show_notes.html">← Ep. 7</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_09/show_notes.html">Ep. 9 →</a></nav>
+<h1>Episode 8 Show Notes: Business Continuity and Disaster Recovery Planning</h1>
+<h2>Episode Summary</h2>
+<p>In this series finale, Professor Matilda Reyes covers business continuity planning (BCP) and disaster recovery planning (DRP), the business impact analysis (BIA) that sets recovery targets, and walks through a full worked calculation of recovery time objective (RTO) and recovery point objective (RPO) using a ransomware incident scenario. We also cover full, incremental, and differential backup strategies and hot/warm/cold alternate processing sites.</p>
+<p><strong>Gleim Study Unit:</strong> 2.4 — Business Continuity and Disaster Recovery
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>BCP is the organization-wide umbrella; DRP is the IT-specific subset</strong> focused on restoring systems, applications, and data</li>
+<li><strong>The business impact analysis (BIA) comes first</strong> — it identifies critical functions and sets the RTO/RPO targets that drive DRP design</li>
+<li><strong>RTO measures acceptable downtime (time); RPO measures acceptable data loss (measured backward in time from incident to last usable backup)</strong></li>
+<li><strong>Backup frequency must be at least as tight as the RPO target</strong>, or the objective mathematically cannot be met</li>
+<li><strong>Full, incremental, and differential backups trade off backup speed/storage against restoration complexity</strong></li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>BCP vs. DRP</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Business Continuity Planning (BCP)</th>
+  <th>Disaster Recovery Planning (DRP)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Scope</strong></td>
+  <td>Entire organization (people, facilities, suppliers, communications)</td>
+  <td>IT systems, applications, and data specifically</td>
+</tr>
+<tr>
+  <td><strong>Relationship</strong></td>
+  <td>The umbrella</td>
+  <td>A subset under the BCP umbrella</td>
+</tr>
+<tr>
+  <td><strong>Goal</strong></td>
+  <td>Keep essential business functions running</td>
+  <td>Restore IT capability after disruption</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked RTO/RPO Example</h3>
+<p><strong>Scenario:</strong> Stated objectives: RTO ≤ 4 hours, RPO ≤ 1 hour. Differential backups run every 2 hours; full backup every Sunday at midnight. Ransomware disables the production database at 2:00 PM Tuesday. Last differential backup completed at 12:00 PM (noon). Full operations restored at 6:00 PM.</p>
+<table>
+<thead>
+<tr>
+  <th>Metric</th>
+  <th>Calculation</th>
+  <th>Result</th>
+  <th>Objective</th>
+  <th>Met or Breached?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>RPO</strong></td>
+  <td>Incident (2:00 PM) − Last usable backup (12:00 PM)</td>
+  <td>2 hours of data lost</td>
+  <td>≤ 1 hour</td>
+  <td><strong>Breached</strong> — backup frequency (every 2 hrs) insufficient for a 1-hour RPO target</td>
+</tr>
+<tr>
+  <td><strong>RTO</strong></td>
+  <td>Restoration complete (6:00 PM) − Incident (2:00 PM)</td>
+  <td>4 hours downtime</td>
+  <td>≤ 4 hours</td>
+  <td><strong>Met</strong> — exactly at the threshold</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conclusion:</strong> Restoration speed was acceptable, but backup frequency was insufficient. Fixing RPO requires more frequent backups (e.g., hourly); fixing RTO requires faster failover infrastructure, not backup changes — the two problems have independent solutions.</p>
+<h3>Backup Strategies</h3>
+<table>
+<thead>
+<tr>
+  <th>Type</th>
+  <th>What It Captures</th>
+  <th>Backup Speed/Storage</th>
+  <th>Restoration Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Full</strong></td>
+  <td>All selected data, every run</td>
+  <td>Slowest/largest</td>
+  <td>Just the one full backup file</td>
+</tr>
+<tr>
+  <td><strong>Incremental</strong></td>
+  <td>Data changed since the LAST backup (full or incremental)</td>
+  <td>Fastest/smallest</td>
+  <td>Last full backup + every incremental since, in order</td>
+</tr>
+<tr>
+  <td><strong>Differential</strong></td>
+  <td>Data changed since the LAST FULL backup</td>
+  <td>Grows over time until next full</td>
+  <td>Last full backup + most recent differential only</td>
+</tr>
+</tbody>
+</table>
+<h3>Alternate Processing Sites</h3>
+<table>
+<thead>
+<tr>
+  <th>Site Type</th>
+  <th>Readiness</th>
+  <th>Achievable RTO</th>
+  <th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Hot Site</strong></td>
+  <td>Fully equipped, near-real-time data replication</td>
+  <td>Minutes to hours</td>
+  <td>Highest</td>
+</tr>
+<tr>
+  <td><strong>Warm Site</strong></td>
+  <td>Partial equipment/connectivity, needs setup</td>
+  <td>Hours to a day or two</td>
+  <td>Moderate</td>
+</tr>
+<tr>
+  <td><strong>Cold Site</strong></td>
+  <td>Facility only, little/no pre-installed equipment</td>
+  <td>Days to weeks</td>
+  <td>Lowest</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li>Always identify the incident time and the last usable backup time FIRST before calculating RPO — extra scenario details about restoration steps are often distractors for the RPO calculation specifically</li>
+<li>RTO = downtime (restoration complete time − incident time); RPO = data loss window (incident time − last usable backup time) — never swap these</li>
+<li>A cold site cannot deliver an aggressive RTO (e.g., 4 hours) — setup time alone exceeds it</li>
+<li>Differential requires only 2 files to restore (full + latest differential); incremental requires the full backup plus the entire incremental chain</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 2.4)</h2>
+<ol>
+<li>BCP vs. DRP distinctions and the role of the BIA</li>
+<li>RTO/RPO calculations from a scenario, and evaluating actual results against stated objectives</li>
+<li>Backup strategy restoration requirements — full vs. incremental vs. differential</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/34/r1/final">NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/184/final">NIST SP 800-184: Guide for Cybersecurity Event Recovery</a></li>
+<li><a href="https://www.iso.org/standard/75106.html">ISO 22301: Business Continuity Management Systems</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — ISC</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 9:</strong> IT General Controls: Access, Change Management, and Operations — the four ITGC categories and how deficiencies undermine application controls (Gleim SU 3.1). This begins Series 3.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_08/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_08/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_08/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 2.4</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

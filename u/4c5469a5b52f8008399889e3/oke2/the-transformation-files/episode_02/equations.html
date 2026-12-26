@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solidification Fundamentals — From Liquid to Solid — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<hr />
+<h2>episode: 2
+title: &quot;Solidification Fundamentals — Equations Reference&quot;
+series: &quot;The Transformation Files: MEMS 1063 Exam 2 Study Guide&quot;
+created: &quot;2026-03-24&quot;</h2>
+<h1>Equations Reference — Episode 2: Solidification Fundamentals</h1>
+<hr />
+<h2>Equation 1: Entropy of Solidification</h2>
+<h3>LaTeX</h3>
+<p>$$\Delta S_f = \frac{L_f}{T_m}$$</p>
+<h3>Plain Text</h3>
+<pre><code>ΔS_f = L_f / T_m
+</code></pre>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ΔS_f</td>
+  <td>Entropy of fusion</td>
+  <td>J/mol·K</td>
+  <td>Entropy change per mole when liquid becomes solid at T_m; always positive (solid is more ordered than liquid)</td>
+</tr>
+<tr>
+  <td>L_f</td>
+  <td>Molar latent heat of fusion</td>
+  <td>J/mol</td>
+  <td>Enthalpy released per mole of material when liquid solidifies at constant T and P; always positive for solidification</td>
+</tr>
+<tr>
+  <td>T_m</td>
+  <td>Melting temperature</td>
+  <td>K</td>
+  <td>Equilibrium temperature at which solid and liquid coexist; MUST be in Kelvin</td>
+</tr>
+</tbody>
+</table>
+<h3>Derivation Source</h3>
+<p>At equilibrium: ΔG = 0 = ΔH - T_m · ΔS_f → ΔS_f = ΔH/T_m = L_f/T_m</p>
+<h3>Notes</h3>
+<ul>
+<li>L_f in this equation is in <strong>J/mol</strong> (molar basis). Do not confuse with the gravimetric L_f [J/kg] used in the heat balance equation.</li>
+<li>T_m must be in Kelvin. Convert Celsius: T_K = T_C + 273.15</li>
+<li>ΔS_f is always positive (solidification reduces entropy; the magnitude is ΔS_f)</li>
+</ul>
+<hr />
+<h2>Equation 2: Jackson Alpha Factor</h2>
+<h3>LaTeX</h3>
+<p>$$\alpha = \frac{\Delta S_f}{R}$$</p>
+<h3>Plain Text</h3>
+<pre><code>α = ΔS_f / R
+</code></pre>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>α</td>
+  <td>Jackson alpha factor</td>
+  <td>dimensionless</td>
+  <td>Ratio of entropy of fusion to gas constant; quantifies interface ordering tendency</td>
+</tr>
+<tr>
+  <td>ΔS_f</td>
+  <td>Entropy of fusion</td>
+  <td>J/mol·K</td>
+  <td>From Equation 1</td>
+</tr>
+<tr>
+  <td>R</td>
+  <td>Universal gas constant</td>
+  <td>J/mol·K</td>
+  <td>R = 8.314 J/mol·K; reference entropy scale for one degree of translational freedom per mole</td>
+</tr>
+</tbody>
+</table>
+<h3>Decision Rule</h3>
+<table>
+<thead>
+<tr>
+  <th>α value</th>
+  <th>Interface type</th>
+  <th>Growth morphology</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>α &lt; ~2</td>
+  <td>Rough (disordered)</td>
+  <td>Dendritic, equiaxed</td>
+</tr>
+<tr>
+  <td>α ≈ 2 (1.8–2.2)</td>
+  <td>Borderline</td>
+  <td>Transitional; label as &quot;borderline&quot; on exam</td>
+</tr>
+<tr>
+  <td>α &gt; ~2</td>
+  <td>Faceted (ordered)</td>
+  <td>Crystal faces, hopper forms</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>Richard's Rule: for simple metals (FCC/BCC/HCP), ΔS_f ≈ R, so α ≈ 1</li>
+<li>Jackson's original derivation (1958) used a lattice model of the interface; α emerges as a stability parameter</li>
+<li>The threshold of ~2 is approximate and may shift slightly with the coordination fraction ξ for different crystal planes; the value 2 is the standard exam threshold</li>
+</ul>
+<hr />
+<h2>Equation 3: Heat Balance at the Solidification Front</h2>
+<h3>LaTeX</h3>
+<p>$$K_S \cdot \frac{dT}{dx} = \rho \cdot L_f \cdot v$$</p>
+<p>Rearranged for temperature gradient:</p>
+<p>$$\frac{dT}{dx} = \frac{\rho \cdot L_f \cdot v}{K_S}$$</p>
+<h3>Plain Text</h3>
+<pre><code>K_S · (dT/dx) = ρ · L_f · v
+
+Solved for temperature gradient:
+dT/dx = (ρ · L_f · v) / K_S
+</code></pre>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>K_S</td>
+  <td>Thermal conductivity of solid</td>
+  <td>W/m·K</td>
+  <td>Rate of heat conduction per unit area per unit temperature gradient; higher K_S = better conductor</td>
+</tr>
+<tr>
+  <td>dT/dx</td>
+  <td>Temperature gradient in solid</td>
+  <td>K/m</td>
+  <td>Spatial slope of temperature profile in solid at the interface, pointing away from interface; drives heat flux by Fourier's law</td>
+</tr>
+<tr>
+  <td>ρ</td>
+  <td>Density of solid</td>
+  <td>kg/m³</td>
+  <td>Mass per unit volume; converts volumetric latent heat release to mass-specific terms</td>
+</tr>
+<tr>
+  <td>L_f</td>
+  <td>Latent heat of fusion</td>
+  <td>J/kg</td>
+  <td>Energy released per kilogram on solidification; <strong>gravimetric basis</strong> (J/kg), NOT molar (J/mol)</td>
+</tr>
+<tr>
+  <td>v</td>
+  <td>Solidification front velocity</td>
+  <td>m/s</td>
+  <td>Speed at which the solid-liquid interface advances into the liquid</td>
+</tr>
+</tbody>
+</table>
+<h3>Dimensional Analysis (Unit Check)</h3>
+<pre><code>Left side:  [W/m·K] · [K/m]            = W/m²
+Right side: [kg/m³] · [J/kg] · [m/s]   = J/m²·s = W/m²  ✓
+</code></pre>
+<h3>Physical Interpretation</h3>
+<p>The left side (K_S · dT/dx) is the heat flux conducted away through the solid [W/m²], via Fourier's law: q = -K · dT/dx (sign convention: heat flows from hot to cold, so the negative sign gives positive flux in the direction away from the hot interface).</p>
+<p>The right side (ρ · L_f · v) is the rate of latent heat generated per unit interface area [W/m²]: each unit volume (ρ kg/m³) of material solidifying releases L_f J/kg, and the interface sweeps through volume at rate v m/s per unit cross-section.</p>
+<p>At steady state, these are equal: latent heat generation = heat conduction rate.</p>
+<h3>Conditions for This Form</h3>
+<ul>
+<li>Liquid is maintained at exactly T_m (no undercooling in liquid) — all heat must be removed through the solid</li>
+<li>Steady-state (interface velocity v is constant)</li>
+<li>One-dimensional heat flow (planar front, heat flows perpendicular to interface)</li>
+<li>No heat flow into the liquid (if liquid is undercooled, a modified two-sided heat balance applies — not required for this course at this stage)</li>
+</ul>
+<h3>Typical Material Values for Aluminum</h3>
+<table>
+<thead>
+<tr>
+  <th>Property</th>
+  <th>Symbol</th>
+  <th>Value</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Thermal conductivity (solid)</td>
+  <td>K_S</td>
+  <td>225</td>
+  <td>W/m·K</td>
+</tr>
+<tr>
+  <td>Density</td>
+  <td>ρ</td>
+  <td>2,700</td>
+  <td>kg/m³</td>
+</tr>
+<tr>
+  <td>Latent heat (gravimetric)</td>
+  <td>L_f</td>
+  <td>398,000</td>
+  <td>J/kg</td>
+</tr>
+<tr>
+  <td>Latent heat (molar)</td>
+  <td>L_f</td>
+  <td>10,670</td>
+  <td>J/mol</td>
+</tr>
+<tr>
+  <td>Melting temperature</td>
+  <td>T_m</td>
+  <td>933</td>
+  <td>K (660°C)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Summary: All Episode 2 Equations</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Equation</th>
+  <th>Use Case</th>
+  <th>Key Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>ΔS_f = L_f / T_m</td>
+  <td>Calculate entropy of fusion</td>
+  <td>L_f in J/mol; T_m in K; ΔS_f in J/mol·K</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>α = ΔS_f / R</td>
+  <td>Predict interface roughness</td>
+  <td>Dimensionless; R = 8.314 J/mol·K</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>dT/dx = (ρ · L_f · v) / K_S</td>
+  <td>Calculate required temperature gradient</td>
+  <td>L_f in J/kg; result in K/m</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Constants</h2>
+<table>
+<thead>
+<tr>
+  <th>Constant</th>
+  <th>Symbol</th>
+  <th>Value</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Universal gas constant</td>
+  <td>R</td>
+  <td>8.314</td>
+  <td>J/mol·K</td>
+</tr>
+<tr>
+  <td>Jackson alpha threshold (rough/faceted boundary)</td>
+  <td>α_c</td>
+  <td>~2</td>
+  <td>dimensionless</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Common Conversion Notes</h2>
+<ul>
+<li><strong>Celsius to Kelvin:</strong> T_K = T_C + 273.15 (use 273 for exam approximation)</li>
+<li><strong>K/m to K/mm:</strong> divide by 1,000</li>
+<li><strong>J/mol to J/kg:</strong> divide by molar mass in kg/mol (e.g., Al: 0.02698 kg/mol → 10,670 / 0.02698 ≈ 395,400 J/kg; slight discrepancy from rounding in tabulated values)</li>
+</ul>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

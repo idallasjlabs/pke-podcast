@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Analytics and Continuous Auditing/Monitoring — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_21/show_notes.html">← Ep. 21</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_23/show_notes.html">Ep. 23 →</a></nav>
+<h1>Episode 22 Cheat Sheet: Data Analytics and Continuous Auditing/Monitoring</h1>
+<h2>The #1 Exam Trap — Continuous Auditing vs. Continuous Monitoring</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Continuous Auditing</th>
+  <th>Continuous Monitoring</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Performed by</strong></td>
+  <td><strong>Auditor</strong> (internal or external)</td>
+  <td><strong>Management</strong></td>
+</tr>
+<tr>
+  <td><strong>Purpose</strong></td>
+  <td>Independent assurance</td>
+  <td>Operational risk management</td>
+</tr>
+<tr>
+  <td><strong>Nature</strong></td>
+  <td>Audit methodology — continuous tests of controls/substantive testing</td>
+  <td>Operational activity — COSO monitoring component</td>
+</tr>
+<tr>
+  <td><strong>Replaces</strong></td>
+  <td>Periodic/annual audit procedures</td>
+  <td>N/A — ongoing management responsibility</td>
+</tr>
+<tr>
+  <td><strong>Analogy</strong></td>
+  <td>Fire marshal testing the smoke detectors</td>
+  <td>Management's smoke detector in every room</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;Continuous Auditing = Auditor. Continuous Monitoring = Management.&quot; Both start with the same letter as their actor — <strong>A</strong>uditing/<strong>A</strong>uditor, <strong>M</strong>onitoring/<strong>M</strong>anagement.</p>
+</blockquote>
+<h2>KRI vs. KPI</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Key Risk Indicator (KRI)</th>
+  <th>Key Performance Indicator (KPI)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Orientation</strong></td>
+  <td>Forward-looking / <strong>leading</strong></td>
+  <td>Backward-looking / <strong>lagging</strong></td>
+</tr>
+<tr>
+  <td><strong>Signals</strong></td>
+  <td>Increasing risk exposure BEFORE a problem happens</td>
+  <td>How well a process/control performed vs. a target</td>
+</tr>
+<tr>
+  <td><strong>Example</strong></td>
+  <td>Rising system downtime, increasing failed login attempts</td>
+  <td>% of reconciliations completed on time</td>
+</tr>
+<tr>
+  <td><strong>Feeds</strong></td>
+  <td>Continuous monitoring dashboards</td>
+  <td>Continuous monitoring dashboards</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> KRI = &quot;Ahead of the storm&quot; (Risk = future). KPI = &quot;Report card&quot; (Performance = past result vs. target).</p>
+</blockquote>
+<h2>Data Analytics Techniques for Fraud Risk Assessment</h2>
+<table>
+<thead>
+<tr>
+  <th>Technique</th>
+  <th>What It Catches</th>
+  <th>Key Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Outlier/anomaly detection</strong></td>
+  <td>Transactions deviating from expected patterns</td>
+  <td>Statistical analysis of &quot;real but unusual&quot; data</td>
+</tr>
+<tr>
+  <td><strong>Benford's Law analysis</strong></td>
+  <td>Fabricated/manipulated numbers</td>
+  <td>Expected leading-digit distribution; deviations = red flag</td>
+</tr>
+<tr>
+  <td><strong>Duplicate payment testing</strong></td>
+  <td>Duplicate/near-duplicate disbursements</td>
+  <td>Uses fuzzy matching, not just exact matching</td>
+</tr>
+<tr>
+  <td><strong>Journal entry testing</strong></td>
+  <td>Unusual entries (ties to AU-C 240)</td>
+  <td>Unusual user, unusual time, unusual account, round amounts</td>
+</tr>
+<tr>
+  <td><strong>Trend/ratio analysis</strong></td>
+  <td>Unexplained variances</td>
+  <td>Compares current period to historical trend/expected ratio</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic — &quot;OBDJT&quot;:</strong> <strong>O</strong>utlier detection, <strong>B</strong>enford's Law, <strong>D</strong>uplicate testing, <strong>J</strong>ournal entry testing, <strong>T</strong>rend analysis.</p>
+</blockquote>
+<h2>Limitations of Automated Analytics — Exam Must-Knows</h2>
+<ul>
+<li>A flag is a <strong>lead, not a conclusion</strong> — analytics cannot determine intent or root cause</li>
+<li><strong>False positives</strong> → alert fatigue → reviewers dismiss real risks</li>
+<li><strong>False negatives</strong> → well-disguised fraud (collusion, management override) slips through</li>
+<li><strong>Professional judgment and skepticism</strong> are still required to investigate, corroborate, and conclude</li>
+<li>Analytics <strong>supplement</strong>, never <strong>replace</strong>, professional judgment</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Management runs continuous auditing&quot;</strong> → WRONG. Continuous auditing is performed by the auditor.</li>
+<li><strong>&quot;The auditor performs continuous monitoring&quot;</strong> → WRONG. Continuous monitoring is performed by management.</li>
+<li><strong>&quot;Analytics alone prove fraud occurred&quot;</strong> → WRONG. Analytics flag anomalies; judgment determines intent/root cause.</li>
+<li><strong>&quot;Benford's Law finds unusual-but-real transactions&quot;</strong> → WRONG. That's outlier detection. Benford's Law finds fabricated/manipulated numbers.</li>
+<li><strong>&quot;A KRI measures past performance against a target&quot;</strong> → WRONG. That's a KPI. A KRI is forward-looking/leading.</li>
+<li><strong>&quot;More automation = less need for professional skepticism&quot;</strong> → WRONG. Automation increases the need for judgment to interpret flagged items correctly.</li>
+<li><strong>&quot;Continuous monitoring provides independent assurance&quot;</strong> → WRONG. Independent assurance is the auditor's continuous auditing purpose; continuous monitoring is management's own operational activity.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CPA</td>
+  <td>Certified Public Accountant</td>
+</tr>
+<tr>
+  <td>ISC</td>
+  <td>Information Systems and Controls</td>
+</tr>
+<tr>
+  <td>COSO</td>
+  <td>Committee of Sponsoring Organizations</td>
+</tr>
+<tr>
+  <td>KRI</td>
+  <td>Key Risk Indicator</td>
+</tr>
+<tr>
+  <td>KPI</td>
+  <td>Key Performance Indicator</td>
+</tr>
+<tr>
+  <td>MCQ</td>
+  <td>Multiple Choice Question</td>
+</tr>
+<tr>
+  <td>AU-C</td>
+  <td>Clarified Statements on Auditing Standards</td>
+</tr>
+<tr>
+  <td>AUD</td>
+  <td>Auditing and Attestation</td>
+</tr>
+<tr>
+  <td>AICPA</td>
+  <td>American Institute of Certified Public Accountants</td>
+</tr>
+<tr>
+  <td>ISACA</td>
+  <td>Information Systems Audit and Control Association</td>
+</tr>
+<tr>
+  <td>IIA</td>
+  <td>Institute of Internal Auditors</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 6.2 MCQ Focus Areas</h2>
+<ol>
+<li>Continuous auditing vs. continuous monitoring — identify WHO performs it and WHY</li>
+<li>Match a fraud scenario to the correct data analytics technique (outlier detection, Benford's Law, duplicate testing, journal entry testing, trend analysis)</li>
+<li>Classify a given metric as a KRI (leading) or a KPI (lagging)</li>
+<li>Explain why professional judgment remains necessary despite automated analytics</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

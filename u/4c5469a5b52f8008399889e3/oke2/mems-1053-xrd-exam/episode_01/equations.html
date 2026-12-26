@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>X-Ray Generation and Properties — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_02/show_notes.html">Ep. 2 →</a></nav>
+<hr />
+<h2>topic: &quot;X-Ray Generation and Properties&quot;
+episode: 1
+channel: oke2
+type: equations
+created: &quot;2026-03-26&quot;</h2>
+<h1>Equations: Episode 1 — X-Ray Generation and Properties</h1>
+<hr />
+<h2>Equation 1: Minimum Wavelength (Fundamental Form)</h2>
+<h3>LaTeX</h3>
+<p>$$\lambda_{\min} = \frac{hc}{eV}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<blockquote>
+<p>lambda sub min equals h times c divided by e times V.</p>
+</blockquote>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Variable</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>lambda_min</td>
+  <td>Minimum wavelength</td>
+  <td>m (or nm)</td>
+  <td>Shortest X-ray wavelength producible at voltage V</td>
+</tr>
+<tr>
+  <td>h</td>
+  <td>Planck's constant</td>
+  <td>6.626 x 10^-34 J*s</td>
+  <td>Fundamental quantum constant</td>
+</tr>
+<tr>
+  <td>c</td>
+  <td>Speed of light</td>
+  <td>2.998 x 10^8 m/s</td>
+  <td>Speed of electromagnetic radiation in vacuum</td>
+</tr>
+<tr>
+  <td>e</td>
+  <td>Elementary charge</td>
+  <td>1.602 x 10^-19 C</td>
+  <td>Magnitude of charge on one electron</td>
+</tr>
+<tr>
+  <td>V</td>
+  <td>Accelerating voltage</td>
+  <td>V (volts)</td>
+  <td>Potential difference between cathode and anode</td>
+</tr>
+</tbody>
+</table>
+<h3>Physical Meaning</h3>
+<p>The minimum wavelength corresponds to the maximum-energy X-ray photon an electron can produce: when all of the electron's kinetic energy (eV) is converted into a single photon (energy = hc/lambda) in one collision. This sets an absolute lower bound on the wavelength. Because only fundamental constants and voltage appear, lambda_min is independent of the target material.</p>
+<hr />
+<h2>Equation 2: Minimum Wavelength (Convenient Form)</h2>
+<h3>LaTeX</h3>
+<p>$$\lambda_{\min} \text{ [nm]} = \frac{1.24}{V \text{ [kV]}}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<blockquote>
+<p>lambda sub min in nanometers equals 1.24 divided by V in kilovolts.</p>
+</blockquote>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Variable</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>lambda_min</td>
+  <td>Minimum wavelength</td>
+  <td>nm</td>
+  <td>Shortest wavelength from the X-ray tube</td>
+</tr>
+<tr>
+  <td>V</td>
+  <td>Accelerating voltage</td>
+  <td>kV</td>
+  <td>Tube operating voltage in kilovolts</td>
+</tr>
+</tbody>
+</table>
+<h3>Physical Meaning</h3>
+<p>This is the working form of the minimum wavelength equation with constants pre-combined. At 40 kV: lambda_min = 1.24/40 = 0.031 nm = 0.31 A. At 30 kV: lambda_min = 1.24/30 = 0.0413 nm = 0.413 A. The result does NOT depend on the target element — only on V.</p>
+<hr />
+<h2>Equation 3: Moseley's Law</h2>
+<h3>LaTeX</h3>
+<p>$$\sqrt{\nu} = C(Z - \sigma)$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<blockquote>
+<p>The square root of nu equals a constant C times the quantity Z minus sigma.</p>
+</blockquote>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Variable</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>nu</td>
+  <td>Characteristic X-ray frequency</td>
+  <td>Hz (s^-1)</td>
+  <td>Frequency of the characteristic spectral line</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>Proportionality constant</td>
+  <td>Hz^(1/2)</td>
+  <td>Depends on which spectral series (K, L, M)</td>
+</tr>
+<tr>
+  <td>Z</td>
+  <td>Atomic number</td>
+  <td>dimensionless</td>
+  <td>Number of protons in the target atom</td>
+</tr>
+<tr>
+  <td>sigma</td>
+  <td>Screening constant</td>
+  <td>dimensionless</td>
+  <td>Shielding by inner electrons; sigma ~ 1 for K-alpha</td>
+</tr>
+</tbody>
+</table>
+<h3>Physical Meaning</h3>
+<p>Moseley's Law reveals that the characteristic X-ray frequency is a smooth, predictable function of atomic number. The square root relationship arises from hydrogen-like energy levels: the K-shell energy scales as (Z - sigma)^2, and since photon energy is proportional to frequency, the frequency scales as (Z - sigma)^2, and the square root of frequency is linear in (Z - sigma). This law allows identification of elements from their X-ray emission spectra and is the theoretical basis for X-ray fluorescence (XRF) spectroscopy.</p>
+<hr />
+<h2>Equation 4: K-Alpha Weighted Average</h2>
+<h3>LaTeX</h3>
+<p>$$\lambda_{K\alpha} = \frac{2\lambda_{K\alpha_1} + \lambda_{K\alpha_2}}{3}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<blockquote>
+<p>lambda sub K alpha equals the quantity 2 times lambda sub K alpha 1 plus lambda sub K alpha 2, all divided by 3.</p>
+</blockquote>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Variable</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>lambda_Ka</td>
+  <td>Weighted-average K-alpha wavelength</td>
+  <td>nm (or A)</td>
+  <td>The commonly reported single K-alpha value</td>
+</tr>
+<tr>
+  <td>lambda_Ka1</td>
+  <td>K-alpha-1 wavelength</td>
+  <td>nm (or A)</td>
+  <td>From 2p(3/2) to 1s transition; stronger line</td>
+</tr>
+<tr>
+  <td>lambda_Ka2</td>
+  <td>K-alpha-2 wavelength</td>
+  <td>nm (or A)</td>
+  <td>From 2p(1/2) to 1s transition; weaker line</td>
+</tr>
+</tbody>
+</table>
+<h3>Physical Meaning</h3>
+<p>The K-alpha emission is actually a doublet due to spin-orbit coupling splitting the L-shell into two sub-levels (2p1/2 and 2p3/2). K-alpha-1 is approximately twice as intense as K-alpha-2 because the 2p(3/2) sub-level has 4 degenerate states while 2p(1/2) has 2. The reported &quot;K-alpha&quot; wavelength is the intensity-weighted average, with K-alpha-1 weighted twice. For Co: (2 x 0.178897 + 0.179285) / 3 = 0.179026 nm.</p>
+<hr />
+<h2>Equation 5: Photon Energy-Wavelength Relationship</h2>
+<h3>LaTeX</h3>
+<p>$$E = \frac{hc}{\lambda}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<blockquote>
+<p>E equals h times c divided by lambda.</p>
+</blockquote>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Variable</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>E</td>
+  <td>Photon energy</td>
+  <td>J (or eV)</td>
+  <td>Energy of one X-ray photon</td>
+</tr>
+<tr>
+  <td>h</td>
+  <td>Planck's constant</td>
+  <td>6.626 x 10^-34 J*s</td>
+  <td>Fundamental quantum constant</td>
+</tr>
+<tr>
+  <td>c</td>
+  <td>Speed of light</td>
+  <td>2.998 x 10^8 m/s</td>
+  <td>Speed of light in vacuum</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>Wavelength</td>
+  <td>m (or nm, A)</td>
+  <td>Wavelength of the X-ray photon</td>
+</tr>
+</tbody>
+</table>
+<h3>Physical Meaning</h3>
+<p>The fundamental relationship between electromagnetic wave energy and wavelength. Shorter wavelength means higher energy. For Cu K-alpha (1.54 A = 0.154 nm): E ~ 8.04 keV. For Mo K-alpha (0.71 A): E ~ 17.4 keV. This equation connects the minimum wavelength formula to conservation of energy: when eV = hc/lambda_min, all kinetic energy becomes one photon.</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

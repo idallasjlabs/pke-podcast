@@ -1,0 +1,103 @@
+{
+  "episode_number": 5,
+  "title": "Diffraction Intensities — Multiplicity, LP Factor, and Ideal Powder Patterns",
+  "chapter": "4-5",
+  "hw_questions": ["HW6_Q1", "StudyProb6", "StudyProb7"],
+  "runtime_estimate_min": 35,
+  "key_terms": [
+    "multiplicity_factor",
+    "lorentz_factor",
+    "polarization_factor",
+    "debye_waller_factor",
+    "thermal_vibration",
+    "icdd",
+    "powder_diffraction_file",
+    "ideal_powder_pattern",
+    "rietveld_refinement"
+  ],
+  "created": "2026-03-26",
+  "channel": "oke2",
+  "feed": "mems-1053-xrd-exam",
+  "series": "X-Ray Diffraction Unlocked",
+  "persona": "Professor T",
+  "learning_objectives": [
+    "State the complete intensity formula: I ∝ |F|² × p × LP × e^(-2M)",
+    "Calculate multiplicity for {hkl} families in cubic, tetragonal, and orthorhombic systems",
+    "Compute the Lorentz-polarization factor LP(θ) and explain its angular dependence",
+    "Explain the Debye-Waller factor and why high-angle peaks are more affected by temperature",
+    "Construct an ideal powder diffraction pattern from scratch in five steps",
+    "Complete HW6 Q1: index seven BCC peaks, determine cI Bravais lattice, calculate a = 4.243 Å"
+  ],
+  "equations": [
+    "I_hkl ∝ |F_hkl|² × p_hkl × LP(θ) × A × e^(-2M)",
+    "LP = (1 + cos²(2θ)) / (sin²(θ) × cos(θ))",
+    "e^(-2M), M = 8π²⟨u²⟩sin²(θ)/λ²",
+    "a = d_hkl × √(h² + k² + l²)",
+    "d_hkl = λ / (2 sin θ)",
+    "sin²(θ_i) / sin²(θ_1) = N_i / N_1"
+  ],
+  "worked_problems": {
+    "HW6_Q1": {
+      "type": "full_indexing_with_bravais_determination",
+      "given": {
+        "num_peaks": 7,
+        "theta_values_deg": [14.89, 21.31, 26.43, 30.93, 35.08, 39.01, 42.84],
+        "lambda_angstroms": 1.542,
+        "crystal_system": "cubic"
+      },
+      "answer": {
+        "d_values_angstroms": [3.001, 2.121, 1.732, 1.500, 1.341, 1.225, 1.134],
+        "sin2_theta": [0.06600, 0.13213, 0.19811, 0.26420, 0.33028, 0.39614, 0.46225],
+        "ratios": [1.000, 2.002, 3.002, 4.003, 5.004, 6.002, 7.004],
+        "N_values": [2, 4, 6, 8, 10, 12, 14],
+        "hkl_assignments": ["110", "200", "211", "220", "310", "222", "321"],
+        "bravais_lattice": "cI (BCC)",
+        "selection_rule": "h+k+l = even",
+        "a_per_peak_angstroms": [4.244, 4.242, 4.243, 4.243, 4.241, 4.244, 4.243],
+        "a_average_angstroms": 4.243,
+        "multiplicity_per_peak": [12, 6, 24, 12, 24, 8, 48]
+      }
+    },
+    "StudyProb7": {
+      "type": "multiplicity_comparison",
+      "given": {
+        "families": ["{100}", "{110}", "{111}", "{120}", "{321}"],
+        "systems": ["orthorhombic", "tetragonal", "cubic"]
+      },
+      "answer": {
+        "{100}": {"orthorhombic": 2, "tetragonal": 4, "cubic": 6},
+        "{110}": {"orthorhombic": 4, "tetragonal": 4, "cubic": 12},
+        "{111}": {"orthorhombic": 8, "tetragonal": 8, "cubic": 8},
+        "{120}": {"orthorhombic": 4, "tetragonal": 8, "cubic": 24},
+        "{321}": {"orthorhombic": 8, "tetragonal": 16, "cubic": 48}
+      }
+    }
+  },
+  "connections_to_previous_episodes": [
+    {
+      "episode": 2,
+      "topic": "Bragg's Law",
+      "connection": "Every 2θ calculation in the ideal pattern uses 2d sin(θ) = λ"
+    },
+    {
+      "episode": 3,
+      "topic": "Indexing Powder Patterns",
+      "connection": "HW6 Q1 uses the same indexing procedure; this episode adds the intensity dimension"
+    },
+    {
+      "episode": 4,
+      "topic": "Structure Factor",
+      "connection": "|F|² is one factor among five in the intensity formula; multiplicity and LP modify observed intensities"
+    }
+  ],
+  "files": [
+    "curriculum.md",
+    "script.md",
+    "transcript.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "equations.md",
+    "glossary.json",
+    "metadata.json"
+  ]
+}

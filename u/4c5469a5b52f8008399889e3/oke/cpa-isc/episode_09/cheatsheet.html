@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT General Controls: Access, Change Management, and Operations — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_08/show_notes.html">← Ep. 8</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_10/show_notes.html">Ep. 10 →</a></nav>
+<h1>Episode 9 Cheat Sheet: IT General Controls — Access, Change Management, and Operations</h1>
+<h2>The Four ITGC Categories — Know Cold (A-C-D-O)</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Category</th>
+  <th>Covers</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><strong>Access to Programs and Data</strong></td>
+  <td>Logical/physical access security, authentication, authorization</td>
+  <td><strong>A</strong> — Who can get in?</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><strong>Change Management</strong></td>
+  <td>Changes to existing programs, patches, emergency changes</td>
+  <td><strong>C</strong> — How do changes get made?</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td><strong>Program Development (SDLC)</strong></td>
+  <td>New systems, major replacements, requirements-to-implementation</td>
+  <td><strong>D</strong> — Building something new?</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td><strong>Computer Operations</strong></td>
+  <td>Job scheduling, batch processing, backups, incident management</td>
+  <td><strong>O</strong> — Is day-to-day processing running?</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> A-C-D-O. If it's about logging in — Access. If it's about modifying what exists — Change. If it's about building new — Development. If it's about the daily grind — Operations.</p>
+</blockquote>
+<h2>The User Access Lifecycle</h2>
+<table>
+<thead>
+<tr>
+  <th>Stage</th>
+  <th>What Happens</th>
+  <th>Key Control Feature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>1. Provisioning</strong></td>
+  <td>New access granted at hire or role change</td>
+  <td>Approval workflow + least-privilege/need-to-know</td>
+</tr>
+<tr>
+  <td><strong>2. Periodic Access Review</strong></td>
+  <td>Recertification of existing access</td>
+  <td>Manager/system owner attestation, quarterly or semi-annual</td>
+</tr>
+<tr>
+  <td><strong>3. Deprovisioning</strong></td>
+  <td>Access removed</td>
+  <td>Timely removal, especially at termination — classic test: &quot;removed within X days?&quot;</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> PRD — Provision, Review, Deprovision. Think of it as the &quot;hire to retire&quot; access timeline.</p>
+</blockquote>
+<h2>ITGC Deficiency → Consequence Chain</h2>
+<pre><code>ITGC deficiency (in any of the 4 categories)
+        ↓
+Auditor cannot rely on automated controls built on that ITGC
+        ↓
+Increase substantive testing (or find compensating controls)
+        ↓
+For issuers: potential impact on the ICFR opinion (PCAOB AS 2201)
+</code></pre>
+<h2>Auditor Responsibility — Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Entity Type</th>
+  <th>Governing Standard</th>
+  <th>What the Auditor Must Do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Issuer (public company, integrated audit)</strong></td>
+  <td>PCAOB AS 2201</td>
+  <td>Evaluate ITGCs supporting automated controls as part of the ICFR opinion</td>
+</tr>
+<tr>
+  <td><strong>Nonissuer (private company)</strong></td>
+  <td>AU-C 315 (understanding) + AU-C 330 (response)</td>
+  <td>Understand relevant ITGCs; if weak, increase substantive testing</td>
+</tr>
+<tr>
+  <td><strong>Both</strong></td>
+  <td>COBIT (ISACA, non-authoritative)</td>
+  <td>May be referenced as an IT governance framework for ITGC control objectives — NOT an auditing standard</td>
+</tr>
+</tbody>
+</table>
+<h2>Deficiency Severity Classification (Foundational — Expanded in Episode 12)</h2>
+<table>
+<thead>
+<tr>
+  <th>Level</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Deficiency</strong></td>
+  <td>Design or operation of a control does not allow management or employees to prevent or detect misstatements on a timely basis</td>
+</tr>
+<tr>
+  <td><strong>Significant Deficiency</strong></td>
+  <td>Less severe than a material weakness, but important enough to merit attention by those charged with governance</td>
+</tr>
+<tr>
+  <td><strong>Material Weakness</strong></td>
+  <td>A reasonable possibility that a material misstatement will not be prevented or detected on a timely basis</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> Severity scale — Deficiency &lt; Significant Deficiency &lt; Material Weakness. Not every ITGC deficiency is automatically a material weakness — severity depends on likelihood and magnitude of potential misstatement.</p>
+</blockquote>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Patching an existing system&quot; = Program Development&quot;</strong> → WRONG. That's Change Management. Program Development is for NEW systems/major replacements.</li>
+<li><strong>&quot;An ITGC deficiency automatically means the auditor must withdraw&quot;</strong> → WRONG. The response is increased substantive testing or compensating controls, not withdrawal.</li>
+<li><strong>&quot;Access controls are unrelated to automated application controls&quot;</strong> → WRONG. Access is one of the four ITGC pillars the automated controls depend on.</li>
+<li><strong>&quot;Every ITGC deficiency is a material weakness&quot;</strong> → WRONG. Deficiencies exist on a severity spectrum — deficiency, significant deficiency, material weakness.</li>
+<li><strong>&quot;Nonissuer audits don't care about ITGCs at all since there's no ICFR opinion&quot;</strong> → WRONG. AU-C 315 still requires understanding relevant ITGCs to assess risk.</li>
+<li><strong>Confusing periodic access review with deprovisioning</strong> → Review = ongoing recertification of active access; Deprovisioning = removal, typically at termination.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ITGC</td>
+  <td>IT General Control</td>
+</tr>
+<tr>
+  <td>SDLC</td>
+  <td>System Development Life Cycle</td>
+</tr>
+<tr>
+  <td>ICFR</td>
+  <td>Internal Control over Financial Reporting</td>
+</tr>
+<tr>
+  <td>PCAOB</td>
+  <td>Public Company Accounting Oversight Board</td>
+</tr>
+<tr>
+  <td>AS</td>
+  <td>PCAOB Auditing Standard</td>
+</tr>
+<tr>
+  <td>AU-C</td>
+  <td>Clarified Statements on Auditing Standards</td>
+</tr>
+<tr>
+  <td>COBIT</td>
+  <td>Control Objectives for Information and Related Technologies</td>
+</tr>
+<tr>
+  <td>ISACA</td>
+  <td>Information Systems Audit and Control Association</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 3.1 MCQ Focus Areas</h2>
+<ol>
+<li>Categorize described ITGC deficiencies into Access, Change Management, Program Development, or Computer Operations (A-C-D-O)</li>
+<li>Trace the consequence of an ITGC deficiency on reliance on automated application controls</li>
+<li>Apply the access lifecycle (provisioning, review, deprovisioning) to termination and role-change scenarios</li>
+<li>Distinguish PCAOB AS 2201 (issuers/integrated audits) from AU-C 315/330 (nonissuers)</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

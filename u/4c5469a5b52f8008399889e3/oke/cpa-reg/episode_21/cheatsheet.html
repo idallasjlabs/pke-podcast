@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property Transactions: Basis, Gain, and Loss — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-reg/episode_20/show_notes.html">← Ep. 20</a> <a href="https://idallasj.github.io/pke/oke/cpa-reg/episode_22/show_notes.html">Ep. 22 →</a></nav>
+<h1>Episode 21 Cheat Sheet: Property Transactions — Basis, Gain, and Loss</h1>
+<h2>The Core Formula — Know Cold</h2>
+<p><strong>Realized Gain/Loss = Amount Realized − Adjusted Basis</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Component</th>
+  <th>Includes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Amount Realized</strong></td>
+  <td>Cash received + FMV of property received + buyer's debt assumption − selling expenses</td>
+</tr>
+<tr>
+  <td><strong>Adjusted Basis</strong></td>
+  <td>Original cost + capital improvements − accumulated depreciation</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> Realized = &quot;what really happened economically.&quot; Recognized = &quot;what you report this year.&quot; They're usually equal — except in nonrecognition transactions (Episode 22).</p>
+</blockquote>
+<h2>Basis by Acquisition Method</h2>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Basis for GAIN</th>
+  <th>Basis for LOSS</th>
+  <th>Holding Period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Purchase</strong></td>
+  <td>Cost</td>
+  <td>Cost</td>
+  <td>Starts at purchase</td>
+</tr>
+<tr>
+  <td><strong>Gift (§1015)</strong></td>
+  <td>Donor's basis (carryover)</td>
+  <td>LOWER of donor's basis or FMV at gift date</td>
+  <td>Tacks on donor's period</td>
+</tr>
+<tr>
+  <td><strong>Inheritance (§1014)</strong></td>
+  <td>FMV at date of death (or alternate valuation date)</td>
+  <td>Same — stepped up/down</td>
+  <td>Automatically LONG-TERM</td>
+</tr>
+</tbody>
+</table>
+<h3>The Gifted-Property &quot;Dual Basis&quot; Three-Outcome Rule</h3>
+<p>Given donor's basis $10,000, FMV at gift date $6,000:</p>
+<table>
+<thead>
+<tr>
+  <th>Sale Price</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Above $10,000</td>
+  <td>Gain (use $10,000 basis)</td>
+</tr>
+<tr>
+  <td>Below $6,000</td>
+  <td>Loss (use $6,000 basis)</td>
+</tr>
+<tr>
+  <td>Between $6,000–$10,000</td>
+  <td><strong>NO gain, NO loss</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Capital Assets vs. Section 1231 Property</h2>
+<table>
+<thead>
+<tr>
+  <th>Category</th>
+  <th>Examples</th>
+  <th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Capital Asset (§1221)</strong></td>
+  <td>Stocks, bonds, personal residence</td>
+  <td>Capital gain/loss rules</td>
+</tr>
+<tr>
+  <td><strong>Excluded from §1221</strong></td>
+  <td>Inventory, receivables, depreciable business property, self-created copyrights</td>
+  <td>NOT capital assets</td>
+</tr>
+<tr>
+  <td><strong>Section 1231 Property</strong></td>
+  <td>Depreciable/real property used in a trade or business, held &gt;1 year</td>
+  <td>Net gain → capital; net loss → ordinary</td>
+</tr>
+</tbody>
+</table>
+<h2>Depreciation Recapture — The Big Two</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Section 1245</th>
+  <th>Section 1250</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Property type</strong></td>
+  <td>Personal property (equipment, machinery)</td>
+  <td>Real property (buildings)</td>
+</tr>
+<tr>
+  <td><strong>Recaptures</strong></td>
+  <td>ALL depreciation taken, capped at gain</td>
+  <td>Only EXCESS accelerated over straight-line, capped at gain</td>
+</tr>
+<tr>
+  <td><strong>Today's practice</strong></td>
+  <td>Common — always check</td>
+  <td>Rare (straight-line is standard under current MACRS)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Golden rule:</strong> Recapture = LESSER of (depreciation taken) or (realized gain). Recapture can never exceed the gain, and it can never create a loss.</p>
+</blockquote>
+<h2>Worked Example Reference (Section 1245)</h2>
+<table>
+<thead>
+<tr>
+  <th>Scenario</th>
+  <th>Cost</th>
+  <th>Depreciation</th>
+  <th>Adj. Basis</th>
+  <th>Sale Price</th>
+  <th>Realized Gain</th>
+  <th>Ordinary (§1245)</th>
+  <th>§1231 Capital Gain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>A</td>
+  <td>$50,000</td>
+  <td>$32,000</td>
+  <td>$18,000</td>
+  <td>$45,000</td>
+  <td>$27,000</td>
+  <td>$27,000 (all, since dep. &gt; gain)</td>
+  <td>$0</td>
+</tr>
+<tr>
+  <td>B</td>
+  <td>$50,000</td>
+  <td>$32,000</td>
+  <td>$18,000</td>
+  <td>$85,000</td>
+  <td>$67,000</td>
+  <td>$32,000 (capped at dep.)</td>
+  <td>$35,000</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Donee always uses donor's basis&quot;</strong> → WRONG for losses when FMV dropped — apply the dual-basis rule</li>
+<li><strong>&quot;Inherited property is short-term if sold quickly&quot;</strong> → WRONG. Always long-term automatically</li>
+<li><strong>&quot;Depreciable business property is a capital asset&quot;</strong> → WRONG. It's Section 1231 property, not §1221 capital asset</li>
+<li><strong>&quot;Recapture can exceed the gain&quot;</strong> → WRONG. Recapture is capped at the amount of realized gain</li>
+<li><strong>&quot;Section 1250 recapture is common today&quot;</strong> → WRONG. Rare — most real property uses straight-line depreciation</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>IRC</td>
+  <td>Internal Revenue Code</td>
+</tr>
+<tr>
+  <td>FMV</td>
+  <td>Fair Market Value</td>
+</tr>
+<tr>
+  <td>MACRS</td>
+  <td>Modified Accelerated Cost Recovery System</td>
+</tr>
+<tr>
+  <td>TCJA</td>
+  <td>Tax Cuts and Jobs Act</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 6.1 MCQ Focus Areas</h2>
+<ol>
+<li>Dual-basis rule application for gifted property sold at various price points</li>
+<li>Inherited property basis (step-up) and automatic long-term holding period</li>
+<li>Section 1245 ordinary income recapture vs. remaining Section 1231 capital gain calculations</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-reg/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

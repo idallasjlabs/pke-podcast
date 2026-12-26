@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISC Comprehensive Review: Putting It All Together</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_23/show_notes.html">← Ep. 23</a></nav>
+<h1>Episode 24 Show Notes: ISC Comprehensive Review — Putting It All Together</h1>
+<h2>Episode Summary</h2>
+<p>The series finale and podcast finale. Professor Matilda Reyes and the host close out the entire 24-episode CPA ISC (Information Systems and Controls) Exam Prep podcast with a rapid-fire, segment-by-segment recap across all six series — Information Systems and Data Management, IT Infrastructure and Networks, IT General and Application Controls, Security and Privacy, SOC Engagements, and Data Governance/Emerging Technology. The episode includes a fully integrated three-series practice scenario, explicit connections to AUD (Auditing and Attestation), and closes with a genuine celebration: this candidate has now completed AUD, FAR (Financial Accounting and Reporting), REG (Taxation and Regulation), and ISC — all four CPA Exam sections — through this podcast.</p>
+<p><strong>Gleim Study Unit:</strong> 6.4 — Comprehensive Review
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Series 1 (Information Systems and Data Management):</strong> TPS/MIS/DSS (Transaction Processing Systems/Management Information Systems/Decision Support Systems) hierarchy; databases (schema-on-write) vs. data lakes (schema-on-read); SDLC (Systems Development Life Cycle) phases; RPA (Robotic Process Automation) bots inherit human-level access risk</li>
+<li><strong>Series 2 (IT Infrastructure and Networks):</strong> IDS detects/alerts vs. IPS detects/blocks; IaaS/PaaS/SaaS shared responsibility model — customer always owns data and access management; RTO (Recovery Time Objective, how long you can be down) vs. RPO (Recovery Point Objective, how much data loss is tolerable)</li>
+<li><strong>Series 3 (IT General and Application Controls):</strong> Four ITGC (IT General Controls) categories — access, change management, computer operations, program development; design effectiveness (would it work) vs. operating effectiveness (did it actually work, consistently, over the period)</li>
+<li><strong>Series 4 (Security and Privacy):</strong> CIA triad (Confidentiality/Integrity/Availability); authentication (who you are) vs. authorization (what you can do); symmetric vs. asymmetric encryption and PKI (Public Key Infrastructure); GDPR/CCPA controller vs. processor distinction</li>
+<li><strong>Series 5 (SOC Engagements):</strong> SOC 1 (ICFR-relevant) vs. SOC 2 (Trust Services Criteria) vs. SOC 3 (general-use); Type 1 (design only) vs. Type 2 (design + operating effectiveness, preferred); complementary user entity controls (CUECs) require verification at the user entity</li>
+<li><strong>Series 6 (Data Governance, Emerging Technology):</strong> Data Owner (accountable) vs. Steward/Custodian (execution); continuous auditing (auditor-performed) vs. continuous monitoring (management-performed); AI/ML, blockchain, and RPA control considerations</li>
+<li><strong>Cross-section connections to AUD:</strong> ITGC testing is the prerequisite for relying on automated controls in an integrated audit; SOC 1 report reliance requires evaluating CUECs, scope, period, and any noted exceptions — never a substitute for the user auditor's own judgment</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>The Six-Series Map</h3>
+<table>
+<thead>
+<tr>
+  <th>Series</th>
+  <th>Episodes</th>
+  <th>Core Topics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Information Systems and Data Management</td>
+  <td>1–4</td>
+  <td>TPS/MIS/DSS, databases/warehouses/data lakes, SDLC, ERP/RPA</td>
+</tr>
+<tr>
+  <td>2. IT Infrastructure and Networks</td>
+  <td>5–8</td>
+  <td>Hardware/software/cloud, OSI model, LAN/WAN/VPN/firewalls/IDS/IPS, IaaS/PaaS/SaaS, BCP/DRP/RTO/RPO</td>
+</tr>
+<tr>
+  <td>3. IT General and Application Controls</td>
+  <td>9–12</td>
+  <td>Four ITGC categories, input/processing/output controls, segregation of duties, design vs. operating effectiveness</td>
+</tr>
+<tr>
+  <td>4. Security and Privacy</td>
+  <td>13–16</td>
+  <td>CIA triad, authentication/authorization/MFA/SSO, encryption/PKI, GDPR/CCPA</td>
+</tr>
+<tr>
+  <td>5. SOC Engagements</td>
+  <td>17–20</td>
+  <td>SOC 1/2/3, Type 1 vs. Type 2, subservice organizations, CUECs</td>
+</tr>
+<tr>
+  <td>6. Data Governance, Emerging Tech, Comprehensive Review</td>
+  <td>21–24</td>
+  <td>Data governance roles, data quality/lineage, continuous auditing/monitoring, AI/blockchain/RPA, this comprehensive review</td>
+</tr>
+</tbody>
+</table>
+<h3>Recurring Trap Language Across ISC</h3>
+<table>
+<thead>
+<tr>
+  <th>Pattern</th>
+  <th>Where It Appears</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Accountability vs. responsibility (Owner vs. Steward/Custodian)</td>
+  <td>Data governance, segregation of duties</td>
+</tr>
+<tr>
+  <td>&quot;Detects/alerts&quot; vs. &quot;detects/blocks&quot;</td>
+  <td>Network security (IDS vs. IPS)</td>
+</tr>
+<tr>
+  <td>Design effectiveness vs. operating effectiveness</td>
+  <td>ITGC testing, SOC report types (Type 1 vs. Type 2)</td>
+</tr>
+<tr>
+  <td>&quot;Who determines purpose and means&quot; (controller) vs. &quot;who processes on instruction&quot; (processor)</td>
+  <td>Privacy regulations (GDPR/CCPA)</td>
+</tr>
+</tbody>
+</table>
+<h3>Integrated Scenario Recap</h3>
+<p>Meridian Manufacturing outsources payroll to a service organization and wants to rely on an automated three-way match (purchase order/receiving report/invoice) to reduce substantive testing over accounts payable. The auditor holds a SOC 1 Type 2 report from the payroll provider describing a complementary user entity control (CUEC) requiring Meridian to review and approve payroll register changes. During fieldwork, the auditor finds three undocumented, unauthorized changes to the AP matching logic.</p>
+<ul>
+<li><strong>ITGC conclusion (Series 3):</strong> The undocumented changes are a change-management (ITGC) failure. The auditor cannot rely on the automated three-way match regardless of its design and must increase substantive testing over accounts payable.</li>
+<li><strong>SOC reliance conclusion (Series 5):</strong> A Type 2 report is the right type to have obtained, but obtaining it isn't sufficient — the auditor must verify Meridian is actually performing the CUEC (reviewing/approving payroll register changes) before relying on the payroll provider's control environment.</li>
+<li><strong>Data governance conclusion (Series 6):</strong> The Controller, as Data Owner of the general ledger domain, is accountable for any resulting data quality issue, even though a Steward or Custodian would perform the technical remediation.</li>
+</ul>
+<h2>Exam Tips</h2>
+<ul>
+<li>Practice <strong>topic-switching</strong> — the real exam interleaves series within a single testlet, not in the order you studied them</li>
+<li>Review Gleim performance data and <strong>remediate any series scoring below 75%</strong> before exam day</li>
+<li>Watch for the <strong>same trap patterns wearing different disguises</strong> across series — accountability vs. responsibility, and design vs. operating effectiveness, repeat throughout ISC</li>
+<li>A SOC 1 Type 2 report is preferred over Type 1, but reading it is only half the job — CUEC verification at the user entity is the other half</li>
+<li>ITGCs are the foundation: no effective ITGCs, no reliance on the automated controls built on top of them</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 6.4)</h2>
+<ol>
+<li>Cross-series integrated scenarios (e.g., an ITGC failure that blocks reliance on an automated control, layered with SOC report and data governance judgment in the same fact pattern)</li>
+<li>High-weight area prioritization — ITGCs, security/privacy, and SOC engagements carry substantial weight across the ISC blueprint</li>
+<li>Recognizing recurring trap language across series — accountability/responsibility splits, Type 1/Type 2, design/operating effectiveness</li>
+<li>ISC-to-AUD bridges — ITGC reliance in an integrated audit and SOC 1 report reliance with CUEC evaluation</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA &amp; CIMA — CPA Exam Blueprints (ISC Section)</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaevolution">AICPA — CPA Evolution: Core and Discipline Model</a></li>
+<li><a href="https://www.nasba.org/exams/cpaexam/scorereleases/">NASBA — CPA Exam Score Releases</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/licensure">AICPA — CPA Licensure Requirements Overview</a></li>
+<li><a href="https://www.nasba.org/stateboards/">NASBA — State Boards of Accountancy Directory</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>None — this is the series finale and the podcast finale.</strong> This closes all 24 episodes of the CPA ISC Exam Prep podcast, and it closes this candidate's full Uniform CPA Examination preparation journey: AUD, FAR, REG, and ISC — all three Core sections plus their chosen Discipline section — all four have now been prepared through this podcast series.</p>
+<p><strong>Congratulations.</strong> Whatever stage of testing or licensure you're at right now, completing structured prep across all four CPA Exam sections is a genuine achievement. Practical next steps: watch for your score release through your state board's or NASBA's (National Association of State Boards of Accountancy) candidate portal once you've sat for any remaining sections, and when all four are passed, begin the state-specific CPA licensure application process — generally the 150-hour education requirement, all four exam sections passed, verified relevant work experience signed off by a licensed CPA, and in some states a separate ethics exam. Confirm the exact requirements with your own state board of accountancy, since they vary.</p>
+<p>For context — and for any candidate who finds this podcast next — Information Systems and Controls (ISC) was one of three Discipline section choices under the CPA Evolution model. The other two, Business Analysis and Reporting (BAR) and Tax Compliance and Planning (TCP), remain there for anyone charting a different path. This candidate chose ISC, and six series later, that choice paid off.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_24/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_24/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_24/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 6.4</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

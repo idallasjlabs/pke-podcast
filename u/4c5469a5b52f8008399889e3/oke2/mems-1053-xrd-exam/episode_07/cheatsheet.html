@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complex Structures — Perovskites, Ordered Alloys, and Superlattices — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasj.github.io/pke/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<hr />
+<h2>channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+episode: 7
+title: &quot;Complex Structures Cheat Sheet&quot;
+format: cheatsheet
+created: &quot;2026-03-26&quot;</h2>
+<h1>Episode 7 Cheat Sheet — Complex Structures</h1>
+<p><strong>MEMS 1053 XRD Exam | Chapters 5, 10</strong></p>
+<hr />
+<h2>BaTiO3 PEROVSKITE — STRUCTURE SUMMARY</h2>
+<table>
+<thead>
+<tr>
+  <th>Property</th>
+  <th>Cubic Phase</th>
+  <th>Tetragonal Phase</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Space group</td>
+  <td>Pm-3m</td>
+  <td>P4/mmm</td>
+</tr>
+<tr>
+  <td>Lattice type</td>
+  <td>cP (primitive cubic)</td>
+  <td>tP (primitive tetragonal)</td>
+</tr>
+<tr>
+  <td>Temp range</td>
+  <td>Above 125°C</td>
+  <td>Below 125°C</td>
+</tr>
+<tr>
+  <td>Parameters</td>
+  <td>a = b = c ≈ 4.00 Å</td>
+  <td>a = 3.992 Å, c = 4.036 Å</td>
+</tr>
+<tr>
+  <td>Systematic absences</td>
+  <td>None</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>Character</td>
+  <td>Paraelectric</td>
+  <td>Ferroelectric</td>
+</tr>
+</tbody>
+</table>
+<h3>Atom Positions (both phases, fractional coordinates)</h3>
+<table>
+<thead>
+<tr>
+  <th>Atom</th>
+  <th>Position(s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Ba</td>
+  <td>(0, 0, 0)</td>
+</tr>
+<tr>
+  <td>Ti</td>
+  <td>(½, ½, ½)</td>
+</tr>
+<tr>
+  <td>O₁</td>
+  <td>(½, ½, 0)</td>
+</tr>
+<tr>
+  <td>O₂</td>
+  <td>(½, 0, ½)</td>
+</tr>
+<tr>
+  <td>O₃</td>
+  <td>(0, ½, ½)</td>
+</tr>
+</tbody>
+</table>
+<h3>Structure Factor</h3>
+<p>$$F_{hkl} = f_{Ba} + f_{Ti},e^{i\pi(h+k+l)} + f_O!\left[e^{i\pi(h+k)} + e^{i\pi(h+l)} + e^{i\pi(k+l)}\right]$$</p>
+<h3>Quick Evaluation Table (cubic)</h3>
+<table>
+<thead>
+<tr>
+  <th>hkl</th>
+  <th>Ti term</th>
+  <th>O bracket</th>
+  <th>F expression</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>100</td>
+  <td>−f_Ti</td>
+  <td>−f_O</td>
+  <td>f_Ba − f_Ti − f_O</td>
+</tr>
+<tr>
+  <td>110</td>
+  <td>+f_Ti</td>
+  <td>−f_O</td>
+  <td>f_Ba + f_Ti − f_O</td>
+</tr>
+<tr>
+  <td>111</td>
+  <td>−f_Ti</td>
+  <td>+3f_O</td>
+  <td>f_Ba − f_Ti + 3f_O</td>
+</tr>
+<tr>
+  <td>200</td>
+  <td>+f_Ti</td>
+  <td>+3f_O</td>
+  <td>f_Ba + f_Ti + 3f_O</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rule of thumb:</strong> e^(iπn) = +1 if n even, −1 if n odd.</p>
+<hr />
+<h2>TETRAGONAL d-SPACING FORMULA</h2>
+<p>$$\frac{1}{d^2} = \frac{h^2 + k^2}{a^2} + \frac{l^2}{c^2}$$</p>
+<h3>First Two Peaks of Tetragonal BaTiO3 (Cu Kα, λ = 1.5412 Å)</h3>
+<p>| Rank | hkl | d (Å) | 2θ (°) | p | |F|² | Note |
+|------|-----|-------|--------|---|-----|------|
+| 1st | 001 | 4.036 | 22.0 | 2 | 625 | Largest d → lowest 2θ |
+| 2nd | 100 | 3.992 | 22.3 | 4 | 625 | Split from cubic (100)/(001) |</p>
+<p><strong>Intensity ratio:</strong> I(001)/I(100) ≈ 0.51 (dominated by multiplicity ratio 2/4)</p>
+<hr />
+<h2>FePt L1₀ ORDERED ALLOY — STRUCTURE SUMMARY</h2>
+<table>
+<thead>
+<tr>
+  <th>Property</th>
+  <th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Space group</td>
+  <td>P4/mmm</td>
+</tr>
+<tr>
+  <td>Structure type</td>
+  <td>L1₀ (CuAu-I type)</td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>3.85 Å</td>
+</tr>
+<tr>
+  <td>c</td>
+  <td>3.71 Å (c &lt; a)</td>
+</tr>
+<tr>
+  <td>Atoms/cell</td>
+  <td>4 (2 Fe + 2 Pt)</td>
+</tr>
+</tbody>
+</table>
+<h3>Atom Positions</h3>
+<table>
+<thead>
+<tr>
+  <th>Atom</th>
+  <th>Position 1</th>
+  <th>Position 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Fe</td>
+  <td>(0, 0, 0)</td>
+  <td>(½, ½, 0)</td>
+</tr>
+<tr>
+  <td>Pt</td>
+  <td>(0, ½, ½)</td>
+  <td>(½, 0, ½)</td>
+</tr>
+</tbody>
+</table>
+<h3>Structure Factor</h3>
+<p>$$F_{hkl} = f_{Fe}!\left[1 + e^{i\pi(h+k)}\right] + f_{Pt}!\left[e^{i\pi(k+l)} + e^{i\pi(h+l)}\right]$$</p>
+<h3>Reflection Classification</h3>
+<table>
+<thead>
+<tr>
+  <th>Condition</th>
+  <th>F_hkl</th>
+  <th>Type</th>
+  <th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>h+k = odd</td>
+  <td><strong>0</strong></td>
+  <td><strong>Extinct</strong></td>
+  <td>(100), (010), (011), (210)</td>
+</tr>
+<tr>
+  <td>h+k even, h+k+l even</td>
+  <td>2f_Fe + 2f_Pt</td>
+  <td><strong>Fundamental</strong></td>
+  <td>(111), (200), (220), (311)</td>
+</tr>
+<tr>
+  <td>h+k even, h+k+l odd</td>
+  <td>2f_Fe − 2f_Pt</td>
+  <td><strong>Superstructure</strong></td>
+  <td>(001), (110), (201), (112)</td>
+</tr>
+</tbody>
+</table>
+<h3>If f_Fe = f_Pt:</h3>
+<ul>
+<li>Superstructure peaks <strong>vanish</strong> (proportional to f_A − f_B = 0)</li>
+<li>Surviving peaks match <strong>FCC selection rules</strong> (h,k,l all even or all odd)</li>
+<li>Ordered structure becomes <strong>indistinguishable</strong> from disordered FCC by conventional XRD</li>
+</ul>
+<hr />
+<h2>SUPERSTRUCTURE REFLECTION CONCEPT</h2>
+<p><strong>Definition:</strong> Diffraction peaks that appear ONLY because of chemical ordering — they require f_A ≠ f_B.</p>
+<table>
+<thead>
+<tr>
+  <th>Property</th>
+  <th>Fundamental Peaks</th>
+  <th>Superstructure Peaks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Intensity ∝</td>
+  <td>(f_A + f_B)²</td>
+  <td>(f_A − f_B)²</td>
+</tr>
+<tr>
+  <td>Present in disordered alloy?</td>
+  <td>Yes</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td>Relative strength</td>
+  <td>Strong</td>
+  <td>Weak</td>
+</tr>
+<tr>
+  <td>What they prove</td>
+  <td>Crystal exists</td>
+  <td>Crystal is ordered</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Intensity ratio:</strong> I_super / I_fund ≈ [(f_A − f_B)/(f_A + f_B)]²</p>
+<p>For FePt (Z_Fe = 26, Z_Pt = 78): ratio ≈ (52/104)² = 0.25</p>
+<hr />
+<h2>INTERSTITIAL SITE ANALYSIS (FCC)</h2>
+<table>
+<thead>
+<tr>
+  <th>Site Type</th>
+  <th>Radius Ratio r/R</th>
+  <th>Count per FCC atom</th>
+  <th>Position Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Tetrahedral</td>
+  <td>0.225</td>
+  <td>2</td>
+  <td>(¼, ¼, ¼)</td>
+</tr>
+<tr>
+  <td>Octahedral</td>
+  <td>0.414</td>
+  <td>1</td>
+  <td>(½, 0, 0)</td>
+</tr>
+</tbody>
+</table>
+<h3>Polymer Superlattice (HW6 Q3)</h3>
+<table>
+<thead>
+<tr>
+  <th>Quantity</th>
+  <th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Polymer sphere diameter</td>
+  <td>0.707 nm</td>
+</tr>
+<tr>
+  <td>Sphere radius R</td>
+  <td>0.354 nm</td>
+</tr>
+<tr>
+  <td>FCC lattice parameter a</td>
+  <td>1.000 nm</td>
+</tr>
+<tr>
+  <td>Nanoparticle radius</td>
+  <td>0.250 nm</td>
+</tr>
+<tr>
+  <td>Max r for tetrahedral site</td>
+  <td>0.080 nm → <strong>too small</strong></td>
+</tr>
+<tr>
+  <td>Max r for octahedral site</td>
+  <td>0.147 nm → <strong>too small</strong></td>
+</tr>
+<tr>
+  <td>Result</td>
+  <td>Lattice must expand</td>
+</tr>
+<tr>
+  <td>1 NP per formula unit in oct sites</td>
+  <td><strong>Rocksalt (NaCl) structure</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>EXTINCTION CONDITIONS — MASTER TABLE</h2>
+<p>| Structure | Lattice | Absences | Allowed hkl |
+|-----------|---------|----------|-------------|
+| cP (simple cubic) | Primitive | None | All |
+| cI (BCC) | Body-centered | h+k+l = odd | h+k+l even |
+| cF (FCC) | Face-centered | Mixed hkl | All even or all odd |
+| Diamond cubic | cF + motif | Mixed + h+k+l = 4n+2 | Unmixed, h+k+l ≠ 4n+2 |
+| BaTiO3 (cP) | Primitive | None (motif varies intensity) | All (with varying |F|²) |
+| FePt L1₀ | Primitive tet. | h+k = odd | h+k even |</p>
+<hr />
+<h2>IONIC RADII → LATTICE PARAMETER (PEROVSKITE)</h2>
+<p>$$a = \sqrt{2},(R_A + R_X)$$</p>
+<p>Ba-O contact along face diagonal. For BaTiO3: a = √2 × (0.136 + 0.140) = 3.90 Å (expt: 4.00 Å).</p>
+<p><strong>Tolerance factor:</strong> t = (R_A + R_X) / [√2 × (R_B + R_X)]. Ideal cubic: t = 1.</p>
+<hr />
+<h2>EXAM QUICK-REFERENCE</h2>
+<p><strong>To write a multi-species structure factor:</strong></p>
+<ol>
+<li>List all atom positions (u, v, w) and their species</li>
+<li>Write F = Σ f_m × exp(2πi(hu_m + kv_m + lw_m))</li>
+<li>Simplify using e^(inπ) = (−1)^n</li>
+<li>Group terms by species</li>
+<li>Evaluate for specific (hkl) to find |F|² values</li>
+</ol>
+<p><strong>To find extinction conditions:</strong></p>
+<ul>
+<li>Set each species group = 0 and solve for h, k, l parity</li>
+<li>True absences: F = 0 regardless of f values</li>
+<li>Motif-dependent: F can be small but not identically zero</li>
+</ul>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,119 @@
+{
+  "episode_number": 4,
+  "title": "Constitutional Supercooling and the Instability of Flat Fronts",
+  "chapter": "4",
+  "hw_questions": ["Q6", "Q7"],
+  "runtime_estimate_min": 40,
+  "key_terms": [
+    "constitutional supercooling",
+    "thermal supercooling",
+    "partition coefficient",
+    "diffusion boundary layer",
+    "constitutional supercooling criterion",
+    "planar solidification front",
+    "cellular solidification",
+    "columnar dendritic solidification",
+    "equiaxed dendritic solidification",
+    "steady-state solute profile",
+    "interface composition",
+    "moving reference frame"
+  ],
+  "created": "2026-03-24",
+  "channel": "oke2",
+  "feed": "the-transformation-files",
+  "series": "The Transformation Files",
+  "host_persona": "PROFESSOR_T",
+  "format": "solo",
+  "bloom_levels": ["Remember", "Understand", "Apply", "Analyze", "Evaluate"],
+  "prerequisites": [
+    "Binary phase diagrams — liquidus, solidus, partition coefficient K",
+    "Fick's second law and the diffusion equation",
+    "Steady-state solutions to ODEs (exponential decay form)",
+    "Mass balance at moving interfaces",
+    "Basic solidification terminology (front velocity, temperature gradient)",
+    "Concepts of supercooling and undercooling"
+  ],
+  "cold_open_hook": "Lemonade ice pop analogy: as the freezing front advances, lemon juice is pushed into the remaining liquid, depressing its freezing point; if the freezer is not cold enough to compensate, the flat front becomes constitutionally supercooled and breaks into fingers — exactly what happens in every engineering alloy casting",
+  "exam_connection": {
+    "course": "MEMS 1063",
+    "exam": "Exam 2",
+    "hw_assignment": "HW7",
+    "question_breakdown": {
+      "Q6": {
+        "topic": "Constitutional supercooling criterion — quantitative application: given G, v, m_L, C_0, K, D_L, determine whether CS occurs and/or calculate the critical front velocity or temperature gradient for CS onset"
+      },
+      "Q7": {
+        "topic": "Full derivation of the steady-state solute concentration profile in the liquid ahead of a planar solidification front: C_L(x) = (C_0/K)[K + (1-K)exp(-vx/D_L)] — all assumptions, all algebraic steps, physical interpretation of results"
+      }
+    }
+  },
+  "key_equations": {
+    "cs_criterion": "G/v < -m_L * C_0 * (1-K) / (D_L * K)",
+    "cs_criterion_stable": "G/v > -m_L * C_0 * (1-K) / (D_L * K)",
+    "moving_frame_ode": "D_L * C'' + v * C' = 0",
+    "solute_profile": "C_L(x) = (C_0/K) * [K + (1-K) * exp(-v*x/D_L)]",
+    "interface_concentration": "C_L(0) = C_0/K",
+    "boundary_layer_thickness": "delta = D_L / v"
+  },
+  "morphological_sequence": [
+    "planar (G/v above CS threshold)",
+    "cellular (mild CS)",
+    "columnar dendritic (moderate to severe CS)",
+    "equiaxed dendritic (severe CS or grain refiner addition)"
+  ],
+  "engineering_examples": {
+    "constitutional_supercooling": [
+      "Al-Cu casting — dendritic microstructure from Cu rejection",
+      "Si Czochralski growth — CS prevented by high G/v control",
+      "Steel continuous casting mushy zone — wide CS zone drives centerline porosity",
+      "Sea ice — salt rejection creates brine channel networks"
+    ],
+    "boundary_layer_calculations": [
+      "Cu in liquid Al at v=1e-3 m/s: delta = 3 um",
+      "Cu in liquid Al at v=1e-5 m/s: delta = 300 um",
+      "Dopant in liquid Si (Czochralski) at v=1e-4 m/s: delta = 100 um",
+      "C in liquid Fe (continuous casting) at v=0.02 m/s: delta = 1 um"
+    ],
+    "morphological_transitions": [
+      "Planar: zone-refined high-purity Si at very slow growth rate",
+      "Cellular: Fe-0.5wt%C at moderate G/v",
+      "Columnar dendritic: Al-4wt%Cu permanent mold casting",
+      "Equiaxed dendritic: center of large Al ingot with TiB2 grain refiner"
+    ]
+  },
+  "further_reading": [
+    {
+      "title": "Phase Transformations in Metals and Alloys",
+      "authors": "Porter, Easterling & Sherif",
+      "chapter": "4",
+      "verified": true
+    },
+    {
+      "title": "Fundamentals of Solidification",
+      "authors": "Kurz & Fisher",
+      "chapters": "3-4",
+      "verified": true,
+      "note": "Advanced reference; detailed morphological stability analysis and dendritic growth theory"
+    },
+    {
+      "title": "DoITPoMS Cambridge — Solidification module",
+      "url": "https://www.doitpoms.ac.uk/tlplib/solidification/index.php",
+      "verified": false,
+      "note": "URL unverified — confirm before use; interactive CS animations"
+    },
+    {
+      "title": "ASM Handbook Vol. 15 — Casting",
+      "verified": true,
+      "note": "Practical microstructure reference for solidification morphologies and casting defects"
+    }
+  ],
+  "files": [
+    "curriculum.md",
+    "script.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "glossary.json",
+    "equations.md",
+    "metadata.json"
+  ]
+}

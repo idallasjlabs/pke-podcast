@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Network Fundamentals and Architecture — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<h1>Episode 6 Cheat Sheet: Network Fundamentals and Architecture</h1>
+<h2>The OSI Model — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Layer</th>
+  <th>Function</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>7</td>
+  <td>Application</td>
+  <td>Interface for applications to access network services</td>
+  <td><strong>A</strong>way</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Presentation</td>
+  <td>Formatting, translation, encryption</td>
+  <td><strong>P</strong>izza</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Session</td>
+  <td>Manages sessions between devices</td>
+  <td><strong>S</strong>ausage</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Transport</td>
+  <td>End-to-end communication (TCP/UDP)</td>
+  <td><strong>T</strong>hrow</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Network</td>
+  <td>Routing, logical (IP) addressing</td>
+  <td><strong>N</strong>ot</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Data Link</td>
+  <td>Node-to-node transfer, MAC addresses</td>
+  <td><strong>D</strong>o</td>
+</tr>
+<tr>
+  <td>1</td>
+  <td>Physical</td>
+  <td>Raw bit transmission</td>
+  <td><strong>P</strong>lease</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic (bottom to top):</strong> &quot;Please Do Not Throw Sausage Pizza Away&quot; = Physical, Data Link, Network, Transport, Session, Presentation, Application</p>
+</blockquote>
+<h2>Quick Reference</h2>
+<h3>Network Types</h3>
+<table>
+<thead>
+<tr>
+  <th>Type</th>
+  <th>Scope</th>
+  <th>Key Feature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>LAN</td>
+  <td>Single building/campus</td>
+  <td>Owned/managed by one organization</td>
+</tr>
+<tr>
+  <td>WAN</td>
+  <td>Large geographic area</td>
+  <td>Connects multiple LANs; often uses third-party carriers</td>
+</tr>
+<tr>
+  <td>VPN (site-to-site)</td>
+  <td>Network-to-network</td>
+  <td>Encrypted tunnel connecting two networks</td>
+</tr>
+<tr>
+  <td>VPN (remote-access)</td>
+  <td>User-to-network</td>
+  <td>Encrypted tunnel for a single remote user</td>
+</tr>
+</tbody>
+</table>
+<h3>Firewall vs. IDS vs. IPS</h3>
+<table>
+<thead>
+<tr>
+  <th>Device</th>
+  <th style="text-align:center">Detects?</th>
+  <th style="text-align:center">Blocks?</th>
+  <th>Control Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Firewall</td>
+  <td style="text-align:center">Rule-based filtering</td>
+  <td style="text-align:center">✅ Yes (by rule)</td>
+  <td>Preventive</td>
+</tr>
+<tr>
+  <td>IDS</td>
+  <td style="text-align:center">✅ Yes</td>
+  <td style="text-align:center">❌ No — alerts only</td>
+  <td>Detective</td>
+</tr>
+<tr>
+  <td>IPS</td>
+  <td style="text-align:center">✅ Yes</td>
+  <td style="text-align:center">✅ Yes — active blocking</td>
+  <td>Preventive</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> IDS = &quot;I Detect, Sound the alarm.&quot; IPS = &quot;I Prevent, Stop it.&quot;</p>
+</blockquote>
+<h3>Network Segmentation</h3>
+<table>
+<thead>
+<tr>
+  <th>Concept</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Segmentation</td>
+  <td>Dividing a network into isolated segments</td>
+</tr>
+<tr>
+  <td>VLAN (Virtual Local Area Network)</td>
+  <td>Logical segmentation within a physical network</td>
+</tr>
+<tr>
+  <td>Benefit</td>
+  <td>Limits lateral movement; reduces attack surface of critical systems</td>
+</tr>
+</tbody>
+</table>
+<h2>OSI Layer ↔ Security Control Map (Exam-Favorite Cross-Reference)</h2>
+<table>
+<thead>
+<tr>
+  <th>OSI Layer</th>
+  <th>Common Control/Concept</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Application (7)</td>
+  <td>Application-layer attacks (SQL injection, XSS); web application firewalls</td>
+</tr>
+<tr>
+  <td>Presentation (6)</td>
+  <td>Encryption/decryption</td>
+</tr>
+<tr>
+  <td>Session (5)</td>
+  <td>Session management, session hijacking risk</td>
+</tr>
+<tr>
+  <td>Transport (4)</td>
+  <td>Firewall port filtering, TCP/UDP</td>
+</tr>
+<tr>
+  <td>Network (3)</td>
+  <td>Firewall IP filtering, routing, IP addressing</td>
+</tr>
+<tr>
+  <td>Data Link (2)</td>
+  <td>MAC addresses, MAC spoofing</td>
+</tr>
+<tr>
+  <td>Physical (1)</td>
+  <td>Cabling, physical tampering/wiretapping</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;IDS blocks traffic&quot;</strong> → WRONG. IDS only detects and alerts; it never blocks.</li>
+<li><strong>&quot;WAN and the internet are the same thing&quot;</strong> → WRONG. The internet is a (very large) WAN, but not all WANs are the public internet — many are private, carrier-provided connections.</li>
+<li><strong>&quot;A VPN alone is network segmentation&quot;</strong> → WRONG. A VPN secures a connection; segmentation divides a network into isolated zones. They solve different problems.</li>
+<li><strong>&quot;Firewalls always filter by attack signature&quot;</strong> → WRONG. Traditional firewalls filter by rules (IP/port); signature-based detection and automatic blocking is characteristic of an IPS.</li>
+<li><strong>Site-to-site vs. remote-access VPN confusion</strong> → Site-to-site = network-to-network; remote-access = single user-to-network.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>OSI</td>
+  <td>Open Systems Interconnection</td>
+</tr>
+<tr>
+  <td>LAN</td>
+  <td>Local Area Network</td>
+</tr>
+<tr>
+  <td>WAN</td>
+  <td>Wide Area Network</td>
+</tr>
+<tr>
+  <td>VPN</td>
+  <td>Virtual Private Network</td>
+</tr>
+<tr>
+  <td>IDS</td>
+  <td>Intrusion Detection System</td>
+</tr>
+<tr>
+  <td>IPS</td>
+  <td>Intrusion Prevention System</td>
+</tr>
+<tr>
+  <td>VLAN</td>
+  <td>Virtual Local Area Network</td>
+</tr>
+<tr>
+  <td>MAC</td>
+  <td>Media Access Control</td>
+</tr>
+<tr>
+  <td>IP</td>
+  <td>Internet Protocol</td>
+</tr>
+<tr>
+  <td>TCP</td>
+  <td>Transmission Control Protocol</td>
+</tr>
+<tr>
+  <td>UDP</td>
+  <td>User Datagram Protocol</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.2 MCQ Focus Areas</h2>
+<ol>
+<li>Match a described network function to its OSI layer</li>
+<li>Distinguish LAN, WAN, site-to-site VPN, and remote-access VPN by use case</li>
+<li>Distinguish firewall, IDS, and IPS by detection/blocking behavior</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

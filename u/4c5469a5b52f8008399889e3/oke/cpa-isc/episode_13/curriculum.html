@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Information Security Fundamentals: The CIA Triad and Threat Landscape — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_12/show_notes.html">← Ep. 12</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_14/show_notes.html">Ep. 14 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — Information Systems and Controls&quot;
+episode: 13
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;ISC Episode 12: Testing IT Controls (Gleim SU 3.4)&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;4.1&quot;
+coverage_type: overview
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 13 Curriculum: Information Security Fundamentals — The CIA Triad and Threat Landscape</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 13: Information Security Fundamentals — The CIA Triad and Threat Landscape&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> ISC Security, Confidentiality &amp; Privacy (Series 4 of 6, Episode 13 of 24 overall)
+<strong>Target Audience:</strong> CPA candidate actively studying with Gleim CPA Review
+<strong>Gleim Study Unit:</strong> 4.1 — Information Security Fundamentals
+<strong>Exam Section:</strong> Information Systems and Controls (ISC), a CPA Evolution Discipline section</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Series 3 (Gleim Study Unit 3.1-3.4): IT general controls, application controls, segregation of duties, and control testing</li>
+<li>Basic familiarity with IT environments from Episodes 1-12 (information systems, networks, cloud, ITGC)</li>
+<li>No formal information-security or cybersecurity background required</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Explain the CIA triad: confidentiality, integrity, and availability</li>
+<li><strong>LO2:</strong> Identify common threat actors and attack vectors: phishing, malware, ransomware, social engineering</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO3:</strong> Distinguish a vulnerability from a threat and from risk</li>
+<li><strong>LO4:</strong> Explain the role of a security incident response plan</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li>Given a described security event, classify which leg of the CIA triad was compromised</li>
+<li>Given an attack narrative, name the attack vector and the underlying human or technical weakness it exploited</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li>Compare threat actor motivations (financially motivated cybercriminals, hacktivists, nation-state actors, malicious/negligent insiders) and how each changes an entity's risk profile</li>
+<li>Analyze how a single incident (e.g., ransomware) can simultaneously threaten confidentiality, integrity, and availability</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li>Assess whether a given control response is proportionate to a described threat/vulnerability/risk scenario — a common CPA exam MCQ pattern</li>
+<li>Evaluate whether an organization's described incident response actions align with the phases of the incident response lifecycle</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Ransomware 2 A.M. Phone Call&quot;</p>
+<ul>
+<li>Brief callback: Episode 12 closed out Series 3 (Testing IT Controls) — candidates now know how to test that controls exist and operate</li>
+<li>The pivot: none of that matters if the underlying data isn't secure and private in the first place</li>
+<li>Cold open: a fictional controller gets a 2 a.m. call — production servers are encrypted, a ransom note is on every screen</li>
+<li>Frame the question: what exactly failed, and how do we even categorize &quot;what failed&quot;? That's what the CIA triad is for</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>Building the CIA Triad</strong></p>
+<ul>
+<li>Confidentiality — protecting information from unauthorized disclosure (access controls, encryption, need-to-know)</li>
+<li>Integrity — protecting information from unauthorized or accidental alteration (hashing, checksums, audit trails, version control)</li>
+<li>Availability — ensuring authorized users can access information and systems when needed (redundancy, backups, business continuity)</li>
+<li>Why the exam frames nearly every ISC security scenario as &quot;which leg of the triad was violated?&quot;</li>
+<li>Introduce the companion concept: threat vs. vulnerability vs. risk — the three terms candidates most often conflate</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>Threat Actors, Attack Vectors, and the Vulnerability-Threat-Risk Chain</strong></p>
+<ul>
+<li>Threat actor taxonomy: financially motivated cybercriminals, hacktivists, nation-state/state-sponsored actors, malicious insiders, negligent/careless insiders</li>
+<li>Attack vectors in detail:<ul>
+<li>Phishing (and spear phishing/whaling variants) — social engineering via email/messaging to harvest credentials or deliver payloads</li>
+<li>Malware — viruses, worms, trojans, spyware; self-replicating vs. user-triggered</li>
+<li>Ransomware — malware that encrypts data/systems and demands payment; double-extortion trend (exfiltrate then encrypt)</li>
+<li>Social engineering broadly — pretexting, baiting, tailgating; exploits human trust rather than technical flaws</li>
+</ul>
+</li>
+<li>Vulnerability = a weakness (unpatched software, weak password policy, untrained staff)</li>
+<li>Threat = a potential cause of an unwanted incident (the actor or event that could exploit the vulnerability)</li>
+<li>Risk = the likelihood and impact of a threat exploiting a vulnerability — risk is the combination, not a synonym for either term</li>
+<li>Security incident response plan: preparation, identification, containment, eradication, recovery, lessons learned (the six-phase lifecycle candidates should recognize)</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through a full CPA exam-style MCQ distinguishing threat/vulnerability/risk with wrong-answer elimination</li>
+<li>Walk through a scenario MCQ: ransomware attack — which triad element(s) were compromised (trick: often more than one)</li>
+<li>Exam tip: when a question describes an unpatched system, that's the vulnerability; the hacker attempting exploitation is the threat; the potential business impact is the risk</li>
+<li>Common wrong-answer trap: labeling a technical weakness (&quot;threat&quot;) when the correct term is &quot;vulnerability&quot;</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>The CIA triad — confidentiality, integrity, availability — is the lens for every security scenario in ISC</li>
+<li>Vulnerability (weakness) → Threat (potential exploiter) → Risk (likelihood × impact) — keep the chain straight</li>
+<li>A single incident, like ransomware, routinely hits all three legs of the triad at once</li>
+<li>Preview: Episode 14 moves from &quot;what can go wrong&quot; to &quot;how do we control who gets in&quot; — access controls and identity management (Gleim SU 4.2)</li>
+<li>Gleim MCQ call-to-action: Study Unit 4.1 MCQs focusing on CIA triad classification, threat actor identification, and vulnerability/threat/risk distinctions</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>CIA Triad</strong> — The foundational information security model: confidentiality (no unauthorized disclosure), integrity (no unauthorized alteration), availability (accessible when needed)</li>
+<li><strong>Confidentiality</strong> — Ensuring information is accessible only to those authorized to have access</li>
+<li><strong>Integrity</strong> — Ensuring information and systems are accurate, complete, and have not been improperly altered</li>
+<li><strong>Availability</strong> — Ensuring authorized users have reliable and timely access to information and systems</li>
+<li><strong>Threat</strong> — Any potential danger (actor, event, or circumstance) capable of exploiting a vulnerability to cause harm</li>
+<li><strong>Vulnerability</strong> — A weakness in a system, process, or control that could be exploited by a threat</li>
+<li><strong>Risk</strong> — The combination of the likelihood that a threat will exploit a vulnerability and the resulting impact</li>
+<li><strong>Phishing</strong> — A social engineering attack using deceptive email or messaging to trick a victim into revealing credentials or installing malware</li>
+<li><strong>Ransomware</strong> — Malware that encrypts a victim's data or systems and demands payment (often cryptocurrency) for restoration, frequently paired with data exfiltration (&quot;double extortion&quot;)</li>
+<li><strong>Social Engineering</strong> — Psychological manipulation of people into performing actions or divulging confidential information, exploiting human trust rather than technical vulnerabilities</li>
+<li><strong>Security Incident Response Plan</strong> — A documented, structured approach (preparation, identification, containment, eradication, recovery, lessons learned) for responding to and recovering from security incidents</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands IT general controls and control testing from Series 3</li>
+<li>Has no formal security/cybersecurity vocabulary yet</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can define and apply the CIA triad to a described incident</li>
+<li>Can distinguish threat, vulnerability, and risk with confidence</li>
+<li>Can identify phishing, malware, ransomware, and social engineering as attack vectors</li>
+<li>Can list the phases of a security incident response plan</li>
+</ul>
+<h3>Short-Term (After Gleim SU 4.1 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on CIA triad classification with 75%+ accuracy</li>
+<li>Can correctly label scenario elements as threat, vulnerability, or risk</li>
+<li>Can identify which incident response phase a described action belongs to</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>NIST Special Publication 800-12: An Introduction to Information Security</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/sp/800/12/r1/final</li>
+<li>Foundational U.S. government reference defining confidentiality, integrity, and availability</li>
+</ul>
+</li>
+<li><p><strong>NIST Glossary of Key Information Security Terms (IR 7298)</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/ir/7298/r3/final</li>
+<li>Authoritative definitions for threat, vulnerability, and risk used across the profession</li>
+</ul>
+</li>
+<li><p><strong>NIST Computer Security Incident Handling Guide (SP 800-61)</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/sp/800/61/r2/final</li>
+<li>The six-phase incident response lifecycle referenced in this episode</li>
+</ul>
+</li>
+<li><p><strong>AICPA CPA Exam Blueprints — ISC Section</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-isc-discipline</li>
+<li>Official content specification outlining what's tested on the ISC discipline section</li>
+</ul>
+</li>
+<li><p><strong>CISA (Cybersecurity and Infrastructure Security Agency) — Phishing Guidance</strong></p>
+<ul>
+<li>https://www.cisa.gov/topics/cyber-threats-and-advisories/phishing</li>
+<li>Practical examples of phishing and social engineering techniques</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you define confidentiality, integrity, and availability in your own words?</li>
+<li>What is the difference between a threat, a vulnerability, and a risk?</li>
+<li>Name three common attack vectors covered in this episode.</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a scenario where an employee's unpatched laptop was exploited by a phishing email, can you identify the vulnerability, the threat, and the resulting risk separately?</li>
+<li>Given a ransomware scenario, can you identify which triad elements were violated and justify why more than one usually applies?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you eliminate wrong answers that mislabel a technical weakness as a &quot;threat&quot; instead of a &quot;vulnerability&quot;?</li>
+<li>Can you place a described response action into the correct incident response phase?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 4.1</h2>
+<ol>
+<li><strong>CIA triad classification</strong> — Which element of confidentiality, integrity, or availability does a scenario violate?</li>
+<li><strong>Threat vs. vulnerability vs. risk</strong> — Correctly labeling each term in a scenario</li>
+<li><strong>Attack vector identification</strong> — Recognizing phishing, malware, ransomware, and social engineering from a narrative description</li>
+<li><strong>Incident response phases</strong> — Matching a described action to preparation, identification, containment, eradication, recovery, or lessons learned</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

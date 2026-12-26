@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISC Comprehensive Review: Putting It All Together — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_23/show_notes.html">← Ep. 23</a></nav>
+<h1>Episode 24 Cheat Sheet: ISC Master Cross-Series Review</h1>
+<h2>Highest-Yield Item Per Series — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Series</th>
+  <th>Episodes</th>
+  <th>Highest-Yield Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Information Systems and Data Management</td>
+  <td>1–4</td>
+  <td>TPS captures, MIS summarizes, DSS analyzes for decisions; data lakes are schema-on-read, data warehouses are schema-on-write</td>
+</tr>
+<tr>
+  <td>2. IT Infrastructure and Networks</td>
+  <td>5–8</td>
+  <td>IDS detects/alerts, IPS detects/blocks; customer always retains data/access responsibility under the shared responsibility model regardless of IaaS/PaaS/SaaS</td>
+</tr>
+<tr>
+  <td>3. IT General and Application Controls</td>
+  <td>9–12</td>
+  <td>Four ITGC categories (access, change management, computer operations, program development) must be effective before any application control can be relied upon</td>
+</tr>
+<tr>
+  <td>4. Security and Privacy</td>
+  <td>13–16</td>
+  <td>Authentication = who you are; Authorization = what you can do; controller determines purpose/means, processor acts on instruction</td>
+</tr>
+<tr>
+  <td>5. SOC Engagements</td>
+  <td>17–20</td>
+  <td>Type 1 = design only, as of a point in time; Type 2 = design + operating effectiveness, over a period (auditor-preferred)</td>
+</tr>
+<tr>
+  <td>6. Data Governance, Emerging Tech</td>
+  <td>21–24</td>
+  <td>Data Owner is accountable; Data Steward and Data Custodian execute; continuous auditing = auditor, continuous monitoring = management</td>
+</tr>
+</tbody>
+</table>
+<h2>Combined Exam Traps — Across the Whole Podcast</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Trap</th>
+  <th>Correct Framing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>&quot;The DSS just generates the routine daily report&quot;</td>
+  <td>That's MIS — DSS supports unstructured/semi-structured decisions with models and analytics</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>&quot;The data lake requires a strict schema before loading&quot;</td>
+  <td>Wrong — that's a data warehouse; lakes are schema-on-read</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>&quot;IDS blocks malicious traffic&quot;</td>
+  <td>Wrong — IDS only detects and alerts; IPS is the one that blocks</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>&quot;SaaS means the customer has no security responsibility&quot;</td>
+  <td>Wrong — the customer always owns their own data and access management under the shared responsibility model</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>&quot;The control's design was solid, so the auditor can rely on it&quot;</td>
+  <td>Not sufficient — operating effectiveness must also be tested, especially for automated/ITGC-dependent controls</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>&quot;A SOC 1 Type 1 report is just as good as a Type 2 for reliance purposes&quot;</td>
+  <td>Wrong — Type 1 is design-only at a point in time; Type 2 tests operating effectiveness over a period and is preferred</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>&quot;Getting the SOC 1 report is the end of the auditor's work&quot;</td>
+  <td>Wrong — the user auditor must still verify CUECs (Complementary User Entity Controls) are implemented at the user entity</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>&quot;The Data Steward is accountable when data quality fails&quot;</td>
+  <td>Wrong — the Data Owner is accountable; Steward/Custodian execute day-to-day work</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>&quot;A cloud host that stores data on the client's instructions is a data controller&quot;</td>
+  <td>Wrong — that's a processor; the controller determines purpose and means</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>&quot;An RPA bot needs less access governance than a human employee&quot;</td>
+  <td>Wrong — bots inherit the same access as the human user they're modeled on, and can execute errors at machine speed</td>
+</tr>
+</tbody>
+</table>
+<h2>Key Acronyms — Full Cross-Series Index</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ISC</td>
+  <td>Information Systems and Controls</td>
+</tr>
+<tr>
+  <td>AUD</td>
+  <td>Auditing and Attestation</td>
+</tr>
+<tr>
+  <td>FAR</td>
+  <td>Financial Accounting and Reporting</td>
+</tr>
+<tr>
+  <td>REG</td>
+  <td>Taxation and Regulation</td>
+</tr>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting</td>
+</tr>
+<tr>
+  <td>TCP</td>
+  <td>Tax Compliance and Planning</td>
+</tr>
+<tr>
+  <td>TPS</td>
+  <td>Transaction Processing System</td>
+</tr>
+<tr>
+  <td>MIS</td>
+  <td>Management Information System</td>
+</tr>
+<tr>
+  <td>DSS</td>
+  <td>Decision Support System</td>
+</tr>
+<tr>
+  <td>SDLC</td>
+  <td>Systems Development Life Cycle</td>
+</tr>
+<tr>
+  <td>ERP</td>
+  <td>Enterprise Resource Planning</td>
+</tr>
+<tr>
+  <td>RPA</td>
+  <td>Robotic Process Automation</td>
+</tr>
+<tr>
+  <td>OSI</td>
+  <td>Open Systems Interconnection (model)</td>
+</tr>
+<tr>
+  <td>LAN / WAN</td>
+  <td>Local Area Network / Wide Area Network</td>
+</tr>
+<tr>
+  <td>VPN</td>
+  <td>Virtual Private Network</td>
+</tr>
+<tr>
+  <td>IDS / IPS</td>
+  <td>Intrusion Detection System / Intrusion Prevention System</td>
+</tr>
+<tr>
+  <td>IaaS / PaaS / SaaS</td>
+  <td>Infrastructure as a Service / Platform as a Service / Software as a Service</td>
+</tr>
+<tr>
+  <td>BCP / DRP</td>
+  <td>Business Continuity Planning / Disaster Recovery Planning</td>
+</tr>
+<tr>
+  <td>RTO / RPO</td>
+  <td>Recovery Time Objective / Recovery Point Objective</td>
+</tr>
+<tr>
+  <td>ITGC</td>
+  <td>IT General Controls</td>
+</tr>
+<tr>
+  <td>CIA (triad)</td>
+  <td>Confidentiality, Integrity, Availability</td>
+</tr>
+<tr>
+  <td>MFA</td>
+  <td>Multi-Factor Authentication</td>
+</tr>
+<tr>
+  <td>SSO</td>
+  <td>Single Sign-On</td>
+</tr>
+<tr>
+  <td>PKI</td>
+  <td>Public Key Infrastructure</td>
+</tr>
+<tr>
+  <td>GDPR</td>
+  <td>General Data Protection Regulation</td>
+</tr>
+<tr>
+  <td>CCPA</td>
+  <td>California Consumer Privacy Act</td>
+</tr>
+<tr>
+  <td>SOC</td>
+  <td>System and Organization Controls</td>
+</tr>
+<tr>
+  <td>ICFR</td>
+  <td>Internal Control over Financial Reporting</td>
+</tr>
+<tr>
+  <td>CUEC</td>
+  <td>Complementary User Entity Control</td>
+</tr>
+<tr>
+  <td>KRI / KPI</td>
+  <td>Key Risk Indicator / Key Performance Indicator</td>
+</tr>
+<tr>
+  <td>AI / ML</td>
+  <td>Artificial Intelligence / Machine Learning</td>
+</tr>
+<tr>
+  <td>AICPA</td>
+  <td>American Institute of Certified Public Accountants</td>
+</tr>
+<tr>
+  <td>NASBA</td>
+  <td>National Association of State Boards of Accountancy</td>
+</tr>
+<tr>
+  <td>CPA</td>
+  <td>Certified Public Accountant</td>
+</tr>
+</tbody>
+</table>
+<h2>Quick Reference: The Two AUD Bridges</h2>
+<h3>Bridge 1 — ITGC Reliance in an Integrated Audit</h3>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>What Happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Auditor wants to rely on an automated/IT-dependent control (e.g., three-way match, system-calculated depreciation) to cut substantive testing</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Auditor must first test the four ITGC categories supporting that control: access, change management, computer operations, program development</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>If ITGCs are effective → reliance on the automated control is supportable</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>If ITGCs are ineffective → reliance is NOT supportable; auditor must increase substantive testing</td>
+</tr>
+</tbody>
+</table>
+<h3>Bridge 2 — SOC Report Reliance</h3>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>What Happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Client (user entity) uses a service organization (e.g., payroll processor, cloud host) for something relevant to financial reporting</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>User auditor obtains a SOC 1 report — Type 2 preferred (operating effectiveness over a period)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>User auditor evaluates whether CUECs described in the report are actually implemented at the user entity</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>User auditor considers scope, period covered, and any exceptions/qualifications in the service auditor's report</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Only after all of this can the auditor rely on the SOC 1 report as evidence, instead of visiting the service organization directly</td>
+</tr>
+</tbody>
+</table>
+<h2>Final Review Focus — Exam-Day Readiness (Not Just SU 6.4)</h2>
+<ol>
+<li><strong>Pull your Gleim performance report</strong> and identify your lowest-scoring series across all six — spend remaining review time there, not on material you've already mastered</li>
+<li><strong>Drill interleaved testlets</strong> — mix questions from multiple series in one sitting to simulate the real exam's non-sequential structure</li>
+<li><strong>Re-verify the accountability vs. responsibility distinction</strong> — it appears in ITGC segregation of duties (Series 3) and data governance roles (Series 6) under different names</li>
+<li><strong>Re-verify Type 1 vs. Type 2 logic</strong> — it appears in SOC engagements (Series 5) and echoes the design-vs-operating-effectiveness distinction from ITGC testing (Series 3)</li>
+<li><strong>Rehearse both AUD bridges out loud</strong> — ITGC reliance and SOC report reliance are exactly the kind of cross-section concept CPA Evolution likes to test</li>
+<li><strong>Confirm your state board's licensure requirements</strong> — 150-hour rule, experience verification, and ethics exam requirements vary by state; look this up directly rather than assuming</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

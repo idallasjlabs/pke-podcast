@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GS-ITILV4-TRANSFORMATION Deep Dive</title>
+    <description>A deep dive into gs-itilv4-transformation.</description>
+    <link>https://idallasjlabs.github.io/pke-podcast/eke/gs-itilv4-transformation/feed.xml</link>
+    <language>en-us</language>
+    <atom:link href="https://idallasjlabs.github.io/pke-podcast/eke/gs-itilv4-transformation/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Isaiah Jefferson</itunes:author>
+    <itunes:owner>
+      <itunes:name>Isaiah Jefferson</itunes:name>
+      <itunes:email>idallasj@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://idallasjlabs.github.io/pke-podcast/eke/cover.png" />
+    <itunes:category text="Education">
+      <itunes:category text="Self-Improvement" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+
+    <item>
+      <title>Ep. 1/1: Why an OT Organization Adopted ITILv4 — And How They're Making It Stick</title>
+      <description>How a global BESS operations team adopted ITIL v4 as a service management framework — the org structure changes, resistance they faced, and how they went from 79% to 85% ITILv4 practice coverage across all 34 practices.</description>
+      <itunes:summary>How a global BESS operations team adopted ITIL v4 as a service management framework — the org structure changes, resistance they faced, and how they went from 79% to 85% ITILv4 practice coverage across all 34 practices.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 1: Why an OT Organization Adopted ITILv4 — And How They're Making It Stick</h1>
+<p><strong>Guest:</strong> Dr. Matilda Reyes, ITIL v4 Managing Professional<br />
+<strong>Host:</strong> George<br />
+<strong>Duration:</strong> ~25 minutes<br />
+<strong>Topic:</strong> Service management transformation in operational technology environments</p>
+<h2>What to Remember</h2>
+<p>ITIL v4 isn't about IT departments—it's about any organization delivering managed services to paying customers under contractual obligations, whether those services run on servers or battery storage systems.</p>
+<h2>The Core Problem (0:00-3:00)</h2>
+<p>A global battery energy storage (BESS) company was world-class at operational technology but struggled with:</p>
+<ul>
+<li>Stuck customer satisfaction scores</li>
+<li>Inconsistent SLA performance</li>
+<li>Burnout from heroic individuals keeping systems running</li>
+<li>Scaling challenges as they grew</li>
+</ul>
+<p><strong>Key Insight:</strong> They weren't selling hardware—they were selling uptime, response times, and grid reliability under 20-year service agreements.</p>
+<h2>The Three Forms of Resistance (3:00-8:00)</h2>
+<h3>1. &quot;We're Not IT&quot; Objection</h3>
+<p><strong>Problem:</strong> Teams reject ITIL as irrelevant to operational technology
+<strong>Reframe:</strong> ITIL stands for Information Technology Infrastructure Library, but it covers any organization delivering managed services using people, processes, technology, and partners
+<strong>Test Question:</strong> Do you deliver managed services to paying customers under contractual obligations?</p>
+<h3>2. &quot;I Have 20+ Years Experience&quot; Objection</h3>
+<p><strong>Problem:</strong> Experienced leaders see frameworks as unnecessary
+<strong>Response:</strong> ITIL makes hard-won knowledge transferable, auditable, and scalable beyond individual expertise
+<strong>Critical Question:</strong> What happens to service quality when you're not personally available?</p>
+<h3>3. Performative Compliance</h3>
+<p><strong>Problem:</strong> Teams say the right words but don't change how they work
+<strong>Solution:</strong> Make adoption measurable, tie to customer outcomes, create visible dashboards, recognize early adopters</p>
+<h2>The Transformation Structure (8:00-15:00)</h2>
+<h3>Organizational Restructure</h3>
+<p><strong>Before:</strong> Traditional departmental structure<br />
+<strong>After:</strong> Five clear divisions aligned to service delivery:</p>
+<ol>
+<li><strong>Program Management and Strategy</strong> - Strategic projects, business analysis</li>
+<li><strong>Global Asset Intelligence</strong> - Elevated from small team to major division</li>
+<li><strong>Service Engineering</strong> - Costs, risk, Field Services Center of Excellence</li>
+<li><strong>Regional Operations</strong> - Americas, Europe, APAC territories</li>
+<li><strong>Sales Support</strong> - Deal support, offer design</li>
+</ol>
+<h3>Coverage Audit Results</h3>
+<ul>
+<li><strong>Before restructure:</strong> 79% coverage (27 of 34 ITIL practices had clear owners)</li>
+<li><strong>After restructure:</strong> 85% coverage (29 of 34 practices covered)</li>
+<li><strong>Key gaps closed:</strong> Architecture Management, Project Management, Obsolescence Management</li>
+</ul>
+<h2>From Heroics to Systems (15:00-20:00)</h2>
+<h3>The Shift in Practice</h3>
+<p><strong>Old Way:</strong> Brilliant individuals working extraordinary hours<br />
+<strong>New Way:</strong> Predictable systems that scale beyond any individual</p>
+<h3>Concrete Examples</h3>
+<ul>
+<li><strong>Problem Management:</strong> Known Error Database captures tribal knowledge organizationally</li>
+<li><strong>Incident Management:</strong> Every fault has defined owner, escalation path, resolution clock</li>
+<li><strong>Change Management:</strong> All updates assessed, authorized, tested with rollback plans</li>
+<li><strong>Service Level Management:</strong> Continuous feedback loop from commitment to delivery</li>
+</ul>
+<h3>Customer Impact</h3>
+<ul>
+<li>Faster incident resolution</li>
+<li>Fewer repeat failures</li>
+<li>Proactive communication about maintenance</li>
+<li>Transparent SLA reporting</li>
+<li>Self-service portal that works</li>
+<li>Field teams arrive knowing site history</li>
+</ul>
+<h2>The One Degree Principle (20:00-23:00)</h2>
+<h3>Core Operating Principle</h3>
+<p>Every team member must be at most one degree of separation from paying customers:</p>
+<ul>
+<li><strong>First degree:</strong> Directly serving customers (field, calls, incidents)</li>
+<li><strong>One degree:</strong> Directly enabling customer-facing teams</li>
+</ul>
+<h3>Internal Dependencies</h3>
+<ul>
+<li><strong>No &quot;internal customers&quot;</strong> - creates service hierarchies optimizing for internal satisfaction</li>
+<li><strong>Use Operational Level Agreements (OLAs)</strong> - internal commitments that enable external SLAs</li>
+<li><strong>SLAs face outward, OLAs coordinate inward</strong></li>
+</ul>
+<h2>Critical Success Factors (23:00-25:00)</h2>
+<h3>The Artefact and Dependency Register</h3>
+<p><strong>What it captures:</strong></p>
+<ul>
+<li>What does each team produce?</li>
+<li>What do other teams depend on from you?</li>
+<li>What inputs do you need from others?</li>
+</ul>
+<p><strong>Example:</strong> Digital Service Center produces KPI dashboards → Field Operations needs dashboards → But depends on clean data from Regional Operations</p>
+<h3>Making It Stick</h3>
+<ol>
+<li><strong>Map roles</strong> to one degree of separation test</li>
+<li><strong>Audit ITIL coverage</strong> - identify practice ownership gaps</li>
+<li><strong>Reframe resistance</strong> - focus on managed services, not technology type</li>
+<li><strong>Target heroic dependencies</strong> - document knowledge before people leave</li>
+<li><strong>Commission dependency mapping</strong> - make invisible dependencies visible</li>
+</ol>
+<h2>Key Timestamps</h2>
+<ul>
+<li>0:00 - The $50M contradiction: Why OT adopted ITIL</li>
+<li>3:00 - Three forms of resistance and how to address them</li>
+<li>8:00 - Organizational restructure and coverage audit</li>
+<li>15:00 - From reactive heroics to predictive systems</li>
+<li>20:00 - One degree of separation principle</li>
+<li>23:00 - Artefact mapping and success factors</li>
+</ul>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.axelos.com/certifications/itil-service-management/itil-4-foundation">ITIL 4 Foundation Syllabus</a> - Official overview of all 34 practices</li>
+<li><a href="https://www.axelos.com/best-practice-solutions/itil/itil-4-practice-guides">ITIL 4 Practice Guides</a> - Free excerpts for specific practices</li>
+<li><a href="https://www.smartsheet.com/content/raci-chart-template">RACI Matrix Templates</a> - Free responsibility assignment templates</li>
+</ul>
+<hr />
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/eke/gs-itilv4-transformation/episode_01/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/eke/gs-itilv4-transformation/episode_01/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/eke/gs-itilv4-transformation/episode_01/curriculum.html">Curriculum</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/eke/gs-itilv4-transformation/episode_01/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 01:04:27 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/eke/gs-itilv4-transformation/audio/episode_01.mp3#v3-1773079768</guid>
+      <itunes:duration>16:51</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/eke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/eke/gs-itilv4-transformation/audio/episode_01.mp3" length="16179659" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

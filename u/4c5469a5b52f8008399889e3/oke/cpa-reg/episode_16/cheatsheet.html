@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Employment Tax and the QBI Deduction (Section 199A) — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-reg/episode_15/show_notes.html">← Ep. 15</a> <a href="https://idallasj.github.io/pke/oke/cpa-reg/episode_17/show_notes.html">Ep. 17 →</a></nav>
+<h1>Episode 16 Cheat Sheet: Self-Employment Tax and the QBI Deduction (Section 199A)</h1>
+<h2>Self-Employment Tax — Step-by-Step Formula</h2>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Adjusted net earnings</td>
+  <td>Net SE earnings × 92.35%</td>
+</tr>
+<tr>
+  <td>2. Social Security portion</td>
+  <td>Adjusted earnings × 12.4% (up to annual wage base)</td>
+</tr>
+<tr>
+  <td>3. Medicare portion</td>
+  <td>Adjusted earnings × 2.9% (NO wage base cap)</td>
+</tr>
+<tr>
+  <td>4. Total SE tax</td>
+  <td>Social Security portion + Medicare portion</td>
+</tr>
+<tr>
+  <td>5. Above-the-line deduction</td>
+  <td>Total SE tax × 50%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Memory trick:</strong> &quot;92.35, then split the tax: 12.4 caps out, 2.9 never does.&quot; Only HALF of the total is deductible.</p>
+<h2>Worked Example: Self-Employment Tax on $100,000 Net Earnings</h2>
+<p><em>(Illustrative figures — confirm current-year Social Security wage base before applying to a real return.)</em></p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Calculation</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Net SE earnings</td>
+  <td>Given</td>
+  <td>$100,000.00</td>
+</tr>
+<tr>
+  <td>× 92.35% adjustment</td>
+  <td>$100,000 × 0.9235</td>
+  <td>$92,350.00</td>
+</tr>
+<tr>
+  <td>Social Security (12.4%)</td>
+  <td>$92,350 × 0.124</td>
+  <td>$11,451.40</td>
+</tr>
+<tr>
+  <td>Medicare (2.9%)</td>
+  <td>$92,350 × 0.029</td>
+  <td>$2,678.15</td>
+</tr>
+<tr>
+  <td><strong>Total SE tax</strong></td>
+  <td>$11,451.40 + $2,678.15</td>
+  <td><strong>$14,129.55</strong></td>
+</tr>
+<tr>
+  <td><strong>Above-the-line deduction</strong></td>
+  <td>$14,129.55 × 50%</td>
+  <td><strong>≈ $7,065</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>The QBI Deduction — Lesser-of Test (Below Threshold)</h2>
+<pre><code>QBI Deduction = LESSER OF:
+   (a) 20% × Qualified Business Income (QBI), OR
+   (b) 20% × (Taxable Income before QBI − Net Capital Gain)
+</code></pre>
+<h3>Worked Example</h3>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Qualified Business Income (QBI)</td>
+  <td>$80,000</td>
+</tr>
+<tr>
+  <td>Taxable income before QBI deduction</td>
+  <td>$95,000</td>
+</tr>
+<tr>
+  <td>Net capital gain</td>
+  <td>$0</td>
+</tr>
+<tr>
+  <td>Test (a): 20% × $80,000</td>
+  <td>$16,000</td>
+</tr>
+<tr>
+  <td>Test (b): 20% × ($95,000 − $0)</td>
+  <td>$19,000</td>
+</tr>
+<tr>
+  <td><strong>QBI Deduction (lesser of the two)</strong></td>
+  <td><strong>$16,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>SSTB vs. Non-SSTB — Above the Upper Threshold</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>SSTB</th>
+  <th>Non-SSTB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Examples</td>
+  <td>Health, law, accounting, consulting, financial services, performing arts</td>
+  <td>Engineering, architecture, manufacturing, retail</td>
+</tr>
+<tr>
+  <td>Deduction above upper threshold</td>
+  <td><strong>$0 — fully eliminated</strong></td>
+  <td>Limited to GREATER of: 50% of W-2 wages, OR 25% of W-2 wages + 2.5% of UBIA</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Memory trick:</strong> &quot;SSTB = Skill-based Service, Totally Barred (above threshold).&quot; <strong>&quot;Engineering &amp; Architecture: Always allowed to use the wage test — never barred outright.&quot;</strong></p>
+<h3>What Counts as an SSTB?</h3>
+<p>Health • Law • Accounting • Consulting • Financial/Brokerage Services • Performing Arts • Athletics • similar reputation/skill-based fields</p>
+<h3>Explicitly NOT an SSTB</h3>
+<p><strong>Engineering</strong> • <strong>Architecture</strong> (even though professional service fields)</p>
+<h2>What's Excluded from QBI</h2>
+<ul>
+<li>Investment-type income (interest, dividends, capital gains)</li>
+<li>Reasonable compensation paid to the business owner</li>
+<li>Guaranteed payments to a partner</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Apply SE tax rates directly to net earnings&quot;</strong> → WRONG. Must apply the 92.35% adjustment first</li>
+<li><strong>&quot;All of SE tax is deductible above the line&quot;</strong> → WRONG. Only HALF is deductible</li>
+<li><strong>&quot;20% of QBI is always the deduction&quot;</strong> → WRONG. Must take the LESSER of the two tests</li>
+<li><strong>&quot;Every service business is an SSTB&quot;</strong> → WRONG. Engineering and architecture are carved out</li>
+<li><strong>&quot;Calculate the wage/UBIA limit for every high-income business&quot;</strong> → WRONG. Only applies to non-SSTBs; SSTBs above the upper threshold get zero regardless of wages/property</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>SE Tax</td>
+  <td>Self-Employment Tax</td>
+</tr>
+<tr>
+  <td>FICA</td>
+  <td>Federal Insurance Contributions Act (Social Security + Medicare)</td>
+</tr>
+<tr>
+  <td>QBI</td>
+  <td>Qualified Business Income</td>
+</tr>
+<tr>
+  <td>SSTB</td>
+  <td>Specified Service Trade or Business</td>
+</tr>
+<tr>
+  <td>UBIA</td>
+  <td>Unadjusted Basis Immediately after Acquisition</td>
+</tr>
+<tr>
+  <td>IRC</td>
+  <td>Internal Revenue Code</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 4.4 MCQ Focus Areas</h2>
+<ol>
+<li>Self-employment tax calculation (92.35% adjustment, SS/Medicare components)</li>
+<li>Above-the-line SE tax deduction (one-half rule)</li>
+<li>QBI deduction lesser-of test</li>
+<li>SSTB identification and the engineering/architecture exception</li>
+</ol>
+<h2>Series 4 Complete — Individual Taxation (Episodes 13-16)</h2>
+<p>Next up: <strong>Series 5 — Business Entity Taxation</strong>, starting with Episode 17: C Corporation Taxation: Formation and Income (Gleim SU 5.1)</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-reg/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

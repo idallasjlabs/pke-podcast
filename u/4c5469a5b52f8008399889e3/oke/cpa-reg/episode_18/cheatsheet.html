@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S Corporation Taxation: Eligibility and Basis — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-reg/episode_17/show_notes.html">← Ep. 17</a> <a href="https://idallasj.github.io/pke/oke/cpa-reg/episode_19/show_notes.html">Ep. 19 →</a></nav>
+<h1>Episode 18 Cheat Sheet: S Corporation Taxation — Eligibility and Basis</h1>
+<h2>S Corporation Eligibility — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Requirement</th>
+  <th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Entity type</td>
+  <td>Domestic corporation only</td>
+</tr>
+<tr>
+  <td>Shareholder limit</td>
+  <td>≤100 (family attribution allows certain relatives to count as one)</td>
+</tr>
+<tr>
+  <td>Eligible shareholders</td>
+  <td>Individuals, estates, certain trusts, certain tax-exempt organizations</td>
+</tr>
+<tr>
+  <td>Ineligible shareholders</td>
+  <td>Partnerships, corporations, nonresident aliens</td>
+</tr>
+<tr>
+  <td>Stock classes</td>
+  <td>Only ONE class (voting differences OK; distribution/liquidation differences NOT OK)</td>
+</tr>
+<tr>
+  <td>Election form</td>
+  <td>Form 2553, unanimous shareholder consent, filed by 15th day of 3rd month of tax year</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;DISC&quot; — <strong>D</strong>omestic, <strong>I</strong>ndividuals/estates/trusts only, <strong>S</strong>ingle class of stock, <strong>C</strong>ount ≤100.</p>
+</blockquote>
+<h2>Termination Events</h2>
+<table>
+<thead>
+<tr>
+  <th>Event</th>
+  <th>Trigger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Voluntary revocation</td>
+  <td>Shareholders holding &gt;50% of shares consent</td>
+</tr>
+<tr>
+  <td>Eligibility failure</td>
+  <td>Ineligible shareholder, &gt;100 shareholders, second class of stock</td>
+</tr>
+<tr>
+  <td>Excessive passive income</td>
+  <td>&gt;25% of gross receipts for 3 consecutive years, WITH prior C corp accumulated E&amp;P</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;Revoke, Break the rules, or 3 strikes on passive income (only if C corp E&amp;P exists).&quot;</p>
+</blockquote>
+<h2>Stock &amp; Debt Basis — Ordering Rules (Memorize This Sequence)</h2>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Action</th>
+  <th>Basis Affected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>+ Contributions and pass-through income (incl. tax-exempt income)</td>
+  <td>Stock basis</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>− Distributions (tax-free up to basis)</td>
+  <td>Stock basis</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>− Pass-through losses/deductions (floor = $0)</td>
+  <td>Stock basis, then Debt basis</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Loss beyond combined basis</td>
+  <td>Suspended — carried forward indefinitely</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Later-year income restoration</td>
+  <td>Debt basis FIRST, then Stock basis</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;<strong>IDL</strong>&quot; for the annual order — <strong>I</strong>ncome up, <strong>D</strong>istributions down, <strong>L</strong>osses down (stock then debt). For restoration, it's the mirror: debt heals before stock.</p>
+</blockquote>
+<p><strong>Debt basis trap:</strong> Only a <strong>direct loan</strong> from the shareholder to the corporation creates debt basis. A shareholder <strong>guarantee</strong> of a third-party/bank loan does NOT create debt basis.</p>
+<h2>Worked Basis Calculation</h2>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Stock Basis</th>
+  <th>Debt Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Beginning (cash contribution $20,000 / direct loan $15,000)</td>
+  <td>$20,000</td>
+  <td>$15,000</td>
+</tr>
+<tr>
+  <td>+ Ordinary income $10,000</td>
+  <td>$30,000</td>
+  <td>$15,000</td>
+</tr>
+<tr>
+  <td>− Distribution $8,000 (tax-free)</td>
+  <td>$22,000</td>
+  <td>$15,000</td>
+</tr>
+<tr>
+  <td>Combined basis before loss</td>
+  <td>$37,000 total</td>
+  <td></td>
+</tr>
+<tr>
+  <td>Pass-through loss $40,000 → absorb stock first</td>
+  <td>$0 (absorbed $22,000)</td>
+  <td>$15,000</td>
+</tr>
+<tr>
+  <td>→ absorb remaining $15,000 from debt</td>
+  <td>$0</td>
+  <td>$0 (absorbed $15,000)</td>
+</tr>
+<tr>
+  <td><strong>Deductible loss</strong></td>
+  <td><strong>$37,000</strong></td>
+  <td></td>
+</tr>
+<tr>
+  <td><strong>Suspended loss (IRC §1366(d))</strong></td>
+  <td><strong>$3,000</strong>, carried forward indefinitely</td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Applying the loss before the distribution&quot;</strong> → WRONG. Order is income → distribution → loss, always.</li>
+<li><strong>&quot;A loan guarantee creates debt basis&quot;</strong> → WRONG. Only a direct shareholder loan does.</li>
+<li><strong>&quot;Stock basis restores before debt basis in a profitable year&quot;</strong> → WRONG. Debt basis restores FIRST.</li>
+<li><strong>&quot;Suspended losses are gone forever&quot;</strong> → WRONG. Carried forward indefinitely under Section 1366(d).</li>
+<li><strong>&quot;A revocable trust is an ineligible S corp shareholder&quot;</strong> → WRONG. Certain trusts, including many revocable trusts, are eligible.</li>
+<li><strong>&quot;Tax-exempt income doesn't affect stock basis&quot;</strong> → WRONG. It still increases basis even though it's not taxed.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>IRC</td>
+  <td>Internal Revenue Code</td>
+</tr>
+<tr>
+  <td>E&amp;P</td>
+  <td>Earnings and Profits</td>
+</tr>
+<tr>
+  <td>K-1</td>
+  <td>Schedule K-1 (pass-through reporting form)</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 5.2 MCQ Focus Areas</h2>
+<ol>
+<li>S election eligibility requirements and termination events</li>
+<li>Stock and debt basis calculations using the correct ordering sequence</li>
+<li>Section 1366(d) basis limitation and suspended loss carryforward</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-reg/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

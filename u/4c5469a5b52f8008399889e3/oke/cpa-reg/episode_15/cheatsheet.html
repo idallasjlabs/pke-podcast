@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filing Status, Dependents, and the Individual Tax Formula — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-reg/episode_14/show_notes.html">← Ep. 14</a> <a href="https://idallasj.github.io/pke/oke/cpa-reg/episode_16/show_notes.html">Ep. 16 →</a></nav>
+<h1>Episode 15 Cheat Sheet: Filing Status, Dependents, and the Individual Tax Formula</h1>
+<h2>The Five Filing Statuses</h2>
+<table>
+<thead>
+<tr>
+  <th>Status</th>
+  <th>Requirement</th>
+  <th>Relative Favorability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Single</td>
+  <td>Unmarried, no HOH/QSS eligibility</td>
+  <td>Baseline</td>
+</tr>
+<tr>
+  <td>Married Filing Jointly (MFJ)</td>
+  <td>Married, combined return</td>
+  <td>Generally most favorable for couples</td>
+</tr>
+<tr>
+  <td>Married Filing Separately (MFS)</td>
+  <td>Married, separate returns</td>
+  <td>Generally least favorable; loses certain credits</td>
+</tr>
+<tr>
+  <td>Head of Household (HOH)</td>
+  <td>Unmarried + qualifying person + &gt;50% home costs &gt;half year</td>
+  <td>Better than Single</td>
+</tr>
+<tr>
+  <td>Qualifying Surviving Spouse (QSS)</td>
+  <td>≤2 years after spouse's death + dependent child in home</td>
+  <td>MFJ-equivalent rates</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;HOH ≠ Single-plus-unmarried.&quot; You MUST have a qualifying person AND pay more than half the home-maintenance cost.</p>
+</blockquote>
+<h2>Qualifying Child — 5 Tests (Check FIRST)</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Test</th>
+  <th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Relationship</td>
+  <td>Child, stepchild, foster child, sibling, or descendant of any</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Age</td>
+  <td>Under 19, OR under 24 if full-time student, OR any age if disabled</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Residency</td>
+  <td>Same home as taxpayer &gt;half the year</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Support</td>
+  <td>Child did NOT provide &gt;half of own support</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Joint Return</td>
+  <td>Child does not file a joint return (except to claim refund only)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mnemonic: &quot;RASJ&quot;</strong> — Relationship, Age, Support, Joint-return (plus Residency).</p>
+<h2>Qualifying Relative — 4 Tests (Check ONLY if not anyone's Qualifying Child)</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Test</th>
+  <th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Relationship/Household</td>
+  <td>Specified relative OR lived with taxpayer all year</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Gross Income</td>
+  <td>Individual's gross income below statutory threshold</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Support</td>
+  <td>Taxpayer provided &gt;half of individual's total support</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Not a Qualifying Child</td>
+  <td>Cannot be anyone's Qualifying Child</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Mnemonic: &quot;RIGS&quot;</strong> — Relationship, Income limit, Gross support (&gt;50% from taxpayer), Not a qualifying child.</p>
+<h3>Multiple Support Agreement</h3>
+<p>No one person provides &gt;50% support, but a group does collectively → contributor providing &gt;10% may claim the dependent if others (each &gt;10%) sign written consent.</p>
+<h2>The Individual Tax Formula (Full Version)</h2>
+<pre><code>   Gross Income
+ − Above-the-Line Adjustments
+ = Adjusted Gross Income (AGI)
+ − Greater of (Standard Deduction [varies by filing status], Itemized Deductions)
+ = Taxable Income
+ × Tax Rate Schedule (varies by filing status)
+ = Gross Tax Liability
+ − Credits (some depend on # of qualifying children)
+ = Net Tax Liability
+</code></pre>
+<h2>Kiddie Tax — Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Income Type</th>
+  <th>Kiddie Tax Applies?</th>
+  <th>Taxed At</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Earned income (wages)</td>
+  <td>No</td>
+  <td>Child's own rate</td>
+</tr>
+<tr>
+  <td>Unearned income (interest, dividends, cap gains) up to threshold</td>
+  <td>No</td>
+  <td>Child's own rate</td>
+</tr>
+<tr>
+  <td>Unearned income above threshold</td>
+  <td>Yes</td>
+  <td>Parent's marginal rate</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Purpose:</strong> Prevents income-shifting — parents moving investment assets to children's names to exploit lower brackets.</p>
+<h2>Worked Example: Multi-Step Filing Status Determination</h2>
+<p><strong>Facts:</strong> Maria is unmarried. She pays more than half the cost of maintaining a home where she and her 22-year-old son (full-time graduate student, no income) live together all year.</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Analysis</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Is Maria married?</td>
+  <td>No</td>
+  <td>Eliminates MFJ, MFS</td>
+</tr>
+<tr>
+  <td>2. Was Maria widowed with a dependent child, within 2 years?</td>
+  <td>No — not described as widowed</td>
+  <td>Eliminates QSS</td>
+</tr>
+<tr>
+  <td>3. Does the son pass Qualifying Child tests?</td>
+  <td>Relationship ✓ (son); Age ✓ (22, full-time student, under 24); Residency ✓ (lives with her all year); Support ✓ (no income of his own); Joint return ✓ (not filing jointly)</td>
+  <td>Son is a Qualifying Child</td>
+</tr>
+<tr>
+  <td>4. Does Maria meet HOH requirements?</td>
+  <td>Unmarried ✓; pays &gt;50% home costs ✓; qualifying person (son) ✓</td>
+  <td><strong>Head of Household</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Unmarried = automatically Head of Household&quot;</strong> → WRONG. Must also have a qualifying person and pay &gt;50% of home costs</li>
+<li><strong>&quot;Over 21 means the child can't be a Qualifying Child&quot;</strong> → WRONG. Full-time students qualify up to age 24</li>
+<li><strong>&quot;Check Qualifying Relative first&quot;</strong> → WRONG. Always check Qualifying Child first — it takes priority</li>
+<li><strong>&quot;Kiddie tax applies to a teenager's summer job wages&quot;</strong> → WRONG. Kiddie tax only applies to unearned/investment income</li>
+<li><strong>&quot;Any relative living with you qualifies as a dependent&quot;</strong> → WRONG. Must still pass the gross income and support tests</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>MFJ</td>
+  <td>Married Filing Jointly</td>
+</tr>
+<tr>
+  <td>MFS</td>
+  <td>Married Filing Separately</td>
+</tr>
+<tr>
+  <td>HOH</td>
+  <td>Head of Household</td>
+</tr>
+<tr>
+  <td>QSS</td>
+  <td>Qualifying Surviving Spouse</td>
+</tr>
+<tr>
+  <td>AGI</td>
+  <td>Adjusted Gross Income</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 4.3 MCQ Focus Areas</h2>
+<ol>
+<li>Filing status determination across fact patterns</li>
+<li>Qualifying Child tests (5) applied in the correct priority order</li>
+<li>Qualifying Relative tests (4) and multiple support agreements</li>
+<li>Kiddie tax — distinguishing earned from unearned income</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-reg/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

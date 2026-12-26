@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Controls: Input, Processing, and Output Controls</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_09/show_notes.html">← Ep. 9</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_11/show_notes.html">Ep. 11 →</a></nav>
+<h1>Episode 10 Show Notes: Application Controls — Input, Processing, and Output Controls</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes moves the discussion from Episode 9's IT general controls (ITGCs) down into application controls — the controls embedded inside a specific business application or transaction cycle. We cover the three named input controls (edit checks, validity checks, completeness checks), the two named processing controls (run-to-run totals, reasonableness checks), the two named output controls (distribution controls, reconciliation of output to input), and why automated application controls reduce manual data entry error risk — while remaining dependent on the ITGC foundation covered last episode.</p>
+<p><strong>Gleim Study Unit:</strong> 3.2 — Application Controls
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Application controls are embedded in a specific application or transaction cycle</strong> — unlike IT general controls (ITGCs), which are pervasive across the entire IT environment (Episode 9)</li>
+<li><strong>Three input controls:</strong> edit checks (format), validity checks (existence in an approved master file), completeness checks (nothing missing, field- and batch-level)</li>
+<li><strong>Two processing controls:</strong> run-to-run totals (control totals carried forward and compared across processing stages) and reasonableness checks (results compared to an independent expectation)</li>
+<li><strong>Two output controls:</strong> distribution controls (restricting who receives output) and reconciliation of output to input (closing the loop back to the original input control totals)</li>
+<li><strong>Automated application controls reduce manual data entry error risk</strong> through consistency, repeatable logic, and point-of-entry validation — but only as reliably as the ITGCs (especially change management) that protect them</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Application Control vs. IT General Control (ITGC)</h3>
+<p>An ITGC is pervasive — it applies across the entire IT environment (access, change management, program development, computer operations). An application control is embedded within one specific business application or transaction cycle, such as accounts payable or payroll. Application controls depend on the ITGC environment being sound; a weak change management control (Episode 9) can silently disable a well-designed application control.</p>
+<h3>Input vs. Processing vs. Output Controls</h3>
+<table>
+<thead>
+<tr>
+  <th>Stage</th>
+  <th>Control</th>
+  <th>Definition</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Input</td>
+  <td>Edit check</td>
+  <td>Verifies data conforms to required format</td>
+  <td>Numeric-only field rejects letters; date field rejects &quot;February 30&quot;</td>
+</tr>
+<tr>
+  <td>Input</td>
+  <td>Validity check</td>
+  <td>Verifies a code/value exists in an approved master file</td>
+  <td>Vendor number checked against the vendor master file</td>
+</tr>
+<tr>
+  <td>Input</td>
+  <td>Completeness check</td>
+  <td>Confirms all required fields/records are present</td>
+  <td>Blank invoice date rejected; sequence check flags missing invoice number 1047</td>
+</tr>
+<tr>
+  <td>Processing</td>
+  <td>Run-to-run total</td>
+  <td>Control total carried forward and compared between processing stages</td>
+  <td>500 records / $2.1M gross pay total reconciled before and after the withholding run</td>
+</tr>
+<tr>
+  <td>Processing</td>
+  <td>Reasonableness check</td>
+  <td>Result compared to an independent expectation or prior baseline</td>
+  <td>This month's payroll compared to prior month's payroll</td>
+</tr>
+<tr>
+  <td>Output</td>
+  <td>Distribution control</td>
+  <td>Restricts report/output access to authorized recipients</td>
+  <td>Payroll register limited to HR and payroll staff only</td>
+</tr>
+<tr>
+  <td>Output</td>
+  <td>Reconciliation of output to input</td>
+  <td>Output totals compared back to original input control totals</td>
+  <td>Output payroll register total reconciles to the original $2.1M input control total</td>
+</tr>
+</tbody>
+</table>
+<h3>Automated Controls and Error Reduction</h3>
+<p>Automated application controls reduce manual data entry error risk because they apply consistently to every transaction, execute identical logic every time (no human fatigue or inconsistency), and enforce validation at the point of entry rather than relying on downstream detection. The caveat: an automated control's reliability depends entirely on the ITGC environment supporting it — particularly change management. If a program change silently disables or alters a control, the application control can no longer be trusted, even though its design looks sound on paper.</p>
+<h2>Exam Tips</h2>
+<ul>
+<li>Classify the control by stage (input, processing, or output) <strong>before</strong> trying to match it to a definition — this narrows your options fast</li>
+<li>&quot;Exists in the master file&quot; or &quot;approved list&quot; = validity check. &quot;Correct format&quot; = edit check. Don't confuse the two</li>
+<li>&quot;Compared across processing stages&quot; = run-to-run total. &quot;Compared to an independent/prior benchmark&quot; = reasonableness check</li>
+<li>Remember the ITGC dependency: an application control is only as strong as the change management, access, and computer operations controls behind it (callback to Episode 9)</li>
+<li>AU-C 315 and AU-C 330 are the standards behind why auditors test application controls as part of risk assessment and response</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 3.2)</h2>
+<ol>
+<li>Classifying a described control as input, processing, or output</li>
+<li>Edit check vs. validity check vs. completeness check — precise definitional distinctions</li>
+<li>Automated vs. manual control reliability, and the dependency on ITGCs</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 315: Understanding the Entity and Its Environment and Assessing the Risks of Material Misstatement</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 330: Performing Audit Procedures in Response to Assessed Risks</a></li>
+<li><a href="https://www.isaca.org/resources/cobit">ISACA COBIT 2019 Framework</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — ISC Section</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Standards</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 11:</strong> Segregation of Duties in IT Environments — toxic combinations of IT roles, compensating controls, and role-based access control (Gleim SU 3.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_10/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_10/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_10/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

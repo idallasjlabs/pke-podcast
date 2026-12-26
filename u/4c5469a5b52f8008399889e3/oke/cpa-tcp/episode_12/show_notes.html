@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multi-State Entity Tax Issues and Nexus</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_11/show_notes.html">← Ep. 11</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_13/show_notes.html">Ep. 13 →</a></nav>
+<h1>Episode 12 Show Notes: Multi-State Entity Tax Issues and Nexus</h1>
+<h2>Episode Summary</h2>
+<p>In this series finale for TCP Entity Tax Compliance, Professor Matilda Reyes closes the loop between Episode 8's individual multi-state coverage and entity-level state tax compliance. We cover physical presence versus economic nexus (including the <em>South Dakota v. Wayfair</em> standard), the narrow protections of Public Law 86-272, apportionment formulas (three-factor versus single-sales-factor), market-based versus cost-of-performance sourcing, unitary/combined filing, and pass-through entity (PTE) tax elections as a workaround to the federal state and local tax (SALT) cap. We close with a full apportionment computation and MCQ walkthrough.</p>
+<p><strong>Gleim Study Unit:</strong> 3.4 — Multi-State Entity Taxation, Nexus, and Apportionment
+<strong>Exam Section:</strong> Tax Compliance and Planning (TCP)
+<strong>Coverage Type:</strong> Gap-fill (bridges Episode 8's individual multi-state material with Series 3's entity compliance focus)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Economic nexus (post-<em>Wayfair</em>)</strong> — A business can owe sales tax in a state based purely on economic activity (commonly $100,000 in sales or 200 transactions), with zero physical presence</li>
+<li><strong>Public Law 86-272</strong> — Protects ONLY income tax nexus, ONLY for sellers of tangible personal property, ONLY when in-state activity is limited to solicitation of orders approved/shipped from outside the state</li>
+<li><strong>Apportionment</strong> divides multi-state business income using sales, property, and payroll factors — but most states now use single-sales-factor or heavily sales-weighted formulas</li>
+<li><strong>Market-based sourcing</strong> (customer's benefit location) has largely replaced cost-of-performance sourcing for service sales in most states</li>
+<li><strong>Unitary business status</strong> (not mere common ownership) triggers combined reporting requirements</li>
+<li><strong>Pass-through entity (PTE) tax elections</strong> let partnerships/S corporations pay state tax at the entity level, generating a full federal deduction that bypasses the $10,000 individual SALT cap</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Physical Presence vs. Economic Nexus</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Physical Presence Nexus</th>
+  <th>Economic Nexus (Post-<em>Wayfair</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Basis</strong></td>
+  <td>Property, employees, tangible activity in-state</td>
+  <td>Sales dollar volume or transaction count alone</td>
+</tr>
+<tr>
+  <td><strong>Physical presence required?</strong></td>
+  <td>Yes</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td><strong>Established by</strong></td>
+  <td>Traditional common-law/constitutional standard</td>
+  <td><em>South Dakota v. Wayfair, Inc.</em> (2018)</td>
+</tr>
+<tr>
+  <td><strong>Typical threshold</strong></td>
+  <td>N/A</td>
+  <td>$100,000 in sales OR 200 transactions (varies by state)</td>
+</tr>
+<tr>
+  <td><strong>Applies to</strong></td>
+  <td>Income and sales tax</td>
+  <td>Primarily sales tax; many states now apply similar standards to income tax</td>
+</tr>
+</tbody>
+</table>
+<h3>Public Law 86-272 — What It Does and Doesn't Protect</h3>
+<ul>
+<li><strong>Protects:</strong> Income tax nexus for out-of-state sellers of tangible personal property whose ONLY in-state activity is solicitation of orders approved and shipped from outside the state</li>
+<li><strong>Does NOT protect:</strong> Sales tax nexus (governed by <em>Wayfair</em> economic nexus standards), sellers of services or intangibles, or sellers whose in-state activity exceeds mere solicitation (e.g., installation, repair, debt collection)</li>
+</ul>
+<h3>Apportionment Formula Comparison</h3>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Formula</th>
+  <th>Modern Trend</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Traditional three-factor</td>
+  <td>Average of sales, property, and payroll factors</td>
+  <td>Declining in use</td>
+</tr>
+<tr>
+  <td>Single-sales-factor</td>
+  <td>Sales factor alone</td>
+  <td>Adopted by most states</td>
+</tr>
+<tr>
+  <td>Sourcing method for services</td>
+  <td>Market-based (customer benefit location) vs. cost-of-performance (greatest income-producing activity location)</td>
+  <td>Market-based increasingly dominant</td>
+</tr>
+</tbody>
+</table>
+<h3>Combined/Unitary Filing vs. Separate-Entity Filing</h3>
+<ul>
+<li><strong>Unitary business:</strong> Commonly owned entities that are functionally integrated and interdependent (shared management, economies of scale, intercompany flows) — common ownership ALONE is not sufficient</li>
+<li><strong>Combined reporting:</strong> Unitary affiliates combine income and apportionment factors into one base; each entity then pays tax on its own apportioned share</li>
+<li><strong>Separate-entity filing:</strong> Each entity computes its own state tax base and apportionment independently, even within a commonly owned group</li>
+</ul>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>&quot;Common ownership&quot; ≠ &quot;unitary business&quot;</strong> — the exam tests this distinction directly</li>
+<li>Public Law 86-272 is narrow: tangible personal property + income tax + solicitation-only activity — all three conditions must hold</li>
+<li>Watch for the apportionment METHOD specified in the fact pattern (three-factor vs. single-sales-factor) before computing — using the wrong method is the most common error</li>
+<li><strong>PTE tax elections generate a full federal deduction</strong> because the tax is paid by the entity, not the individual — that's why it escapes the $10,000 SALT cap</li>
+<li>Don't confuse the sales factor NUMERATOR (in-state sales) with the final apportioned income figure — you must still multiply the percentage by total business income</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 3.4)</h2>
+<ol>
+<li>Economic nexus vs. physical presence nexus, and the scope/limits of Public Law 86-272</li>
+<li>Apportionment factor computation — three-factor vs. single-sales-factor methods</li>
+<li>Pass-through entity tax elections as a SALT cap workaround</li>
+<li>Combined/unitary filing requirements vs. separate-entity filing</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.mtc.gov/nexus-program">Multistate Tax Commission — Nexus Program</a></li>
+<li><a href="https://www.supremecourt.gov/opinions/17pdf/17-494_j4el.pdf"><em>South Dakota v. Wayfair, Inc.</em>, 585 U.S. 162 (2018) — Supreme Court Opinion</a></li>
+<li><a href="https://www.mtc.gov/uniformity/apportionment">Multistate Tax Commission — Apportionment and Allocation</a></li>
+<li><a href="https://www.irs.gov/pub/irs-drop/n-20-75.pdf">IRS Notice 2020-75 — Pass-Through Entity Tax Elections</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — TCP Section</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 13 (Series 4 begins):</strong> Choice of Entity — Tax Planning Considerations</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_12/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_12/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_12/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.4</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

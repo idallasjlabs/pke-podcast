@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Analytics in Financial Reporting — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_21/show_notes.html">← Ep. 21</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_23/show_notes.html">Ep. 23 →</a></nav>
+<h1>Episode 22 Cheat Sheet: Data Analytics in Financial Reporting</h1>
+<h2>The Four Types of Analytics — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Type</th>
+  <th>Question</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Descriptive</td>
+  <td>What happened?</td>
+  <td><strong>Look back</strong></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Diagnostic</td>
+  <td>Why did it happen?</td>
+  <td><strong>Dig in</strong></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Predictive</td>
+  <td>What's likely to happen?</td>
+  <td><strong>Look ahead</strong></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Prescriptive</td>
+  <td>What should we do?</td>
+  <td><strong>Act on it</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;D-D-P-P&quot; in order of sophistication — Describe, Diagnose, Predict, Prescribe. Each answers a harder question than the last.</p>
+</blockquote>
+<h2>Regression Analysis Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Dependent variable</td>
+  <td>The thing you're predicting (e.g., total cost)</td>
+</tr>
+<tr>
+  <td>Independent variable(s)</td>
+  <td>The driver(s) (e.g., units produced, machine hours)</td>
+</tr>
+<tr>
+  <td>Simple regression</td>
+  <td>ONE independent variable</td>
+</tr>
+<tr>
+  <td>Multiple regression</td>
+  <td>TWO OR MORE independent variables</td>
+</tr>
+<tr>
+  <td>R-squared</td>
+  <td>% of variation in the dependent variable explained by the model (0 to 1)</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked Example</h3>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Fitted equation</td>
+  <td>Cost = $50,000 + $12/unit</td>
+</tr>
+<tr>
+  <td>Units</td>
+  <td>8,000</td>
+</tr>
+<tr>
+  <td>Predicted cost</td>
+  <td>$50,000 + ($12 × 8,000) = $146,000</td>
+</tr>
+<tr>
+  <td>Actual cost</td>
+  <td>$155,000</td>
+</tr>
+<tr>
+  <td>Variance</td>
+  <td>$9,000 unfavorable → investigate (diagnostic)</td>
+</tr>
+</tbody>
+</table>
+<h3>R-squared Interpretation</h3>
+<ul>
+<li><strong>High R-squared (e.g., 0.90)</strong> → Strong fit, most variation explained — does NOT mean the independent variable causes the outcome</li>
+<li><strong>Low R-squared (e.g., 0.35)</strong> → Weaker fit, other factors likely matter — does NOT mean the model is &quot;invalid&quot;</li>
+<li><strong>No fixed pass/fail threshold</strong> exists for R-squared on the exam</li>
+</ul>
+<h2>Data Governance Dimensions Quick Match</h2>
+<table>
+<thead>
+<tr>
+  <th>Dimension</th>
+  <th>Ask Yourself</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Accuracy</strong></td>
+  <td>Does the data reflect reality?</td>
+</tr>
+<tr>
+  <td><strong>Completeness</strong></td>
+  <td>Are records missing?</td>
+</tr>
+<tr>
+  <td><strong>Consistency</strong></td>
+  <td>Does data agree across systems?</td>
+</tr>
+<tr>
+  <td><strong>Timeliness</strong></td>
+  <td>Is the data current enough?</td>
+</tr>
+<tr>
+  <td><strong>Validity</strong></td>
+  <td>Does data match expected format/rules?</td>
+</tr>
+<tr>
+  <td><strong>Data Lineage</strong></td>
+  <td>Can you trace the number back to its source?</td>
+</tr>
+<tr>
+  <td><strong>Access Controls</strong></td>
+  <td>Who can view/edit/extract the data?</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;R-squared proves causation&quot;</strong> → WRONG. R-squared measures fit/explained variation only</li>
+<li><strong>&quot;Diagnostic = descriptive&quot;</strong> → WRONG. Descriptive = what happened; Diagnostic = why it happened</li>
+<li><strong>&quot;Predictive = prescriptive&quot;</strong> → WRONG. Predictive forecasts; prescriptive recommends action</li>
+<li><strong>&quot;Low R-squared means the regression is invalid&quot;</strong> → WRONG. No fixed threshold — just weaker explanatory power</li>
+<li><strong>&quot;More independent variables always improve the model&quot;</strong> → WRONG. Adding irrelevant variables doesn't necessarily improve real predictive value</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>R²</td>
+  <td>R-Squared (Coefficient of Determination)</td>
+</tr>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting</td>
+</tr>
+<tr>
+  <td>FP&amp;A</td>
+  <td>Financial Planning and Analysis</td>
+</tr>
+<tr>
+  <td>KPI</td>
+  <td>Key Performance Indicator</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 6.2 MCQ Focus Areas</h2>
+<ol>
+<li>Classify scenarios into descriptive, diagnostic, predictive, or prescriptive analytics</li>
+<li>Interpret regression equations and R-squared values (cost estimation and variance investigation)</li>
+<li>Identify data governance/data quality dimensions violated in a scenario</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

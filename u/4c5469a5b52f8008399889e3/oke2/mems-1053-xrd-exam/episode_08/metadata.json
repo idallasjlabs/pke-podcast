@@ -1,0 +1,43 @@
+{
+  "episode_number": 8,
+  "title": "XRD Exam Review — The Complete Session",
+  "series": "X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide",
+  "channel": "oke2",
+  "format": "solo",
+  "host": "Professor T",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "target_runtime_minutes": 45,
+  "chapters_covered": ["3", "4", "5", "10"],
+  "hw_covered": ["HW5 Q1-3", "HW6 Q1-3", "HW7 Q1-3"],
+  "is_bonus_episode": false,
+  "coverage_type": "review",
+  "tags": [
+    "exam review",
+    "XRD",
+    "MEMS 1053",
+    "Bragg's Law",
+    "structure factor",
+    "powder diffraction",
+    "Scherrer equation",
+    "selection rules",
+    "multiplicity",
+    "thermal expansion",
+    "crystallite size",
+    "d-spacing",
+    "Bremsstrahlung"
+  ],
+  "textbook": {
+    "title": "Elements of X-Ray Diffraction",
+    "authors": ["Cullity, B.D.", "Stock, S.R."],
+    "edition": "3rd",
+    "publisher": "Pearson",
+    "chapters": [3, 4, 5, 10]
+  },
+  "supplementary_textbook": {
+    "title": "Structure of Materials",
+    "authors": ["DeGraef, M.", "McHenry, M.E."],
+    "chapters": [11, 12]
+  },
+  "generated_date": "2026-03-26",
+  "status": "script_complete"
+}

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prompt Engineering and In-Context Learning — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<h1>Episode 2 Curriculum: "Prompt Engineering and In-Context Learning"</h1>
+
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Episode 1: "What Is an LLM, Really?"</li>
+<li>Understanding of tokens, attention mechanisms, and next-token prediction</li>
+<li>Basic familiarity with JSON/YAML data formats</li>
+<li>Experience with API interactions (HTTP requests, response handling)</li>
+</ul>
+
+<h2>Learning Objectives</h2>
+
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>Define</strong> zero-shot, few-shot, and in-context learning with concrete examples</li>
+<li><strong>List</strong> the core components of effective prompts: role, task, context, constraints, format</li>
+<li><strong>Identify</strong> when to use system prompts vs user prompts in conversation flows</li>
+<li><strong>Recall</strong> the token economics of different prompting strategies (few-shot costs more)</li>
+</ul>
+
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>Explain</strong> why few-shot examples work better than lengthy instructions for pattern-based tasks</li>
+<li><strong>Describe</strong> how chain-of-thought prompting leverages the transformer's sequential processing</li>
+<li><strong>Summarize</strong> the trade-offs between prompt complexity and output reliability</li>
+<li><strong>Paraphrase</strong> how in-context learning differs from traditional machine learning training</li>
+</ul>
+
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>Implement</strong> structured output prompts that reliably return valid JSON</li>
+<li><strong>Configure</strong> system prompts to establish consistent AI behavior across conversations</li>
+<li><strong>Execute</strong> the iterative prompt engineering process: baseline → examples → constraints → validation</li>
+<li><strong>Use</strong> temperature and top-p parameters to control output creativity vs consistency</li>
+</ul>
+
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>Compare</strong> zero-shot vs few-shot performance across different task types</li>
+<li><strong>Evaluate</strong> prompt quality using measurable criteria (specificity, examples, format)</li>
+<li><strong>Differentiate</strong> between tasks that benefit from chain-of-thought vs direct instruction</li>
+<li><strong>Examine</strong> how prompt length affects both cost and context window utilization</li>
+</ul>
+
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>Assess</strong> when prompt engineering reaches diminishing returns vs when fine-tuning is needed</li>
+<li><strong>Justify</strong> prompting strategy choices based on task complexity and reliability requirements</li>
+<li><strong>Critique</strong> common prompt engineering anti-patterns and their failure modes</li>
+</ul>
+
+<h3>Create (Synthesis)</h3>
+<ul>
+<li><strong>Design</strong> a prompt testing framework with adversarial inputs and success metrics</li>
+<li><strong>Construct</strong> multi-turn conversation flows using system prompts and context management</li>
+<li><strong>Develop</strong> prompt templates that can be parameterized for different use cases</li>
+</ul>
+
+<h2>Episode Arc (20-25 minutes)</h2>
+
+<h3>1. Hook: The $10,000 Prompt (3 minutes)</h3>
+<p>Open with the story of how a single prompt optimization saved a company $10,000/month in API costs by reducing average tokens per request from 2,000 to 500. This isn't just about writing better instructions—it's about understanding how LLMs actually process and respond to different input patterns.</p>
+
+<p><strong>Connection to Episode 1</strong>: "Remember our token spotlight analogy? Today we're learning to direct that spotlight exactly where we want it."</p>
+
+<h3>2. Foundation: The Anatomy of Effective Prompts (5 minutes)</h3>
+<p>Break down the essential components:</p>
+<ul>
+<li><strong>Role</strong>: "You are a senior software engineer..."</li>
+<li><strong>Task</strong>: "Extract action items from meeting notes..."</li>
+<li><strong>Context</strong>: "The meeting was about sprint planning..."</li>
+<li><strong>Constraints</strong>: "Return exactly 3-5 items, each under 20 words..."</li>
+<li><strong>Format</strong>: "Output as JSON array with 'task' and 'owner' fields..."</li>
+</ul>
+
+<p><strong>Live Example</strong>: Transform a vague prompt ("summarize this") into a structured one, showing the quality difference.</p>
+
+<h3>3. Deep Dive: The Prompting Toolkit (10 minutes)</h3>
+
+<h4>Zero-shot vs Few-shot (3 minutes)</h4>
+<ul>
+<li><strong>Zero-shot</strong>: When the task is clear and the LLM has strong priors</li>
+<li><strong>Few-shot</strong>: When you need to establish a pattern (3-5 examples is the sweet spot)</li>
+<li><strong>Code example</strong>: Email classification with 0 vs 3 examples</li>
+</ul>
+
+<h4>Chain-of-Thought (3 minutes)</h4>
+<ul>
+<li>Why "Let's think step by step" works: leverages sequential token generation</li>
+<li>When it helps: multi-step reasoning, math, debugging</li>
+<li>When it wastes tokens: simple classification, direct factual lookup</li>
+<li><strong>CLI example</strong>: Debug a failing deployment using CoT reasoning</li>
+</ul>
+
+<h4>In-Context Learning Mechanics (2 minutes)</h4>
+<ul>
+<li>How LLMs learn patterns from examples without weight updates</li>
+<li>The attention mechanism's role in pattern matching</li>
+<li>Why examples should be diverse but consistent in format</li>
+</ul>
+
+<h4>Structured Output Patterns (2 minutes)</h4>
+<pre><code class="language-json">
+{
+  "thinking": "Let me analyze this step by step...",
+  "confidence": 0.85,
+  "result": {
+    "status": "error",
+    "recommendations": ["check logs", "verify config"]
+  }
+}
+</code></pre>
+
+<h3>4. Application: Building a Production Prompt (5 minutes)</h3>
+<p><strong>Scenario</strong>: Extract infrastructure issues from incident reports</p>
+
+<p><strong>Iteration 1</strong> (Naive):</p>
+<pre><code>
+Extract issues from this incident report: [text]
+</code></pre>
+
+<p><strong>Iteration 2</strong> (Add structure):</p>
+<pre><code>
+You are an SRE analyzing incident reports.
+Extract the root cause and action items.
+Format as JSON with 'root_cause' and 'action_items' fields.
+</code></pre>
+
+<p><strong>Iteration 3</strong> (Add examples):</p>
+<pre><code>
+[Previous prompt + 2-3 few-shot examples]
+</code></pre>
+
+<p><strong>Iteration 4</strong> (Add constraints):</p>
+<pre><code>
+[Previous prompt + "Each action item must include owner and deadline"]
+</code></pre>
+
+<p>Show actual output quality at each step, including failure modes.</p>
+
+<h3>5. Synthesis: The Prompt Engineering Stack Layer (2 minutes)</h3>
+<p>Position prompt engineering as Layer 2 of our agentic stack:</p>
+<ul>
+<li><strong>Layer 1</strong> (Episode 1): LLM fundamentals (tokens, attention, prediction)</li>
+<li><strong>Layer 2</strong> (Episode 2): Prompt engineering (the human-AI interface)</li>
+<li><strong>Layer 3</strong> (Next episode): Tool calling and function integration</li>
+</ul>
+
+<p><strong>Key insight</strong>: Prompt engineering is your highest-leverage skill because it determines the quality of every interaction up the stack.</p>
+
+<h2>Key Concepts</h2>
+
+<ul>
+<li><strong>Zero-shot prompting</strong>: Getting useful output without providing examples, relying on the LLM's training</li>
+<li><strong>Few-shot prompting</strong>: Including 3-5 examples in the prompt to establish a pattern for the LLM to follow</li>
+<li><strong>In-context learning</strong>: How LLMs adapt to new tasks using only prompt examples, without parameter updates</li>
+<li><strong>Chain-of-thought (CoT)</strong>: Prompting technique that asks the LLM to show its reasoning process step-by-step</li>
+<li><strong>System prompt</strong>: The initial instruction that sets the AI's role and behavior for an entire conversation</li>
+<li><strong>Structured output</strong>: Techniques to ensure LLM responses follow specific formats (JSON, YAML, markdown)</li>
+<li><strong>Temperature</strong>: Parameter controlling randomness in LLM output (0.0 = deterministic, 1.0 = creative)</li>
+<li><strong>Token economics</strong>: Understanding how prompt length directly affects API costs and response time</li>
+<li><strong>Prompt injection</strong>: Security vulnerability where user input manipulates the AI's instructions</li>
+</ul>
+
+<h2>Free Reference Resources</h2>
+
+<ol>
+<li><strong>OpenAI Prompt Engineering Guide</strong>: https://platform.openai.com/docs/guides/prompt-engineering</li>
+</ol>
+<p>   - Official documentation with examples and best practices</p>
+<p>   - Covers few-shot learning, chain-of-thought, and structured output</p>
+
+<ol>
+<li><strong>Anthropic's Prompt Engineering Interactive Tutorial</strong>: https://docs.anthropic.com/claude/docs/prompt-engineering</li>
+</ol>
+<p>   - Hands-on examples with Claude</p>
+<p>   - Advanced techniques like constitutional AI and prompt chaining</p>
+
+<ol>
+<li><strong>Google's Prompt Design Strategies</strong>: https://ai.google.dev/docs/prompt_best_practices</li>
+</ol>
+<p>   - Comprehensive guide covering zero-shot, few-shot, and chain-of-thought</p>
+<p>   - Includes prompt testing and evaluation frameworks</p>
+
+<ol>
+<li><strong>Prompt Engineering Guide (Open Source)</strong>: https://www.promptingguide.ai/</li>
+</ol>
+<p>   - Community-maintained resource with research papers and practical examples</p>
+<p>   - Covers advanced topics like tree-of-thought and self-consistency</p>
+
+<ol>
+<li><strong>LangChain Prompt Templates Documentation</strong>: https://python.langchain.com/docs/modules/model_io/prompts/</li>
+</ol>
+<p>   - Code examples for prompt templating and chaining</p>
+<p>   - Integration patterns for production systems</p>
+
+<h2>Stack Integration Notes</h2>
+
+<p><strong>Building on Episode 1</strong>: Use the token and attention concepts to explain why certain prompting techniques work. Reference the "spotlight" metaphor when discussing how few-shot examples guide attention.</p>
+
+<p><strong>Setting up Episode 3</strong>: End by highlighting the limitations of pure prompting—when you need the LLM to take actions in the real world, you need tools and function calling (our next layer).</p>
+
+<p><strong>Practical Engineering Focus</strong>: Emphasize cost optimization, reliability patterns, and testing strategies. Include actual token counts and API cost calculations in examples.</p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

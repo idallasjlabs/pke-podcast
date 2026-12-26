@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Partition Coefficient — How Solute Gets Trapped — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<hr />
+<p>channel: oke2</p>
+<p>series: The Transformation Files</p>
+<p>episode_number: 3</p>
+<p>title: "The Partition Coefficient — Cheat Sheet"</p>
+<p>created: 2026-03-24</p>
+<hr />
+
+<h1>Episode 3 Cheat Sheet — The Partition Coefficient</h1>
+
+<hr />
+
+<h2>Core Definition</h2>
+
+<pre><code>
+K = C_S / C_L
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Symbol</th>
+<th>Meaning</th>
+<th>Units</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>K</td>
+<td>Partition coefficient (segregation coefficient)</td>
+<td>dimensionless</td>
+</tr>
+<tr>
+<td>C_S</td>
+<td>Solute concentration in SOLID at interface</td>
+<td>wt% or mol fraction</td>
+</tr>
+<tr>
+<td>C_L</td>
+<td>Solute concentration in LIQUID at interface</td>
+<td>wt% or mol fraction</td>
+</tr>
+</tbody></table>
+
+<p><strong>Condition:</strong> Evaluated at local equilibrium at the solid–liquid interface.</p>
+
+<hr />
+
+<h2>What K Tells You</h2>
+
+<table>
+<thead><tr>
+<th>K value</th>
+<th>Meaning</th>
+<th>Consequence</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>K < 1</td>
+<td>Solute prefers liquid</td>
+<td>Solid depleted; liquid enriched as solidification proceeds</td>
+</tr>
+<tr>
+<td>K = 1</td>
+<td>No preference</td>
+<td>No partitioning; solid = liquid composition</td>
+</tr>
+<tr>
+<td>K > 1</td>
+<td>Solute prefers solid</td>
+<td>Liquid depleted of solute as solidification proceeds</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>Deriving K from a Phase Diagram</h2>
+
+<p><strong>For straight-line liquidus and solidus through T_m at C = 0:</strong></p>
+
+<pre><code>
+Step 1: Liquidus equation:   C_L = (T - T_m) / m_L
+Step 2: Solidus equation:    C_S = (T - T_m) / m_S
+Step 3: K = C_S / C_L = m_L / m_S    [the (T - T_m) terms cancel]
+</code></pre>
+
+<p><strong>Direct reading from diagram at temperature T:</strong></p>
+<pre><code>
+K = C_alpha / C_l
+</code></pre>
+<ul>
+<li>C_alpha → read from SOLIDUS at T</li>
+<li>C_l → read from LIQUIDUS at T</li>
+</ul>
+
+<hr />
+
+<h2>HW7 Q2 Answer (Three Lines)</h2>
+
+<ol>
+<li>Define: K = C_S / C_L (local equilibrium at interface)</li>
+<li>Read: C_alpha from solidus, C_l from liquidus at temperature T → K = C_alpha / C_l</li>
+<li>Simplify: For straight lines through T_m → K = m_L / m_S</li>
+</ol>
+
+<hr />
+
+<h2>Real K Values to Know</h2>
+
+<table>
+<thead><tr>
+<th>Solute</th>
+<th>Matrix</th>
+<th>K</th>
+<th>Notes</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>B</td>
+<td>Si</td>
+<td>~0.8</td>
+<td>Zone refining for semiconductors</td>
+</tr>
+<tr>
+<td>P</td>
+<td>Si</td>
+<td>~0.35</td>
+<td>Zone refining for semiconductors</td>
+</tr>
+<tr>
+<td>Cu</td>
+<td>Al</td>
+<td>~0.17</td>
+<td>Al-4%Cu aerospace castings</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Fe (delta)</td>
+<td>~0.19</td>
+<td>Steel billet centerline segregation</td>
+</tr>
+<tr>
+<td>Mn</td>
+<td>Fe</td>
+<td>~0.77</td>
+<td>Steel continuous casting</td>
+</tr>
+<tr>
+<td>Sn</td>
+<td>Cu</td>
+<td>~0.19</td>
+<td>Bronze castings; heavy coring</td>
+</tr>
+<tr>
+<td>Re</td>
+<td>Ni</td>
+<td>~0.6</td>
+<td>Turbine blade superalloys</td>
+</tr>
+<tr>
+<td>W</td>
+<td>Ni</td>
+<td>~0.7</td>
+<td>Turbine blade superalloys</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>Microsegregation vs Macrosegregation</h2>
+
+<pre><code>
+MICRO                           MACRO
+─────────────────────────────   ─────────────────────────────
+Scale:    μm–hundreds of μm     Scale:    cm to m
+Cause:    K ≠ 1 at interface    Cause:    bulk fluid flow / shrinkage
+Name:     Coring                Example:  Centerline segregation
+Visible:  Optical microscope    Visible:  Cross-section chemistry
+Fix:      Homogenization anneal Fix:      PROCESS CONTROL (can't anneal)
+</code></pre>
+
+<p><strong>Coring profile (K < 1):</strong></p>
+<ul>
+<li>Dendrite CORE → lowest solute (first to solidify = K × C_0)</li>
+<li>Interdendritic → highest solute (last to solidify → eutectic composition)</li>
+</ul>
+
+<p><strong>For Al-4%Cu (K = 0.17):</strong></p>
+<ul>
+<li>First solid: 0.17 × 4% = 0.68% Cu</li>
+<li>Last liquid approaches: ~33% Cu (eutectic)</li>
+</ul>
+
+<hr />
+
+<h2>Key Vocab — One Line Each</h2>
+
+<table>
+<thead><tr>
+<th>Term</th>
+<th>One-Line Definition</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Partition coefficient K</td>
+<td>Ratio of solute in solid to solute in liquid at the interface</td>
+</tr>
+<tr>
+<td>Local equilibrium</td>
+<td>Interface compositions obey the phase diagram even during non-equilibrium bulk solidification</td>
+</tr>
+<tr>
+<td>Microsegregation</td>
+<td>Compositional variation on the dendrite arm scale</td>
+</tr>
+<tr>
+<td>Macrosegregation</td>
+<td>Compositional variation on the casting scale; caused by fluid flow</td>
+</tr>
+<tr>
+<td>Coring</td>
+<td>Graded composition within a dendrite arm; dendrite core depleted in solute for K < 1</td>
+</tr>
+<tr>
+<td>Liquidus</td>
+<td>Phase boundary above which only liquid is stable; slope m_L</td>
+</tr>
+<tr>
+<td>Solidus</td>
+<td>Phase boundary below which only solid (alpha) is stable; slope m_S</td>
+</tr>
+<tr>
+<td>Zone refining</td>
+<td>Purification by sweeping a molten zone to push K < 1 impurities to one end</td>
+</tr>
+<tr>
+<td>Homogenization</td>
+<td>High-temperature soak to remove microsegregation by solid-state diffusion</td>
+</tr>
+<tr>
+<td>Eutectic composition</td>
+<td>C_e — the composition where the eutectic reaction L → α + β occurs</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>Exam Tip</h2>
+
+<p>If you see "straight liquidus and solidus" on a diagram → K = m_L / m_S (slopes cancel T terms).</p>
+<p>If you see a diagram with specific temperature marked → K = C_alpha / C_l (read the tie-line endpoints).</p>
+<p>Both are equivalent; which you use depends on what the question gives you.</p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

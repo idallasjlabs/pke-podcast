@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investments: Equity Method and Fair Value Categories — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-far/episode_07/show_notes.html">← Ep. 7</a> <a href="https://idallasj.github.io/pke/oke/cpa-far/episode_09/show_notes.html">Ep. 9 →</a></nav>
+<h1>Episode 8 Cheat Sheet: Investments — Equity Method and Fair Value Categories</h1>
+<h2>Level of Influence → Accounting Method</h2>
+<table>
+<thead>
+<tr>
+  <th>Ownership %</th>
+  <th>Influence Level</th>
+  <th>Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>&lt; 20%</td>
+  <td>No significant influence</td>
+  <td>Fair Value Method</td>
+</tr>
+<tr>
+  <td>20% – 50%</td>
+  <td>Significant Influence</td>
+  <td><strong>Equity Method</strong></td>
+</tr>
+<tr>
+  <td>&gt; 50%</td>
+  <td>Control</td>
+  <td>Consolidation</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;20 to 50, equity we go. Over 50, consolidate and grow.&quot;</p>
+</blockquote>
+<h2>Equity Method Rollforward Formula</h2>
+<pre><code>Ending Investment Balance =
+    Beginning Balance (Cost)
+  + (Ownership % × Investee Net Income)
+  − Dividends Received
+</code></pre>
+<h2>Worked Example: Equity Method</h2>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Initial investment (30%)</td>
+  <td>$300,000</td>
+</tr>
+<tr>
+  <td>+ Share of investee net income (30% × $100,000)</td>
+  <td>+ $30,000</td>
+</tr>
+<tr>
+  <td>− Dividends received</td>
+  <td>− $20,000</td>
+</tr>
+<tr>
+  <td><strong>Ending balance</strong></td>
+  <td><strong>$310,000</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Exam trap:</strong> Dividends received REDUCE the investment balance (return of investment) — they do NOT increase it, and they are NOT income under the equity method.</p>
+</blockquote>
+<h2>Debt Security Classification — Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Trading</th>
+  <th>Available-for-Sale (AFS)</th>
+  <th>Held-to-Maturity (HTM)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Intent</strong></td>
+  <td>Near-term resale</td>
+  <td>Neither trading nor HTM</td>
+  <td>Positive intent + ability to hold to maturity</td>
+</tr>
+<tr>
+  <td><strong>Measurement</strong></td>
+  <td>Fair Value</td>
+  <td>Fair Value</td>
+  <td>Amortized Cost</td>
+</tr>
+<tr>
+  <td><strong>Unrealized Gain/Loss</strong></td>
+  <td>→ Net Income</td>
+  <td>→ Other Comprehensive Income (OCI)</td>
+  <td>Not recognized</td>
+</tr>
+<tr>
+  <td><strong>CECL (ASC 326) applies?</strong></td>
+  <td>N/A (fair value already captures credit risk)</td>
+  <td>N/A</td>
+  <td>✅ Yes — allowance still required</td>
+</tr>
+</tbody>
+</table>
+<h2>Worked Example: Same $4,000 Gain, Three Outcomes</h2>
+<p><strong>Security:</strong> Cost $50,000 → Fair Value $54,000 at year-end → Unrealized Gain $4,000</p>
+<table>
+<thead>
+<tr>
+  <th>Classification</th>
+  <th>Where the $4,000 Goes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Trading</td>
+  <td>Net Income (immediate P&amp;L impact)</td>
+</tr>
+<tr>
+  <td>AFS</td>
+  <td>OCI → Accumulated Other Comprehensive Income (AOCI) — bypasses net income</td>
+</tr>
+<tr>
+  <td>HTM</td>
+  <td>Nowhere — no FV adjustment recognized</td>
+</tr>
+</tbody>
+</table>
+<h2>Fair Value Option (ASC 825) — Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Feature</th>
+  <th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>What it allows</td>
+  <td>Election to measure specified financial assets/liabilities at fair value through net income</td>
+</tr>
+<tr>
+  <td>Why elect it</td>
+  <td>Reduce accounting mismatches between related items measured on different bases</td>
+</tr>
+<tr>
+  <td>When elected</td>
+  <td>At initial recognition or specified permitted election dates</td>
+</tr>
+<tr>
+  <td>Can it be reversed?</td>
+  <td><strong>No — irrevocable</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Dividends increase the equity method investment&quot;</strong> → WRONG. They decrease it (return of investment)</li>
+<li><strong>&quot;AFS unrealized gains hit net income&quot;</strong> → WRONG. They go to OCI, not net income</li>
+<li><strong>&quot;HTM securities are measured at fair value&quot;</strong> → WRONG. Amortized cost, no FV adjustment</li>
+<li><strong>&quot;The fair value option can be un-elected later&quot;</strong> → WRONG. It's irrevocable</li>
+<li><strong>&quot;20% ownership always means significant influence&quot;</strong> → Directionally right as a threshold but remember it's a rebuttable presumption — evaluate the full fact pattern (board representation, material transactions, etc.) when the exam signals otherwise</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>AFS</td>
+  <td>Available-for-Sale</td>
+</tr>
+<tr>
+  <td>HTM</td>
+  <td>Held-to-Maturity</td>
+</tr>
+<tr>
+  <td>OCI</td>
+  <td>Other Comprehensive Income</td>
+</tr>
+<tr>
+  <td>AOCI</td>
+  <td>Accumulated Other Comprehensive Income</td>
+</tr>
+<tr>
+  <td>CECL</td>
+  <td>Current Expected Credit Losses</td>
+</tr>
+<tr>
+  <td>ASC</td>
+  <td>Accounting Standards Codification</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.4 MCQ Focus Areas</h2>
+<ol>
+<li>Equity method investment balance rollforward — share of income and dividends received</li>
+<li>Debt security classification — trading vs. AFS vs. HTM and correct placement of unrealized gains/losses</li>
+<li>Fair value option under ASC 825 — election mechanics and irrevocability</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

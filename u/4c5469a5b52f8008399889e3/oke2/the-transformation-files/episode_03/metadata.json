@@ -1,0 +1,96 @@
+{
+  "episode_number": 3,
+  "title": "The Partition Coefficient — How Solute Gets Trapped",
+  "chapter": "4",
+  "hw_questions": ["HW7 Q2"],
+  "runtime_estimate_min": 25,
+  "key_terms": [
+    "partition coefficient",
+    "segregation coefficient",
+    "local equilibrium",
+    "microsegregation",
+    "macrosegregation",
+    "coring",
+    "liquidus",
+    "solidus",
+    "zone refining",
+    "homogenization anneal",
+    "dendrite arm spacing",
+    "eutectic composition",
+    "straight-line phase diagram",
+    "slope ratio",
+    "solute redistribution",
+    "solidification front",
+    "mushy zone",
+    "freckles",
+    "centerline segregation",
+    "inverse segregation"
+  ],
+  "created": "2026-03-24",
+  "channel": "oke2",
+  "feed": "the-transformation-files",
+  "series": "The Transformation Files",
+  "series_subtitle": "MEMS 1063 Exam 2 Study Guide",
+  "persona": "Professor T",
+  "bloom_levels": ["Remember", "Understand", "Apply", "Analyze"],
+  "learning_objectives": [
+    "Define the partition coefficient K = C_S/C_L and explain its physical meaning under local equilibrium",
+    "Derive K from the geometry of a binary phase diagram with straight liquidus and solidus lines",
+    "Distinguish microsegregation from macrosegregation by length scale, cause, and remedy",
+    "Interpret K values for real alloy systems to predict segregation severity",
+    "Solve HW7 Q2 by reading equilibrium compositions from a phase diagram and computing K algebraically"
+  ],
+  "real_world_examples": [
+    {
+      "system": "Si (zone refining)",
+      "solute": "B, P, metallic impurities",
+      "K_values": {"B": 0.8, "P": 0.35},
+      "application": "Semiconductor grade silicon purification (9-nines purity)"
+    },
+    {
+      "system": "Al-4%Cu",
+      "solute": "Cu",
+      "K_values": {"Cu": 0.17},
+      "application": "Aerospace castings, 2024 Al alloy; microsegregation / coring"
+    },
+    {
+      "system": "Steel (delta-Fe)",
+      "solute": "C, Mn",
+      "K_values": {"C": 0.19, "Mn": 0.77},
+      "application": "Continuous casting; centerline segregation and billet cracking"
+    },
+    {
+      "system": "Ni superalloy",
+      "solute": "Re, W, Ta",
+      "K_values": {"Re": 0.6, "W": 0.7, "Ta": 0.88},
+      "application": "Single-crystal turbine blade solidification; freckle defects"
+    }
+  ],
+  "equations_covered": [
+    "K = C_S / C_L",
+    "K = C_alpha / C_l (phase diagram reading)",
+    "K = m_L / m_S (straight-line derivation)",
+    "C_S,first = K * C_0"
+  ],
+  "files": {
+    "curriculum": "curriculum.md",
+    "script": "script.md",
+    "show_notes": "show_notes.md",
+    "cheatsheet": "cheatsheet.md",
+    "glossary": "glossary.json",
+    "equations": "equations.md",
+    "metadata": "metadata.json"
+  },
+  "episode_arc": [
+    {"part": 1, "title": "Cold Open and Motivation", "timestamp_start": "0:00", "timestamp_end": "2:00"},
+    {"part": 2, "title": "Definition and Physical Meaning of K", "timestamp_start": "2:00", "timestamp_end": "8:00"},
+    {"part": 3, "title": "Phase Diagram Derivation of K", "timestamp_start": "8:00", "timestamp_end": "15:00"},
+    {"part": 4, "title": "Microsegregation vs Macrosegregation", "timestamp_start": "15:00", "timestamp_end": "21:00"},
+    {"part": 5, "title": "Exam Corner: HW7 Q2 Full Derivation", "timestamp_start": "21:00", "timestamp_end": "25:00"}
+  ],
+  "next_episode": {
+    "episode_number": 4,
+    "title": "The Scheil Equation — Non-Equilibrium Solidification",
+    "preview": "Uses K from this episode as input to derive C_S* = K*C_0*(1-f_S)^(K-1)"
+  }
+}

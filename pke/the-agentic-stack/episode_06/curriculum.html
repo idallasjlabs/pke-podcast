@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autonomous Agents and Multi-Agent Systems — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<h1>Episode 6 Curriculum: "Autonomous Agents and Multi-Agent Systems"</h1>
+
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Episodes 1-5: LLM fundamentals, prompt engineering, function calling, RAG, and coding agents</li>
+<li>Understanding of the agentic coding loop: explore, plan, edit, verify, iterate</li>
+<li>Experience with software architecture patterns and system design concepts</li>
+<li>Familiarity with workflow orchestration and pipeline concepts</li>
+<li>Basic knowledge of distributed systems and inter-process communication</li>
+<li>Understanding of error handling, retry logic, and fault tolerance patterns</li>
+</ul>
+
+<h2>Learning Objectives</h2>
+
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>Define</strong> autonomous agents as goal-pursuing systems that decompose tasks, select tools, and self-correct</li>
+<li><strong>List</strong> the three core agent architectures: ReAct (interleaved), Plan-and-Execute, and hybrid approaches</li>
+<li><strong>Identify</strong> five multi-agent patterns: orchestrator-worker, peer-to-peer, debate/critique, pipeline, hierarchical</li>
+<li><strong>Recall</strong> the "agent tax" — increased latency and cost compared to direct LLM calls</li>
+</ul>
+
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>Explain</strong> how autonomy differs from responsiveness using the goal decomposition spectrum</li>
+<li><strong>Describe</strong> why multi-agent systems trade simplicity for specialization and parallel processing</li>
+<li><strong>Summarize</strong> the communication protocols: shared memory, message passing, and artifact handoff</li>
+</ul>
+
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>Implement</strong> a basic ReAct agent loop with goal tracking and error recovery</li>
+<li><strong>Configure</strong> agent communication patterns using our podcast pipeline as a reference architecture</li>
+<li><strong>Execute</strong> failure detection and recovery strategies for common agent failure modes</li>
+</ul>
+
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>Compare</strong> orchestrator-worker vs peer-to-peer coordination for different problem types</li>
+<li><strong>Evaluate</strong> when the complexity of multi-agent systems is justified vs single-agent solutions</li>
+<li><strong>Examine</strong> the trade-offs between agent autonomy and system predictability</li>
+</ul>
+
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>Assess</strong> multi-agent system designs for scalability, fault tolerance, and maintainability</li>
+<li><strong>Justify</strong> agent specialization decisions based on task complexity and domain expertise</li>
+<li><strong>Critique</strong> real-world multi-agent implementations for architectural soundness</li>
+</ul>
+
+<h3>Create (Synthesis)</h3>
+<ul>
+<li><strong>Design</strong> a multi-agent system architecture for a specific business problem</li>
+<li><strong>Construct</strong> communication protocols and error handling strategies for agent coordination</li>
+<li><strong>Develop</strong> monitoring and observability patterns for multi-agent system health</li>
+</ul>
+
+<h2>Episode Arc (20-25 minutes)</h2>
+
+<h3>Part 1: Hook — The Autonomy Spectrum (4 minutes)</h3>
+<p><strong>Opening Question</strong>: "What's the difference between a chatbot that answers questions and an agent that achieves goals?"</p>
+
+<p><strong>Key Points</strong>:</p>
+<ul>
+<li>From reactive (Episode 2 prompting) → tool-using (Episode 3) → goal-pursuing (Episode 6)</li>
+<li>The autonomy spectrum: suggest → execute → iterate → self-correct → goal-decompose</li>
+<li>Real example: GitHub Copilot (suggest) vs Cursor Agent (execute) vs SWE-agent (autonomous)</li>
+</ul>
+
+<p><strong>Code Example</strong>:</p>
+<pre><code class="language-python">
+# Reactive: Single response
+response = llm.complete("Fix this bug: ...")
+
+# Autonomous: Goal-pursuing loop
+class AutonomousAgent:
+    def pursue_goal(self, goal: str):
+        while not self.goal_achieved(goal):
+            plan = self.decompose_goal(goal)
+            for task in plan:
+                result = self.execute_task(task)
+                if result.failed:
+                    self.adapt_plan(result.error)
+</code></pre>
+
+<h3>Part 2: Foundation — Agent Architectures (6 minutes)</h3>
+<p><strong>Core Concept</strong>: Three fundamental patterns for autonomous behavior</p>
+
+<p><strong>ReAct (Reasoning + Acting)</strong>:</p>
+<pre><code class="language-python">
+def react_loop(goal: str):
+    context = ""
+    while not goal_achieved():
+        # Interleaved reasoning and action
+        thought = llm.complete(f"Goal: {goal}\nContext: {context}\nThought:")
+        action = llm.complete(f"Thought: {thought}\nAction:")
+        observation = execute_action(action)
+        context += f"Thought: {thought}\nAction: {action}\nObservation: {observation}\n"
+</code></pre>
+
+<p><strong>Plan-and-Execute</strong>:</p>
+<pre><code class="language-python">
+def plan_execute(goal: str):
+    plan = llm.complete(f"Create step-by-step plan for: {goal}")
+    for step in plan.steps:
+        result = execute_step(step)
+        if result.failed:
+            plan = replan(goal, plan, result.error)
+</code></pre>
+
+<p><strong>Hybrid Approaches</strong>: Planning with reactive adaptation</p>
+
+<p><strong>Trade-offs Table</strong>:</p>
+<table>
+<thead><tr>
+<th>Architecture</th>
+<th>Flexibility</th>
+<th>Efficiency</th>
+<th>Debugging</th>
+<th>Best For</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>ReAct</td>
+<td>High</td>
+<td>Low</td>
+<td>Hard</td>
+<td>Exploratory tasks</td>
+</tr>
+<tr>
+<td>Plan-Execute</td>
+<td>Medium</td>
+<td>High</td>
+<td>Easy</td>
+<td>Structured workflows</td>
+</tr>
+<tr>
+<td>Hybrid</td>
+<td>High</td>
+<td>Medium</td>
+<td>Medium</td>
+<td>Complex, changing goals</td>
+</tr>
+</tbody></table>
+
+<h3>Part 3: Deep Dive — Multi-Agent Patterns (8 minutes)</h3>
+<p><strong>Core Concept</strong>: When one agent isn't enough — specialization and collaboration</p>
+
+<p><strong>Pattern 1: Orchestrator-Worker</strong> (Our Podcast Pipeline):</p>
+<pre><code class="language-python">
+# pipeline_runner.py - The Orchestrator
+class PodcastPipeline:
+    def run_episode(self, topic: str):
+        # Atlas: Curriculum design
+        curriculum = self.atlas_agent.design_curriculum(topic)
+        
+        # Socrates: Content generation  
+        content = self.socrates_agent.generate_content(curriculum)
+        
+        # Vulcan: Quality audit
+        audit = self.vulcan_agent.audit_content(content, curriculum)
+        if audit.needs_revision:
+            content = self.socrates_agent.revise(content, audit.feedback)
+        
+        # Apollo: Audio production
+        audio = self.apollo_agent.produce_audio(content)
+        
+        # Athena: Publishing
+        return self.athena_agent.publish(audio, content.metadata)
+</code></pre>
+
+<p><strong>Pattern 2: Peer-to-Peer</strong> (AutoGen-style):</p>
+<pre><code class="language-python">
+class DebateAgent:
+    def participate_in_discussion(self, topic: str, other_agents: List[Agent]):
+        while not consensus_reached():
+            my_position = self.formulate_position(topic, discussion_history)
+            responses = [agent.respond(my_position) for agent in other_agents]
+            self.update_position(responses)
+</code></pre>
+
+<p><strong>Pattern 3: Pipeline</strong> (Sequential Handoff):</p>
+<pre><code class="language-python">
+class DataPipeline:
+    def process(self, raw_data):
+        cleaned = self.cleaner_agent.clean(raw_data)
+        analyzed = self.analyzer_agent.analyze(cleaned)
+        insights = self.insight_agent.extract_insights(analyzed)
+        return self.reporter_agent.generate_report(insights)
+</code></pre>
+
+<p><strong>Communication Protocols</strong>:</p>
+<ul>
+<li><strong>Shared Memory</strong>: Central state store (Redis, database)</li>
+<li><strong>Message Passing</strong>: Event queues (RabbitMQ, Kafka)</li>
+<li><strong>Artifact Handoff</strong>: File/object passing between agents</li>
+</ul>
+
+<h3>Part 4: Application — Failure Modes and Recovery (4 minutes)</h3>
+<p><strong>Core Concept</strong>: What goes wrong and how to handle it</p>
+
+<p><strong>Common Failure Modes</strong>:</p>
+<ol>
+<li><strong>Infinite Loops</strong>: Agent gets stuck repeating actions</li>
+<li><strong>Goal Drift</strong>: Agent loses track of original objective</li>
+<li><strong>Cascading Errors</strong>: One agent's failure breaks the entire system</li>
+<li><strong>Resource Conflicts</strong>: Multiple agents competing for same resources</li>
+<li><strong>Communication Deadlock</strong>: Agents waiting for each other indefinitely</li>
+</ol>
+
+<p><strong>Recovery Strategies</strong>:</p>
+<pre><code class="language-python">
+class RobustAgent:
+    def __init__(self):
+        self.max_iterations = 50  # Prevent infinite loops
+        self.goal_tracker = GoalTracker()  # Prevent drift
+        self.circuit_breaker = CircuitBreaker()  # Handle cascading failures
+        
+    def execute_with_recovery(self, action):
+        try:
+            return self.execute(action)
+        except Exception as e:
+            if self.circuit_breaker.should_retry():
+                return self.fallback_strategy(action, e)
+            else:
+                self.escalate_to_human(action, e)
+</code></pre>
+
+<p><strong>Monitoring and Observability</strong>:</p>
+<ul>
+<li>Agent health checks and heartbeats</li>
+<li>Goal progress tracking</li>
+<li>Inter-agent communication logs</li>
+<li>Performance metrics (latency, success rate, cost)</li>
+</ul>
+
+<h3>Part 5: Synthesis — When NOT to Use Agents (3 minutes)</h3>
+<p><strong>Core Concept</strong>: The "agent tax" and decision framework</p>
+
+<p><strong>The Agent Tax</strong>:</p>
+<ul>
+<li><strong>Latency</strong>: Multiple LLM calls vs single call</li>
+<li><strong>Cost</strong>: Planning + execution + verification vs direct response  </li>
+<li><strong>Complexity</strong>: Orchestration overhead vs simple function calls</li>
+<li><strong>Unpredictability</strong>: Emergent behavior vs deterministic logic</li>
+</ul>
+
+<p><strong>Decision Framework</strong>:</p>
+<pre><code class="language-python">
+def should_use_agents(task):
+    if task.is_simple_and_deterministic():
+        return False  # Use direct function calls
+    
+    if task.requires_goal_decomposition():
+        return True   # Agent autonomy justified
+        
+    if task.benefits_from_specialization():
+        return True   # Multi-agent system justified
+        
+    if task.has_strict_latency_requirements():
+        return False  # Agent tax too high
+        
+    return task.complexity &gt; agent_overhead
+</code></pre>
+
+<p><strong>Alternatives to Consider</strong>:</p>
+<ul>
+<li><strong>Structured workflows</strong>: GitHub Actions, Zapier</li>
+<li><strong>Function composition</strong>: Chain simple functions</li>
+<li><strong>Human-in-the-loop</strong>: Agent suggests, human approves</li>
+<li><strong>Hybrid approaches</strong>: Agents for planning, deterministic execution</li>
+</ul>
+
+<h2>Key Concepts</h2>
+
+<ul>
+<li><strong>Autonomous Agent</strong>: A goal-pursuing system that can decompose tasks, select tools, and self-correct without human intervention</li>
+<li><strong>ReAct Architecture</strong>: Interleaved reasoning and acting — agent thinks, acts, observes, repeats</li>
+<li><strong>Plan-and-Execute</strong>: Agent creates complete plan upfront, then executes steps sequentially</li>
+<li><strong>Orchestrator-Worker Pattern</strong>: Central coordinator delegates specialized tasks to worker agents</li>
+<li><strong>Peer-to-Peer Pattern</strong>: Agents negotiate and collaborate as equals without central control</li>
+<li><strong>Agent Tax</strong>: The overhead cost (latency, complexity, unpredictability) of using agents vs direct approaches</li>
+<li><strong>Goal Drift</strong>: When an agent loses track of its original objective during execution</li>
+<li><strong>Circuit Breaker</strong>: Failure detection pattern that prevents cascading errors in multi-agent systems</li>
+<li><strong>Artifact Handoff</strong>: Communication pattern where agents pass structured data/files between stages</li>
+<li><strong>Shared Memory</strong>: Communication pattern using central state store accessible by all agents</li>
+</ul>
+
+<h2>Stack Connection</h2>
+
+<p>This episode builds on our growing agentic stack:</p>
+
+<pre><code>
+┌─────────────────────────────────────┐ ← Episode 6: Multi-Agent Systems
+│ Orchestration &amp; Coordination Layer  │   (Pipeline patterns, communication)
+├─────────────────────────────────────┤ ← Episode 5: Coding Agents  
+│ Autonomous Behavior Layer           │   (Goal pursuit, self-correction)
+├─────────────────────────────────────┤ ← Episode 4: RAG
+│ Knowledge Integration Layer         │   (External data, embeddings)
+├─────────────────────────────────────┤ ← Episode 3: Function Calling
+│ Tool Use &amp; Action Layer             │   (External APIs, structured output)
+├─────────────────────────────────────┤ ← Episode 2: Prompt Engineering
+│ Instruction &amp; Context Layer         │   (Few-shot, chain-of-thought)
+├─────────────────────────────────────┤ ← Episode 1: LLM Fundamentals
+│ Language Model Foundation           │   (Transformers, tokens, attention)
+└─────────────────────────────────────┘
+</code></pre>
+
+<p>Multi-agent systems represent the coordination layer that orchestrates all the capabilities we've built in previous episodes. Each agent can use tools (Episode 3), access knowledge (Episode 4), and pursue goals autonomously (Episode 5), while the system coordinates their collaboration.</p>
+
+<h2>Free Resources</h2>
+
+<ol>
+<li><strong>LangGraph Documentation</strong> - Multi-agent workflow framework</li>
+</ol>
+<p>   https://langchain-ai.github.io/langgraph/</p>
+
+<ol>
+<li><strong>AutoGen Framework</strong> - Microsoft's multi-agent conversation framework</li>
+</ol>
+<p>   https://microsoft.github.io/autogen/</p>
+
+<ol>
+<li><strong>ReAct Paper Implementation</strong> - Original reasoning and acting research</li>
+</ol>
+<p>   https://github.com/ysymyth/ReAct</p>
+
+<ol>
+<li><strong>CrewAI Documentation</strong> - Role-based multi-agent framework</li>
+</ol>
+<p>   https://docs.crewai.com/</p>
+
+<ol>
+<li><strong>Multi-Agent Systems: A Modern Approach</strong> - Free chapters on agent architectures</li>
+</ol>
+<p>   http://www.multiagent.com/</p>
+
+<h2>Practical Exercises</h2>
+
+<ol>
+<li><strong>Build a ReAct Agent</strong>: Implement the basic reasoning-acting loop for a simple task</li>
+<li><strong>Design Agent Communication</strong>: Create message passing between two specialized agents  </li>
+<li><strong>Implement Circuit Breaker</strong>: Add failure detection and recovery to an agent system</li>
+<li><strong>Orchestrator Pattern</strong>: Build a simple pipeline with 3 specialized agents</li>
+<li><strong>Agent Monitoring</strong>: Add observability and health checks to a multi-agent system</li>
+</ol>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

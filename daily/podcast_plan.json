@@ -1,0 +1,648 @@
+{
+  "podcast_title": "Isaiah's Daily Brief",
+  "podcast_description": "A daily ~30-minute AI-produced news briefing across energy storage, frontier AI, Apple, Tesla/EVs, markets, and world news.",
+  "episodes": [
+    {
+      "episode_number": 1,
+      "title": "Daily Brief \u2014 2026-08-29",
+      "summary": "Jupiter Topco LLC Invests $22.30 Million in The AES Corporation $AES MarketBeat \u2014 sourcehttps://news.google.com/rss/articles/CBMixAFBVV95cUxQOWRlcWtpQWxxdkZ6WW5tUExrbmVTZWNHYXpCWFJrcjFCblNwMXREbVd2R0J1cGpwUHp5cnR4di1NeTFkX1FIT0d3TGVZSHdDT0tVZmllajlMLWdDSFk4OXh5VjJHSktLV21yZEhJdzY\u2026",
+      "air_date": "2026-08-29T10:30:00+00:00"
+    },
+    {
+      "episode_number": 2,
+      "title": "Daily Brief \u2014 2026-08-30",
+      "summary": "Is It Time To Reassess Fluence Energy FLNC After Its Recent Share Price Surge Yahoo Finance \u2014 sourcehttps://news.google.com/rss/articles/CBMinwFBVV95cUxQM3NDSGZGbWdyMHNNbFYyOS1jLUQxc19pdzEwMWlzWWo4bDVYUm1LbnJHXzRKQXg3XzB1S1FOLWhLbzYyQ2RtWmtDcXJJUkJfd1JUYzB1aUkwOTEzQmU4dkRURHZFcFE\u2026",
+      "air_date": "2026-08-30T10:30:00+00:00"
+    },
+    {
+      "episode_number": 3,
+      "title": "Daily Brief \u2014 2026-08-31",
+      "summary": "Bear of the Day: Fluence Energy, Inc. FLNC Zacks Investment Research \u2014 sourcehttps://news.google.com/rss/articles/CBMihwFBVV95cUxNNkFBN2tPTUFMdEJqVTRVT09fb0U0ZHl0Q1kwY3ZDR2dGTTJVTXV6V05ZMkpVM0tzeG9SR0haQUhERy00MUJweUxwRXRTQVBlVkZ5NWQwa01XcElMN0YwTUVOQUM1SHJtNWRjek9jVUlROS04S1FSTG\u2026",
+      "air_date": "2026-08-31T10:30:00+00:00"
+    },
+    {
+      "episode_number": 4,
+      "title": "Daily Brief \u2014 2026-09-01",
+      "summary": "Can Fluence Energy NASDAQ:FLNC Make Grid Storage the Next SmallCap Story? Kalkine Media \u2014 sourcehttps://news.google.com/rss/articles/CBMitwFBVV95cUxQQTdsTURuMklUNEp4U2pYcFVMVFUwZmJobWhfZGFkM01TRzBpRWZ0Mi1pOVJXVWhLTktXU3g0eGI2N3NGN0ZjemhyOEhxOWt6U01IT19JTGNLNGFpQzZlTWhUWEEtVUJyV2l\u2026",
+      "air_date": "2026-09-01T10:30:00+00:00"
+    },
+    {
+      "episode_number": 5,
+      "title": "Daily Brief \u2014 2026-09-02",
+      "summary": "Odyssey Energy Raises $74 Million to Supercharge SmallScale Solar \u2014 sourcehttps://heatmap.news/climatetech/odysseyafricasolar Heatmap News, Latitude Media Trump grid order likely to cause energy storage delays, cancellations: BloombergNEF \u2014 sourcehttps://www.utilitydive.com/news/\u2026",
+      "air_date": "2026-09-02T10:30:00+00:00"
+    },
+    {
+      "episode_number": 6,
+      "title": "Daily Brief \u2014 2026-09-04",
+      "summary": "Fluence Energy FLNC Refreshes Its Board, Is The Stock Still Cheap? \u2014 sourcehttps://finance.yahoo.com/markets/stocks/articles/fluenceenergyflncrefreshesboard090554577.html?.tsrc=rss Fluence Energy \u2014 Google News, Fluence \u2014 Yahoo Finance Under the hood: Inside Tesla\u2019s Megapack 3 as \u2026",
+      "air_date": "2026-09-04T10:30:00+00:00"
+    },
+    {
+      "episode_number": 7,
+      "title": "Daily Brief \u2014 2026-09-05",
+      "summary": "Fluence Has a $6.4 Billion Backlog but Pushed $400 Million of Deliveries Out. Is the AIPower Story Breaking? \u2014 sourcehttps://finance.yahoo.com/technology/ai/articles/fluence64billionbacklog055813259.html?.tsrc=rss Fluence \u2014 Yahoo Finance AES Corp. stock holds near $14.80 after ea\u2026",
+      "air_date": "2026-09-05T10:30:00+00:00"
+    },
+    {
+      "episode_number": 8,
+      "title": "Daily Brief \u2014 2026-09-06",
+      "summary": "How Siemens Board Role and Analyst Downgrade Will Impact Fluence Energy FLNC Investors simplywall.st \u2014 sourcehttps://news.google.com/rss/articles/CBMi2gFBVV95cUxONm1OdFJEMWdZU1BGWURqYlJrX0hOMjNoeXFTTnFSYndzTVBGc2dvY1dwZ19jbnFGNkNDZlJtU1Q5UlNsUzNIWkt6ZnY4MW9HRDlOQnF0cFppV01FZXp5V3\u2026",
+      "air_date": "2026-09-06T10:30:00+00:00"
+    },
+    {
+      "episode_number": 9,
+      "title": "Daily Brief \u2014 2026-09-08",
+      "summary": "Google, Tesla, Sunrun, and PG&E partner on new California virtual power plant programme \u2014 sourcehttps://www.energystorage.news/googleteslasunrunandpgepartneronnewcaliforniavirtualpowerplantprogramme/ EnergyStorage.News PanEuropean battery storage and renewable energy platform Auk\u2026",
+      "air_date": "2026-09-08T10:30:00+00:00"
+    },
+    {
+      "episode_number": 10,
+      "title": "Daily Brief \u2014 2026-09-09",
+      "summary": "Battery storage cannot be the backbone of the nextgeneration electric grid if asset owners keep leaving money on the table EnergyStorage.News \u2014 sourcehttps://news.google.com/rss/articles/CBMi7AFBVV95cUxPa1Q3ZTNBeXZoWU9rT0VmNGgya3VpOXMxbE94SFp3azc0XzZRRU5ZM0U1YkdzM0Jta0R4MDhFTUhOU\u2026",
+      "air_date": "2026-09-09T10:30:00+00:00"
+    },
+    {
+      "episode_number": 11,
+      "title": "Daily Brief \u2014 2026-09-10",
+      "summary": "Shift Key Classic Transcript: What Is a Watt? \u2014 sourcehttps://heatmap.news/podcast/shiftkeys3e67whatisawatttranscript Heatmap News AES Corp. stock heads into the open after a 0.1% dip AD HOC NEWS \u2014 sourcehttps://news.google.com/rss/articles/CBMivgFBVV95cUxPWUJDNzVZbHJZYWhEZVBnZ0p\u2026",
+      "air_date": "2026-09-10T10:30:00+00:00"
+    },
+    {
+      "episode_number": 12,
+      "title": "Daily Brief \u2014 2026-09-11",
+      "summary": "Why Analysts Are Bearish On This Tesla Energy Rival \u2014 sourcehttps://finance.yahoo.com/m/7e91b16fe1b23b6a82a43bc7136cdc2e/whyanalystsarebearishon.html?.tsrc=rss Fluence \u2014 Yahoo Finance AES Corp. stock heads into the open after a flat close AD HOC NEWS \u2014 sourcehttps://news.google.c\u2026",
+      "air_date": "2026-09-11T10:30:00+00:00"
+    },
+    {
+      "episode_number": 13,
+      "title": "Daily Brief \u2014 2026-09-12",
+      "summary": "Spotting Winners: Fluence Energy NASDAQ:FLNC And Renewable Energy Stocks In Q2 uk.finance.yahoo.com \u2014 sourcehttps://news.google.com/rss/articles/CBMikAFBVV95cUxNVG1pcnl2WWNrS2JNcFY1QThFSTZaRkR0SWdDNXpSUVcxMFZOSE9KakM4ZEtNdThWNHNGdVJKQ3Rjc3JuMU5VaHBMbWpRRU04VGQtQ2k1Yk9TTllWcGUyVEt\u2026",
+      "air_date": "2026-09-12T10:30:00+00:00"
+    },
+    {
+      "episode_number": 14,
+      "title": "Daily Brief \u2014 2026-09-13",
+      "summary": "Is Fluence Energy FLNC Cheap As Weak Guidance Raises New Valuation Questions? simplywall.st \u2014 sourcehttps://news.google.com/rss/articles/CBMi1AFBVV95cUxNdnFWc3gtWXNlOE9NN2dqWTFkUk1PODBEQ3lVWVVmazdGc2Z5c25GSjNNdnNmWkszejA4Szk2MUM3WG5JaGJiWmR6T0hYc0F2MEhqeUwtRFlHLS1HZmxyX2dRT1pYTE9\u2026",
+      "air_date": "2026-09-13T10:30:00+00:00"
+    },
+    {
+      "episode_number": 15,
+      "title": "Daily Brief \u2014 2026-09-14",
+      "summary": "US moves to exclude Chinese batteries from gridscale storage \u2014 \"LFP's moment\" arrives for South Korean players finance.biggo.com \u2014 sourcehttps://news.google.com/rss/articles/CBMidkFVX3lxTE5iZklFMUZJQmQwdFFyUjQwRm45Q2lwa0FDbTJZX0JEM1htakJTLVozNGFybEtHaVJkRmo2TmZwclJSMmpIOTRqbHFtNU\u2026",
+      "air_date": "2026-09-14T10:30:00+00:00"
+    },
+    {
+      "episode_number": 16,
+      "title": "Daily Brief \u2014 2026-09-15",
+      "summary": "Longduration energy storage conversation gains traction in India despite 4hour battery storage focus EnergyStorage.News \u2014 sourcehttps://news.google.com/rss/articles/CBMi0AFBVV95cUxNSEhRbXYyYUJaVW5EU3U2QkRDVEV0QURwSTd1bkNnMDV0SDJKaktKbVN3M1Z3TzB2ak9yOTJDUTdtZ0s5aXM4Uk5hTzhXc3Q5Q0l\u2026",
+      "air_date": "2026-09-15T10:30:00+00:00"
+    },
+    {
+      "episode_number": 17,
+      "title": "Daily Brief \u2014 2026-09-16",
+      "summary": "Google is backing Planted Solar\u2019s plan for clean data center power \u2014 sourcehttps://www.latitudemedia.com/news/googleisbackingplantedsolarsplanforcleandatacenterpower/ Latitude Media Morocco\u2019s first largescale LFP battery storage system prepares for action \u2014 sourcehttps://www.ener\u2026",
+      "air_date": "2026-09-16T10:30:00+00:00"
+    },
+    {
+      "episode_number": 18,
+      "title": "Daily Brief \u2014 2026-09-17",
+      "summary": "Fluence Energy, Inc. Appoints Bernerd Da Santos as Executive Vice President and Chief Operating Officer marketscreener.com \u2014 sourcehttps://news.google.com/rss/articles/CBMi5gFBVV95cUxNYjZfcTdBWnJJcEExNlI2TmJzNWtxSXU4TE5vYjhQMmxJNGdXaE5IM2VodXZRY3NkVzhtOWlzRDFTTnJHSTRfVU11elQyRnNG\u2026",
+      "air_date": "2026-09-17T10:30:00+00:00"
+    },
+    {
+      "episode_number": 19,
+      "title": "Daily Brief \u2014 2026-09-18",
+      "summary": "Fluence Energy FLNC Stock May Be 32% Undervalued Against Future Cash Flow \u2014 sourcehttps://finance.yahoo.com/markets/stocks/articles/fluenceenergyflncstockmay151157951.html?.tsrc=rss Fluence Energy \u2014 Google News, Fluence \u2014 Yahoo Finance Fluence Energy Faces MultiYear Recovery From\u2026",
+      "air_date": "2026-09-18T10:30:00+00:00"
+    },
+    {
+      "episode_number": 20,
+      "title": "Daily Brief \u2014 2026-09-19",
+      "summary": "Fluence Energy FLNC Stock Trades Down, Here Is Why FinancialContent \u2014 sourcehttps://news.google.com/rss/articles/CBMivwFBVV95cUxNOGN1QWlSSGZuWnlNUHpVanE4YkwxeVVLMERiLUhxZGtmS0hvd1M3SzMzakR3Sm03b3NaaHRVLWgwRmRUZHAwckdHVGVVVWh6ZzFNVHpielRUZEp4SXZIUm91bm15Z2VzdGtmakx6aDNVam5Pd0hVSml\u2026",
+      "air_date": "2026-09-19T10:30:00+00:00"
+    },
+    {
+      "episode_number": 21,
+      "title": "Daily Brief \u2014 2026-09-20",
+      "summary": "Fluence Energy's Houston Setback Forces Wall Street to Rethink the Storage Story AD HOC NEWS \u2014 sourcehttps://news.google.com/rss/articles/CBMi3wFBVV95cUxOQzk2MjZuQUlfMnc5eVpXV3NDYldwczF6MW9DOXBjMjJiYWlhZlBnZ0ludkp1elNoRHhwdmM1d3RYb1hpVjBVVmxoOVVIMmZPMDV4ZkZMZjh3OVJJMFkwdjdLZk5JS1\u2026",
+      "air_date": "2026-09-20T10:30:00+00:00"
+    },
+    {
+      "episode_number": 22,
+      "title": "Daily Brief \u2014 2026-09-21",
+      "summary": "3 US Grid Stocks Riding The Data Center Power Buildout simplywall.st \u2014 sourcehttps://news.google.com/rss/articles/CBMizAFBVV95cUxNeDVqbVpYTUtQenh2YmR0ZGJuUUJyUFRsQVVUY01rb3lBQ0hWcXFnWmloMm5SMFY4cUUwWFQ3RVVVVTZCNXc5QXhpNUxMR2VSMGgzdDN5RVp5Z3o3b0NaS1FyUFhnS1NoUzJic04xUGZVM3Azc09iS1\u2026",
+      "air_date": "2026-09-21T10:30:00+00:00"
+    },
+    {
+      "episode_number": 23,
+      "title": "Daily Brief \u2014 2026-09-22",
+      "summary": "How the Hyundai Ioniq 5 Became America\u2019s Most Successful NonTesla \u2014 sourcehttps://heatmap.news/electricvehicles/hyundaiioniq5success Heatmap News Googlebacked pilot demonstrates hourly carbon accounting for US BESS using granular certificates \u2014 sourcehttps://www.energystorage.new\u2026",
+      "air_date": "2026-09-22T10:30:00+00:00"
+    },
+    {
+      "episode_number": 24,
+      "title": "Daily Brief \u2014 2026-09-23",
+      "summary": "Fluence Energy stock falls as guidance cuts deepen losses AD HOC NEWS \u2014 sourcehttps://news.google.com/rss/articles/CBMitwFBVV95cUxObUtmOWptM082Zk9XLVVrWGFIUlltQThXd05JWlNJRjN3RzAySkxJVHQ2WjBvTEFfbE94ekhUY2cyZDFNWDRzUVJlQm1WODB4cDJGY0tBOFQzSjBIYS02SHY3NVNiQkZ6SFFxOUdIZnllQ0tfa2JDT\u2026",
+      "air_date": "2026-09-23T10:30:00+00:00"
+    },
+    {
+      "episode_number": 25,
+      "title": "Daily Brief \u2014 2026-09-25",
+      "summary": "Fluence Energy, Richardson Electronics, Plug Power, Sunrun, and Methode Electronics Shares Plummet, What You Need To Know The Globe and Mail \u2014 sourcehttps://news.google.com/rss/articles/CBMiqAJBVV95cUxQNVhqWXVDallNNEw2Tk9nZG9vMTFwNjNtUEstUG1rd3NJX0dBRm1pQjh3MDV5ZWZFSl9pOFV1dTBQYU\u2026",
+      "air_date": "2026-09-25T10:30:00+00:00"
+    },
+    {
+      "episode_number": 26,
+      "title": "Daily Brief \u2014 2026-09-27",
+      "summary": "Battery Control Technology Market To 2035: GridScale Storage Demand Drives Growth News and Statistics IndexBox \u2014 sourcehttps://news.google.com/rss/articles/CBMivAFBVV95cUxQckRKOU1rUlRhcWExZGd4RG9GOVkzZWoyRDRVMjlpd2ctZVlkaGhEend3bDU5YlROSzFJUW0tZnlJS2dQMTBaODNTT0MzNFFBS2RUbElkUWU4\u2026",
+      "air_date": "2026-09-27T10:30:00+00:00"
+    },
+    {
+      "episode_number": 27,
+      "title": "Daily Brief \u2014 2026-09-28",
+      "summary": "VIDEO: How a global IPP uses analytics to find and act on hidden BESS losses \u2014 sourcehttps://www.energystorage.news/videohowaglobalippusesanalyticstofindandactonhiddenbesslosses/ EnergyStorage.News Form 4 Fluence Energy Inc For: 27 September By Investing.com Investing.com Austral\u2026",
+      "air_date": "2026-09-28T10:30:00+00:00"
+    },
+    {
+      "episode_number": 28,
+      "title": "Daily Brief \u2014 2026-09-29",
+      "summary": "Should You Trust a Politician\u2019s Pivot on Data Centers? \u2014 sourcehttps://heatmap.news/ideas/2026governorsdatacenters Heatmap News Law Offices of Howard G. Smith Encourages Fluence Energy, Inc. FLNC Shareholders To Inquire About Securities Fraud Class Action FinancialContent \u2014 sourc\u2026",
+      "air_date": "2026-09-29T10:30:00+00:00"
+    },
+    {
+      "episode_number": 29,
+      "title": "Daily Brief \u2014 2026-09-30",
+      "summary": "Is FLNC's LongTerm Agreement on Battery Supply a Game Changer? TradingView \u2014 sourcehttps://news.google.com/rss/articles/CBMiugFBVV95cUxOMXpYb21aR2R2X0plLUtHc01BdUtEb0FhcjRETUVhRy15N2hZbTJFbDYwUExKSnc0a091M3RjZVgySDNMaVc2enZQZ0RrUlpPcGlzd1V5Z1psY2VIUTBjMGVqTnIxaUFnTmFCVThGUWp3TFF5\u2026",
+      "air_date": "2026-09-30T10:30:00+00:00"
+    },
+    {
+      "episode_number": 30,
+      "title": "Daily Brief \u2014 2026-10-01",
+      "summary": "FLNC SHAREHOLDER ALERT: Bronstein, Gewirtz and Grossman, LLC Announces that Fluence Energy, Inc Shareholders with Substantial Losses Have Opportunity to Lead Class Action Lawsuit! ACCESS Newswire \u2014 sourcehttps://news.google.com/rss/articles/CBMi5AFBVV95cUxNTVBwd0pyNjdNd0VPUFlCTi0\u2026",
+      "air_date": "2026-10-01T10:30:00+00:00"
+    },
+    {
+      "episode_number": 31,
+      "title": "Daily Brief \u2014 2026-10-02",
+      "summary": "Kaplan Fox Encourages Investors of Fluence Energy, Inc. NASDAQ: FLNC to Contact the Firm to Learn About Their Legal Rights The Globe and Mail \u2014 sourcehttps://news.google.com/rss/articles/CBMirwJBVV95cUxOVlUwRzk1dDNqbFZ0eGRlZlRSclY4Vk5XQmRnQlVoSE5QZjNyeDRtaERjR3VrSXV5NlhEV3RMeW1Ld\u2026",
+      "air_date": "2026-10-02T10:30:00+00:00"
+    },
+    {
+      "episode_number": 32,
+      "title": "Daily Brief \u2014 2026-10-04",
+      "summary": "INVESTOR ALERT: Fluence Energy, Inc. FLNC Investors with Substantial Losses Have Opportunity to Lead Class Action Lawsuit PR Newswire \u2014 sourcehttps://news.google.com/rss/articles/CBMihAJBVV95cUxQUWRQLWRfdVJDaW01T2ZBQUVyY2ZaV1NmeE56dVJfMFpaTGxtSExrMGw1cW5GQXFjQ2VOU0RlYXRwQnI2UWhvV\u2026",
+      "air_date": "2026-10-04T10:30:00+00:00"
+    },
+    {
+      "episode_number": 33,
+      "title": "Daily Brief \u2014 2026-10-09",
+      "summary": "Big Tech\u2019s Nuclear Hedge \u2014 sourcehttps://heatmap.news/energy/nuclearupratesamazongoogle Heatmap News Fluence Energy, Inc. NASDAQ:FLNC Stock Has Average Target Price of $12.42 MarketBeat \u2014 sourcehttps://news.google.com/rss/articles/CBMizgFBVV95cUxOdl9Ma0x0ODlPcy0xbDllSFFYTDlCZFZBc\u2026",
+      "air_date": "2026-10-09T10:30:00+00:00"
+    },
+    {
+      "episode_number": 34,
+      "title": "Daily Brief \u2014 2026-10-10",
+      "summary": "Fluence Energy parts ways with Peter Williams, former Chief Product Officer TradingView \u2014 sourcehttps://news.google.com/rss/articles/CBMi0gFBVV95cUxPWVJvdnhCVzJ3ak5XOE5ValZSNHJOT2k3SHNic09DUmpmcTlabDN5ZzlCMzh3eGVleTQzX1p5dzI1ZTNESGhVdWpTR1h2NndReXYtX2JQRTBJRm1fNXpuVWwyR2dqek9VUEt\u2026",
+      "air_date": "2026-10-10T10:30:00+00:00"
+    },
+    {
+      "episode_number": 35,
+      "title": "Daily Brief \u2014 2026-10-11",
+      "summary": "FLNC Investors Have Opportunity to Lead Fluence Energy, Inc. Securities Fraud Lawsuit Morningstar \u2014 sourcehttps://news.google.com/rss/articles/CBMi3AFBVV95cUxNeW9zTmh4dkRTSnpLdUppWk1YU0gweENLOU9FOGVidHZOallBelJhRTRrdkpKbTVCcVRVa1lSdkNJUXpWUVd1c2hJT0ZpZ1ZzbUU4bzJ1Z2VhSFppWG1FY0F2R\u2026",
+      "air_date": "2026-10-11T10:30:00+00:00"
+    },
+    {
+      "episode_number": 36,
+      "title": "Daily Brief \u2014 2026-10-12",
+      "summary": "Fluence Energy Tokenized Stock Ondo FLNCON FLNCONUSD Live Price, News, Chart and Price History Yahoo Finance Australia \u2014 sourcehttps://news.google.com/rss/articles/CBMiWkFVX3lxTE04dllPSzdqazZDWEZxam1aV1IyM0xXXzI1YVpLYnJSU3l0em5yaDV1eVdxYXVkZEJCM05LMTdMRTVBSGZMMVZlbG13VzgzS2J5Tmtq\u2026",
+      "air_date": "2026-10-12T10:30:00+00:00"
+    },
+    {
+      "episode_number": 37,
+      "title": "Daily Brief \u2014 2026-10-14",
+      "summary": "Vattenfall and Fluence Energy Sign Agreement for 254 MW Brunsb\u00fcttel Battery Storage Project in Germany Quiver Quantitative \u2014 sourcehttps://news.google.com/rss/articles/CBMi1wFBVV95cUxOc2U2YjhkeHBfaHZmOTZoTlNPbDkwcGl4bnpsNDk2em5tUF9pQVJpTW1ISTV0Vm50eW9IWWpHeENRQjAybWg0WVdTcFdQR1dM\u2026",
+      "air_date": "2026-10-14T10:30:00+00:00"
+    },
+    {
+      "episode_number": 38,
+      "title": "Daily Brief \u2014 2026-10-15",
+      "summary": "20.4GWh gridscale BESS deployed globally in September, up 61%; YTD installs up 43% EnergyStorage.News \u2014 sourcehttps://news.google.com/rss/articles/CBMisgFBVV95cUxQSjI5dFltWG1HQ2JPQ2pkMUk3Q005NmJYcUdTc1lhUEhKUm12Mk5FMml3VzE5R2dQZkFNWkdoR0tRYmpCQUl6aTR4dngzblVkV043WTdNUmVySlQ0eVotV\u2026",
+      "air_date": "2026-10-15T10:30:00+00:00"
+    },
+    {
+      "episode_number": 39,
+      "title": "Daily Brief \u2014 2026-10-16",
+      "summary": "20.4GWh gridscale BESS deployed globally in September, up 61%; YTD installs up 43% EnergyStorage.News \u2014 sourcehttps://news.google.com/rss/articles/CBMisgFBVV95cUxQSjI5dFltWG1HQ2JPQ2pkMUk3Q005NmJYcUdTc1lhUEhKUm12Mk5FMml3VzE5R2dQZkFNWkdoR0tRYmpCQUl6aTR4dngzblVkV043WTdNUmVySlQ0eVotV\u2026",
+      "air_date": "2026-10-16T10:30:00+00:00"
+    },
+    {
+      "episode_number": 40,
+      "title": "Daily Brief \u2014 2026-10-17",
+      "summary": "Bronstein, Gewirtz & Grossman LLC Urges Fluence Energy, Inc Investors to Act: Class Action Filed Alleging Investor Harm The Daily Tribune News \u2014 sourcehttps://news.google.com/rss/articles/CBMitgJBVV95cUxPaFlrNUR0ZVdadTdpUl9ZenluSUstYXluRnlrbFU2TENHWmRzanNwekFwQW1XRUZfTWtOeV94Rm1i\u2026",
+      "air_date": "2026-10-17T10:30:00+00:00"
+    },
+    {
+      "episode_number": 41,
+      "title": "Daily Brief \u2014 2026-10-18",
+      "summary": "Fluence Energy Draws a Vattenfall Order, Two Analyst Cuts and a Securities Suit in the Same Week adhocnews.de \u2014 sourcehttps://news.google.com/rss/articles/CBMiwFBVV95cUxOZ2J6N0xpdEdmem94Vm9FMlJqSl9STFNMZjBJeFI1ZTJ2LVhCZExkR2RjeFotLWh4VmlWYnE3SThQMmJlZ3RWN2FOLVdlZTdhdExuVzk0R0FsQm\u2026",
+      "air_date": "2026-10-18T10:30:00+00:00"
+    },
+    {
+      "episode_number": 42,
+      "title": "Daily Brief \u2014 2026-10-19",
+      "summary": "A cleaner solution to America\u2019s aluminum crunch is hiding in landfills \u2014 sourcehttps://www.canarymedia.com/articles/cleanaluminum/howtorecovermorescrapmetalus Canary Media Evolving role of energy storage as infrastructure demands that technology stands the test of time, CATL CEO \u2026",
+      "air_date": "2026-10-19T10:30:00+00:00"
+    },
+    {
+      "episode_number": 43,
+      "title": "Daily Brief \u2014 2026-10-20",
+      "summary": "Genesis opens 200MWh battery storage system at New Zealand\u2019s largest power station EnergyStorage.News \u2014 sourcehttps://news.google.com/rss/articles/CBMitAFBVV95cUxOeWxxRDdaWnN5dkxaa245S2hORUV6N19UaEdYLXhYd01zRFBGUXhkS2xzbmFyZnBhdG53dG9lSmI0WVBMUy1Fc2lQdEJiOTRKWGU3UG53UzhrY3Z4QWU0U\u2026",
+      "air_date": "2026-10-20T10:30:00+00:00"
+    },
+    {
+      "episode_number": 44,
+      "title": "Daily Brief \u2014 2026-10-21",
+      "summary": "New York to build state\u2019s first two utilityscale thermal networks \u2014 sourcehttps://www.canarymedia.com/articles/geothermal/newyorkfirstutilityscalethermalnetwork Canary Media J.P. Morgan cuts target to USD 7 for Fluence Energy stock AD HOC NEWS \u2014 sourcehttps://news.google.com/rss/\u2026",
+      "air_date": "2026-10-21T10:30:00+00:00"
+    },
+    {
+      "episode_number": 45,
+      "title": "Daily Brief \u2014 2026-10-22",
+      "summary": "Transcript: The Weird StateLevel Races That Matter for Climate Change \u2014 sourcehttps://heatmap.news/shiftkey157carolinespearstranscript Heatmap News Fluence Energy NASDAQ:FLNC Stock Gets Price Target Cut from Citigroup MarketBeat \u2014 sourcehttps://news.google.com/rss/articles/CBMiyw\u2026",
+      "air_date": "2026-10-22T10:30:00+00:00"
+    },
+    {
+      "episode_number": 46,
+      "title": "Daily Brief \u2014 2026-10-23",
+      "summary": "What kind of virtual power plant would you choose? \u2014 sourcehttps://www.canarymedia.com/articles/virtualpowerplants/whatvirtualpowerplantwouldyouchoose Canary Media As US grid batteries surge, risk of fires plummets \u2014 sourcehttps://www.canarymedia.com/articles/batteries/usgridbatt\u2026",
+      "air_date": "2026-10-23T10:30:00+00:00"
+    },
+    {
+      "episode_number": 47,
+      "title": "Daily Brief \u2014 2026-10-25",
+      "summary": "Citigroup cuts Fluence Energy stock target from USD 20.00 to USD 11.00 adhocnews.de \u2014 sourcehttps://news.google.com/rss/articles/CBMizgFBVV95cUxNbmYzVUZVYWN2ZTVHMjFzTnp3bkQ0Q1VqVGpKOURHLThuZktLQ2VrOEJ6VjZiRng3Y1U3Y1VpRWJpcXM3aU1kaVRhRDYzYlNGdzdJZlRDUW5oUmFNSU45cVd0bjMwVjNjcy1Faml\u2026",
+      "air_date": "2026-10-25T10:30:00+00:00"
+    },
+    {
+      "episode_number": 48,
+      "title": "Daily Brief \u2014 2026-10-27",
+      "summary": "FLNC Investors Have Opportunity to Lead Fluence Energy, Inc. Securities Fraud Lawsuit PR Newswire \u2014 sourcehttps://news.google.com/rss/articles/CBMi1gFBVV95cUxQczRfNUUzamtQUWJsNTd0UFhhYUhIMG1paHU0dE9rR3BIaTZYUVkwOFFBS29iM3FZWndpX3pLYTNLNzl0MG9vbzl6UnBuVzZPUWg1WVFkdmsxNmpid2pBRnQ2O\u2026",
+      "air_date": "2026-10-27T10:30:00+00:00"
+    },
+    {
+      "episode_number": 49,
+      "title": "Daily Brief \u2014 2026-10-28",
+      "summary": "Lincoln Electric, Rocket Lab, Fluence Energy, ChargePoint, and American Superconductor shares skyrocket, what you need to know The Globe and Mail \u2014 sourcehttps://news.google.com/rss/articles/CBMisgJBVV95cUxPSl93dDdjVi1xMHViTU9idWlmajNPekpSY2xUb2lnRV9GWUstQUJrRmJCQWdqaGxtRGxlLTNxR\u2026",
+      "air_date": "2026-10-28T10:30:00+00:00"
+    },
+    {
+      "episode_number": 50,
+      "title": "Daily Brief \u2014 2026-10-29",
+      "summary": "Algorithmic bidding not the NEM\u2019s \u2018boogeyman,\u2019 says Fluence at AllEnergy Australia 2026 \u2014 sourcehttps://www.energystorage.news/algorithmicbiddingnotthenemsboogeymansaysfluenceatallenergyaustralia2026/ EnergyStorage.News LG Energy Solution, Energix sign MoU to explore up to 4.5 GW\u2026",
+      "air_date": "2026-10-29T10:30:00+00:00"
+    },
+    {
+      "episode_number": 51,
+      "title": "Daily Brief \u2014 2026-10-30",
+      "summary": "8hour BESS market \u2018completely artificial\u2019, but asymmetric registration adds value, says Tesla at AllEnergy Australia 2026 \u2014 sourcehttps://www.energystorage.news/8hourbessmarketcompletelyartificialbutasymmetricregistrationaddsvaluesaysteslaatallenergyaustralia2026/ EnergyStorage.N\u2026",
+      "air_date": "2026-10-30T10:30:00+00:00"
+    },
+    {
+      "episode_number": 52,
+      "title": "Daily Brief \u2014 2026-10-31",
+      "summary": "Fluence Energy stock trades at 5.01 euros late Friday adhocnews.de \u2014 sourcehttps://news.google.com/rss/articles/CBMitwFBVV95cUxOWGRnbUN6OXUtZjYyZEJYLWlqZGswVmdfWTQtUDAtaUdocUJIYTR4VzV5aEwzd3dBUTRSZGNET19nWExmNHhEYVBvWXJPbmhQZlZfQzVMTUtZZU96b3hPZEJqRlpvVWJPd1ZnbnVmSEVvYVlwYjI1U1ZL\u2026",
+      "air_date": "2026-10-31T10:30:00+00:00"
+    },
+    {
+      "episode_number": 53,
+      "title": "Daily Brief \u2014 2026-11-01",
+      "summary": "Fluence Energy Deadline: FLNC Investors with Losses in Excess of $100K Have Opportunity to Lead Fluence Energy, Inc. Securities Fraud Lawsuit Morningstar \u2014 sourcehttps://news.google.com/rss/articles/CBMipAJBVV95cUxNZlp3UUtic1g0eFRONHlXejFUN1JHY0FDbW9xakk5RjNwa2xJWHc1SFhNYUdMOW13Q\u2026",
+      "air_date": "2026-11-01T10:30:00+00:00"
+    },
+    {
+      "episode_number": 54,
+      "title": "Daily Brief \u2014 2026-11-02",
+      "summary": "Five days deliver 38% of Australia\u2019s NEM BESS fleet revenue for October EnergyStorage.News \u2014 sourcehttps://news.google.com/rss/articles/CBMipAFBVV95cUxOSE9qOXQyU2Q3cERIbS1LWHAxQ01xandna2hUaGZNallNNnRHX281YTB4azkybHBCaHZRR1lpSFNlNTdCZXVpUkxJVzNCOF9XeUUyM25LRTJLVGFyZlFYM2ZhbkJLOElB\u2026",
+      "air_date": "2026-11-02T10:30:00+00:00"
+    },
+    {
+      "episode_number": 55,
+      "title": "Daily Brief \u2014 2026-11-03",
+      "summary": "Fluence Energy Stock Drops on CEO and CFO Exit Barron's \u2014 sourcehttps://news.google.com/rss/articles/CBMiekFVX3lxTE5RMzBsc0tVYXpFMXVzNzd0eWZmNE5NX1haQUJVak9pc0NhWE84cTN0QjhhWU9UVXUyRzl1N1BYaWs5WGVfZm1fbC1qandZODNEVDJsWVRQa0VDQ2dQZDd0NmJFRzduTDRxbDZScHNyWjZqOFY4RUw2UmpR?oc=5 AES \u2014\u2026",
+      "air_date": "2026-11-03T10:30:00+00:00"
+    },
+    {
+      "episode_number": 56,
+      "title": "Daily Brief \u2014 2026-11-04",
+      "summary": "Fluence Energy names interim CEO, CFO amid supply chain hiccups Yahoo Finance \u2014 sourcehttps://news.google.com/rss/articles/CBMikwFBVV95cUxOaktLRFlKZ0xNNkFXQVBmN1JILWNfblFzU0NhbVRVeVNEUkZZSURVWlBoSGNfdElWcm94eGZOS2cyXzl2Mkd2cVloUEZ6YkpwazMxXzhlNEpHQmt4REZlVjVXMzJfOHdTZjAzd1FJR01ta\u2026",
+      "air_date": "2026-11-04T10:30:00+00:00"
+    },
+    {
+      "episode_number": 57,
+      "title": "Daily Brief \u2014 2026-11-05",
+      "summary": "Fluence Energy, Inc Sued for Securities Law Violations Contact the DJS Law Group to Discuss Your Rights FLNC Eastern Progress \u2014 sourcehttps://news.google.com/rss/articles/CBMi9gFBVV95cUxQZWZFZkp2dVM5RnhfeE1jbGNid01UMU5WMW9EcTlRQ2M5R3M5aEtqczMzRXltaFduSlFfZE1yd2l2dGFzLVEyUjAtdnlYb\u2026",
+      "air_date": "2026-11-05T10:30:00+00:00"
+    },
+    {
+      "episode_number": 58,
+      "title": "Daily Brief \u2014 2026-11-06",
+      "summary": "India approves $1.53 billion viability gap funding scheme for development of 92 GWh gridscale energy storage pv magazine Global \u2014 sourcehttps://news.google.com/rss/articles/CBMi8wFBVV95cUxPN0Q1SHVMSFZZT24xTXZNRTRxaFh4MlpwdUEwRVpsc09EaGcyc1YybElJVlh4UVd5a1FGUXllZms0UGI1SXFlellkYzF\u2026",
+      "air_date": "2026-11-06T10:30:00+00:00"
+    },
+    {
+      "episode_number": 59,
+      "title": "Daily Brief \u2014 2026-11-07",
+      "summary": "Is Fluence Energy FLNC A Bargain After Its Leadership Reset? \u2014 sourcehttps://finance.yahoo.com/markets/stocks/articles/fluenceenergyflncbargainleadership070952651.html?.tsrc=rss Fluence Energy \u2014 Google News, Fluence \u2014 Yahoo Finance NextEra Energy Vs. AES Corporation: Utility Scal\u2026",
+      "air_date": "2026-11-07T10:30:00+00:00"
+    },
+    {
+      "episode_number": 60,
+      "title": "Daily Brief \u2014 2026-11-08",
+      "summary": "What The Bulls Got Wrong Before Fluence Energy Fell 77% \u2014 sourcehttps://finance.yahoo.com/markets/stocks/articles/bullsgotwrongfluenceenergy181531924.html?.tsrc=rss Fluence Energy \u2014 Google News, Fluence \u2014 Yahoo Finance The AES Corporation $AES Holdings Lifted by CenterBook Partne\u2026",
+      "air_date": "2026-11-08T10:30:00+00:00"
+    },
+    {
+      "episode_number": 61,
+      "title": "Daily Brief \u2014 2026-11-09",
+      "summary": "Cabinet Approves Rs. 145 bn Scheme for GridScale Energy Storage Construction World \u2014 sourcehttps://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmJ2SHMxV3pnSjJ5b1hZNXljNG5lOEpJZ3RVLVdXd1ZoRkpadUFpTlpIendhSnVUM25fOFFLUDBPQlpSWmVURDBLUHpCYkpkOVdXWl96dWl0TEZ3UDMtN2Z6RXFlN3d6NUhiaElj\u2026",
+      "air_date": "2026-11-09T10:30:00+00:00"
+    },
+    {
+      "episode_number": 62,
+      "title": "Daily Brief \u2014 2026-11-10 (corrected repost)",
+      "summary": "Italy: RWE and BNZ launch construction on largescale battery projects EnergyStorage.News \u2014 sourcehttps://news.google.com/rss/articles/CBMipAFBVV95cUxQeThhcGlaaHphZ2ItUzNwcEVtY29mbzhRRl9Cdm44c1ZKb2VJRVRwc0xlTmZ5VDZLZm9BUjllT0tiWHktX3B2Z2ZBT0FkU0x4TnZHYm1iVXh2V1F0aGRzMEJsMFFfLXlhOE\u2026",
+      "air_date": "2026-11-11T13:51:00+00:00"
+    },
+    {
+      "episode_number": 63,
+      "title": "Daily Brief \u2014 2026-11-11",
+      "summary": "The Cybertruck flopped. Electric trucks don\u2019t have to. \u2014 sourcehttps://www.canarymedia.com/articles/electricvehicles/cybertruckfloppedelectrictrucks Canary Media Fluence Energy, Sunrun, FuelCell Energy, Enphase, and SolarEdge stocks trade down, what you need to know TradingView \u2014\u2026",
+      "air_date": "2026-11-11T10:30:00+00:00"
+    },
+    {
+      "episode_number": 64,
+      "title": "Daily Brief \u2014 2026-11-12",
+      "summary": "3 US AI Infrastructure Stocks Backing The Data Center Power Buildout Simply Wall St \u2014 sourcehttps://news.google.com/rss/articles/CBMi0wFBVV95cUxQazduME9QNWpmblI5cW4yMXlPLW0tSEs1QnBjVWt0SHdCQW5UQl9sYzRBNDdMZEtGdnU2VGRsci1NdFp3UVNtdTNlYnpmNERfNnk5dzJIVVk0UkFCZ3AyR056V1ZFVWNQS0JmMHd\u2026",
+      "air_date": "2026-11-12T10:30:00+00:00"
+    },
+    {
+      "episode_number": 65,
+      "title": "Daily Brief \u2014 2026-11-12 (v2 preview: one story per subject)",
+      "summary": "1182 items from your feeds, grouped into 628 stories. Anthropic IPO Range of $70 to $78 Values the Claude Maker at Up to $1.4 Trillion Technology Org \u2014 37 outlets \u00b7 Bloomberghttps://news.google.com/rss/articles/CBMisAFBVV95cUxQMGdCeFJuSW5EWTJkTy1ERGxfeVdsRDRDMFBQcmM3UXB2dlhWQlhMQ\u2026",
+      "air_date": "2026-11-12T20:40:00+00:00"
+    },
+    {
+      "episode_number": 66,
+      "title": "Daily Brief \u2014 2026-11-13",
+      "summary": "1017 items from your feeds, grouped into 606 stories. HomeView Reviews Are In, and Apple Promises a December Siri Fix iPhone in Canada \u2014 19 outlets \u00b7 The Vergehttps://news.google.com/rss/articles/CBMiiwFBVV95cUxOLTBtbnJjY0NFNWNvMERyQTBPb1hCTTQ4OThLV0k3TnBETFVDTzFjVTRWQnA1MTZnb0xp\u2026",
+      "air_date": "2026-11-13T10:30:00+00:00"
+    },
+    {
+      "episode_number": 67,
+      "title": "Daily Brief \u2014 2026-11-14 (repost)",
+      "summary": "941 items from your feeds, grouped into 551 stories. Claude AI Experiences Login Issues Amid Global Microsoft Outage India News Network \u2014 45 outlets \u00b7 Gulf Newshttps://news.google.com/rss/articles/CBMiuwFBVV95cUxQczhhczBUV25GWTBwVElfcUU4ampfQldhbkRTb0YxNUh2UmpVVGdzcWh3bi16cllTdXF\u2026",
+      "air_date": "2026-11-14T19:40:16+00:00"
+    },
+    {
+      "episode_number": 68,
+      "title": "Daily Brief \u2014 2026-11-15 (repost)",
+      "summary": "434 items from your feeds, grouped into 289 stories. SpaceX\u2019s Starship returns from orbit and is captured by launch pad arms in a dramatic first \u2014 14 outlets \u00b7 PBShttps://news.google.com/rss/articles/CBMixgFBVV95cUxQRmF5Nm1ubnp3WHk3ekRiSjBHaEhZUXVJUjR5VU5wWGFSOE1EUVZ4VEVodzg4MUlX\u2026",
+      "air_date": "2026-11-16T10:30:49+00:00"
+    },
+    {
+      "episode_number": 69,
+      "title": "Daily Brief \u2014 2026-11-16 (repost)",
+      "summary": "518 items from your feeds, grouped into 322 stories. Patriots QB Drake Maye knocked out of blowout loss to Lions with ankle injury ESPN \u2014 8 outlets \u00b7 Yahoo Sportshttps://news.google.com/rss/articles/CBMioAJBVV95cUxORG4zQUZWMVo5d3RNbFVyRzFDajUzRjJKb2ZxSjRROFdwWTZNaFE5UmszNFVSLVduQ\u2026",
+      "air_date": "2026-11-16T10:31:49+00:00"
+    },
+    {
+      "episode_number": 70,
+      "title": "Daily Brief \u2014 2026-11-17",
+      "summary": "907 items from your feeds, grouped into 583 stories. NVIDIA Introduces Nemotron for Science to Accelerate Discoveries with Agents HPCwire \u2014 15 outlets \u00b7 XenoSpectrumhttps://news.google.com/rss/articles/CBMihgFBVV95cUxPRVdjal9BWmRiSzZEZXlpMXFxS3JhXzBvUzJNek1yYkFzTFIyT2NMamE5RkU2eU\u2026",
+      "air_date": "2026-11-17T10:30:00+00:00"
+    },
+    {
+      "episode_number": 71,
+      "title": "Daily Brief \u2014 2026-11-18",
+      "summary": "1010 items from your feeds, grouped into 582 stories. Rubio says there\u2019s \u2018zero\u2019 information that US outages are linked or caused by a malign actor \u2014 23 outlets \u00b7 Fox Businesshttps://news.google.com/rss/articles/CBMi0AFBVV95cUxQU2pGX3NOLWNTcnRYRmJ5dVl0Vnc4eUM4S2ZJVGtwaW0yUE9Kc1FSX\u2026",
+      "air_date": "2026-11-18T10:30:00+00:00"
+    },
+    {
+      "episode_number": 72,
+      "title": "Daily Brief \u2014 2026-11-20",
+      "summary": "1019 items from your feeds, grouped into 611 stories. Apple Working on Own AI Agent to Rival OpenAI and Anthropic Bloomberg.com \u2014 19 outlets \u00b7 The Tech Buzzhttps://news.google.com/rss/articles/CBMihAFBVV95cUxNU2VIYjc3YWpILXpqWXAybmJYTDB1QUQtcEJrbFk1aGxfUnlVNFB3ZVRYODlBN2dpdmp6V20\u2026",
+      "air_date": "2026-11-20T10:30:00+00:00"
+    },
+    {
+      "episode_number": 73,
+      "title": "Daily Brief \u2014 2026-11-21",
+      "summary": "989 items from your feeds, grouped into 552 stories. Anthropic Mathematician Claims He\u2019s Solved the Riemann Hypothesis Using Claude Futurism \u2014 69 outlets \u00b7 Cointribunehttps://news.google.com/rss/articles/CBMijgFBVV95cUxPNkY2RzlUdGJNdy1uWnpUaEJaRi11TWgtZkpVLUpYLVM4cjItZFN3LWJPZWtn\u2026",
+      "air_date": "2026-11-21T10:30:00+00:00"
+    },
+    {
+      "episode_number": 74,
+      "title": "Weekly Recap \u2014 2026-11-22",
+      "summary": "5048 items from your feeds, grouped into 2147 stories. Anthropic to debut on Wall Street with a $1.5 trillion valuation in the biggest IPO of all time \u2014 118 outlets \u00b7 NYThttps://www.nytimes.com/2026/11/20/business/dealbook/anthropicipoairally.html \u00b7 Reutershttps://news.google.com\u2026",
+      "air_date": "2026-11-22T10:30:00+00:00"
+    },
+    {
+      "episode_number": 75,
+      "title": "Daily Brief \u2014 2026-11-23",
+      "summary": "921 items from your feeds, grouped into 537 stories. ICE Officers Arrest 2 Passengers Boarding a Flight at Seattle Airport The New York Times \u2014 12 outlets \u00b7 KOMOhttps://news.google.com/rss/articles/CBMi4gJBVV95cUxQNlNhZlkwU0x3a1o3TzhrLWJldFczb3l6WEdEZmxGWGdPWkNjODF1c2UxdHpRSllUMm\u2026",
+      "air_date": "2026-11-23T10:30:00+00:00"
+    },
+    {
+      "episode_number": 76,
+      "title": "Daily Brief \u2014 2026-11-24",
+      "summary": "945 items from your feeds, grouped into 541 stories. Virginia, Oregon sue Musk\u2019s SpaceX over Grok AI\u2019s creation of child sexual abuse images Internazionale \u2014 66 outlets \u00b7 Mezhahttps://news.google.com/rss/articles/CBMiogFBVV95cUxNVHluVldwcHFmVFNzRkRPTzBJS0J2emFOdlBLU1luNHYySVB4Z2d\u2026",
+      "air_date": "2026-11-24T10:30:00+00:00"
+    },
+    {
+      "episode_number": 77,
+      "title": "Daily Brief \u2014 2026-11-25",
+      "summary": "861 items from your feeds, grouped into 547 stories. 2 Chainz Survives After His Cybertruck Gets Totaled In Horrific Car Crash iHeart \u2014 20 outlets \u00b7 Yahoohttps://news.google.com/rss/articles/CBMipgFBVV95cUxPQXRwVGk2VlBkRXFrYndIWUQ1MlNKOFM2RFhSU3hYRHM0blMtUW5CdGFHTTlPQVpvZGx1WG1Xc\u2026",
+      "air_date": "2026-11-25T10:30:00+00:00"
+    },
+    {
+      "episode_number": 78,
+      "title": "Daily Brief \u2014 2026-11-26",
+      "summary": "913 items from your feeds, grouped into 531 stories. Anthropic lets you install Claude \u2018artifacts\u2019 as Mac apps Computerworld \u2014 15 outlets \u00b7 Six Colorshttps://sixcolors.com/link/2026/11/claudenowletsyouvibecodehtmlmacapps/ \u00b7 MacStorieshttps://www.macstories.net/stories/acloserlook\u2026",
+      "air_date": "2026-11-26T10:30:00+00:00"
+    },
+    {
+      "episode_number": 79,
+      "title": "Daily Brief \u2014 2026-11-27",
+      "summary": "587 items from your feeds, grouped into 378 stories. Trump calls GDP figures 'fake' and demands an investigation of Commerce Department PBS \u2014 11 outlets \u00b7 Forbeshttps://news.google.com/rss/articles/CBMiwwFBVV95cUxOLUlBNncwU09sMG40eEpQN2VlalpPdjdYbFVUc2g4aHdwNDBJQ21tWFJBOFRzX3hTQ3\u2026",
+      "air_date": "2026-11-27T10:30:00+00:00"
+    },
+    {
+      "episode_number": 80,
+      "title": "Daily Brief \u2014 2026-11-28",
+      "summary": "576 items from your feeds, grouped into 407 stories. Siri AI usage limits reportedly start at 20 tokens a day Yahoo Tech \u2014 8 outlets \u00b7 AndroidPurehttps://news.google.com/rss/articles/CBMiZkFVX3lxTE9nLU5GTFRnazdCdHpGWmVfb1Q4ZEFCaUIzSGhSdTZtRC15NkQ1NElKMkppaHlCamV6UHVKTElEUnFJQmpaU\u2026",
+      "air_date": "2026-11-28T10:30:00+00:00"
+    },
+    {
+      "episode_number": 81,
+      "title": "Weekly Recap \u2014 2026-11-29",
+      "summary": "4519 items from your feeds, grouped into 1914 stories. Meta launches Muse in UK \u2013 the AI agent that can do your Christmas shopping The Guardian \u2014 123 outlets \u00b7 The Futurum Grouphttps://news.google.com/rss/articles/CBMilAFBVV95cUxObHc1ZUtFbVpqYlhjdEtLM0kwZVVib2trQ2tueUc3czA1ZnVBT0\u2026",
+      "air_date": "2026-11-29T10:30:00+00:00"
+    },
+    {
+      "episode_number": 82,
+      "title": "Daily Brief \u2014 2026-11-30",
+      "summary": "805 items from your feeds, grouped into 477 stories. Israel's Netanyahu and Eisenkot end unity government talks without agreement NPR \u2014 14 outlets \u00b7 NPRhttps://news.google.com/rss/articles/CBMipwFBVV95cUxNaG5YaUdfdElHQ2VTSy15WENNZGIwRmp1blhLZHQtaHRHTkdkY2NuNENvbWFLWXJfd3J0aXBfMjR\u2026",
+      "air_date": "2026-11-30T10:30:00+00:00"
+    },
+    {
+      "episode_number": 83,
+      "title": "Daily Brief \u2014 2026-12-01",
+      "summary": "1151 items from your feeds, grouped into 556 stories. Apple partners with news publishers to sharpen Siri AI answers Crypto Briefing \u2014 103 outlets \u00b7 eWeekhttps://news.google.com/rss/articles/CBMib0FVX3lxTE9IM2cyM2thTHZRaFVZUDc3MzQwRVlad3QzcGxoS2JUSFJzR012VF9IRV95UkozV2pMU000SkJkd\u2026",
+      "air_date": "2026-12-01T10:30:00+00:00"
+    },
+    {
+      "episode_number": 84,
+      "title": "Daily Brief \u2014 2026-12-02",
+      "summary": "1130 items from your feeds, grouped into 591 stories. NVIDIA unveils Nemotron 4 open models for coding and agents NewsBytes \u2014 45 outlets \u00b7 Pasquale Pillitterihttps://news.google.com/rss/articles/CBMilwFBVV95cUxOZGJ2aFNBLXg3NFhnZWlXMHMtcXFxcGVmSFFpOElvbUlkTDJPSFN1U3h2amVyR3Q0WGtkM\u2026",
+      "air_date": "2026-12-02T10:30:00+00:00"
+    },
+    {
+      "episode_number": 85,
+      "title": "Daily Brief \u2014 2026-12-03",
+      "summary": "1077 items from your feeds, grouped into 579 stories. OpenAI Dots Agent Expands to ChatGPT Plus Subscribers The Cryptonomist \u2014 28 outlets \u00b7 ContentGriphttps://news.google.com/rss/articles/CBMiaEFVX3lxTFByRk85S3JsVnl3cUVMdWdrQlBoTnJMQVNoVlFiM3BBMnhkU3pzZ3JOX2NhX19GdXVxdG0yOFM0bXdk\u2026",
+      "air_date": "2026-12-03T10:30:00+00:00"
+    },
+    {
+      "episode_number": 86,
+      "title": "Daily Brief \u2014 2026-12-04",
+      "summary": "1029 items from your feeds, grouped into 586 stories. Meta Starts Selling $299 Muse Charm AI Device US News Money \u2014 28 outlets \u00b7 Yahoo Financehttps://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1ctSUhBLWJXWlN3STd3RWNPSGd0a1F1bkg5aEpFVGJaVTE5UzR2M2licmNsdTFMMGRmU0dqY1VfSVNDaFpET\u2026",
+      "air_date": "2026-12-04T10:30:00+00:00"
+    },
+    {
+      "episode_number": 87,
+      "title": "Daily Brief \u2014 2026-12-05",
+      "summary": "935 items from your feeds, grouped into 571 stories. Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say The New York Times \u2014 12 outlets \u00b7 DW.comhttps://news.google.com/rss/articles/CBMingFBVV95cUxNMDk5S19QVjlZTzZuX3JreGVjajdKclc3UDZVb0pPLWt1LWF6UnVkR2E3MzJqTjNhW\u2026",
+      "air_date": "2026-12-05T10:30:00+00:00"
+    },
+    {
+      "episode_number": 88,
+      "title": "Weekly Recap \u2014 2026-12-06",
+      "summary": "5175 items from your feeds, grouped into 2112 stories. Apple partners with news publishers to improve Siri AI responses RouteNote \u2014 129 outlets \u00b7 Korbenhttps://news.google.com/rss/articles/CBMiYEFVX3lxTFBzSFN2QU1FUFM5eDZjSVZRb1paaW80T1JWdm5XTjU5SjE3NU5KLUVMc0YzRVprWkN1MUowMUx4Z1V\u2026",
+      "air_date": "2026-12-06T10:30:00+00:00"
+    },
+    {
+      "episode_number": 89,
+      "title": "Daily Brief \u2014 2026-12-07",
+      "summary": "827 items from your feeds, grouped into 526 stories. Gadi Eisenkot Says He Is Ready to Form New Government in Israel The New York Times \u2014 15 outlets \u00b7 Axioshttps://news.google.com/rss/articles/CBMifkFVX3lxTE5JZklCUnFmSE5sTklCSTA0Vk1DQU9EMy0zZEZ0bWlySUxEc0F3djFSc2U3MjMweWVRdjlpenB\u2026",
+      "air_date": "2026-12-07T10:30:00+00:00"
+    },
+    {
+      "episode_number": 90,
+      "title": "Daily Brief \u2014 2026-12-08",
+      "summary": "919 items from your feeds, grouped into 561 stories. NASA reveals breathtaking first images from Roman Space Telescope Al Jazeera \u2014 12 outlets \u00b7 BBC Newshttps://www.bbc.co.uk/news/articles/cq782zn2p104o?atmedium=RSS&atcampaign=rss \u00b7 Ars Technicahttps://news.google.com/rss/article\u2026",
+      "air_date": "2026-12-08T10:30:00+00:00"
+    },
+    {
+      "episode_number": 91,
+      "title": "Daily Brief \u2014 2026-12-09",
+      "summary": "935 items from your feeds, grouped into 573 stories. Regulators Probe Privacy Implications of Apple Watch's Siri AI Recaps PCMag Australia \u2014 14 outlets \u00b7 Yahoo Techhttps://news.google.com/rss/articles/CBMingFBVV95cUxQTnFQdUFiVTE4OEwzYkxVWndTRjdaUzRZVFRkeFFJQ2JUV3E5ZlNlbWVkQTBBNWQ\u2026",
+      "air_date": "2026-12-09T10:30:00+00:00"
+    },
+    {
+      "episode_number": 92,
+      "title": "Daily Brief \u2014 2026-12-10",
+      "summary": "943 items from your feeds, grouped into 600 stories. Rivian\u2019s PointtoPoint autonomy is shockingly close to Tesla FSD \u2014 14 outlets \u00b7 The Vergehttps://news.google.com/rss/articles/CBMikwFBVV95cUxOU3ZxLTAzbmh3SGZxcDJLaFNRMTh6eE5FdnphdGV6aUtWazhqNE8wbnBrd3lPOWN1SGVFNkNYVC01QnZBUUREWW\u2026",
+      "air_date": "2026-12-10T10:30:00+00:00"
+    },
+    {
+      "episode_number": 93,
+      "title": "Daily Brief \u2014 2026-12-12",
+      "summary": "838 items from your feeds, grouped into 505 stories. Meta Muse AI agent tops App Store charts across the EU KarloBag.eu \u2014 19 outlets \u00b7 www.trendingtopics.euhttps://news.google.com/rss/articles/CBMiakFVX3lxTE1EUEc2RmFQS24yVUNycW1MSjA3WC1zS2MycGxXZzZuTFd2MUw3LVl6TWRVLVQ3NFFveHdUd2p\u2026",
+      "air_date": "2026-12-12T10:30:00+00:00"
+    },
+    {
+      "episode_number": 94,
+      "title": "Weekly Recap \u2014 2026-12-13",
+      "summary": "4735 items from your feeds, grouped into 2034 stories. Claude Duet: Anthropic's AI agent launches in 150+ countries KarloBag.eu \u2014 175 outlets \u00b7 PBShttps://news.google.com/rss/articles/CBMixAFBVV95cUxQMnAza1JaV3NXeFBqY2o4UEgycGhadFdyMHNPajRBNmpZR0lDcTEtbmVBTGtMY29rLW9BOTcwdF9lNmM0\u2026",
+      "air_date": "2026-12-13T10:30:00+00:00"
+    },
+    {
+      "episode_number": 95,
+      "title": "Daily Brief \u2014 2026-12-14",
+      "summary": "881 items from your feeds, grouped into 486 stories. Trump\u2019s Florida G20 summit will have a MaraLago dinner party but some missing leaders \u2014 15 outlets \u00b7 Reutershttps://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aND\u2026",
+      "air_date": "2026-12-14T10:30:00+00:00"
+    },
+    {
+      "episode_number": 96,
+      "title": "Daily Brief \u2014 2026-12-15",
+      "summary": "928 items from your feeds, grouped into 525 stories. Anthropic launches Claude reseller program in Korea and Japan Chosunbiz \u2014 14 outlets \u00b7 Japan Wire by Kyodo Newshttps://news.google.com/rss/articles/CBMiWkFVX3lxTE0wR2JSZmlEVFZQSXZoVmFVS0g2R0UzWXFWamtNNFlVZ2E5aGFDSW1nVHc4Qk5ObEp\u2026",
+      "air_date": "2026-12-15T10:30:00+00:00"
+    },
+    {
+      "episode_number": 97,
+      "title": "Daily Brief \u2014 2026-12-16",
+      "summary": "1082 items from your feeds, grouped into 602 stories. Tesla Wins EU Approval for Assisted Driving Rollout WSJ \u2014 45 outlets \u00b7 FinanceFeedshttps://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEsxR0IxZ3NuZUxpQk9wVEtfNllGeWhZWE1uUTgzNWhFNUFtVVpha2pkLWs1LU1NNDRCMGNFTFZsSEcydk11Mjh0RD\u2026",
+      "air_date": "2026-12-16T10:30:00+00:00"
+    },
+    {
+      "episode_number": 98,
+      "title": "Daily Brief \u2014 2026-12-17",
+      "summary": "1037 items from your feeds, grouped into 615 stories. Vision Pro pickup is unavailable at 99% of US Apple stores 9to5Mac \u2014 53 outlets \u00b7 TechCrunchhttps://news.google.com/rss/articles/CBMipAFBVV95cUxPUjZxMUFid18yZGQ4RFZBcmNHUVR2TFU2eVVwbTQzRXdlRWQwUjlLYUxyWmZWMzFMQ1duSEJEZ1lUZDUtN\u2026",
+      "air_date": "2026-12-17T10:30:00+00:00"
+    },
+    {
+      "episode_number": 99,
+      "title": "Daily Brief \u2014 2026-12-18",
+      "summary": "1065 items from your feeds, grouped into 612 stories. Anthropic Conjectures: $100 million to test Claude\u2019s biology ideas \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629 \u2014 37 outlets \u00b7 NYThttps://www.nytimes.com/2026/12/17/science/anthropicconjecturesbiologyai.html \u00b7 The New York Timeshttps://news.google.co\u2026",
+      "air_date": "2026-12-18T10:30:00+00:00"
+    },
+    {
+      "episode_number": 100,
+      "title": "Daily Brief \u2014 2026-12-19",
+      "summary": "877 items from your feeds, grouped into 544 stories. Meta to Use Muse AI Chats for Facebook and Instagram Ads \u2014 28 outlets \u00b7 Forbes Indiahttps://news.google.com/rss/articles/CBMi7gFBVV95cUxObnc5S0d0cTljTXhyUHBEbE1HdWZaaV9LRGdMY1dPOFA0X01uakxXc2liWnhUZXFldXQ0WkgzeVhrekEzOFlCSld2eV\u2026",
+      "air_date": "2026-12-19T10:30:00+00:00"
+    },
+    {
+      "episode_number": 101,
+      "title": "Weekly Recap \u2014 2026-12-20",
+      "summary": "5135 items from your feeds, grouped into 2541 stories. Apple Vision Pro Is Available in Just 3 of 269 U.S. Stores for Pickup Gadget Review \u2014 75 outlets \u00b7 Yahoo Financehttps://finance.yahoo.com/technology/article/thismightbeyourlastchancetobuyavisionprooneofapplesbiggestflops19455\u2026",
+      "air_date": "2026-12-20T10:30:00+00:00"
+    },
+    {
+      "episode_number": 102,
+      "title": "Daily Brief \u2014 2026-12-21",
+      "summary": "957 items from your feeds, grouped into 544 stories. Anthropic Blocks Pretraining Research on Claude Models Meteora Web \u2014 27 outlets \u00b7 Verdicthttps://news.google.com/rss/articles/CBMid0FVX3lxTE5BTVpfR3A5SHd4dHl6c0Ixd3NPQ3ozRnRqTWVBQTVPNG9hcUdCZUVkSTRYUWhkWDJpNjdHVENLNVQ2RTE4dHV0U\u2026",
+      "air_date": "2026-12-21T10:30:00+00:00"
+    },
+    {
+      "episode_number": 103,
+      "title": "Daily Brief \u2014 2026-12-22",
+      "summary": "1089 items from your feeds, grouped into 630 stories. Meta launches Muse Network so AI agents can make plans 9to5Mac \u2014 40 outlets \u00b7 Meteora Webhttps://news.google.com/rss/articles/CBMiigFBVV95cUxOMkZQZTdUM2xVMzNmOE0yVHVPdXE5am1TSmVSWGQtWVdPOHphblEwSXpld3RwMTQ0OGZEX05hTHp1M3BWWmpx\u2026",
+      "air_date": "2026-12-22T10:30:00+00:00"
+    },
+    {
+      "episode_number": 104,
+      "title": "Daily Brief \u2014 2026-12-23",
+      "summary": "922 items from your feeds, grouped into 567 stories. Ukraine claims first successful FP7 ballistic missile strike Reuters \u2014 11 outlets \u00b7 BBC Newshttps://www.bbc.co.uk/news/videos/c9lyylzgen4xo?atmedium=RSS&atcampaign=rss \u00b7 The Guardianhttps://news.google.com/rss/articles/CBMi6wFB\u2026",
+      "air_date": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "episode_number": 105,
+      "title": "Daily Brief \u2014 2026-12-24",
+      "summary": "830 items from your feeds, grouped into 542 stories. Tesla\u2019s First Private Cybercab Is Set to Deliver Itself Today Tesla North \u2014 10 outlets \u00b7 Yahoo Financehttps://stocktwits.com/newsarticles/markets/equity/cybercabarrivesonitsownteslabeginspersonaldeliveriesofsteeringwheellessveh\u2026",
+      "air_date": "2026-12-24T10:30:00+00:00"
+    },
+    {
+      "episode_number": 106,
+      "title": "Daily Brief \u2014 2026-12-25",
+      "summary": "613 items from your feeds, grouped into 395 stories. Meta ordered to halt sales of smart glasses in the Netherlands Reuters \u2014 13 outlets \u00b7 PBShttps://news.google.com/rss/articles/CBMizAFBVV95cUxPVGhncU40RWtxUHV2RzNCOC0zdFd4VHBuengtUFNYMi12MnhNM3BuZkl1RF83eTZLMEN3UUxVUHNrTzA4RlhTX\u2026",
+      "air_date": "2026-12-25T10:30:00+00:00"
+    },
+    {
+      "episode_number": 107,
+      "title": "Daily Brief \u2014 2026-12-26",
+      "summary": "357 items from your feeds, grouped into 238 stories. Russia hits Kyiv with missiles after Christmas truce ends \u2014 10 outlets \u00b7 NPR Newshttps://www.npr.org/2026/12/26/gs1161161/russiahitskyivwithmissilesafterchristmastruceends \u00b7 WTOPhttps://wtop.com/world/2026/12/russiahitskyivwith\u2026",
+      "air_date": "2026-12-26T10:30:00+00:00"
+    }
+  ]
+}

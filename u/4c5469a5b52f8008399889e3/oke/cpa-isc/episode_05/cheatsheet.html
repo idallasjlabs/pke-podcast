@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Infrastructure: Hardware, Software, and Cloud Computing — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<h1>Episode 5 Cheat Sheet: IT Infrastructure — Hardware, Software, and Cloud Computing</h1>
+<h2>The Software Stack — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Layer</th>
+  <th>Role</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Operating System (OS)</td>
+  <td>Manages hardware resources; platform for other software</td>
+  <td><strong>Manages</strong></td>
+</tr>
+<tr>
+  <td>Middleware</td>
+  <td>Connects/enables communication between applications</td>
+  <td><strong>Connects</strong></td>
+</tr>
+<tr>
+  <td>Application Software</td>
+  <td>What the end user directly interacts with</td>
+  <td><strong>Uses</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> Bottom to top — &quot;Hardware Owns Machines Aggressively&quot; → <strong>H</strong>ardware, <strong>O</strong>S, <strong>M</strong>iddleware, <strong>A</strong>pplication. If a question says &quot;connects&quot; or &quot;translates between systems,&quot; it's Middleware — not the OS.</p>
+</blockquote>
+<h2>On-Premises Hardware Components</h2>
+<table>
+<thead>
+<tr>
+  <th>Component</th>
+  <th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Servers</td>
+  <td>Application, database, web, file servers</td>
+</tr>
+<tr>
+  <td>Storage</td>
+  <td>Disk arrays, Storage Area Network (SAN), Network-Attached Storage (NAS)</td>
+</tr>
+<tr>
+  <td>Networking equipment</td>
+  <td>Routers, switches</td>
+</tr>
+<tr>
+  <td>Redundancy</td>
+  <td>RAID (Redundant Array of Independent Disks)</td>
+</tr>
+</tbody>
+</table>
+<h2>Quick Reference</h2>
+<h3>On-Premises vs. Cloud — Who Owns What?</h3>
+<table>
+<thead>
+<tr>
+  <th>Responsibility</th>
+  <th>On-Premises</th>
+  <th>Cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Physical hardware &amp; data center</td>
+  <td>Organization</td>
+  <td>Provider</td>
+</tr>
+<tr>
+  <td>Cost model</td>
+  <td>CapEx (upfront)</td>
+  <td>OpEx (subscription/usage)</td>
+</tr>
+<tr>
+  <td>Scaling</td>
+  <td>Manual, capacity-limited</td>
+  <td>On-demand</td>
+</tr>
+<tr>
+  <td>Access management</td>
+  <td>Organization</td>
+  <td>Organization (still!)</td>
+</tr>
+<tr>
+  <td>Data retention/governance policy</td>
+  <td>Organization</td>
+  <td>Organization (still!)</td>
+</tr>
+</tbody>
+</table>
+<h3>Virtualization Building Blocks</h3>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Virtualization</td>
+  <td>Creates a software-based version of a computing resource (e.g., a server)</td>
+</tr>
+<tr>
+  <td>Hypervisor</td>
+  <td>Software that creates/manages virtual machines, allocating physical resources</td>
+</tr>
+<tr>
+  <td>Type 1 Hypervisor</td>
+  <td>Runs directly on hardware (&quot;bare-metal&quot;) — data centers, cloud</td>
+</tr>
+<tr>
+  <td>Type 2 Hypervisor</td>
+  <td>Runs on top of a host OS — local development/testing</td>
+</tr>
+<tr>
+  <td>Virtual Machine (VM)</td>
+  <td>Software emulation of a computer, with its own OS and apps</td>
+</tr>
+</tbody>
+</table>
+<h3>IaaS/PaaS/SaaS Responsibility Preview (Full Detail in Episode 7)</h3>
+<table>
+<thead>
+<tr>
+  <th>Layer</th>
+  <th style="text-align:center">On-Premises</th>
+  <th style="text-align:center">IaaS</th>
+  <th style="text-align:center">PaaS</th>
+  <th style="text-align:center">SaaS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Application/data</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+<tr>
+  <td>Middleware/runtime</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+<tr>
+  <td>Operating system</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+<tr>
+  <td>Virtualization/hypervisor</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+<tr>
+  <td>Physical hardware/data center</td>
+  <td style="text-align:center">Customer</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+  <td style="text-align:center">Provider</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Software that connects two applications&quot; → OS</strong> → WRONG. That's middleware.</li>
+<li><strong>&quot;Cloud migration removes all client control responsibility&quot;</strong> → WRONG. Physical/infrastructure responsibility shifts, but access management and data governance remain the client's job.</li>
+<li><strong>&quot;One physical server = one workload&quot;</strong> → WRONG (post-virtualization). One physical server can host many independent VMs.</li>
+<li><strong>Type 1 and Type 2 hypervisors are interchangeable in context</strong> → WRONG. Type 1 = bare-metal/data center; Type 2 = runs atop a host OS.</li>
+<li><strong>RAID is a backup strategy</strong> → Misleading. RAID provides fault tolerance/redundancy across disks; it is not a substitute for backups (see Episode 8).</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>OS</td>
+  <td>Operating System</td>
+</tr>
+<tr>
+  <td>SAN</td>
+  <td>Storage Area Network</td>
+</tr>
+<tr>
+  <td>NAS</td>
+  <td>Network-Attached Storage</td>
+</tr>
+<tr>
+  <td>RAID</td>
+  <td>Redundant Array of Independent Disks</td>
+</tr>
+<tr>
+  <td>CapEx</td>
+  <td>Capital Expense</td>
+</tr>
+<tr>
+  <td>OpEx</td>
+  <td>Operating Expense</td>
+</tr>
+<tr>
+  <td>VM</td>
+  <td>Virtual Machine</td>
+</tr>
+<tr>
+  <td>IaaS</td>
+  <td>Infrastructure as a Service</td>
+</tr>
+<tr>
+  <td>PaaS</td>
+  <td>Platform as a Service</td>
+</tr>
+<tr>
+  <td>SaaS</td>
+  <td>Software as a Service</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.1 MCQ Focus Areas</h2>
+<ol>
+<li>Distinguish operating system, middleware, and application software layers</li>
+<li>Identify which control responsibilities shift to a cloud provider vs. stay with the client</li>
+<li>Apply virtualization concepts (hypervisors, VMs) to IT asset management scenarios</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

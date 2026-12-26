@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diffusion — The Engine Behind Every Phase Transformation</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<h1>Episode 6 Show Notes</h1>
+<h2>Diffusion — The Engine Behind Every Phase Transformation</h2>
+<p><strong>Series:</strong> The Transformation Files — MEMS 1063 Exam 2 Study Guide
+<strong>Chapter:</strong> 2 | <strong>Runtime:</strong> ~35 min | <strong>Date:</strong> 2026-03-24</p>
+<hr />
+<h2>Episode Summary</h2>
+<p>Every phase transformation in materials science — nucleation, growth, solidification, homogenization — is rate-limited by atomic diffusion. This episode builds the complete diffusion toolkit required for Exam 2: Fick's First and Second Laws, the error function solution for transient diffusion, the Arrhenius temperature dependence of diffusivity, three physical diffusion mechanisms, and full worked solutions to textbook problems 2.1, 2.2, and 2.6.</p>
+<hr />
+<h2>Core Equations</h2>
+<h3>Equation 1 — Fick's First Law (Steady-State)</h3>
+<p>$$J = -D \frac{dC}{dx}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>J</td>
+  <td>Diffusion flux</td>
+  <td>mol/m²·s or kg/m²·s</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Diffusivity (diffusion coefficient)</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>dC/dx</td>
+  <td>Concentration gradient</td>
+  <td>mol/m⁴</td>
+</tr>
+<tr>
+  <td>− sign</td>
+  <td>Flux flows DOWN the gradient (high → low C)</td>
+  <td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When to use:</strong> Composition profile is constant in time (steady state).</p>
+<hr />
+<h3>Equation 2 — Fick's Second Law (Transient)</h3>
+<p>$$\frac{\partial C}{\partial t} = D \frac{\partial^2 C}{\partial x^2}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>∂C/∂t</td>
+  <td>Time rate of change of concentration at fixed x</td>
+  <td>mol/m³·s</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Diffusivity (assumed concentration-independent)</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>∂²C/∂x²</td>
+  <td>Second spatial derivative of C (curvature of profile)</td>
+  <td>mol/m⁵</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When to use:</strong> Composition profile is evolving with time (transient / non-steady-state).</p>
+<hr />
+<h3>Equation 3 — Semi-Infinite Solid Solution (constant surface concentration)</h3>
+<p>$$\frac{C(x,t) - C_0}{C_s - C_0} = 1 - \text{erf}!\left(\frac{x}{2\sqrt{Dt}}\right)$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C(x,t)</td>
+  <td>Concentration at depth x after time t</td>
+  <td>wt% or mol/m³</td>
+</tr>
+<tr>
+  <td>C₀</td>
+  <td>Initial bulk concentration</td>
+  <td>wt%</td>
+</tr>
+<tr>
+  <td>Cₛ</td>
+  <td>Surface concentration (held constant)</td>
+  <td>wt%</td>
+</tr>
+<tr>
+  <td>x</td>
+  <td>Depth from surface</td>
+  <td>m</td>
+</tr>
+<tr>
+  <td>t</td>
+  <td>Time</td>
+  <td>s</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Diffusivity at temperature T</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>2√(Dt)</td>
+  <td>Diffusion length — characteristic penetration distance</td>
+  <td>m</td>
+</tr>
+<tr>
+  <td>erf</td>
+  <td>Error function (tabulated)</td>
+  <td>dimensionless</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key erf values:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>z</th>
+  <th>erf(z)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>0</td>
+  <td>0</td>
+</tr>
+<tr>
+  <td>0.25</td>
+  <td>0.276</td>
+</tr>
+<tr>
+  <td>0.50</td>
+  <td>0.520</td>
+</tr>
+<tr>
+  <td>0.75</td>
+  <td>0.711</td>
+</tr>
+<tr>
+  <td>1.00</td>
+  <td>0.843</td>
+</tr>
+<tr>
+  <td>1.25</td>
+  <td>0.923</td>
+</tr>
+<tr>
+  <td>1.50</td>
+  <td>0.966</td>
+</tr>
+<tr>
+  <td>2.00</td>
+  <td>0.995</td>
+</tr>
+<tr>
+  <td>∞</td>
+  <td>1.000</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Equation 4 — Arrhenius Equation for D</h3>
+<p>$$D = D_0 \exp!\left(\frac{-Q}{RT}\right)$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>D₀</td>
+  <td>Pre-exponential factor</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>Q</td>
+  <td>Activation energy for diffusion</td>
+  <td>J/mol (or kJ/mol)</td>
+</tr>
+<tr>
+  <td>R</td>
+  <td>Universal gas constant = 8.314</td>
+  <td>J/mol·K</td>
+</tr>
+<tr>
+  <td>T</td>
+  <td>Absolute temperature</td>
+  <td>K (never °C)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Linearized form (Arrhenius plot):</strong></p>
+<p>$$\ln D = \ln D_0 - \frac{Q}{R} \cdot \frac{1}{T}$$</p>
+<p>Plot ln(D) vs. 1/T → straight line with slope = −Q/R, intercept = ln(D₀)</p>
+<hr />
+<h3>Equation 5 — Activation Energy from Two D Measurements</h3>
+<p>$$Q = \frac{-R \cdot \ln(D_1/D_2)}{1/T_1 - 1/T_2}$$</p>
+<p><strong>Derivation:</strong> Write Arrhenius for T₁ and T₂, subtract to eliminate ln(D₀), rearrange.</p>
+<hr />
+<h3>Equation 6 — Homogenization Time (Problem 2.6 type)</h3>
+<p>$$t_{\text{hom}} \approx \frac{(\lambda/2)^2}{\pi^2 D_S}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>λ</td>
+  <td>Secondary dendrite arm spacing</td>
+  <td>m</td>
+</tr>
+<tr>
+  <td>λ/2</td>
+  <td>Half-spacing — diffusion distance required</td>
+  <td>m</td>
+</tr>
+<tr>
+  <td>D_S</td>
+  <td>Solid-state diffusivity at homogenization temperature</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>π² ≈ 9.87</td>
+  <td>From Fourier analysis of composition wave</td>
+  <td>—</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Reference Diffusivity Data (D₀ and Q)</h2>
+<table>
+<thead>
+<tr>
+  <th>System</th>
+  <th>Mechanism</th>
+  <th>D₀ (m²/s)</th>
+  <th>Q (kJ/mol)</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C in γ-Fe (austenite)</td>
+  <td>Interstitial</td>
+  <td>2.0 × 10⁻⁵</td>
+  <td>142</td>
+  <td>Carburization basis</td>
+</tr>
+<tr>
+  <td>Fe self-diffusion in γ-Fe</td>
+  <td>Vacancy</td>
+  <td>4.9 × 10⁻⁵</td>
+  <td>284</td>
+  <td>Sintering, grain growth</td>
+</tr>
+<tr>
+  <td>Cu in Al</td>
+  <td>Vacancy</td>
+  <td>6.5 × 10⁻⁵</td>
+  <td>136</td>
+  <td>Age hardening basis</td>
+</tr>
+<tr>
+  <td>Al self-diffusion</td>
+  <td>Vacancy</td>
+  <td>1.7 × 10⁻⁴</td>
+  <td>142</td>
+  <td>Recovery, recrystallization</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Diffusion Mechanism Comparison</h2>
+<table>
+<thead>
+<tr>
+  <th>Mechanism</th>
+  <th>Diffusing Species</th>
+  <th>Activation Energy Q</th>
+  <th>Speed</th>
+  <th>Requires Vacancy?</th>
+  <th>Key Temp. Range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Vacancy (substitutional)</td>
+  <td>Metal atoms in metal host (Cu in Al, Fe in Fe)</td>
+  <td>High (100–300 kJ/mol)</td>
+  <td>Slow</td>
+  <td>Yes</td>
+  <td>High T (&gt;0.5 Tm)</td>
+</tr>
+<tr>
+  <td>Interstitial</td>
+  <td>C, N, H in metal</td>
+  <td>Low (~23–142 kJ/mol)</td>
+  <td>Fast</td>
+  <td>No</td>
+  <td>Moderate T</td>
+</tr>
+<tr>
+  <td>Grain boundary</td>
+  <td>Any species along GB</td>
+  <td>Very low (&lt; bulk Q)</td>
+  <td>Very fast</td>
+  <td>No</td>
+  <td>Low to moderate T</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Worked Problem Solutions</h2>
+<h3>Problem 2.1 — Carburization at 950°C, 4 Hours, 1 mm Depth</h3>
+<p><strong>Given:</strong> C₀ = 0.2 wt%, Cₛ = 1.0 wt%, T = 950°C = 1223 K, t = 4 h = 14,400 s, x = 1 mm = 0.001 m</p>
+<p><strong>Step 1 — Calculate D(950°C):</strong></p>
+<ul>
+<li>Exponent = −142,000 / (8.314 × 1223) = −142,000 / 10,168 = −13.96</li>
+<li>D = 2.0 × 10⁻⁵ × e^(−13.96) = 2.0 × 10⁻⁵ × 8.6 × 10⁻⁷ = <strong>1.72 × 10⁻¹¹ m²/s</strong></li>
+</ul>
+<p><strong>Step 2 — Calculate Dt:</strong></p>
+<ul>
+<li>Dt = 1.72 × 10⁻¹¹ × 14,400 = <strong>2.47 × 10⁻⁷ m²</strong></li>
+</ul>
+<p><strong>Step 3 — Calculate diffusion length:</strong></p>
+<ul>
+<li>√(Dt) = √(2.47 × 10⁻⁷) = 4.97 × 10⁻⁴ m</li>
+<li>2√(Dt) = <strong>9.94 × 10⁻⁴ m ≈ 0.994 mm</strong></li>
+</ul>
+<p><strong>Step 4 — Argument of erf:</strong></p>
+<ul>
+<li>z = x / 2√(Dt) = 0.001 / 0.000994 = <strong>1.006</strong></li>
+</ul>
+<p><strong>Step 5 — Look up erf(1.006):</strong></p>
+<ul>
+<li>erf(1.0) = 0.843; interpolate → erf(1.006) ≈ <strong>0.847</strong></li>
+</ul>
+<p><strong>Step 6 — Calculate C:</strong></p>
+<ul>
+<li>(C − 0.2) / (1.0 − 0.2) = 1 − 0.847 = 0.153</li>
+<li>C − 0.2 = 0.153 × 0.8 = 0.122</li>
+<li><strong>C = 0.322 wt% C</strong> ✓</li>
+</ul>
+<hr />
+<h3>Problem 2.2 — Activation Energy from Two D Values</h3>
+<p><strong>Given:</strong> D₁ = 5.9 × 10⁻¹² m²/s at T₁ = 900°C = 1173 K; D₂ = 2.3 × 10⁻¹¹ m²/s at T₂ = 1000°C = 1273 K</p>
+<p><strong>Step 1 — ln(D₁/D₂):</strong></p>
+<ul>
+<li>D₁/D₂ = 5.9 × 10⁻¹² / 2.3 × 10⁻¹¹ = 0.2565</li>
+<li>ln(0.2565) = <strong>−1.360</strong></li>
+</ul>
+<p><strong>Step 2 — 1/T₁ − 1/T₂:</strong></p>
+<ul>
+<li>1/1173 = 8.525 × 10⁻⁴ K⁻¹</li>
+<li>1/1273 = 7.855 × 10⁻⁴ K⁻¹</li>
+<li>Difference = <strong>6.70 × 10⁻⁵ K⁻¹</strong></li>
+</ul>
+<p><strong>Step 3 — Solve for Q:</strong></p>
+<ul>
+<li>Q = −R × (−1.360) / (6.70 × 10⁻⁵)</li>
+<li>Q = 8.314 × 1.360 / 6.70 × 10⁻⁵</li>
+<li>Q = 11.31 / 6.70 × 10⁻⁵</li>
+<li><strong>Q = 168,800 J/mol ≈ 169 kJ/mol</strong> ✓</li>
+</ul>
+<hr />
+<h3>Problem 2.6 — Homogenization of Al-4Cu, λ = 100 μm at 500°C</h3>
+<p><strong>Given:</strong> λ = 100 μm = 10⁻⁴ m, T = 500°C = 773 K, D₀ = 6.5 × 10⁻⁵ m²/s, Q = 136 kJ/mol</p>
+<p><strong>Step 1 — Calculate D_S at 500°C:</strong></p>
+<ul>
+<li>Exponent = −136,000 / (8.314 × 773) = −136,000 / 6,427 = −21.16</li>
+<li>e^(−21.16) ≈ 6.4 × 10⁻¹⁰</li>
+<li>D_S = 6.5 × 10⁻⁵ × 6.4 × 10⁻¹⁰ = <strong>4.16 × 10⁻¹⁴ m²/s</strong></li>
+</ul>
+<p><strong>Step 2 — Apply homogenization formula:</strong></p>
+<ul>
+<li>(λ/2)² = (5 × 10⁻⁵)² = 2.5 × 10⁻⁹ m²</li>
+<li>π² × D_S = 9.87 × 4.16 × 10⁻¹⁴ = 4.11 × 10⁻¹³ m²/s</li>
+<li>t_hom = 2.5 × 10⁻⁹ / 4.11 × 10⁻¹³ = <strong>6,080 s ≈ 101 min</strong></li>
+</ul>
+<p><strong>Answer: ~100 minutes (theoretical); industry uses 8–24 h for full homogenization + margin</strong> ✓</p>
+<hr />
+<h2>Connections to Previous Episodes</h2>
+<table>
+<thead>
+<tr>
+  <th>Episode</th>
+  <th>Topic</th>
+  <th>Diffusion Connection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Ep 3 — Scheil</td>
+  <td>D_S = 0 assumption</td>
+  <td>D_L / D_S ≈ 10⁸ at melting point — assumption quantitatively justified</td>
+</tr>
+<tr>
+  <td>Ep 4 — Constitutional Supercooling</td>
+  <td>δ = D_L / v</td>
+  <td>Liquid diffusivity D_L determines boundary layer thickness</td>
+</tr>
+<tr>
+  <td>Ep 5 — Eutectic Solidification</td>
+  <td>Lamellar spacing</td>
+  <td>Eutectic spacing set by diffusion length during cooperative growth</td>
+</tr>
+<tr>
+  <td>Ep 7 (next) — Precipitation</td>
+  <td>Nucleation and growth</td>
+  <td>Precipitate growth rate ∝ D; TTT diagrams shaped by Arrhenius D(T)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Key Terms Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Diffusion flux J</td>
+  <td>Moles of atoms crossing 1 m² per second</td>
+</tr>
+<tr>
+  <td>Diffusivity D</td>
+  <td>Mobility of diffusing species; m²/s; Arrhenius T-dependent</td>
+</tr>
+<tr>
+  <td>Concentration gradient dC/dx</td>
+  <td>Spatial rate of composition change; driving force for diffusion</td>
+</tr>
+<tr>
+  <td>Fick's First Law</td>
+  <td>J = −D × dC/dx; steady-state only</td>
+</tr>
+<tr>
+  <td>Fick's Second Law</td>
+  <td>∂C/∂t = D × ∂²C/∂x²; transient diffusion</td>
+</tr>
+<tr>
+  <td>Error function erf(z)</td>
+  <td>Tabulated function describing diffusion front shape</td>
+</tr>
+<tr>
+  <td>Diffusion length</td>
+  <td>2√(Dt); characteristic depth of diffusion in time t</td>
+</tr>
+<tr>
+  <td>Arrhenius equation</td>
+  <td>D = D₀ exp(−Q/RT)</td>
+</tr>
+<tr>
+  <td>Activation energy Q</td>
+  <td>Energy barrier for atomic jump; J/mol</td>
+</tr>
+<tr>
+  <td>Pre-exponential D₀</td>
+  <td>Jump frequency × geometry; m²/s</td>
+</tr>
+<tr>
+  <td>Vacancy diffusion</td>
+  <td>Substitutional atom swaps with vacancy; slower, higher Q</td>
+</tr>
+<tr>
+  <td>Interstitial diffusion</td>
+  <td>Small atom hops between interstitial sites; faster, lower Q</td>
+</tr>
+<tr>
+  <td>Grain boundary diffusion</td>
+  <td>Enhanced diffusion along GB; D_gb &gt;&gt; D_bulk</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Exam Strategy Notes</h2>
+<ol>
+<li><strong>Always convert to Kelvin</strong> before computing D(T). T[K] = T[°C] + 273.</li>
+<li><strong>Always convert x to meters</strong> and t to seconds before plugging into the erf solution.</li>
+<li><strong>Check sign of Q</strong>: activation energy must be positive. If you get negative Q, recheck sign convention in 1/T₁ − 1/T₂.</li>
+<li><strong>Memorize erf values</strong>: erf(0) = 0, erf(0.5) ≈ 0.52, erf(1.0) ≈ 0.843, erf(∞) = 1.</li>
+<li><strong>Diffusion length sanity check</strong>: compute 2√(Dt) and compare to x. If x &gt;&gt; 2√(Dt), the concentration at x is essentially unchanged (C ≈ C₀). If x &lt;&lt; 2√(Dt), the concentration is close to Cₛ.</li>
+<li><strong>Homogenization scaling</strong>: t ∝ λ². Finer dendrites = faster homogenization — remember this for conceptual questions.</li>
+</ol>
+<hr />
+<p>*Show Notes generated by Athena — Episode 6 | The Transformation Files | OKE2*</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

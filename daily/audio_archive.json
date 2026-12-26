@@ -1,0 +1,674 @@
+{
+  "episode_00001.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00001.mp3",
+    "size": 28507782,
+    "mtime": 1788098171,
+    "duration": 1781,
+    "sha256": "d761eb8f2d9253c891a07ff7f4eafc5a5aa0a6e2e94034494710a88116871830"
+  },
+  "episode_00002.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00002.mp3",
+    "size": 27180762,
+    "mtime": 1788098862,
+    "duration": 1698,
+    "sha256": "7a25313da0a4fa15f8ae57f9a84a47efa241879edd9f09917f3dd6b66dde5771"
+  },
+  "episode_00003.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00003.mp3",
+    "size": 27395593,
+    "mtime": 1788173933,
+    "duration": 1712,
+    "sha256": "3d60949b82679b1913bab9e88033c86abc476ee68b8b8f916e91330907ea19d5"
+  },
+  "episode_00004.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00004.mp3",
+    "size": 27138547,
+    "mtime": 1788252269,
+    "duration": 1696,
+    "sha256": "c0def7d35dd6c63f7f4e0eda2b05a3e72253442a01797ee7c351bd63fc1831a0"
+  },
+  "episode_00005.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00005.mp3",
+    "size": 26766564,
+    "mtime": 1788338952,
+    "duration": 1672,
+    "sha256": "4d17e21216afea7fa245c00f6f9b6a924efb161fade363ac8503aac6676a1c48"
+  },
+  "episode_00006.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00006.mp3",
+    "size": 25508507,
+    "mtime": 1788517123,
+    "duration": 1594,
+    "sha256": "1bd94eb0e83ff2ece9a0204edf8da6249d98ede34667730fe057cecfe8e9b29f"
+  },
+  "episode_00007.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00007.mp3",
+    "size": 25532332,
+    "mtime": 1788597831,
+    "duration": 1595,
+    "sha256": "833c12ec7f6f98680d8dc08195ed4fb860f3067992510f83fad0db6c691a3520"
+  },
+  "episode_00008.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00008.mp3",
+    "size": 25258568,
+    "mtime": 1788684177,
+    "duration": 1578,
+    "sha256": "4c49396b05776940eb44bba1741e39af29052272c28bd5edfceac2bed0dbbc91"
+  },
+  "episode_00009.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00009.mp3",
+    "size": 25778927,
+    "mtime": 1788857098,
+    "duration": 1611,
+    "sha256": "8a793868ed565e9e6d742b8d78e830ca71c9f29ba6010f8f83a1f775df0255d1"
+  },
+  "episode_00010.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00010.mp3",
+    "size": 25638074,
+    "mtime": 1788943531,
+    "duration": 1602,
+    "sha256": "66d768eec6674385de51b6976793bf65cb90b8aba71c92a70f94457f05d05479"
+  },
+  "episode_00011.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00011.mp3",
+    "size": 25975787,
+    "mtime": 1789029884,
+    "duration": 1623,
+    "sha256": "79d2aa4c48f55195bd338583ed98712a828854a9645e43c269268a646acdc707"
+  },
+  "episode_00012.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00012.mp3",
+    "size": 26023433,
+    "mtime": 1789116264,
+    "duration": 1626,
+    "sha256": "3a235a933876c88e4daa3261b134b170ca139fb635b6ec0cc090c06278463a16"
+  },
+  "episode_00013.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00013.mp3",
+    "size": 26163449,
+    "mtime": 1789202688,
+    "duration": 1635,
+    "sha256": "cf94da43aad3cce086a3ab8d7e18da37f75e4124b11accf4fc4f30819aeb365f"
+  },
+  "episode_00014.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00014.mp3",
+    "size": 13523111,
+    "mtime": 1789379803,
+    "duration": 845,
+    "sha256": "17a2421a03476c31888e1090b1da06b2277ca1dafb780ce89933d073642334a1"
+  },
+  "episode_00015.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00015.mp3",
+    "size": 23988809,
+    "mtime": 1789375443,
+    "duration": 1499,
+    "sha256": "422715e167ce2baa29a6f1a89c1b0b68fc8a0349b0f2b2bc924fbd12d06a461c"
+  },
+  "episode_00016.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00016.mp3",
+    "size": 26002952,
+    "mtime": 1789465240,
+    "duration": 1625,
+    "sha256": "6320cff67007af6de20fab790bada850a084bb4f8efeb92ee484dda88df52b2b"
+  },
+  "episode_00017.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00017.mp3",
+    "size": 25662316,
+    "mtime": 1789548244,
+    "duration": 1603,
+    "sha256": "04534eefe4f8c4fc76544fc7b0267a69ae84c9d30f41e59b0a6ffe864fa77f68"
+  },
+  "episode_00018.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00018.mp3",
+    "size": 25236835,
+    "mtime": 1789634642,
+    "duration": 1577,
+    "sha256": "b5a43cc6b3e9ddcacc731f2327b7446c5f529b07271440b89819402df6566177"
+  },
+  "episode_00019.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00019.mp3",
+    "size": 26499489,
+    "mtime": 1789724280,
+    "duration": 1656,
+    "sha256": "5eb6e87a7ceb6236e842dca86ee0aebd868ae5d97a38261f0d039dd079ade56d"
+  },
+  "episode_00020.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00020.mp3",
+    "size": 25285317,
+    "mtime": 1789807432,
+    "duration": 1580,
+    "sha256": "5cb7665e4cd1a4a167286e3d7506f3469007fc0bf9e9b0d4a8a014438d4eb720"
+  },
+  "episode_00021.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00021.mp3",
+    "size": 25357624,
+    "mtime": 1789893853,
+    "duration": 1584,
+    "sha256": "65b8236d75f545598a31aa952f39a3a8b24b777fbb7b6791c6260cfce26f520b"
+  },
+  "episode_00022.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00022.mp3",
+    "size": 26089471,
+    "mtime": 1789980276,
+    "duration": 1630,
+    "sha256": "4ce7f0a5a4c8d3c4312ec6ec6c10b240e1355d16b65de67a22055d0cd4d1a818"
+  },
+  "episode_00023.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00023.mp3",
+    "size": 26998951,
+    "mtime": 1790066647,
+    "duration": 1687,
+    "sha256": "06c4df6eeefb7b18d85c303acd940f48c350e35fdc2462be5550d685e415de38"
+  },
+  "episode_00024.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00024.mp3",
+    "size": 25920197,
+    "mtime": 1790153044,
+    "duration": 1619,
+    "sha256": "8a77cafeea1149421f306bcf866dec252698fcc4967d5e4c960b5a92dc579e82"
+  },
+  "episode_00025.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00025.mp3",
+    "size": 26361562,
+    "mtime": 1790325820,
+    "duration": 1647,
+    "sha256": "3399fcab7163f41c8f55644856dd3f908e31cf5cc44266c105c523dc88a2cfbd"
+  },
+  "episode_00026.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00026.mp3",
+    "size": 24822219,
+    "mtime": 1790498683,
+    "duration": 1551,
+    "sha256": "1f999edb6ad3d198e006089704189939f6221c48c62d0b9ec8cc0875703c7a11"
+  },
+  "episode_00027.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00027.mp3",
+    "size": 24936321,
+    "mtime": 1790585073,
+    "duration": 1558,
+    "sha256": "0b0febf77d8f6cbe5289227afab7fd9e2997fc21acdcef62d5c934f000e95f5a"
+  },
+  "episode_00028.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00028.mp3",
+    "size": 25938588,
+    "mtime": 1790671728,
+    "duration": 1621,
+    "sha256": "2f99c7c7b7d743fc5526daa4e26e41c12bf9566e34cc7ea72be4c7eec0fad10b"
+  },
+  "episode_00029.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00029.mp3",
+    "size": 27033641,
+    "mtime": 1790758739,
+    "duration": 1689,
+    "sha256": "3264ec263a7977c3fff5396ee94c4173f871038a93a69ada5e0e5dc45a46b9f9"
+  },
+  "episode_00030.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00030.mp3",
+    "size": 26959662,
+    "mtime": 1790844636,
+    "duration": 1684,
+    "sha256": "564825a0a07f8e71bb32ca257ddf9fe10f6037534b9f35b3ec58494a44850d6c"
+  },
+  "episode_00031.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00031.mp3",
+    "size": 26277970,
+    "mtime": 1790930983,
+    "duration": 1642,
+    "sha256": "7056bc0dd1ca048b2d201cad473503d424a226f37d7cb278bce3817aa1a64eae"
+  },
+  "episode_00032.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00032.mp3",
+    "size": 24160171,
+    "mtime": 1791103282,
+    "duration": 1509,
+    "sha256": "546d43b4c0fb68159f4563814437f39bd54188d279e8cdc6261084be9567e042"
+  },
+  "episode_00033.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00033.mp3",
+    "size": 26358637,
+    "mtime": 1791535295,
+    "duration": 1647,
+    "sha256": "0ce91d1d9dccdae445b2896457e6b7e790de8ea745d2bf00e808f3d794877e4a"
+  },
+  "episode_00034.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00034.mp3",
+    "size": 25887598,
+    "mtime": 1791621604,
+    "duration": 1617,
+    "sha256": "64816c5a373446de810782b50595c631415672bfb45131a7597924cae859c416"
+  },
+  "episode_00035.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00035.mp3",
+    "size": 24731104,
+    "mtime": 1791708013,
+    "duration": 1545,
+    "sha256": "db8a548687020216a663552b062ad70f1a1fc5b2c7ce42a6d2f553d84b4e1ead"
+  },
+  "episode_00036.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00036.mp3",
+    "size": 25949874,
+    "mtime": 1791794440,
+    "duration": 1621,
+    "sha256": "e7157d2339e29d507a913a604031ee36963cfd37bf834b2535cc306955eb49dd"
+  },
+  "episode_00037.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00037.mp3",
+    "size": 25538601,
+    "mtime": 1792144483,
+    "duration": 1596,
+    "sha256": "b5a1377eced1ca6be8109dd7dc8a180a1474aaf8b4ade42ced2ed4f9c30669ec"
+  },
+  "episode_00038.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00038.mp3",
+    "size": 25626790,
+    "mtime": 1792144901,
+    "duration": 1601,
+    "sha256": "6040a01c91bdd1bd989bd56561412458e5a418b0570188788b023d7230a78b72"
+  },
+  "episode_00039.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00039.mp3",
+    "size": 25760955,
+    "mtime": 1792140030,
+    "duration": 1609,
+    "sha256": "ea4fbf9fdbf00a1704a42492912d4e51309993a8f088c923ca81baf63548a648"
+  },
+  "episode_00040.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00040.mp3",
+    "size": 25704530,
+    "mtime": 1792240361,
+    "duration": 1606,
+    "sha256": "8b0d5a7436cad3363de75b04ad98892f28a7937b2347e773d4f8a76d8d1264c3"
+  },
+  "episode_00041.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00041.mp3",
+    "size": 24795051,
+    "mtime": 1792313066,
+    "duration": 1549,
+    "sha256": "eb186e3c045f945ed5b6d6bf01831f99e94badedf85e72d9d3ea1e3458038f4b"
+  },
+  "episode_00042.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00042.mp3",
+    "size": 26224053,
+    "mtime": 1792399369,
+    "duration": 1638,
+    "sha256": "a5f336059bb731d477d3995ae810888ff38ace95def11ef848a87a204b2a3363"
+  },
+  "episode_00043.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00043.mp3",
+    "size": 26701781,
+    "mtime": 1792485778,
+    "duration": 1668,
+    "sha256": "f975ba3f0a4e9274fa85f971a0236349d0457c3568610b963cf81f0d574185c6"
+  },
+  "episode_00044.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00044.mp3",
+    "size": 25790213,
+    "mtime": 1792572100,
+    "duration": 1611,
+    "sha256": "2a3286e8caa3b1f00e1eacd7f5c097b024da0f0ecdef3ac1ab67a71c5341e788"
+  },
+  "episode_00045.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00045.mp3",
+    "size": 26289256,
+    "mtime": 1792658634,
+    "duration": 1643,
+    "sha256": "87024be756d08500ed6892744da413034d2b3d201e5b38f687c07580f6a98f77"
+  },
+  "episode_00046.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00046.mp3",
+    "size": 26405030,
+    "mtime": 1792744937,
+    "duration": 1650,
+    "sha256": "ba24e934b6109c8831ddb6acadf2d8061624f6c16bd88b295ae2bb1f35d8ea02"
+  },
+  "episode_00047.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00047.mp3",
+    "size": 25466293,
+    "mtime": 1792917766,
+    "duration": 1591,
+    "sha256": "10b1b8b7ff7fe905aab86488c0a5870af52c3246fb1c076128f0851e6a410d92"
+  },
+  "episode_00048.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00048.mp3",
+    "size": 26247458,
+    "mtime": 1793090545,
+    "duration": 1640,
+    "sha256": "147375fe81983403860d996e1cace3f2ecbcba3cd7cb01d126cec9b832975d1d"
+  },
+  "episode_00049.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00049.mp3",
+    "size": 26384132,
+    "mtime": 1793176940,
+    "duration": 1648,
+    "sha256": "0dbf28be51bf954e98bef2d38f0c648f0a1276a38a220d1c22e91d4ec51ec73e"
+  },
+  "episode_00050.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00050.mp3",
+    "size": 26023852,
+    "mtime": 1793263425,
+    "duration": 1626,
+    "sha256": "988f16e0b76b4f616f5f6e96aae8a5622070a3059418b0575852e1018e77a7eb"
+  },
+  "episode_00051.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00051.mp3",
+    "size": 26206500,
+    "mtime": 1793349883,
+    "duration": 1637,
+    "sha256": "8b92ccf0d7108b6f840973f32be7f5426301af9ce3d86d4b33c907669204ec6e"
+  },
+  "episode_00052.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00052.mp3",
+    "size": 25753014,
+    "mtime": 1793436089,
+    "duration": 1609,
+    "sha256": "342e6fc80e36fa65b3a8054efda063b7f67326750d08401a20aed21008d78713"
+  },
+  "episode_00053.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00053.mp3",
+    "size": 25116462,
+    "mtime": 1793526126,
+    "duration": 1569,
+    "sha256": "c79f278267a2836dc4994ffc087dc404f0d2d8c004e1633d2d2785c6b9d496a4"
+  },
+  "episode_00054.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00054.mp3",
+    "size": 25634313,
+    "mtime": 1793612468,
+    "duration": 1602,
+    "sha256": "ed3749a2c98eb9758aac9bb508ae4f627b5262d8c15529b9f5f27023f1e4030a"
+  },
+  "episode_00055.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00055.mp3",
+    "size": 26456020,
+    "mtime": 1793699027,
+    "duration": 1653,
+    "sha256": "3ac9fae78636c3a8545f26dfca471e44c7cac47aedc1165389ab95572193c37d"
+  },
+  "episode_00056.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00056.mp3",
+    "size": 26796658,
+    "mtime": 1793785474,
+    "duration": 1674,
+    "sha256": "4f96dbc428802949f00ee40bcf5d961047f97ea2c411b7bdfe99d6e15f990836"
+  },
+  "episode_00057.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00057.mp3",
+    "size": 25914347,
+    "mtime": 1793871818,
+    "duration": 1619,
+    "sha256": "d587b2000e94a1a0d02777dac8bfe928a127f915be682211c3452792d7212dee"
+  },
+  "episode_00058.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00058.mp3",
+    "size": 26140880,
+    "mtime": 1793958122,
+    "duration": 1633,
+    "sha256": "5b1599d6c6bbd3387f8de58507fd72e45b340d44867cbf37da0d099c6b93e019"
+  },
+  "episode_00059.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00059.mp3",
+    "size": 25640165,
+    "mtime": 1794044534,
+    "duration": 1602,
+    "sha256": "ae35458ff4dd62f0c57a484d617d29f32991faff87c229a2da6b3bf6e67fcc7c"
+  },
+  "episode_00060.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00060.mp3",
+    "size": 25293259,
+    "mtime": 1794130906,
+    "duration": 1580,
+    "sha256": "56a34067fb54e5c3b2228caf45bb383793b7d31dba4eaa2fb3937ad0fbc164a6"
+  },
+  "episode_00061.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00061.mp3",
+    "size": 25362222,
+    "mtime": 1794217305,
+    "duration": 1585,
+    "sha256": "aa1cc9292f08faa028acd2c0d87cd6002f1c6f12a08669114394e669b66cedd3"
+  },
+  "episode_00062.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00062.mp3",
+    "size": 25966173,
+    "mtime": 1794405099,
+    "duration": 1622,
+    "sha256": "60e8868f242f2c4c81538f6187c114ee30420c919289eceb7812cf88ce8df666"
+  },
+  "episode_00063.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00063.mp3",
+    "size": 27106783,
+    "mtime": 1794390183,
+    "duration": 1694,
+    "sha256": "ba8e5acd802be83308267ff9475cc299001f5cfe2d7825fae967968dc37d8069"
+  },
+  "episode_00064.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00064.mp3",
+    "size": 27021938,
+    "mtime": 1794476670,
+    "duration": 1688,
+    "sha256": "3d58507cce0cea7ed9197e76374fe44786db3dc1156c8eb161b6dd1b4540c2a7"
+  },
+  "episode_00065.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00065.mp3",
+    "size": 26435541,
+    "mtime": 1794516482,
+    "duration": 1652,
+    "sha256": "a1f58fc24ee398ec9644b59413711b25ad4bdeab2c8579e06dbb8807004f7dce"
+  },
+  "episode_00066.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00066.mp3",
+    "size": 25994176,
+    "mtime": 1794571094,
+    "duration": 1624,
+    "sha256": "112f0ae647ba282d0ed7d655ea933c3e78026c411cec4d52c176db25446a14eb"
+  },
+  "episode_00067.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00067.mp3",
+    "size": 26338156,
+    "mtime": 1794685216,
+    "duration": 1646,
+    "sha256": "33cad0ccb80efe4bf45f621f9a26efb96b320bf1a9c21b5c9f7e572a98b7a6f6"
+  },
+  "episode_00068.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00068.mp3",
+    "size": 25880910,
+    "mtime": 1794825109,
+    "duration": 1617,
+    "sha256": "702777b9f3d6106d00bd7a5eb76a471d3769708d6343c211c8d053f42ad6120b"
+  },
+  "episode_00069.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00069.mp3",
+    "size": 25956978,
+    "mtime": 1794825110,
+    "duration": 1622,
+    "sha256": "b891d8d8f49be4e46d9180c4ce6f812d0a4a93dc9b22b5aa09a23bedf9137147"
+  },
+  "episode_00070.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00070.mp3",
+    "size": 25846637,
+    "mtime": 1794908497,
+    "duration": 1615,
+    "sha256": "b639321e83d28dc2794d28a0339238d8a5d1273018f44c4d4c538a585cbf142e"
+  },
+  "episode_00071.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00071.mp3",
+    "size": 26132102,
+    "mtime": 1794995002,
+    "duration": 1633,
+    "sha256": "33d4752559f40d0bbfd48afa33c3450c5486e4e3c07c49f53c1c67e2b76c418a"
+  },
+  "episode_00072.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00072.mp3",
+    "size": 26268776,
+    "mtime": 1795167746,
+    "duration": 1641,
+    "sha256": "b6aa2da69bd1df54a31dbf74f43014bdfacb79da654bd7eea0e4126e5a2588da"
+  },
+  "episode_00073.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00073.mp3",
+    "size": 25538183,
+    "mtime": 1795254118,
+    "duration": 1596,
+    "sha256": "3d6187cc0915d672c5f605a87d2c8448ab143045ae88de66fda16f62f2bcb3d4"
+  },
+  "episode_00074.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00074.mp3",
+    "size": 27122666,
+    "mtime": 1795340551,
+    "duration": 1695,
+    "sha256": "d55e3547ee505ef5b02a38be811e940c73c7ed43918d8e457a188c9a7cc5f1db"
+  },
+  "episode_00075.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00075.mp3",
+    "size": 26165121,
+    "mtime": 1795427040,
+    "duration": 1635,
+    "sha256": "a52d7935ceb3e70cbc4b06e8f5f485fe873ca1b125b1a7cc9e42e692b63968fe"
+  },
+  "episode_00076.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00076.mp3",
+    "size": 25448739,
+    "mtime": 1795513400,
+    "duration": 1590,
+    "sha256": "47bd5a2c94af7f0f951b8fe9f393d404a7f2a4922608cec1576dc28673a23f88"
+  },
+  "episode_00077.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00077.mp3",
+    "size": 26061467,
+    "mtime": 1795599884,
+    "duration": 1628,
+    "sha256": "09fecab2d302b50128f3e4bee567ff0494665b57fb0f1d10f833d22859a46b0a"
+  },
+  "episode_00078.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00078.mp3",
+    "size": 26059377,
+    "mtime": 1795686163,
+    "duration": 1628,
+    "sha256": "0697d519697fd87fd3f68034ad94177dd3c94d064d02678a3ec8f37280243fc1"
+  },
+  "episode_00079.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00079.mp3",
+    "size": 27198317,
+    "mtime": 1795772578,
+    "duration": 1699,
+    "sha256": "dddf42ef5037ac5b6dda79db4f9e6cd7e4960d6ad6e68d47f00e639df517f083"
+  },
+  "episode_00080.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00080.mp3",
+    "size": 26283823,
+    "mtime": 1795858856,
+    "duration": 1642,
+    "sha256": "8577426b6a8e7d29300720d1653357d1255ee821b536f0df85dc7759479c1e61"
+  },
+  "episode_00081.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00081.mp3",
+    "size": 26927062,
+    "mtime": 1795945294,
+    "duration": 1682,
+    "sha256": "714d4ed6e2ae69cc975dfadbc0a9899605fdcd547397a33951c57698fdab16a0"
+  },
+  "episode_00082.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00082.mp3",
+    "size": 26239519,
+    "mtime": 1796031714,
+    "duration": 1639,
+    "sha256": "d3cf6947c3369d0053aca169cf189d306d7df51cfd73b41139c2856fe0dd50e3"
+  },
+  "episode_00083.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00083.mp3",
+    "size": 26306393,
+    "mtime": 1796118099,
+    "duration": 1644,
+    "sha256": "84351baa09aaca871339a32a797a71fc324dd05c4334111007a93d08883a812a"
+  },
+  "episode_00084.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00084.mp3",
+    "size": 26233250,
+    "mtime": 1796204533,
+    "duration": 1639,
+    "sha256": "37f05cacb07aaa48cadf79fbb503e5a0827775a0f69b31981fe7075e4ac34e86"
+  },
+  "episode_00085.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00085.mp3",
+    "size": 26086546,
+    "mtime": 1796290955,
+    "duration": 1630,
+    "sha256": "e9cbc8b4a83b316c1cc35be493980c7cb74fe3aab12abd625cf05d178c8abd3f"
+  },
+  "episode_00086.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00086.mp3",
+    "size": 26572632,
+    "mtime": 1796377269,
+    "duration": 1660,
+    "sha256": "d80519842271d77d8ed043fa260fd9fbcba2df981429877e061f3a109b46202a"
+  },
+  "episode_00087.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00087.mp3",
+    "size": 26882340,
+    "mtime": 1796463689,
+    "duration": 1680,
+    "sha256": "b18956336f5de8a84b3afc25f5f8c6995150c4d2a40ea51cc32c6f60bfc40c7d"
+  },
+  "episode_00088.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00088.mp3",
+    "size": 27618367,
+    "mtime": 1796550072,
+    "duration": 1726,
+    "sha256": "a9a602bad3a18225f162a629eaf62a532195fcc5cc02cd210b2b1198564bfa69"
+  },
+  "episode_00089.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00089.mp3",
+    "size": 26352368,
+    "mtime": 1796636486,
+    "duration": 1646,
+    "sha256": "bd78536093d181a5183bc68c96a0a71e65638d27157b753c9a1f38b259db5cde"
+  },
+  "episode_00090.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00090.mp3",
+    "size": 26774508,
+    "mtime": 1796722916,
+    "duration": 1673,
+    "sha256": "9374f7ddf72041a31c9f3fea9ce4f2219ec6736b159ec549c5eef1cd1fdbd43b"
+  },
+  "episode_00091.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00091.mp3",
+    "size": 26558422,
+    "mtime": 1796809432,
+    "duration": 1659,
+    "sha256": "329721e37733c53c786dba5da0cc80870850d3bc34ac75b9a03dfd258dbf9bc0"
+  },
+  "episode_00092.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00092.mp3",
+    "size": 26100339,
+    "mtime": 1796895728,
+    "duration": 1631,
+    "sha256": "f6765f993ef8f264f55dc0f1b9c9c132b41435140dde5759f2a9a0a8feaa1be4"
+  },
+  "episode_00093.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00093.mp3",
+    "size": 25372254,
+    "mtime": 1797068431,
+    "duration": 1585,
+    "sha256": "2030a522943147f20a05ef61a64dab2961383d3bd03272f2791bd4d5c21ffdc4"
+  },
+  "episode_00094.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00094.mp3",
+    "size": 27751278,
+    "mtime": 1797154847,
+    "duration": 1734,
+    "sha256": "d2c445c72474b68eafd6eabe87317a08d9d69a046c2c680b51d29eae5b31d2ee"
+  },
+  "episode_00095.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00095.mp3",
+    "size": 26148404,
+    "mtime": 1797241306,
+    "duration": 1634,
+    "sha256": "82222a9963dc70f3c9ba2806c8bee84650eea03572b7be7a55fdecda24d6978b"
+  },
+  "episode_00096.mp3": {
+    "url": "https://github.com/idallasjlabs/pke-podcast/releases/download/audio-daily/daily-episode_00096.mp3",
+    "size": 26274210,
+    "mtime": 1797327678,
+    "duration": 1642,
+    "sha256": "84dd7dffaf354f351ac20e111c08932dcfda86e02d225f263e9f83ebf6b3bdc1"
+  }
+}

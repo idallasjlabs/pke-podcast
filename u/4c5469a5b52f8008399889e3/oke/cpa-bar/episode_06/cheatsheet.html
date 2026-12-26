@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Order and Process Costing — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<h1>Episode 6 Cheat Sheet: Job Order and Process Costing</h1>
+<h2>Job Order vs. Process Costing — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Job Order Costing</th>
+  <th>Process Costing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Product type</strong></td>
+  <td>Distinct, customized, low-volume</td>
+  <td>Homogeneous, mass-produced</td>
+</tr>
+<tr>
+  <td><strong>Cost tracked by</strong></td>
+  <td>Individual job/batch</td>
+  <td>Department/process, per period</td>
+</tr>
+<tr>
+  <td><strong>Core record</strong></td>
+  <td>Job cost sheet</td>
+  <td>Cost of production report</td>
+</tr>
+<tr>
+  <td><strong>Examples</strong></td>
+  <td>Construction, custom furniture, shipbuilding, CPA engagements</td>
+  <td>Chemicals, food processing, oil refining, paint</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;Job = one-off. Process = pour it on the line.&quot;</p>
+</blockquote>
+<h2>Formula Reference Table</h2>
+<table>
+<thead>
+<tr>
+  <th>Formula</th>
+  <th>Equation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Predetermined overhead (OH) rate</td>
+  <td>Estimated total manufacturing OH ÷ Estimated total allocation base</td>
+</tr>
+<tr>
+  <td>Applied overhead</td>
+  <td>Predetermined OH rate × Actual allocation base used</td>
+</tr>
+<tr>
+  <td>Total job cost</td>
+  <td>Direct materials + Direct labor + Applied overhead</td>
+</tr>
+<tr>
+  <td>Equivalent units (weighted-average)</td>
+  <td>Units completed and transferred out + (Ending WIP units × % complete)</td>
+</tr>
+<tr>
+  <td>Cost per equivalent unit</td>
+  <td>Total costs to account for (beginning WIP cost + costs added) ÷ Equivalent units</td>
+</tr>
+<tr>
+  <td>Cost of units transferred out</td>
+  <td>Units transferred out × Total cost per equivalent unit</td>
+</tr>
+<tr>
+  <td>Cost of ending WIP</td>
+  <td>Σ (Ending WIP units × % complete by cost category × Cost per EUP for that category)</td>
+</tr>
+<tr>
+  <td>Reconciliation check</td>
+  <td>Costs transferred out + Ending WIP cost = Total costs to account for</td>
+</tr>
+</tbody>
+</table>
+<h2>Worked Example Quick Reference</h2>
+<h3>Predetermined Overhead Rate</h3>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Estimated annual overhead</td>
+  <td>$600,000</td>
+</tr>
+<tr>
+  <td>Estimated annual direct labor hours (DLH)</td>
+  <td>40,000</td>
+</tr>
+<tr>
+  <td>Predetermined OH rate</td>
+  <td>$15/DLH</td>
+</tr>
+<tr>
+  <td>Job 101: DM $12,000 + DL $8,000 + Applied OH (500 DLH × $15 = $7,500)</td>
+  <td><strong>$27,500 total</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>Equivalent Units and Cost of Production Report (Weighted-Average)</h3>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Materials</th>
+  <th>Conversion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>% complete, ending WIP (4,000 units)</td>
+  <td>100%</td>
+  <td>25%</td>
+</tr>
+<tr>
+  <td>Equivalent units</td>
+  <td>20,000</td>
+  <td>17,000</td>
+</tr>
+<tr>
+  <td>Total cost to account for</td>
+  <td>$100,000</td>
+  <td>$102,000</td>
+</tr>
+<tr>
+  <td>Cost per equivalent unit</td>
+  <td>$5.00</td>
+  <td>$6.00</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Transferred out: 16,000 units × $11.00 = <strong>$176,000</strong></li>
+<li>Ending WIP: (4,000 × 100% × $5.00) + (4,000 × 25% × $6.00) = $20,000 + $6,000 = <strong>$26,000</strong></li>
+<li>Total accounted for: $176,000 + $26,000 = <strong>$202,000</strong> ✓ ties to $100,000 + $102,000</li>
+</ul>
+<h2>Mnemonics</h2>
+<ul>
+<li><strong>&quot;Estimate the rate, apply with the actual&quot;</strong> — predetermined OH rate uses estimates; applying it to a job uses actual hours</li>
+<li><strong>&quot;Materials load early, conversion spreads even&quot;</strong> — default assumption unless a problem states otherwise</li>
+<li><strong>&quot;Units in = units out&quot;</strong> — always reconcile physical units (beginning WIP + started = completed + ending WIP) before computing EUP</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Applying the same % complete to materials and conversion</strong> → WRONG. They usually differ — check the problem facts for each</li>
+<li><strong>Forgetting to include ending WIP in the equivalent units calculation</strong> → WRONG. Ending WIP still contributes partial equivalent units</li>
+<li><strong>Using actual overhead instead of the predetermined rate for interim job costing</strong> → WRONG. Predetermined rates are used precisely to avoid waiting for actual year-end overhead</li>
+<li><strong>Skipping the physical unit reconciliation</strong> → WRONG. If beginning + started ≠ completed + ending, there's an error before you even get to EUP</li>
+<li><strong>Not verifying costs transferred out + ending WIP = total costs to account for</strong> → WRONG. This tie-out is required to confirm the report is correct</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting</td>
+</tr>
+<tr>
+  <td>EUP</td>
+  <td>Equivalent Units of Production</td>
+</tr>
+<tr>
+  <td>WIP</td>
+  <td>Work-in-Process</td>
+</tr>
+<tr>
+  <td>DLH</td>
+  <td>Direct Labor Hours</td>
+</tr>
+<tr>
+  <td>OH</td>
+  <td>Overhead</td>
+</tr>
+<tr>
+  <td>DM</td>
+  <td>Direct Materials</td>
+</tr>
+<tr>
+  <td>DL</td>
+  <td>Direct Labor</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.2 MCQ Focus Areas</h2>
+<ol>
+<li>Identify job order costing vs. process costing from scenario descriptions</li>
+<li>Compute and apply predetermined overhead rates</li>
+<li>Compute equivalent units of production under the weighted-average method</li>
+<li>Reconcile a cost of production report (costs transferred out + ending WIP = total costs to account for)</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

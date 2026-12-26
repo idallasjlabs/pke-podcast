@@ -1,0 +1,189 @@
+{
+  "podcast_title": "CPA TCP Exam Prep — Tax Compliance and Planning",
+  "podcast_description": "CPA exam prep companion for the Tax Compliance and Planning (TCP) Discipline section. Pairs with Gleim CPA Review.",
+  "channel": "oke",
+  "exam_section": "TCP",
+  "episodes": [
+    {
+      "episode_number": 1,
+      "title": "Individual Tax Compliance: Advanced Income Recognition Issues",
+      "summary": "Apply constructive receipt and claim of right doctrines, distinguish cash vs. accrual timing, and identify OID and imputed interest rules. Covers Gleim Study Unit 1.1.",
+      "gleim_unit": "1.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 2,
+      "title": "Passive Activity Losses and At-Risk Rules",
+      "summary": "Apply Section 469 passive activity loss rules, distinguish material from passive participation, and apply Section 465 at-risk rules. Covers Gleim Study Unit 1.2.",
+      "gleim_unit": "1.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 3,
+      "title": "Alternative Minimum Tax (AMT) for Individuals",
+      "summary": "Calculate AMTI from regular taxable income, identify preference items and adjustments, and apply the AMT exemption phase-out. Covers Gleim Study Unit 1.3.",
+      "gleim_unit": "1.3",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 4,
+      "title": "Net Investment Income Tax and Additional Medicare Tax",
+      "summary": "Calculate the 3.8% NIIT and 0.9% Additional Medicare Tax, and apply the MAGI thresholds for both surtaxes. Covers Gleim Study Unit 1.4.",
+      "gleim_unit": "1.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 5,
+      "title": "Tax Planning Strategies: Timing and Character of Income",
+      "summary": "Apply income shifting and timing strategies, distinguish ordinary income from capital gain planning, and apply the wash sale rule. Covers Gleim Study Unit 2.1.",
+      "gleim_unit": "2.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 6,
+      "title": "Retirement Planning: IRAs, 401(k)s, and Distribution Rules",
+      "summary": "Distinguish traditional/Roth IRA and employer plan rules, apply RMD rules, and evaluate backdoor Roth strategies. Covers Gleim Study Unit 2.2.",
+      "gleim_unit": "2.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 7,
+      "title": "Personal Financial Planning: Insurance and Estate Basics",
+      "summary": "Explain life insurance tax treatment, the role of insurance in risk management, and basic estate plan components. Covers Gleim Study Unit 2.3.",
+      "gleim_unit": "2.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 8,
+      "title": "Multi-State Individual Tax Issues and Residency",
+      "summary": "Apply domicile and statutory residency tests, explain the resident credit, and identify remote-work sourcing issues. Covers Gleim Study Unit 2.4.",
+      "gleim_unit": "2.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 9,
+      "title": "C Corporation Compliance: Estimated Tax and Filing Requirements",
+      "summary": "Apply corporate estimated tax safe harbors, identify Form 1120 deadlines, and explain the accumulated earnings tax. Covers Gleim Study Unit 3.1.",
+      "gleim_unit": "3.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 10,
+      "title": "S Corporation Compliance: Schedule K-1 and Built-In Gains Tax",
+      "summary": "Prepare an S corp Schedule K-1, apply the built-in gains tax, and explain the excess passive investment income tax. Covers Gleim Study Unit 3.2.",
+      "gleim_unit": "3.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 11,
+      "title": "Partnership Compliance: Schedule K-1 and Guaranteed Payments",
+      "summary": "Prepare a partnership Schedule K-1, apply guaranteed payment rules, and explain the centralized partnership audit regime. Covers Gleim Study Unit 3.3.",
+      "gleim_unit": "3.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 12,
+      "title": "Multi-State Entity Tax Issues and Nexus",
+      "summary": "Apply economic and physical presence nexus standards, explain apportionment formulas, and identify PTE tax elections. Covers Gleim Study Unit 3.4.",
+      "gleim_unit": "3.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 13,
+      "title": "Choice of Entity: Tax Planning Considerations",
+      "summary": "Evaluate tax tradeoffs across entity types, apply the QBI deduction as a choice-of-entity factor, and explain double taxation vs. pass-through treatment. Covers Gleim Study Unit 4.1.",
+      "gleim_unit": "4.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 14,
+      "title": "C Corporation Tax Planning: Accumulated Earnings and Personal Holding Company Tax",
+      "summary": "Apply the accumulated earnings tax and its reasonable-needs exception, and identify personal holding company tax exposure. Covers Gleim Study Unit 4.2.",
+      "gleim_unit": "4.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 15,
+      "title": "S Corporation Tax Planning: Reasonable Compensation and Distributions",
+      "summary": "Apply the reasonable compensation standard, evaluate distributions vs. wages tradeoffs, and explain the accumulated adjustments account. Covers Gleim Study Unit 4.3.",
+      "gleim_unit": "4.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 16,
+      "title": "Partnership Tax Planning: Special Allocations and Section 754 Elections",
+      "summary": "Apply the substantial economic effect test, explain Section 754 elections, and evaluate preferred return planning. Covers Gleim Study Unit 4.4.",
+      "gleim_unit": "4.4",
+      "coverage_type": "practice_breakdown"
+    },
+    {
+      "episode_number": 17,
+      "title": "Advanced Property Transaction Planning: Character of Gain and Loss",
+      "summary": "Apply Section 1231 netting/lookback rules, evaluate gain/loss timing strategies, and identify Section 1202 QSBS planning. Covers Gleim Study Unit 5.1.",
+      "gleim_unit": "5.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 18,
+      "title": "Like-Kind Exchange and Installment Sale Planning",
+      "summary": "Structure a Section 1031 exchange, apply Section 453 installment sale planning, and evaluate related-party limitations. Covers Gleim Study Unit 5.2.",
+      "gleim_unit": "5.2",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 19,
+      "title": "Worthless Securities, Casualty Losses, and Related-Party Transactions",
+      "summary": "Apply worthless securities rules, identify casualty loss requirements, and apply the Section 267 related-party loss disallowance rules. Covers Gleim Study Unit 5.3.",
+      "gleim_unit": "5.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 20,
+      "title": "Net Operating Losses and Excess Business Loss Limitations",
+      "summary": "Apply NOL carryforward rules and the 80% limitation, and apply the Section 461(l) excess business loss limitation. Covers Gleim Study Unit 5.4.",
+      "gleim_unit": "5.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 21,
+      "title": "Gift Tax Planning: Lifetime Transfer Strategies",
+      "summary": "Apply annual exclusion and gift-splitting strategies, evaluate Crummey trusts, and apply the unified credit to lifetime gifting. Covers Gleim Study Unit 6.1.",
+      "gleim_unit": "6.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 22,
+      "title": "Estate Tax Planning: Trusts and Wealth Transfer Techniques",
+      "summary": "Evaluate ILITs and GRATs, apply DSUE portability, and identify generation-skipping transfer tax planning considerations. Covers Gleim Study Unit 6.2.",
+      "gleim_unit": "6.2",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 23,
+      "title": "Trust and Fiduciary Income Taxation (Form 1041)",
+      "summary": "Distinguish simple from complex trusts, apply the distributable net income concept, and identify Form 1041 filing requirements. Covers Gleim Study Unit 6.3.",
+      "gleim_unit": "6.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 24,
+      "title": "TCP Comprehensive Review: Putting It All Together",
+      "summary": "Synthesize key TCP concepts across all study units; apply multi-topic scenarios to exam-style tax planning questions; identify high-weight areas and common exam traps. Covers Gleim Study Unit 6.4.",
+      "gleim_unit": "6.4",
+      "coverage_type": "practice_breakdown"
+    }
+  ],
+  "voices": {
+    "host": {
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "name": "George",
+      "description": "Warm, curious guide"
+    },
+    "expert": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "name": "Matilda",
+      "description": "Knowledgeable CPA exam tutor",
+      "persona": "Professor Matilda Reyes, a CPA and former Big Four audit manager with 15 years of experience"
+    }
+  }
+}
