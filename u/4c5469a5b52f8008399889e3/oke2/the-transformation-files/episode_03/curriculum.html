@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Partition Coefficient — How Solute Gets Trapped — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<hr />
+<p>channel: oke2</p>
+<p>series: The Transformation Files</p>
+<p>feed: the-transformation-files</p>
+<p>episode_number: 3</p>
+<p>title: "The Partition Coefficient — How Solute Gets Trapped"</p>
+<p>chapter: "4"</p>
+<p>hw_questions:</p>
+<p>  - HW7 Q2</p>
+<p>bloom_level_primary: Apply</p>
+<p>bloom_level_secondary: Analyze</p>
+<p>runtime_estimate_min: 25</p>
+<p>created: 2026-03-24</p>
+<p>tags:</p>
+<p>  - solidification</p>
+<p>  - partition-coefficient</p>
+<p>  - microsegregation</p>
+<p>  - macrosegregation</p>
+<p>  - phase-diagrams</p>
+<p>  - coring</p>
+<p>  - zone-refining</p>
+<p>  - MEMS1063</p>
+<p>  - exam2</p>
+<hr />
+
+<h1>Curriculum: Episode 3 — The Partition Coefficient</h1>
+
+<h2>Learning Objectives</h2>
+
+<p>By the end of this episode, the student will be able to:</p>
+
+<ol>
+<li><strong>Define</strong> the partition coefficient K = C_S / C_L and articulate its physical meaning at the solid–liquid interface under local equilibrium. <em>(Remember/Understand)</em></li>
+<li><strong>Derive</strong> the expression for K from a binary phase diagram with straight liquidus and solidus lines using slope ratios and similar-triangle geometry. <em>(Apply)</em></li>
+<li><strong>Distinguish</strong> microsegregation from macrosegregation by length scale, origin, and engineering consequence. <em>(Analyze)</em></li>
+<li><strong>Interpret</strong> K values for real alloy systems (Si, Al-Cu, steel, Ni superalloys) to predict segregation severity. <em>(Analyze)</em></li>
+<li><strong>Solve</strong> HW7 Q2 by reading equilibrium compositions from a binary phase diagram and computing K algebraically. <em>(Apply)</em></li>
+<li><strong>Predict</strong> the direction of solute partitioning given K < 1 vs K > 1. <em>(Apply)</em></li>
+</ol>
+
+<hr />
+
+<h2>Five-Part Episode Arc</h2>
+
+<h3>Part 1 — Cold Open & Motivation (0:00–2:00)</h3>
+<p>The saltwater-ice analogy establishes intuition: ice rejected from freezing seawater is purer than the ocean. This is K in everyday life. The episode frames K as the governing number for how impure a casting, a semiconductor wafer, or a turbine blade will be.</p>
+
+<h3>Part 2 — Definition and Physical Meaning of K (2:00–8:00)</h3>
+<ul>
+<li>Formal definition: K = C_S / C_L</li>
+<li>Units: dimensionless (concentration ratio)</li>
+<li>Local equilibrium at the interface assumption</li>
+<li>What K < 1 means: solute prefers liquid, gets pushed ahead of the solidification front</li>
+<li>What K = 1 means: no partitioning preference</li>
+<li>What K > 1 means: solute prefers solid</li>
+<li>Four real-world examples with K values (zone refining Si, Al-Cu castings, steel continuous casting, Ni superalloy turbine blades)</li>
+</ul>
+
+<h3>Part 3 — Deriving K from the Phase Diagram (8:00–15:00)</h3>
+<ul>
+<li>Reading C_S (solidus composition) and C_L (liquidus composition) at temperature T</li>
+<li>Direct geometric reading: K = C_alpha / C_l at any temperature T in the two-phase region</li>
+<li>For straight-line liquidus and solidus through T_m at C = 0: K = m_L / m_S (slope ratio)</li>
+<li>Similar-triangle derivation step by step</li>
+<li>Why K is approximately constant for straight-line diagrams (temperature-independent)</li>
+</ul>
+
+<h3>Part 4 — Microsegregation vs Macrosegregation (15:00–21:00)</h3>
+<ul>
+<li>Microsegregation: compositional variation on dendrite-arm-spacing scale (μm to hundreds of μm)</li>
+</ul>
+<p>  - Coring: graded composition within a single dendrite (K < 1 → Cu-poor core, Cu-rich interdendritic)</p>
+<p>  - Remedy: homogenization anneal</p>
+<ul>
+<li>Macrosegregation: compositional variation on casting scale (cm to m)</li>
+</ul>
+<p>  - Driven by bulk fluid flow, shrinkage flow, buoyancy-driven convection</p>
+<p>  - Examples: steel billet centerline segregation, Ni superalloy freckles</p>
+<p>  - Harder to correct than microsegregation</p>
+<ul>
+<li>Four examples for each category</li>
+</ul>
+
+<h3>Part 5 — Exam Corner: HW7 Q2 Full Derivation (21:00–25:00)</h3>
+<ul>
+<li>Walk through the binary eutectic phase diagram step by step</li>
+<li>Identify T_m, T_e, C_e, C_s (C_alpha), C_l at temperature T</li>
+<li>State definition, read values from diagram, write K = C_s / C_l</li>
+<li>Express using similar triangles for the general formula</li>
+<li>Summary, further reading, outro</li>
+</ul>
+
+<hr />
+
+<h2>Skill Progression</h2>
+
+<table>
+<thead><tr>
+<th>Skill</th>
+<th>Prerequisite</th>
+<th>This Episode</th>
+<th>Next Episode</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Phase diagram reading</td>
+<td>Episode 1 (liquidus/solidus)</td>
+<td>Apply to extract C_S, C_L</td>
+<td>Scheil equation uses K as input</td>
+</tr>
+<tr>
+<td>Binary equilibrium</td>
+<td>Episode 2 (lever rule)</td>
+<td>K under local equilibrium</td>
+<td>Non-equilibrium solidification</td>
+</tr>
+<tr>
+<td>Concentration ratios</td>
+<td>Basic algebra</td>
+<td>K = C_S/C_L derivation</td>
+<td>Scheil: C_S* = K·C_0·(1-f_S)^(K-1)</td>
+</tr>
+<tr>
+<td>Segregation concepts</td>
+<td>None</td>
+<td>Micro vs macro distinction</td>
+<td>Homogenization kinetics</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>Key Concepts (8+)</h2>
+
+<ol>
+<li><strong>Partition coefficient (K)</strong> — dimensionless ratio C_S/C_L at the solid–liquid interface; quantifies how strongly an element partitions between phases</li>
+<li><strong>Local equilibrium</strong> — the assumption that compositions at the interface follow the equilibrium phase diagram, even during non-equilibrium bulk solidification</li>
+<li><strong>Microsegregation / Coring</strong> — compositional gradients within individual dendrites; length scale of dendrite arm spacing; corrected by homogenization</li>
+<li><strong>Macrosegregation</strong> — large-scale compositional variation (cm–m) from bulk fluid flow and shrinkage; not easily corrected by annealing</li>
+<li><strong>Liquidus line</strong> — phase diagram boundary above which only liquid is stable; slope m_L</li>
+<li><strong>Solidus line</strong> — phase diagram boundary below which only solid is stable; slope m_S</li>
+<li><strong>Zone refining</strong> — purification technique exploiting K < 1 by repeatedly sweeping a molten zone through a solid rod to sweep impurities to one end</li>
+<li><strong>Homogenization anneal</strong> — high-temperature soak to remove microsegregation by solid-state diffusion</li>
+<li><strong>Dendrite arm spacing (DAS)</strong> — characteristic length scale of the dendritic microstructure; determines diffusion distance for microsegregation correction</li>
+<li><strong>Eutectic composition (C_e)</strong> — the composition at the eutectic point; last liquid to solidify in hypoeutectic alloys; often enriched in segregated solute</li>
+</ol>
+
+<hr />
+
+<h2>References</h2>
+
+<ul>
+<li>Porter, Easterling & Sherif, <em>Phase Transformations in Metals and Alloys</em>, 3rd ed., Chapter 4</li>
+<li>Kurz & Fisher, <em>Fundamentals of Solidification</em>, Chapter 2 (partition coefficient derivation)</li>
+<li>W.G. Pfann, "Zone Melting," <em>Transactions AIME</em>, 1952 (original zone refining paper)</li>
+<li>ASM Handbook Vol. 15: Casting (microsegregation and macrosegregation)</li>
+<li>MEMS 1063 Lecture Notes, Chapter 4</li>
+<li>HW7 Problem Set, Question 2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

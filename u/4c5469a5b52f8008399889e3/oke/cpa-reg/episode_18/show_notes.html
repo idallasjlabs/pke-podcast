@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S Corporation Taxation: Eligibility and Basis</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-reg/episode_17/show_notes.html">← Ep. 17</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-reg/episode_19/show_notes.html">Ep. 19 →</a></nav>
+<h1>Episode 18 Show Notes: S Corporation Taxation — Eligibility and Basis</h1>
+<h2>Episode Summary</h2>
+<p>Professor Matilda Reyes explains S corporation eligibility under Internal Revenue Code (IRC) Section 1361, the events that terminate an S election, how income and separately stated items pass through to shareholders under Section 1366, and — the heart of the episode — the ordering rules for calculating a shareholder's stock and debt basis. We work a full numeric basis example spanning a contribution, a loan, pass-through income, a distribution, and a loss that exceeds combined basis, plus an MCQ on election-terminating events.</p>
+<p><strong>Gleim Study Unit:</strong> 5.2 — S Corporation Eligibility and Basis
+<strong>Exam Section:</strong> Taxation and Regulation (REG)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>S corporation eligibility (IRC Section 1361)</strong> requires a domestic corporation, ≤100 shareholders, only eligible shareholder types (individuals, estates, certain trusts, certain tax-exempt organizations), and only one class of stock</li>
+<li><strong>Termination events</strong>: voluntary revocation (&gt;50% shareholder consent), failing an eligibility requirement (e.g., ineligible shareholder, second class of stock, &gt;100 shareholders), or 3 consecutive years of excessive passive income following C corporation earnings and profits (E&amp;P)</li>
+<li><strong>Stock basis ordering matters</strong>: increase for contributions/income first, then decrease for distributions, then decrease for losses — in that sequence</li>
+<li><strong>Debt basis</strong> arises only from direct shareholder loans (not loan guarantees); losses absorb stock basis before debt basis, but income restores debt basis before stock basis</li>
+<li><strong>Section 1366(d) basis limitation</strong>: deductible losses are capped at combined stock + debt basis; excess losses are suspended and carried forward indefinitely</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>S Corporation Eligibility Requirements</h3>
+<table>
+<thead>
+<tr>
+  <th>Requirement</th>
+  <th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Entity type</td>
+  <td>Domestic corporation</td>
+</tr>
+<tr>
+  <td>Shareholder count</td>
+  <td>≤100 (family attribution rule allows certain relatives to count as one)</td>
+</tr>
+<tr>
+  <td>Shareholder type</td>
+  <td>Individuals, estates, certain trusts, certain tax-exempt organizations only — NOT partnerships, corporations, or nonresident aliens</td>
+</tr>
+<tr>
+  <td>Stock structure</td>
+  <td>One class of stock (differing voting rights OK; differing distribution/liquidation rights are NOT)</td>
+</tr>
+</tbody>
+</table>
+<h3>Termination Events</h3>
+<ul>
+<li>Voluntary revocation by shareholders holding more than 50% of shares</li>
+<li>Failure to meet an eligibility requirement (ineligible shareholder, &gt;100 shareholders, second class of stock)</li>
+<li>Excessive passive investment income &gt;25% of gross receipts for 3 consecutive years, where the corporation has accumulated E&amp;P from a prior C corporation year</li>
+</ul>
+<h3>Stock and Debt Basis — Ordering Rules</h3>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Increase stock basis for contributions and pass-through income (including tax-exempt income)</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Decrease stock basis for distributions (tax-free to the extent of basis)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Decrease stock basis for pass-through losses/deductions (floor of zero)</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Any loss beyond stock basis reduces debt basis (floor of zero)</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Loss beyond combined stock + debt basis is suspended, carried forward indefinitely</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>In later profitable years, income restores debt basis BEFORE stock basis</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked Basis Example</h3>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Stock Basis</th>
+  <th>Debt Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Beginning basis (cash contribution / direct loan)</td>
+  <td>$20,000</td>
+  <td>$15,000</td>
+</tr>
+<tr>
+  <td>+ Pass-through ordinary income ($10,000)</td>
+  <td>$30,000</td>
+  <td>$15,000</td>
+</tr>
+<tr>
+  <td>− Distribution ($8,000, tax-free — sufficient basis)</td>
+  <td>$22,000</td>
+  <td>$15,000</td>
+</tr>
+<tr>
+  <td>Pass-through loss of $40,000; combined basis = $22,000 + $15,000 = $37,000</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>− Loss absorbed by stock basis first ($22,000)</td>
+  <td>$0</td>
+  <td>$15,000</td>
+</tr>
+<tr>
+  <td>− Remaining loss absorbed by debt basis ($15,000)</td>
+  <td>$0</td>
+  <td>$0</td>
+</tr>
+<tr>
+  <td><strong>Deductible loss this year</strong></td>
+  <td><strong>$37,000</strong> (of $40,000)</td>
+  <td></td>
+</tr>
+<tr>
+  <td><strong>Suspended loss carried forward</strong></td>
+  <td><strong>$3,000</strong></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li>Memorize the basis ordering: <strong>contributions/income → distributions → losses</strong>. Doing this out of order produces the wrong answer for whether a distribution is taxable.</li>
+<li>Debt basis requires a <strong>direct loan</strong> from the shareholder — a loan <strong>guarantee</strong> does NOT create debt basis. This is one of the most repeated wrong-answer traps.</li>
+<li>Losses reduce stock basis before debt basis; income restoration works in reverse — debt basis is restored before stock basis.</li>
+<li>Suspended losses under Section 1366(d) are <strong>carried forward indefinitely</strong>, not lost.</li>
+<li>&quot;Which of the following terminates an S election&quot; questions usually hide the correct answer among plausible-sounding but eligible scenarios — check the shareholder-type list carefully.</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 5.2)</h2>
+<ol>
+<li>S election eligibility and termination events</li>
+<li>Stock and debt basis calculations with correct ordering</li>
+<li>Section 1366(d) basis limitation and loss suspension</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.law.cornell.edu/uscode/text/26/1361">IRC Section 1361 — S Corporation Defined (Cornell Legal Information Institute)</a></li>
+<li><a href="https://www.law.cornell.edu/uscode/text/26/1366">IRC Section 1366 — Pass-Through of Items to Shareholders (Cornell Legal Information Institute)</a></li>
+<li><a href="https://www.irs.gov/instructions/i2553">IRS Instructions for Form 2553 — Election by a Small Business Corporation</a></li>
+<li><a href="https://www.irs.gov/publications/p589">IRS Publication 589 — Tax Information on S Corporations</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — REG</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 19:</strong> Partnership Taxation — Formation and Basis — Section 721 nonrecognition rules, partner basis calculations, and how partnership liabilities affect basis (Gleim SU 5.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-reg/episode_18/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-reg/episode_18/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-reg/episode_18/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 5.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-reg/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

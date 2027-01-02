@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Structure Factor — What Controls Whether a Peak Exists — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasj.github.io/pke/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<hr />
+<h2>topic: &quot;The Structure Factor — What Controls Whether a Peak Exists&quot;
+episode: 4
+channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+type: equations_reference
+created: &quot;2026-03-26&quot;</h2>
+<h1>Equations Reference: Episode 4 — The Structure Factor</h1>
+<hr />
+<h2>Equation 1: Atomic Scattering Factor (Forward Scattering Limit)</h2>
+<h3>Name</h3>
+<p>Atomic scattering factor at zero angle</p>
+<h3>LaTeX</h3>
+<p>$$f\bigg|_{\sin\theta/\lambda = 0} = Z$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;f evaluated at sin-theta divided by lambda equals zero... equals Z, the atomic number&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>f</td>
+  <td>Atomic scattering factor</td>
+  <td>Dimensionless (electron units)</td>
+  <td>Ratio of amplitude scattered by one atom to amplitude scattered by one free electron</td>
+</tr>
+<tr>
+  <td>Z</td>
+  <td>Atomic number</td>
+  <td>Dimensionless</td>
+  <td>Number of electrons in the neutral atom; at zero angle, all Z electrons scatter in phase</td>
+</tr>
+<tr>
+  <td>theta (θ)</td>
+  <td>Bragg angle</td>
+  <td>Degrees or radians</td>
+  <td>Half the diffraction angle 2θ</td>
+</tr>
+<tr>
+  <td>lambda (λ)</td>
+  <td>X-ray wavelength</td>
+  <td>Angstroms or nm</td>
+  <td>Wavelength of the incident X-ray beam</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>At sin(theta)/lambda = 0, all electrons scatter in phase regardless of their spatial distribution</li>
+<li>As sin(theta)/lambda increases, f decreases because electrons at different positions go out of phase</li>
+<li>Values are tabulated in International Tables for Crystallography and Cullity Appendix 3</li>
+<li>Common values at sin(theta)/lambda = 0: Al = 13, Fe = 26, Cu = 29, Si = 14</li>
+<li>For ions, use the electron count of the ion: Na+ has 10 electrons (f = 10), Cl- has 18 electrons (f = 18)</li>
+</ul>
+<hr />
+<h2>Equation 2: Structure Factor (Exponential Form)</h2>
+<h3>Name</h3>
+<p>Structure factor for reflection (hkl)</p>
+<h3>LaTeX</h3>
+<p>$$F_{hkl} = \sum_{m=1}^{N} f_m , \exp!\bigl[2\pi i,(h,u_m + k,v_m + l,w_m)\bigr]$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;F sub h-k-l equals the sum over all atoms m in the unit cell of f sub m times e to the power of 2 pi i times the quantity h times u sub m plus k times v sub m plus l times w sub m&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>F_hkl</td>
+  <td>Structure factor</td>
+  <td>Electron units (complex)</td>
+  <td>Resultant amplitude and phase of X-rays scattered by one unit cell for reflection (hkl)</td>
+</tr>
+<tr>
+  <td>f_m</td>
+  <td>Atomic scattering factor of atom m</td>
+  <td>Electron units</td>
+  <td>Scattering amplitude of the m-th atom at the relevant sin(theta)/lambda</td>
+</tr>
+<tr>
+  <td>h, k, l</td>
+  <td>Miller indices</td>
+  <td>Dimensionless (integers)</td>
+  <td>Identify the diffracting plane family</td>
+</tr>
+<tr>
+  <td>u_m, v_m, w_m</td>
+  <td>Fractional coordinates of atom m</td>
+  <td>Dimensionless (0 to 1)</td>
+  <td>Position of atom m within the unit cell expressed as fractions of the lattice parameters a, b, c</td>
+</tr>
+<tr>
+  <td>N</td>
+  <td>Number of atoms in unit cell</td>
+  <td>Dimensionless</td>
+  <td>Total count of atoms in one conventional unit cell</td>
+</tr>
+<tr>
+  <td>i</td>
+  <td>Imaginary unit</td>
+  <td>—</td>
+  <td>sqrt(-1)</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>F_hkl is a complex number: it has both magnitude and phase</li>
+<li>The phase of each atom's contribution is determined entirely by its position (u,v,w) and the reflection indices (h,k,l)</li>
+<li>The amplitude of each atom's contribution is its scattering factor f_m</li>
+<li>Different atomic species contribute different f values — you cannot factor f out of the sum for multi-species crystals</li>
+<li>For a monatomic crystal with all atoms identical, f can be factored out: F = f * (geometric sum)</li>
+</ul>
+<hr />
+<h2>Equation 3: Structure Factor (Trigonometric Form)</h2>
+<h3>Name</h3>
+<p>Structure factor in real and imaginary parts</p>
+<h3>LaTeX</h3>
+<p>$$F_{hkl} = \sum_{m} f_m \bigl[\cos 2\pi(hu_m + kv_m + lw_m) + i,\sin 2\pi(hu_m + kv_m + lw_m)\bigr] = a + ib$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;F equals the sum over all atoms m of f sub m times the quantity cosine of 2 pi times h-u plus k-v plus l-w, plus i times sine of 2 pi times h-u plus k-v plus l-w. This equals a plus i times b.&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>a</td>
+  <td>Real part of F</td>
+  <td>Electron units</td>
+  <td>Sum of f_m * cos(phase) for all atoms; represents the in-phase component</td>
+</tr>
+<tr>
+  <td>b</td>
+  <td>Imaginary part of F</td>
+  <td>Electron units</td>
+  <td>Sum of f_m * sin(phase) for all atoms; represents the out-of-phase component</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>This is Euler's formula applied to the exponential form</li>
+<li>This form is preferred for hand calculations on exams</li>
+<li>a = sum of f_m * cos(2<em>pi</em>(hu_m + kv_m + lw_m))</li>
+<li>b = sum of f_m * sin(2<em>pi</em>(hu_m + kv_m + lw_m))</li>
+</ul>
+<hr />
+<h2>Equation 4: Intensity from Structure Factor</h2>
+<h3>Name</h3>
+<p>Structure factor magnitude squared</p>
+<h3>LaTeX</h3>
+<p>$$|F_{hkl}|^2 = a^2 + b^2 = F_{hkl} \cdot F_{hkl}^*$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;The magnitude squared of F sub h-k-l equals a squared plus b squared, which also equals F times F-conjugate&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>|F_hkl|^2</td>
+  <td>Structure factor magnitude squared</td>
+  <td>Electron units squared</td>
+  <td>Proportional to the diffracted intensity for reflection (hkl)</td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>Real part of F</td>
+  <td>Electron units</td>
+  <td>See Equation 3</td>
+</tr>
+<tr>
+  <td>b</td>
+  <td>Imaginary part of F</td>
+  <td>Electron units</td>
+  <td>See Equation 3</td>
+</tr>
+<tr>
+  <td>F*</td>
+  <td>Complex conjugate of F</td>
+  <td>Electron units</td>
+  <td>a - ib; obtained by replacing i with -i</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>Intensity I_hkl is proportional to |F_hkl|^2 (times multiplicity, LP factor, temperature factor)</li>
+<li>|F|^2 is always real and non-negative</li>
+<li>If |F|^2 = 0, the peak is systematically absent</li>
+<li>For monatomic FCC: |F|^2 = 16f^2 for all allowed reflections</li>
+<li>For monatomic BCC: |F|^2 = 4f^2 for all allowed reflections</li>
+</ul>
+<hr />
+<h2>Equation 5: Exponential Identity</h2>
+<h3>Name</h3>
+<p>Euler identity for integer multiples of pi</p>
+<h3>LaTeX</h3>
+<p>$$e^{n\pi i} = (-1)^n \quad \text{for integer } n$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;e to the power of n pi i equals negative one raised to the power n, where n is any integer&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>n</td>
+  <td>Integer</td>
+  <td>Dimensionless</td>
+  <td>Any positive, negative, or zero integer</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>This is the single most important identity for simplifying structure factor calculations</li>
+<li>When n is even: e^(n<em>pi</em>i) = +1</li>
+<li>When n is odd: e^(n<em>pi</em>i) = -1</li>
+<li>In BCC structure factor: n = h+k+l</li>
+<li>In FCC structure factor: n = h+k, h+l, or k+l</li>
+<li>Special case: e^(2<em>pi</em>i*m) = 1 for any integer m (full rotation in complex plane)</li>
+</ul>
+<hr />
+<h2>Equation 6: BCC Structure Factor</h2>
+<h3>Name</h3>
+<p>Structure factor for body-centered cubic (monatomic)</p>
+<h3>LaTeX</h3>
+<p>$$F_{hkl} = f\bigl[1 + (-1)^{h+k+l}\bigr] = \begin{cases} 2f &amp; h+k+l \text{ even} \ 0 &amp; h+k+l \text{ odd} \end{cases}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;F equals f times the quantity 1 plus negative-one to the power h plus k plus l. This equals 2f when h plus k plus l is even, and zero when h plus k plus l is odd.&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>f</td>
+  <td>Atomic scattering factor</td>
+  <td>Electron units</td>
+  <td>Same element at both BCC positions</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>Derived from atoms at (0,0,0) and (1/2,1/2,1/2)</li>
+<li>|F|^2 = 4f^2 for all allowed reflections</li>
+<li>First allowed reflections: (110), (200), (211), (220), (310), (222)</li>
+<li>N sequence: 2, 4, 6, 8, 10, 12, 14...</li>
+</ul>
+<hr />
+<h2>Equation 7: FCC Structure Factor</h2>
+<h3>Name</h3>
+<p>Structure factor for face-centered cubic (monatomic)</p>
+<h3>LaTeX</h3>
+<p>$$F_{hkl} = f\bigl[1 + (-1)^{h+k} + (-1)^{h+l} + (-1)^{k+l}\bigr] = \begin{cases} 4f &amp; h,k,l \text{ all even or all odd} \ 0 &amp; h,k,l \text{ mixed} \end{cases}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;F equals f times the quantity 1 plus negative-one-to-the-h-plus-k plus negative-one-to-the-h-plus-l plus negative-one-to-the-k-plus-l. This equals 4f when h, k, l are all even or all odd — unmixed — and zero when they are mixed.&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>f</td>
+  <td>Atomic scattering factor</td>
+  <td>Electron units</td>
+  <td>Same element at all four FCC positions</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>Derived from atoms at (0,0,0), (1/2,1/2,0), (1/2,0,1/2), (0,1/2,1/2)</li>
+<li>|F|^2 = 16f^2 for all allowed reflections</li>
+<li>&quot;Unmixed&quot; means all indices have the same parity (all even or all odd)</li>
+<li>&quot;Mixed&quot; means at least one index has different parity from the others</li>
+<li>First allowed reflections: (111), (200), (220), (311), (222)</li>
+<li>N sequence: 3, 4, 8, 11, 12, 16, 19, 20...</li>
+</ul>
+<hr />
+<h2>Equation 8: Diamond Cubic Structure Factor</h2>
+<h3>Name</h3>
+<p>Structure factor for diamond cubic (Si, Ge, C-diamond)</p>
+<h3>LaTeX</h3>
+<p>$$F_{hkl} = f \cdot S_{FCC} \cdot \bigl[1 + e^{i\pi(h+k+l)/2}\bigr]$$</p>
+<p>where $S_{FCC} = 1 + (-1)^{h+k} + (-1)^{h+l} + (-1)^{k+l}$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;F equals f times the FCC geometric sum times the quantity 1 plus e to the power of i pi times h plus k plus l divided by 2&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>S_FCC</td>
+  <td>FCC geometric factor</td>
+  <td>Dimensionless</td>
+  <td>= 4 for unmixed, 0 for mixed</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>Two-atom motif at (0,0,0) and (1/4,1/4,1/4) on FCC lattice</li>
+<li>Mixed indices: F = 0 (FCC rule still applies)</li>
+<li>h+k+l = 4n (unmixed): |F|^2 = 64f^2 (strongest)</li>
+<li>h+k+l = odd, all odd (unmixed): |F|^2 = 32f^2 (intermediate)</li>
+<li>h+k+l = 4n+2 (unmixed): |F|^2 = 0 (additional extinction)</li>
+<li>Absent compared to FCC: (200) where h+k+l=2, (222) where h+k+l=6</li>
+<li>First allowed: (111), (220), (311), (400), (331), (422)</li>
+</ul>
+<hr />
+<h2>Equation 9: Rock Salt (NaCl-type) Structure Factor</h2>
+<h3>Name</h3>
+<p>Structure factor for NaCl-type structure</p>
+<h3>LaTeX</h3>
+<p>$$F_{hkl} = S_{FCC} \cdot \bigl[f_{\text{cat}} + f_{\text{an}} \cdot (-1)^{h+k+l}\bigr]$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;F equals the FCC geometric factor times the quantity f-cation plus f-anion times negative-one to the power h plus k plus l&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>f_cat</td>
+  <td>Cation scattering factor</td>
+  <td>Electron units</td>
+  <td>e.g., f_Na+ or f_K+</td>
+</tr>
+<tr>
+  <td>f_an</td>
+  <td>Anion scattering factor</td>
+  <td>Electron units</td>
+  <td>e.g., f_Cl-</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>Cation at (0,0,0) + FCC; anion at (1/2,1/2,1/2) + FCC</li>
+<li>Mixed indices: F = 0 (FCC centering)</li>
+<li>All even (unmixed): F = 4(f_cat + f_an) — strong</li>
+<li>All odd (unmixed): F = 4(f_cat - f_an) — depends on species difference</li>
+<li>KCl paradox: f_K+ approximately equals f_Cl- so all-odd peaks vanish; pattern appears simple cubic</li>
+<li>NaCl: f_Na+ (10e) differs from f_Cl- (18e) so all-odd peaks are present but weak</li>
+</ul>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

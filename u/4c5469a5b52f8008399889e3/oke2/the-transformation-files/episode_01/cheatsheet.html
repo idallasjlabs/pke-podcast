@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interfaces — The Boundaries That Define Materials — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_02/show_notes.html">Ep. 2 →</a></nav>
+<hr />
+<p>topic: "Interfaces — The Boundaries That Define Materials"</p>
+<p>episode: 1</p>
+<p>channel: oke2</p>
+<p>series: "The Transformation Files"</p>
+<p>type: cheatsheet</p>
+<p>created: "2026-03-24"</p>
+<hr />
+
+<h1>Cheatsheet: Episode 1 — Interfaces</h1>
+
+<hr />
+
+<h2>Key Terms — One-Line Definitions</h2>
+
+<table>
+<thead><tr>
+<th>Term</th>
+<th>Definition</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Coherent interface</strong></td>
+<td>Boundary with perfect lattice registry; crystal planes continuous across; only chemical energy contribution; ~10–200 mJ/m²</td>
+</tr>
+<tr>
+<td><strong>Semi-coherent interface</strong></td>
+<td>Boundary with partial registry via periodic misfit dislocation network; chemical + structural energy; ~200–500 mJ/m²</td>
+</tr>
+<tr>
+<td><strong>Incoherent interface</strong></td>
+<td>Boundary with no crystallographic registry; disordered; chemical + high structural energy; ~500–1000 mJ/m²</td>
+</tr>
+<tr>
+<td><strong>Misfit parameter (delta)</strong></td>
+<td>delta = (d_beta − d_alpha) / d_alpha; dimensionless fraction of lattice spacing difference between precipitate and matrix</td>
+</tr>
+<tr>
+<td><strong>Misfit dislocation</strong></td>
+<td>Edge dislocation at a semi-coherent interface that accommodates lattice mismatch that can no longer be elastically sustained</td>
+</tr>
+<tr>
+<td><strong>Interfacial energy (gamma)</strong></td>
+<td>Energy per unit area of a boundary [J/m² or mJ/m²]; determines height of nucleation barrier</td>
+</tr>
+<tr>
+<td><strong>Coherency strain energy</strong></td>
+<td>Elastic strain energy stored in the matrix surrounding a coherent precipitate due to constrained misfit; scales as r³</td>
+</tr>
+<tr>
+<td><strong>Ostwald's Rule of Stages</strong></td>
+<td>The least stable (most matrix-like) phase forms first because it has the lowest interfacial energy and therefore the lowest nucleation barrier</td>
+</tr>
+<tr>
+<td><strong>Metastable phase</strong></td>
+<td>Phase not at global thermodynamic equilibrium; lower free energy than parent but higher than stable phase; kinetically trapped</td>
+</tr>
+<tr>
+<td><strong>Critical radius (r_crit)</strong></td>
+<td>Precipitate radius above which elastic strain energy exceeds cost of introducing misfit dislocations; coherency is lost above this size</td>
+</tr>
+<tr>
+<td><strong>Nucleation barrier (delta-G*)</strong></td>
+<td>Activation energy for forming a critical nucleus; delta-G<em> = (16pi/3) </em> gamma³ / (delta-Gv)²; scales as gamma³</td>
+</tr>
+<tr>
+<td><strong>Dislocation spacing (D)</strong></td>
+<td>D = b / delta; spacing between adjacent misfit dislocations at a semi-coherent interface</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>Equations Reference</h2>
+
+<h3>1. Misfit Parameter</h3>
+
+<pre><code>
+delta = (d_beta - d_alpha) / d_alpha
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Symbol</th>
+<th>Meaning</th>
+<th>Units</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>delta</td>
+<td>Misfit parameter (dimensionless)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>d_beta</td>
+<td>Interplanar spacing of precipitate phase</td>
+<td>m, nm, or Å</td>
+</tr>
+<tr>
+<td>d_alpha</td>
+<td>Interplanar spacing of matrix phase</td>
+<td>m, nm, or Å</td>
+</tr>
+</tbody></table>
+
+<p><strong>Key fact:</strong> Positive delta → precipitate lattice spacing is larger than matrix.</p>
+
+<hr />
+
+<h3>2. Misfit Dislocation Spacing</h3>
+
+<pre><code>
+D = b / delta
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Symbol</th>
+<th>Meaning</th>
+<th>Units</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>D</td>
+<td>Spacing between misfit dislocations</td>
+<td>m or nm</td>
+</tr>
+<tr>
+<td>b</td>
+<td>Burgers vector magnitude of misfit dislocation</td>
+<td>m or nm</td>
+</tr>
+<tr>
+<td>delta</td>
+<td>Misfit parameter</td>
+<td>dimensionless</td>
+</tr>
+</tbody></table>
+
+<p><strong>Key fact:</strong> Higher mismatch (larger delta) → closer dislocations (smaller D) → higher structural energy.</p>
+
+<hr />
+
+<h3>3. Semi-Coherent Interfacial Energy</h3>
+
+<pre><code>
+gamma_semi = gamma_chemical + gamma_structural
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>gamma_semi</td>
+<td>Total semi-coherent interfacial energy [mJ/m²]</td>
+</tr>
+<tr>
+<td>gamma_chemical</td>
+<td>Chemical contribution: unlike-neighbor bonds; present in all interface types</td>
+</tr>
+<tr>
+<td>gamma_structural</td>
+<td>Structural contribution: dislocation core and strain field energy; ∝ delta/b</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h3>4. Nucleation Barrier</h3>
+
+<pre><code>
+delta-G* = (16/3) * pi * gamma³ / (delta-Gv)²
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Symbol</th>
+<th>Meaning</th>
+<th>Units</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>delta-G*</td>
+<td>Nucleation activation energy</td>
+<td>J</td>
+</tr>
+<tr>
+<td>16pi/3</td>
+<td>Geometric prefactor for spherical nucleus</td>
+<td>≈ 16.76 (dimensionless)</td>
+</tr>
+<tr>
+<td>gamma</td>
+<td>Interfacial energy</td>
+<td>J/m²</td>
+</tr>
+<tr>
+<td>delta-Gv</td>
+<td>Volumetric free energy driving force (negative for favorable phase)</td>
+<td>J/m³</td>
+</tr>
+</tbody></table>
+
+<p><strong>Key fact:</strong> gamma is CUBED. Halving gamma reduces delta-G* by 8x. This is why coherent interfaces enable much faster nucleation.</p>
+
+<hr />
+
+<h3>5. Coherency Loss (Conceptual)</h3>
+
+<pre><code>
+E_coherency_strain ~ C * delta² * G * r³   (scales as r³)
+E_dislocation ~ A * G * b * r              (scales as r, linear)
+
+Coherency lost when E_coherency_strain &gt; E_dislocation
+→ occurs at r_crit
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>r</td>
+<td>Precipitate radius</td>
+</tr>
+<tr>
+<td>r_crit</td>
+<td>Critical radius above which coherency is lost</td>
+</tr>
+<tr>
+<td>G</td>
+<td>Shear modulus of matrix</td>
+</tr>
+<tr>
+<td>delta</td>
+<td>Misfit parameter</td>
+</tr>
+<tr>
+<td>b</td>
+<td>Burgers vector</td>
+</tr>
+</tbody></table>
+
+<p><strong>Key fact:</strong> Smaller delta → larger r_crit → precipitates can stay coherent longer.</p>
+
+<hr />
+
+<h2>Interface Type Comparison Table</h2>
+
+<table>
+<thead><tr>
+<th>Property</th>
+<th>Coherent</th>
+<th>Semi-Coherent</th>
+<th>Incoherent</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Lattice registry</td>
+<td>Perfect</td>
+<td>Partial (between dislocations)</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Structural defects at boundary</td>
+<td>None</td>
+<td>Misfit dislocation network</td>
+<td>Full disorder</td>
+</tr>
+<tr>
+<td>Strain location</td>
+<td>Distributed in adjacent volume</td>
+<td>Localized at dislocation cores</td>
+<td>None in adjacent volume</td>
+</tr>
+<tr>
+<td>Energy contributions</td>
+<td>Chemical only</td>
+<td>Chemical + Structural</td>
+<td>Chemical + Structural (max)</td>
+</tr>
+<tr>
+<td>Gamma range</td>
+<td>10–200 mJ/m²</td>
+<td>200–500 mJ/m²</td>
+<td>500–1000 mJ/m²</td>
+</tr>
+<tr>
+<td>Nucleation barrier</td>
+<td>Lowest</td>
+<td>Intermediate</td>
+<td>Highest</td>
+</tr>
+<tr>
+<td>Anisotropy</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No (isotropic)</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>GP zones in Al-Cu</td>
+<td>theta-prime in Al-Cu</td>
+<td>theta (Al2Cu) in Al-Cu</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>HW7 Q1 Answer Summary</h2>
+
+<h3>Q1(a) [6 pts] — Why does metastable beta-prime form first?</h3>
+
+<p><strong>Answer:</strong> Ostwald's Rule of Stages. Metastable beta-prime is structurally similar to the alpha matrix → can form coherent/semi-coherent interface → lower gamma. Nucleation barrier delta-G<em> ∝ gamma³. Even with smaller driving force delta-Gv, the much lower gamma³ gives beta-prime a dramatically lower delta-G</em> → faster nucleation. Beta-prime forms first.</p>
+
+<p><strong>Key equation:</strong> delta-G<em> = (16pi/3) </em> gamma³ / (delta-Gv)²</p>
+
+<hr />
+
+<h3>Q1(b) [3 pts] — Why does coherency convert to semi-coherent as precipitate grows?</h3>
+
+<p><strong>Answer:</strong> Elastic coherency strain energy scales as r³ (volume). Energy cost of introducing misfit dislocation scales as r (linear). At small r, dislocation cost exceeds strain energy savings — coherency maintained. As r grows, r³ term dominates. At r_crit, total strain energy equals dislocation cost. Above r_crit, system lowers energy by nucleating misfit dislocations → interface becomes semi-coherent.</p>
+
+<p><strong>Key scaling:</strong> E_strain ∝ r³ vs. E_dislocation ∝ r</p>
+
+<hr />
+
+<h3>Q1(c) [3 pts] — Compare coherent vs. semi-coherent structure and energy</h3>
+
+<table>
+<thead><tr>
+<th>Aspect</th>
+<th>Coherent</th>
+<th>Semi-Coherent</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Atomic structure</td>
+<td>Perfect lattice registry across boundary</td>
+<td>Periodic dislocation array; locally coherent patches between dislocations</td>
+</tr>
+<tr>
+<td>Dislocation content</td>
+<td>Zero</td>
+<td>Misfit dislocations spaced D = b/delta</td>
+</tr>
+<tr>
+<td>Strain distribution</td>
+<td>Elastic strain distributed through adjacent lattice</td>
+<td>Strain localized at dislocation cores</td>
+</tr>
+<tr>
+<td>Energy formula</td>
+<td>gamma = gamma_chem</td>
+<td>gamma = gamma_chem + gamma_struct (gamma_struct ∝ delta/b)</td>
+</tr>
+<tr>
+<td>Energy range</td>
+<td>10–200 mJ/m²</td>
+<td>200–500 mJ/m²</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>Precipitation Sequence in Al-Cu (Ostwald's Rule in Action)</h2>
+
+<pre><code>
+Supersaturated alpha-Al
+    → GP zones (coherent, Cu discs on {100})           [lowest gamma, forms first]
+    → theta-double-prime (coherent, tetragonal plates)
+    → theta-prime (semi-coherent)
+    → theta / Al2Cu (incoherent, equilibrium)           [highest gamma, forms last]
+
+Each step: increasing thermodynamic stability, increasing interfacial energy,
+           increasing nucleation barrier, later appearance during aging
+</code></pre>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

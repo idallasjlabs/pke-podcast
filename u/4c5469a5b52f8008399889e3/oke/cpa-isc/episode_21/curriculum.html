@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Governance Frameworks and Data Quality — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_20/show_notes.html">← Ep. 20</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_22/show_notes.html">Ep. 22 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — Information Systems and Controls&quot;
+episode: 21
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;Gleim SU 5.4 — SOC Engagement Planning and Reporting&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;6.1&quot;
+coverage_type: overview
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 21 Curriculum: Data Governance Frameworks and Data Quality</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 21: Data Governance Frameworks and Data Quality&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> Series 6 of 6 — Data Governance, Emerging Technology, and Comprehensive Review (Episode 1 of 4 in this series)
+<strong>Overall Episode:</strong> 21 of 24
+<strong>Target Audience:</strong> CPA (Certified Public Accountant) candidate actively studying with Gleim CPA Review for the ISC (Information Systems and Controls) Discipline section
+<strong>Gleim Study Unit:</strong> 6.1 — Data Governance Frameworks and Data Quality
+<strong>Exam Section:</strong> Information Systems and Controls (ISC) — a CPA Evolution Discipline section</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Series 5 (SOC Engagements), particularly Episode 20 — SOC Engagement Planning and Reporting (Gleim SU 5.4)</li>
+<li>General familiarity with IT General Controls (ITGCs) from Series 3</li>
+<li>Basic understanding that financial reporting relies on underlying data being accurate and complete</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1a:</strong> Define a data governance framework and state its overall purpose</li>
+<li><strong>LO1b:</strong> Name the three key data governance roles: Data Owner, Data Steward, Data Custodian</li>
+<li><strong>LO2a:</strong> List the four data quality dimensions: accuracy, completeness, consistency, timeliness</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO1c:</strong> Explain how each data governance role (Data Owner, Data Steward, Data Custodian) differs in accountability versus day-to-day execution</li>
+<li><strong>LO2b:</strong> Explain what each data quality dimension means in practice and why poor data quality threatens reliable financial reporting</li>
+<li><strong>LO3a:</strong> Explain the concept of data lineage and how it traces data from origin to final reported use</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>LO3b:</strong> Apply data lineage concepts to determine how an auditor would substantiate a financial statement assertion back to its source system</li>
+<li><strong>LO4a:</strong> Identify the components required in a data retention policy (regulatory, tax, and legal drivers)</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>LO4b:</strong> Analyze a data disposal scenario to determine whether the method used (e.g., cryptographic erasure vs. simple deletion) satisfies secure disposal requirements</li>
+<li><strong>LO3c:</strong> Analyze how a break in data lineage would undermine IT General Controls (ITGC) testing</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>LO1d:</strong> Evaluate a scenario to determine which data governance role (Owner, Steward, or Custodian) is accountable when a data quality failure occurs — a common CPA exam MCQ pattern</li>
+<li><strong>LO2c:</strong> Evaluate whether a described data set satisfies all four data quality dimensions, or identify which dimension has failed</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;Garbage In, Restatement Out&quot;</p>
+<ul>
+<li>Brief callback to Episode 20 and the close of the SOC Engagements series</li>
+<li>Introduce Series 6, the final series of the ISC podcast</li>
+<li>Opening scenario: a company's revenue dashboard shows three different numbers depending on which system you check — whose fault is that, and why should an auditor care?</li>
+<li>Set up the tension: modern audits increasingly rely on client-generated data extracts and analytics — if the underlying data governance is broken, everything built on top of it is suspect</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>Data Governance Framework and the Three Key Roles</strong></p>
+<ul>
+<li>Define a data governance framework: the policies, roles, standards, and processes that ensure data is managed as a strategic asset with clear accountability, defined quality standards, and lifecycle management</li>
+<li>Explain why this matters for financial reporting and IT General Controls (ITGCs) — ungoverned data undermines the reliability of everything downstream, including automated application controls and analytics</li>
+<li>The three roles, using an analogy: think of data like a piece of real property<ul>
+<li><strong>Data Owner</strong> — the business-side, typically senior, individual accountable for a specific data domain (e.g., VP of Finance owns the general ledger data domain); makes classification, quality, and access decisions</li>
+<li><strong>Data Steward</strong> — the subject matter expert who manages day-to-day data quality rules, definitions, and standards for that domain; the &quot;property manager&quot;</li>
+<li><strong>Data Custodian</strong> — the technical/IT role (e.g., database administrators, infrastructure teams) responsible for the safe storage, transport, and technical protection of the data; the &quot;security guard and building engineer&quot;</li>
+</ul>
+</li>
+<li>Exam trap: Owner is accountable, Steward and Custodian are responsible for execution — the exam tests this accountability-vs-responsibility distinction constantly</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>Data Quality Dimensions, Data Lineage, and Retention/Disposal</strong></p>
+<ul>
+<li>The four data quality dimensions, explained with a financial reporting example each:<ul>
+<li><strong>Accuracy</strong> — data correctly reflects reality (e.g., an invoice amount matches the actual amount billed)</li>
+<li><strong>Completeness</strong> — no missing required data (e.g., every shipment has a corresponding revenue transaction recorded)</li>
+<li><strong>Consistency</strong> — data agrees across systems (e.g., customer balance in the subledger matches the general ledger)</li>
+<li><strong>Timeliness</strong> — data is current and available when needed (e.g., month-end close data is available before the close deadline)</li>
+</ul>
+</li>
+<li>Data lineage: the ability to trace data from its point of origin through every transformation to its final reported use<ul>
+<li>Why it matters for audit trails: lets an auditor verify where a number came from and how it changed, supporting substantiation of financial statement assertions (existence, completeness, accuracy)</li>
+<li>Direct link to IT General Controls (ITGC) testing — without lineage, an auditor cannot test change management or data integrity controls with confidence</li>
+</ul>
+</li>
+<li>Data retention and disposal policy requirements<ul>
+<li>Retention: how long data must be kept, driven by regulatory, tax, and legal requirements (e.g., IRS recordkeeping rules, industry-specific regulations)</li>
+<li>Disposal: secure, irreversible destruction once the retention period ends — cryptographic erasure, physical destruction of media — to reduce risk exposure and comply with privacy regulations</li>
+<li>Exam trap: &quot;delete&quot; is not the same as &quot;securely dispose&quot; — simple deletion often leaves data recoverable</li>
+</ul>
+</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through a full CPA exam-style MCQ testing which data governance role is accountable in a given scenario</li>
+<li>Wrong-answer elimination technique: distinguish &quot;who decided the classification&quot; (Owner) from &quot;who wrote the validation rule&quot; (Steward) from &quot;who configured the database permissions&quot; (Custodian)</li>
+<li>Exam tip: When the question emphasizes business accountability, the answer is usually Data Owner; when it emphasizes technical safeguarding, it's usually Data Custodian</li>
+<li>Quick-fire scenario check: identify which data quality dimension has failed in a described situation</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>Recap: data governance framework = accountability + quality standards + lifecycle management</li>
+<li>Three roles: Owner (accountable), Steward (data quality rules), Custodian (technical protection)</li>
+<li>Four data quality dimensions: accuracy, completeness, consistency, timeliness</li>
+<li>Data lineage supports audit trails and ITGC testing; retention/disposal policy reduces risk and satisfies regulatory requirements</li>
+<li>Preview: Episode 22 covers data analytics and continuous auditing/monitoring (Gleim SU 6.2)</li>
+<li>Gleim MCQ call-to-action: Study Unit 6.1, focusing on role accountability scenarios, data quality dimension identification, and data lineage's role in audit trail support</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>Data Governance Framework</strong> — The policies, roles, standards, and processes that ensure data is managed as a strategic asset with clear accountability, quality standards, and lifecycle management</li>
+<li><strong>Data Owner</strong> — The business-side individual, typically senior, accountable for a specific data domain's quality, classification, and access decisions</li>
+<li><strong>Data Steward</strong> — The subject matter expert responsible for day-to-day data quality rules, definitions, and standards within a data domain</li>
+<li><strong>Data Custodian</strong> — The technical/IT role responsible for the safe storage, transport, and technical protection of data (e.g., database administrators, infrastructure teams)</li>
+<li><strong>Data Accuracy</strong> — The dimension of data quality confirming that data correctly reflects the real-world event or object it represents</li>
+<li><strong>Data Completeness</strong> — The dimension of data quality confirming no required data is missing</li>
+<li><strong>Data Consistency</strong> — The dimension of data quality confirming data agrees across different systems and sources</li>
+<li><strong>Data Timeliness</strong> — The dimension of data quality confirming data is current and available when needed for decision-making or reporting</li>
+<li><strong>Data Lineage</strong> — The ability to trace data from its point of origin through every transformation to its final reported use, supporting audit trail verification</li>
+<li><strong>Data Retention and Disposal Policy</strong> — Rules specifying how long data must be kept (driven by regulatory, tax, and legal requirements) and requiring secure, irreversible disposal once the retention period ends</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands IT General Controls (ITGCs) at a foundational level</li>
+<li>Knows that financial reporting relies on underlying data being reliable</li>
+<li>Has completed the SOC Engagements series (Series 5)</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can define a data governance framework and its purpose</li>
+<li>Can distinguish Data Owner, Data Steward, and Data Custodian by accountability versus execution</li>
+<li>Can identify all four data quality dimensions and recognize scenario-based failures of each</li>
+<li>Can explain data lineage's role in supporting audit trails and ITGC testing</li>
+<li>Can identify the requirements of a data retention and disposal policy</li>
+</ul>
+<h3>Short-Term (After Gleim SU 6.1 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on data governance role accountability with 75%+ accuracy</li>
+<li>Can identify which data quality dimension is violated in a given scenario</li>
+<li>Can distinguish &quot;delete&quot; from &quot;securely dispose&quot; in exam scenarios</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>AICPA &amp; CIMA — Information Systems and Controls (ISC) Exam Blueprints</strong></p>
+<ul>
+<li>https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html</li>
+<li>Official content specification outlining what's tested on the ISC Discipline section, including data governance topics</li>
+</ul>
+</li>
+<li><p><strong>NIST (National Institute of Standards and Technology) SP 800-88: Guidelines for Media Sanitization</strong></p>
+<ul>
+<li>https://csrc.nist.gov/publications/detail/sp/800-88/rev-1/final</li>
+<li>Authoritative federal guidance on secure data disposal methods, including cryptographic erasure</li>
+</ul>
+</li>
+<li><p><strong>ISACA — Data Governance and Data Quality Resources</strong></p>
+<ul>
+<li>https://www.isaca.org/resources</li>
+<li>Practitioner guidance on data governance frameworks, roles, and data quality management aligned with IT audit practice</li>
+</ul>
+</li>
+<li><p><strong>DAMA International — DAMA-DMBOK (Data Management Body of Knowledge) Overview</strong></p>
+<ul>
+<li>https://www.dama.org/cpages/body-of-knowledge</li>
+<li>Industry-standard reference for data governance roles, data quality dimensions, and data lifecycle management</li>
+</ul>
+</li>
+<li><p><strong>AICPA Trust Services Criteria — Data Classification and Handling</strong></p>
+<ul>
+<li>https://www.aicpa.org/interestareas/frc/assuranceadvisoryservices/trustdataintegritytaskforce.html</li>
+<li>Cross-reference to how data governance concepts connect to Trust Services Criteria covered in Series 5 (SOC engagements)</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you name the three data governance roles and state which one is accountable versus responsible for execution?</li>
+<li>What are the four data quality dimensions?</li>
+<li>What is data lineage, and why does it matter to an auditor?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a scenario describing a data quality failure, can you identify which of the four dimensions was violated?</li>
+<li>Given a scenario where data cannot be traced from source system to financial statement, what audit risk does that create?</li>
+<li>Does a described disposal method (e.g., dragging a file to the trash) satisfy secure disposal requirements?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you determine which data governance role is accountable in a given exam scenario?</li>
+<li>Can you distinguish retention requirements (how long) from disposal requirements (how destroyed)?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 6.1</h2>
+<ol>
+<li><strong>Data governance role accountability</strong> — Owner vs. Steward vs. Custodian in a given scenario</li>
+<li><strong>Data quality dimension identification</strong> — accuracy, completeness, consistency, or timeliness failure</li>
+<li><strong>Data lineage and audit trail support</strong> — how lineage substantiates financial statement assertions</li>
+<li><strong>Retention vs. disposal requirements</strong> — regulatory drivers for how long, secure methods for how destroyed</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

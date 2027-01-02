@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Code: settings, permissions, auto mode and headless jobs</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_02/show_notes.html">Ep. 2 →</a></nav>
+<h1>Mastery Plan, Episode 1: Claude Code, the Harness You Actually Configure</h1>
+<h2>Summary</h2>
+<ul>
+<li>Settings come from user, shared project and local project files; permission lists merge, scalar keys follow precedence, and the local file lives at the repo root since v2.1.211.</li>
+<li>Permission rules are evaluated deny, then ask, then allow; a hook's allow cannot beat a deny, and an exit 2 blocks before rules are checked.</li>
+<li>Auto mode is classifier-based (vendor-reported safety), drops broad allow rules on entry, and cannot be set as the default from a committed project file.</li>
+<li>Worktrees, CLAUDE.md/AGENTS.md loading and headless <code>claude -p</code> (Manual by default since v2.1.302; <code>--bare</code> skips hooks) each have documented traps for unattended jobs.</li>
+<li>Current models per Anthropic's models page: Fable 5.2, Opus 5.6, Sonnet 5.6, Haiku 5.5, all listed at 1M context (vendor-reported).</li>
+</ul>
+<h2>Exercises (run on your Mac, in pke, llm_settings and agentshroud)</h2>
+<p>Block 1 tie-in: these feed (a) one skills/instructions layout that works in Claude Code and Antigravity CLI, (b) the MCP audit baseline (context tokens at session start, before and after), and knowledge-check points 1 (why the harness matters as much as the model) and 2 (loading tools on demand; when MCP is still right).</p>
+<h3>1. Audit what each settings file contributes</h3>
+<ol>
+<li><code>cd</code> into each repo in turn (pke, llm_settings, agentshroud) and start <code>claude</code>.</li>
+<li>Run <code>/status</code> and read the &quot;Setting sources&quot; line. Note which of User, Project, Project local loaded.</li>
+<li>Run <code>/permissions</code> and note which file each allow, ask and deny rule comes from.</li>
+<li>Run <code>/context</code> and write down the total at session start (this is your baseline for exercise 5).</li>
+<li>Open <code>.claude/settings.local.json</code> in each repo. Remove approvals you do not recognise (approvals made in a worktree land here too, because the file lives at the main checkout root).</li>
+<li>Run <code>claude doctor</code> and note any rejected entries.</li>
+</ol>
+<ul>
+<li>Improvement: commit a short comment-free rule set in <code>.claude/settings.json</code> and keep only genuinely personal rules in the local file.</li>
+</ul>
+<h3>2. Find allow rules that auto mode drops</h3>
+<ol>
+<li>Run: <code>grep -n -E '&quot;(Bash|PowerShell)\((\*|python\*|node\*|timeout \*)\)&quot;|&quot;Agent|&quot;Monitor' ~/.claude/settings.json */.claude/settings*.json</code> from the folder holding your repos (adjust the glob to your layout).</li>
+<li>For each hit, decide: replace with a narrow rule such as <code>Bash(npm test)</code>, or delete.</li>
+<li>Run <code>claude auto-mode defaults</code> to see the built-in auto-mode rule lists.</li>
+</ol>
+<ul>
+<li>Improvement: delete dead wildcard allows so the file shows what is actually permitted.</li>
+</ul>
+<h3>3. Audit every scheduled <code>claude -p</code> job</h3>
+<ol>
+<li>List your scheduled jobs and open each command line.</li>
+<li>For each, record: does it pass an MCP config file; does it set <code>--permission-mode</code> or have narrow allow rules (headless runs start in Manual and deny anything needing approval); does it use <code>--bare</code> (which skips hooks, including your commit guards)?</li>
+<li>Run your own <code>llm-init doctor --mcp-jobs</code> check.</li>
+</ol>
+<ul>
+<li>Improvement: add the missing MCP config / permission mode to each job and write the per-job decision on bare or not bare next to the job definition.</li>
+</ul>
+<h3>4. One instructions layout</h3>
+<ol>
+<li>In llm_settings, make a single <code>AGENTS.md</code> the shared source and add <code>@AGENTS.md</code> to <code>CLAUDE.md</code>.</li>
+<li>Do not leave a <code>CLAUDE.local.md</code> that would stop <code>AGENTS.md</code> loading on its own (the docs say it counts as a CLAUDE file).</li>
+<li>In a fresh session run <code>/context all</code> and confirm both files appear under Memory files.</li>
+<li>Open the same repo in Antigravity CLI and record by your own test whether it reads <code>AGENTS.md</code>. This is not verified from any source.</li>
+</ol>
+<ul>
+<li>Improvement: one shared instruction file, imported rather than duplicated.</li>
+</ul>
+<h3>5. Worktree hook check</h3>
+<ol>
+<li>Create a throwaway worktree: <code>claude --worktree scratch-guard</code>.</li>
+<li>Trigger a commit guard inside it and confirm the guard reads the <code>cwd</code> field of its input JSON (not <code>${CLAUDE_PROJECT_DIR}</code>, which stays at the session start directory).</li>
+<li>Exit and remove the worktree.</li>
+</ol>
+<ul>
+<li>Improvement: patch any guard that uses the project-directory variable to judge branches.</li>
+</ul>
+<h2>Sources (all fetched 2026-12-31; docs pages show no publish date)</h2>
+<ul>
+<li>https://code.claude.com/docs/en/settings (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/permissions (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/permission-modes (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/worktrees (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/memory (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/headless (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/agent-sdk/overview (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/model-config (seen 2026-12-31)</li>
+<li>https://platform.claude.com/docs/en/about-claude/models/overview (seen 2026-12-31)</li>
+<li>https://github.com/anthropics/claude-code/releases (v2.1.358, released 2026-12-24; version dates from the releases list)</li>
+<li>https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md (top entries, seen 2026-12-31)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Anything about Antigravity CLI (discovery paths, AGENTS.md support).</li>
+<li>The <code>--strict-mcp-config</code> flag (taken from your own instructions, not found in the pages read).</li>
+<li>Exact publish dates of any docs page; release date of v2.1.211.</li>
+<li>Agent SDK package install names.</li>
+<li>Auto mode <code>soft_deny</code> / <code>hard_deny</code> configuration page.</li>
+<li>What <code>/context</code> breaks down beyond Memory files and totals.</li>
+<li>Classifier accuracy and all model figures (context, output, defaults) are vendor-reported; pricing not cross-checked.</li>
+<li>Tail ends (about 10K to 47K characters) of several long pages were not read.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_01/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/mastery/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

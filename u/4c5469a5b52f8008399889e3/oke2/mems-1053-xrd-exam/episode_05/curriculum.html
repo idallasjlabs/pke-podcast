@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diffraction Intensities — Multiplicity, LP Factor, and Ideal Powder Patterns — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasj.github.io/pke/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<hr />
+<p>channel: oke2
+series: &quot;X-Ray Diffraction Unlocked&quot;
+episode: 5
+title: &quot;Diffraction Intensities — Multiplicity, LP Factor, and Ideal Powder Patterns&quot;
+chapter: &quot;4-5&quot;
+hw_questions:</p>
+<ul>
+<li>HW6_Q1</li>
+<li>StudyProb6</li>
+<li>StudyProb7
+runtime_estimate_min: 35
+created: &quot;2026-03-26&quot;
+type: curriculum
+bloom_levels: [remember, understand, apply, analyze]</li>
+</ul>
+<hr />
+<h1>Episode 5 Curriculum: Diffraction Intensities — Multiplicity, LP Factor, and Ideal Powder Patterns</h1>
+<h2>Overview</h2>
+<p>The structure factor (Episode 4) answers whether a peak exists. This episode answers how strong it is. The complete relative intensity formula for a powder diffractometer combines five factors: the structure factor squared, multiplicity, the Lorentz-polarization factor, absorption, and the Debye-Waller temperature factor. Each factor is derived, interpreted physically, and applied to construct an ideal powder pattern matching the ICDD reference card format. HW6 Q1 is worked in full — a complete indexing and Bravais lattice determination for a seven-peak BCC pattern.</p>
+<hr />
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember</h3>
+<ul>
+<li>State the complete intensity formula: I_hkl proportional to |F_hkl|^2 * p_hkl * LP(theta) * A * e^(-2M)</li>
+<li>Recall multiplicity values for common cubic families: {100}=6, {110}=12, {111}=8, {200}=6</li>
+<li>State the LP formula: LP = (1 + cos^2(2theta)) / (sin^2(theta) * cos(theta))</li>
+<li>State the Debye-Waller factor: e^(-2M) where M = 8*pi^2 * &lt;u^2&gt; * sin^2(theta) / lambda^2</li>
+</ul>
+<h3>Understand</h3>
+<ul>
+<li>Explain why powder peaks at low 2theta tend to be strong (LP factor peaks at low angles)</li>
+<li>Explain why high-angle peaks diminish faster at elevated temperature (Debye-Waller)</li>
+<li>Explain the physical origin of multiplicity: equivalent planes that all satisfy Bragg's condition at the same 2theta in a random powder</li>
+<li>Distinguish the Lorentz factor (geometric, fraction of crystallites diffracting) from the polarization factor (partial polarization of scattered beam)</li>
+</ul>
+<h3>Apply</h3>
+<ul>
+<li>Calculate multiplicity for any {hkl} family in cubic, tetragonal, and orthorhombic systems</li>
+<li>Compute LP(theta) for a given Bragg angle</li>
+<li>Construct a relative intensity table for a known crystal structure: list allowed hkl, compute 2theta, |F|^2, p, LP, normalize to 100%</li>
+<li>Complete HW6 Q1: index seven peaks, determine BCC Bravais lattice, calculate lattice parameter</li>
+</ul>
+<h3>Analyze</h3>
+<ul>
+<li>Explain why the N-value sequence 2, 4, 6, 8, 10, 12, 14 uniquely identifies cI (BCC) rather than cP or cF</li>
+<li>Analyze how the Debye-Waller factor and LP factor compete at high angles</li>
+<li>Compare ideal calculated intensities with experimental values and identify sources of discrepancy (texture, absorption, microabsorption)</li>
+<li>Evaluate why ICDD reference cards normalize to the strongest peak = 100%</li>
+</ul>
+<hr />
+<h2>Five-Part Episode Arc</h2>
+<h3>Part 1 — The Complete Intensity Formula (Cold Open + Motivation)</h3>
+<p><strong>Duration:</strong> ~5 min
+<strong>Content:</strong></p>
+<ul>
+<li>Reconnect to Episode 4: structure factor tells us IF a peak appears</li>
+<li>This episode tells us HOW STRONG each peak is</li>
+<li>State the full formula: I_hkl proportional to |F_hkl|^2 * p * LP * A * e^(-2M)</li>
+<li>Name each factor: structure factor squared, multiplicity, Lorentz-polarization, absorption, temperature factor</li>
+<li>Why this matters: without intensity information, you cannot identify phases or do quantitative analysis</li>
+</ul>
+<h3>Part 2 — Multiplicity Factor p</h3>
+<p><strong>Duration:</strong> ~8 min
+<strong>Content:</strong></p>
+<ul>
+<li>Physical origin: in a powder (random orientations), all planes of the family {hkl} contribute to the same cone of diffraction</li>
+<li>Cubic system multiplicity table:<ul>
+<li>{100}: 6 (three axes, positive and negative each)</li>
+<li>{110}: 12 (six face diagonals, positive and negative)</li>
+<li>{111}: 8 (four body diagonals, positive and negative)</li>
+<li>{200}: 6 (same as {100})</li>
+<li>{hk0} with h not equal to k: 24</li>
+<li>{hkl} general (all different, none zero): 48</li>
+</ul>
+</li>
+<li>Tetragonal: lower symmetry reduces p (e.g., {100} tetragonal: p = 4, {001}: p = 2)</li>
+<li>Orthorhombic: even lower symmetry, each axis independent</li>
+<li>Study Problem 7: tabulate p for {100}, {110}, {111}, {120}, {321} across orthorhombic, tetragonal, cubic</li>
+</ul>
+<h3>Part 3 — Lorentz-Polarization (LP) Factor</h3>
+<p><strong>Duration:</strong> ~7 min
+<strong>Content:</strong></p>
+<ul>
+<li>LP = (1 + cos^2(2theta)) / (sin^2(theta) * cos(theta))</li>
+<li>Two separate physical effects combined:<ul>
+<li>Polarization factor: (1 + cos^2(2theta))/2 — X-rays become partially polarized on scattering, reducing intensity at intermediate angles</li>
+<li>Lorentz factor: 1/(2 * sin^2(theta) * cos(theta)) — geometric factor accounting for fraction of crystallites satisfying Bragg condition and angular sweep rate</li>
+</ul>
+</li>
+<li>Combined: LP peaks strongly at low angles and falls off at high angles</li>
+<li>Practical consequence: many strong peaks cluster at small 2theta</li>
+<li>Numerical example: LP at theta=10 degrees vs theta=40 degrees vs theta=80 degrees</li>
+</ul>
+<h3>Part 4 — Debye-Waller (Temperature) Factor</h3>
+<p><strong>Duration:</strong> ~5 min
+<strong>Content:</strong></p>
+<ul>
+<li>e^(-2M) where M = 8 * pi^2 * &lt;u^2&gt; * sin^2(theta) / lambda^2</li>
+<li>&lt;u^2&gt; = mean square atomic displacement (thermal vibration amplitude)</li>
+<li>At T=0, e^(-2M) = 1 (no reduction)</li>
+<li>As temperature increases, &lt;u^2&gt; increases, e^(-2M) decreases</li>
+<li>High-angle peaks affected most severely (sin^2(theta) factor)</li>
+<li>Typical &lt;u^2&gt; values: Cu at 293K: 0.019 A^2, Al at 293K: 0.026 A^2</li>
+<li>Real-world: explains why high-angle peaks in high-temperature XRD are noticeably weaker</li>
+</ul>
+<h3>Part 5 — Constructing the Ideal Powder Pattern + Exam Corner</h3>
+<p><strong>Duration:</strong> ~10 min
+<strong>Content:</strong></p>
+<ul>
+<li>Five-step recipe for building the ICDD reference card pattern:<ol>
+<li>List all allowed reflections (pass structure factor selection rules)</li>
+<li>Calculate 2theta from Bragg's Law for each hkl</li>
+<li>Calculate |F|^2 using f values from tables at appropriate sin(theta)/lambda</li>
+<li>Multiply by p * LP(theta)</li>
+<li>Normalize strongest peak to 100%</li>
+</ol>
+</li>
+<li>Brief mention of absorption factor A (constant for flat plate geometry with infinite thickness)</li>
+<li>EXAM CORNER: HW6 Q1 full walkthrough<ul>
+<li>Seven maxima: theta = 14.89, 21.31, 26.43, 30.93, 35.08, 39.01, 42.84 degrees</li>
+<li>lambda = 1.542 Angstroms (Cu K-alpha)</li>
+<li>Calculate d, sin^2(theta), ratios</li>
+<li>N values: 2, 4, 6, 8, 10, 12, 14 — all even → cI (BCC)</li>
+<li>Assign hkl: 110, 200, 211, 220, 310, 222, 321</li>
+<li>Calculate a from each peak, average</li>
+<li>Study Problem 6: write the relative intensity formula</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2>Key Equations</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Equation</th>
+  <th>Context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>I_hkl ∝ |F_hkl|^2 * p * LP(theta) * A * e^(-2M)</td>
+  <td>Complete relative intensity</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>LP = (1 + cos^2(2theta)) / (sin^2(theta) * cos(theta))</td>
+  <td>Lorentz-polarization factor</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>e^(-2M), M = 8pi^2 &lt;u^2&gt; sin^2(theta)/lambda^2</td>
+  <td>Debye-Waller temperature factor</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>d_hkl = a / sqrt(h^2 + k^2 + l^2)</td>
+  <td>d-spacing (cubic)</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>2d sin(theta) = lambda</td>
+  <td>Bragg's Law</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Connections to Previous Episodes</h2>
+<table>
+<thead>
+<tr>
+  <th>Episode</th>
+  <th>Topic</th>
+  <th>Connection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>3</td>
+  <td>Indexing Powder Patterns</td>
+  <td>HW6 Q1 uses the same indexing procedure; this episode adds the intensity dimension</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Structure Factor</td>
+  <td>|F|^2 is just one factor in the intensity formula; multiplicity and LP modify what you observe</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Bragg's Law</td>
+  <td>Every 2theta calculation in the ideal pattern starts from 2d sin(theta) = n lambda</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Four Real-World Examples</h2>
+<ol>
+<li><strong>ICDD PDF Cards</strong> — Every reference card lists 2theta, d, and relative intensity I/I_0; these are the ideal pattern (|F|^2 * p * LP normalized)</li>
+<li><strong>Rietveld Refinement</strong> — Modern technique that fits the complete observed pattern to a structural model, extracting lattice parameters, atomic positions, and thermal displacement parameters simultaneously</li>
+<li><strong>Thin Film Texture</strong> — Preferred orientation (not random powder) changes observed intensities relative to the ideal pattern; some peaks are enhanced, others suppressed</li>
+<li><strong>High-Temperature XRD</strong> — As temperature increases, Debye-Waller factor causes all peaks to decrease, especially high-angle peaks; used to measure thermal expansion and study phase transformations in situ</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

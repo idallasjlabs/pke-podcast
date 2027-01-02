@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Agentic Stack — LLMs, Coding Agents, and Autonomous Agents Explained</title>
+    <description>An 8-episode deep dive building understanding layer-by-layer from foundational LLM concepts through autonomous agent architectures. Each episode adds a new layer to your mental model of how modern AI systems work, from token prediction to multi-agent orchestration.</description>
+    <link>https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml</link>
+    <language>en-us</language>
+    <atom:link href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Isaiah Jefferson</itunes:author>
+    <itunes:owner>
+      <itunes:name>Isaiah Jefferson</itunes:name>
+      <itunes:email>idallasj@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+
+    <item>
+      <title>Ep. 1/8: What Is an LLM, Really?</title>
+      <description>Strip away the hype and understand what Large Language Models actually are — from token prediction to emergent capabilities. We'll cover the Transformer architecture in plain English, demystify parameters and context windows, and explain why 'next token prediction' produces such surprising results.</description>
+      <itunes:summary>Strip away the hype and understand what Large Language Models actually are — from token prediction to emergent capabilities. We'll cover the Transformer architecture in plain English, demystify parameters and context windows, and explain why 'next token prediction' produces such surprising results.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 1: &quot;What Is an LLM, Really?&quot;</h1>
+<p>Welcome to the inaugural episode of The Agentic Stack, where we delve into the foundational layers of AI systems. Today, we explore the world of Large Language Models (LLMs), often described as the most expensive autocomplete systems ever built. Our host demonstrates how a simple Python function prompt in OpenAI's playground can lead to a fully fleshed-out function, showcasing the power and complexity of LLMs like GPT-4.</p>
+<h2>Key Topics Covered</h2>
+<ol>
+<li><p><strong>Understanding LLMs</strong>:</p>
+<ul>
+<li>LLMs are sophisticated next-token predictors, not databases retrieving information.</li>
+<li>They operate on tokens, which are the basic units of text processing, roughly equivalent to four characters or three-quarters of a word.</li>
+</ul>
+</li>
+<li><p><strong>Tokenization and Costs</strong>:</p>
+<ul>
+<li>Tokenization is crucial for understanding API costs, as services charge by the token.</li>
+<li>Example: A 10,000-character document translates to approximately 2,500 tokens, costing about 7.5 cents to process with GPT-4.</li>
+</ul>
+</li>
+<li><p><strong>Transformer Architecture</strong>:</p>
+<ul>
+<li>LLMs use a transformer architecture with self-attention, allowing them to consider all parts of the input text simultaneously.</li>
+<li>This architecture enables the prediction of coherent and contextually relevant text.</li>
+</ul>
+</li>
+<li><p><strong>Model Parameters and Emergent Capabilities</strong>:</p>
+<ul>
+<li>Larger models (e.g., GPT-3 with 175 billion parameters) exhibit emergent capabilities not present in smaller models.</li>
+<li>The scale of parameters is crucial for the model's ability to generalize and perform complex tasks.</li>
+</ul>
+</li>
+<li><p><strong>Build vs. Buy Framework</strong>:</p>
+<ul>
+<li>Closed models (e.g., GPT-4, Claude) offer state-of-the-art performance via API but come with ongoing costs and data privacy concerns.</li>
+<li>Open weights models (e.g., Llama, Mistral) provide full control and no per-token costs but require handling infrastructure complexity.</li>
+</ul>
+</li>
+<li><p><strong>Context Windows</strong>:</p>
+<ul>
+<li>The context window is the model's working memory, affecting how much text it can process at once.</li>
+<li>Larger context windows allow for more comprehensive input but are more costly and slower to process.</li>
+</ul>
+</li>
+</ol>
+<h2>Action Items</h2>
+<ol>
+<li>Experiment with OpenAI or Anthropic API playgrounds to understand token prediction.</li>
+<li>Use a token counter tool to estimate token counts in your text.</li>
+<li>Read the abstract of the &quot;Attention Is All You Need&quot; paper for insights into transformer architecture.</li>
+</ol>
+<h2>What to Remember</h2>
+<p>LLMs are sophisticated statistical systems that predict the next token based on learned patterns, with their capabilities and costs directly influenced by tokenization, model size, and context window management.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://platform.openai.com/tokenizer">OpenAI Tokenizer Tool</a></li>
+<li><a href="https://huggingface.co/docs/transformers/index">Hugging Face Transformers Documentation</a></li>
+<li><a href="https://jalammar.github.io/illustrated-transformer/">Attention Is All You Need Paper (Simplified)</a></li>
+<li><a href="https://huggingface.co/meta-llama">LLaMA Model Cards</a></li>
+<li><a href="https://docs.anthropic.com/claude/docs/models-overview">Anthropic's Model Documentation</a></li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_01/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_01/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_01/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_01/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 01:04:32 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_01.mp3#v3-1772937542</guid>
+      <itunes:duration>15:03</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>action_items, adapt_plan, agent_endpoint, agent_overhead, agent_workspace, Agentic Loop, AI, AM, analyzer_agent, API, apollo_agent, AST</itunes:keywords>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_01.mp3" length="14464355" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 2/8: Prompt Engineering and In-Context Learning</title>
+      <description>Master the art and science of communicating with LLMs. From zero-shot to few-shot, chain-of-thought to system prompts — learn the techniques that turn a base model into a useful tool. Includes a prompt engineering decision tree.</description>
+      <itunes:summary>Master the art and science of communicating with LLMs. From zero-shot to few-shot, chain-of-thought to system prompts — learn the techniques that turn a base model into a useful tool. Includes a prompt engineering decision tree.</itunes:summary>
+      <content:encoded><![CDATA[<h1>The Agentic Stack - Episode 2: &quot;Prompt Engineering and In-Context Learning&quot;</h1>
+<h2>Episode Overview</h2>
+<p>In this episode, we delve into the practical world of prompt engineering and in-context learning, building on the foundational understanding of LLMs from Episode 1. We explore how effective communication with LLMs can dramatically reduce costs and improve output quality, using real-world examples and structured techniques.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>The $10,000 Prompt Story</strong>: How optimizing prompts saved a fintech company $130,000 annually by reducing token usage.</li>
+<li><strong>Core Principles of Prompt Engineering</strong>: Understanding the five essential components of effective prompts—Role, Task, Context, Constraints, and Format.</li>
+<li><strong>Zero-shot vs Few-shot Prompting</strong>: When to use each approach and how few-shot examples can establish clear patterns for LLMs.</li>
+<li><strong>Chain-of-Thought Prompting</strong>: Leveraging sequential token generation for complex reasoning tasks.</li>
+<li><strong>System Prompts vs User Prompts</strong>: Establishing consistent AI behavior across conversations.</li>
+<li><strong>Structured Output Techniques</strong>: Ensuring LLM responses follow specific formats like JSON.</li>
+<li><strong>Token Economics</strong>: How prompt length affects API costs and response time.</li>
+</ul>
+<h2>Practical Techniques</h2>
+<ul>
+<li><strong>Prompt Optimization</strong>: Transform vague prompts into structured ones for reliable output.</li>
+<li><strong>Iterative Prompt Engineering</strong>: Start with zero-shot, add few-shot examples, and apply chain-of-thought for reasoning tasks.</li>
+<li><strong>System Prompt Configuration</strong>: Define AI roles and behaviors for task-specific assistants.</li>
+<li><strong>Temperature Parameter Testing</strong>: Compare outputs with different temperature settings to balance consistency and creativity.</li>
+</ul>
+<h2>Action Items for Listeners</h2>
+<ol>
+<li>Apply the iterative prompt engineering process to a regular task and measure improvements.</li>
+<li>Build a system prompt for a specific task using the persona plus constraints plus examples pattern.</li>
+<li>Experiment with temperature settings (0.0 vs 1.0) to understand their impact on output.</li>
+</ol>
+<h2>What to Remember</h2>
+<p>Prompt engineering is the highest-leverage skill in the agentic stack, determining the quality of every interaction with an LLM.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://platform.openai.com/docs/guides/prompt-engineering">OpenAI Prompt Engineering Guide</a></li>
+<li><a href="https://docs.anthropic.com/claude/docs/prompt-engineering">Anthropic's Prompt Engineering Interactive Tutorial</a></li>
+<li><a href="https://ai.google.dev/docs/prompt_best_practices">Google's Prompt Design Strategies</a></li>
+<li><a href="https://www.promptingguide.ai/">Prompt Engineering Guide (Open Source)</a></li>
+<li><a href="https://python.langchain.com/docs/modules/model_io/prompts/">LangChain Prompt Templates Documentation</a></li>
+</ul>
+<h2>Next Episode Teaser</h2>
+<p>Stay tuned for Episode 3, where we'll explore Layer 3 of the stack: tool calling and function integration, turning well-prompted LLMs into agents capable of real-world actions.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_02/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_02/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_02/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_02/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 02:04:32 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_02.mp3#v3-1772937542</guid>
+      <itunes:duration>14:42</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>action_items, adapt_plan, agent_endpoint, agent_overhead, agent_workspace, Agentic Loop, AI, AM, analyzer_agent, API, apollo_agent, AST</itunes:keywords>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_02.mp3" length="14125809" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 3/8: Tool Use, Function Calling, and the Action Layer</title>
+      <description>LLMs become useful when they can take action. We'll cover function calling protocols, tool definition schemas, the request-response cycle, and how tool use transforms a chatbot into an agent. Includes a comparison of tool-use implementations across providers.</description>
+      <itunes:summary>LLMs become useful when they can take action. We'll cover function calling protocols, tool definition schemas, the request-response cycle, and how tool use transforms a chatbot into an agent. Includes a comparison of tool-use implementations across providers.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 3: Tool Use, Function Calling, and the Action Layer</h1>
+<p>Welcome to Episode 3 of The Agentic Stack, where we explore the transformative action layer in AI systems. Building on the foundation of LLMs and the reasoning layer with prompt engineering, this episode introduces how LLMs can perform real-world actions through tool use and function calling.</p>
+<h2>Key Concepts</h2>
+<ul>
+<li><strong>Action Layer</strong>: The layer where LLMs transition from generating text to executing actions by calling external tools.</li>
+<li><strong>Function Calling</strong>: LLMs generate structured JSON to invoke external APIs, enabling them to interact with software systems.</li>
+<li><strong>Tool-Use Loop</strong>: The cycle of generating tool calls, executing them, receiving feedback, and synthesizing a response.</li>
+<li><strong>JSON Schema</strong>: Defines the structure and parameters of tool calls, acting as API documentation for LLMs.</li>
+<li><strong>Parallel Tool Calls</strong>: Execute multiple tool calls simultaneously to reduce latency and improve performance.</li>
+<li><strong>Model Context Protocol (MCP)</strong>: An emerging standard for tool connectivity across different LLM providers.</li>
+</ul>
+<h2>Practical Insights</h2>
+<ul>
+<li><strong>Tool Descriptions</strong>: Precise descriptions are crucial for effective tool use, acting as prompts that guide LLMs.</li>
+<li><strong>Security Considerations</strong>: Implement permission boundaries, sandboxing, and parameter validation to prevent tool call injection and misuse.</li>
+<li><strong>Error Handling</strong>: Use retry patterns and graceful degradation to manage tool execution failures.</li>
+<li><strong>Provider Differences</strong>: OpenAI, Anthropic, and Google have unique implementations of tool use, each with specific strengths.</li>
+</ul>
+<h2>Actionable Steps</h2>
+<ol>
+<li><strong>Define JSON Schemas</strong>: Create schemas for tools like weather, calendar, and email, focusing on clear descriptions and parameters.</li>
+<li><strong>Experiment with APIs</strong>: Use OpenAI or Anthropic APIs to observe function calling in action.</li>
+<li><strong>Explore MCP</strong>: Read the Model Context Protocol specification to understand industry-standard tool connectivity.</li>
+</ol>
+<h2>Next Episode Preview</h2>
+<p>We'll dive into memory and state management, exploring how agents can remember past interactions and maintain context over time.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://platform.openai.com/docs/guides/function-calling">OpenAI Function Calling Documentation</a></li>
+<li><a href="https://docs.anthropic.com/en/docs/tool-use">Anthropic Tool Use Guide</a></li>
+<li><a href="https://modelcontextprotocol.io/">Model Context Protocol Specification</a></li>
+<li><a href="https://json-schema.org/learn/getting-started-step-by-step">JSON Schema Documentation</a></li>
+<li><a href="https://python.langchain.com/docs/modules/tools/">LangChain Tools Documentation</a></li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_03/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_03/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_03/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_03/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 03:04:32 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_03.mp3#v3-1772937542</guid>
+      <itunes:duration>13:40</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>action_items, adapt_plan, agent_endpoint, agent_overhead, agent_workspace, Agentic Loop, AI, AM, analyzer_agent, API, apollo_agent, AST</itunes:keywords>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_03.mp3" length="13128558" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 4/8: Retrieval-Augmented Generation (RAG)</title>
+      <description>Connect LLMs to your own data. We'll cover the full RAG pipeline — chunking, embedding, vector search, and prompt assembly — plus when RAG is the right choice vs fine-tuning. Includes a chunking strategy comparison matrix.</description>
+      <itunes:summary>Connect LLMs to your own data. We'll cover the full RAG pipeline — chunking, embedding, vector search, and prompt assembly — plus when RAG is the right choice vs fine-tuning. Includes a chunking strategy comparison matrix.</itunes:summary>
+      <content:encoded><![CDATA[<h1>The Agentic Stack: Episode 4 - Retrieval-Augmented Generation (RAG)</h1>
+<h2>Overview</h2>
+<p>In this episode, we explore the &quot;Knowledge Layer&quot; of AI systems through Retrieval-Augmented Generation (RAG). This technique allows Large Language Models (LLMs) to access and utilize external knowledge, solving the problem of outdated or hallucinated responses by grounding answers in real, up-to-date data.</p>
+<h2>Key Concepts</h2>
+<ul>
+<li><strong>Retrieval-Augmented Generation (RAG):</strong> Enhances LLM responses by retrieving relevant information from external sources.</li>
+<li><strong>Chunking:</strong> Breaking documents into smaller, meaningful segments for effective retrieval.</li>
+<li><strong>Embedding Model:</strong> Converts text into numerical vectors that capture semantic meaning.</li>
+<li><strong>Vector Database:</strong> Optimized for storing and searching high-dimensional embedding vectors.</li>
+<li><strong>Semantic Search:</strong> Retrieves information based on meaning and context rather than exact keywords.</li>
+<li><strong>Hybrid Search:</strong> Combines semantic and lexical search for improved accuracy.</li>
+<li><strong>Faithfulness:</strong> Measures if generated answers accurately reflect retrieved context.</li>
+<li><strong>Context Window:</strong> Limits the amount of text an LLM can process, crucial for RAG.</li>
+</ul>
+<h2>RAG Pipeline Steps</h2>
+<ol>
+<li><strong>Ingest:</strong> Load documents from various sources.</li>
+<li><strong>Chunk:</strong> Divide documents into searchable pieces.</li>
+<li><strong>Embed:</strong> Convert chunks to vectors using embedding models.</li>
+<li><strong>Index:</strong> Store vectors in a searchable database.</li>
+<li><strong>Retrieve:</strong> Find relevant chunks for a query.</li>
+<li><strong>Augment:</strong> Add retrieved context to the LLM prompt.</li>
+<li><strong>Generate:</strong> Produce grounded responses.</li>
+</ol>
+<h2>Practical Implementation</h2>
+<ul>
+<li><strong>Chunking Strategies:</strong> Fixed-size vs. semantic chunking; document-structure-aware chunking for technical documents.</li>
+<li><strong>Embedding Models:</strong> Use OpenAI's text-embedding-ada-002 or sentence-transformers.</li>
+<li><strong>Vector Databases:</strong> Chroma for local use, Pinecone for managed services.</li>
+<li><strong>Hybrid Search:</strong> Balances precision and recall by combining semantic and keyword search.</li>
+</ul>
+<h2>Build vs. Buy Considerations</h2>
+<ul>
+<li><strong>Prototype with Chroma:</strong> Open-source, local deployment.</li>
+<li><strong>Scale with Pinecone:</strong> Managed service for large-scale applications.</li>
+</ul>
+<h2>Evaluation Metrics</h2>
+<ul>
+<li><strong>Precision and Recall:</strong> Measure retrieval effectiveness.</li>
+<li><strong>Faithfulness and Relevancy:</strong> Ensure generated answers are accurate and relevant.</li>
+</ul>
+<h2>Homework</h2>
+<ol>
+<li>Embed and index 10 documents using OpenAI or sentence-transformers.</li>
+<li>Set up a local vector store and run similarity queries.</li>
+<li>Identify a use case for RAG at work.</li>
+</ol>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://python.langchain.com/docs/use_cases/question_answering/">LangChain RAG Tutorial</a></li>
+<li><a href="https://docs.trychroma.com/">Chroma Vector Database Documentation</a></li>
+<li><a href="https://www.sbert.net/">Sentence Transformers Documentation</a></li>
+<li><a href="https://platform.openai.com/docs/guides/embeddings">OpenAI Embeddings Guide</a></li>
+<li><a href="https://docs.ragas.io/">RAG Evaluation Framework (RAGAS)</a></li>
+</ul>
+<h2>What to Remember</h2>
+<p>RAG allows LLMs to provide accurate, up-to-date responses by retrieving and utilizing external knowledge, bridging the gap between static model training and dynamic real-world information.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_04/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_04/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_04/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_04/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 04:04:32 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_04.mp3#v3-1772937542</guid>
+      <itunes:duration>13:15</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>action_items, adapt_plan, agent_endpoint, agent_overhead, agent_workspace, Agentic Loop, AI, AM, analyzer_agent, API, apollo_agent, AST</itunes:keywords>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_04.mp3" length="12731495" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 5/8: Coding Agents — From Autocomplete to Autonomous</title>
+      <description>Trace the evolution from GitHub Copilot's autocomplete to Claude Code's autonomous file editing. We'll compare the major coding agent tools, dissect their architectures, and explore what makes a coding agent trustworthy. Includes a feature comparison matrix.</description>
+      <itunes:summary>Trace the evolution from GitHub Copilot's autocomplete to Claude Code's autonomous file editing. We'll compare the major coding agent tools, dissect their architectures, and explore what makes a coding agent trustworthy. Includes a feature comparison matrix.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 5: Coding Agents — From Autocomplete to Autonomous</h1>
+<p>Welcome to Episode 5 of The Agentic Stack, where we explore the evolution of coding agents from simple autocomplete tools to fully autonomous systems that can refactor entire codebases. This episode builds on the foundational concepts from previous episodes, including LLMs, prompting, tool use, and RAG, to demonstrate how these technologies converge in the realm of coding agents.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><p><strong>Stages of Coding Agents</strong>:</p>
+<ul>
+<li><strong>Stage 1: Autocomplete</strong> - Tools like GitHub Copilot that predict the next lines of code.</li>
+<li><strong>Stage 2: Chat</strong> - AI like ChatGPT that provides code snippets based on queries.</li>
+<li><strong>Stage 3: Edit</strong> - Tools such as Cursor that make targeted changes to code.</li>
+<li><strong>Stage 4: Autonomous</strong> - Agents like Aider that plan and execute complex changes autonomously.</li>
+</ul>
+</li>
+<li><p><strong>Agentic Coding Loop</strong>: The core cycle of Explore, Plan, Edit, Verify, and Iterate, which mirrors the development process of human developers.</p>
+</li>
+<li><p><strong>Diff-Based Editing</strong>: A reliable method where agents make targeted changes rather than rewriting entire files, ensuring minimal disruption and easy rollback.</p>
+</li>
+<li><p><strong>Context Management</strong>: Techniques for managing limited context windows in large codebases, including repository maps and relevance filtering.</p>
+</li>
+<li><p><strong>Verification and Trust Models</strong>: Strategies for ensuring code changes are correct, including manual approval, auto-apply, and tiered trust models.</p>
+</li>
+<li><p><strong>Practical Application with Aider</strong>: A step-by-step guide on using Aider for autonomous coding tasks, from installation to executing multi-file refactoring.</p>
+</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Coding agents automate the repetitive aspects of software development, allowing developers to focus on complex problem-solving, while the agentic loop of explore, plan, edit, verify, and iterate serves as a universal pattern for all autonomous agents.</p>
+<h2>Resources</h2>
+<ol>
+<li><a href="https://aider.chat/docs/">Aider Documentation</a></li>
+<li><a href="https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/">GitHub Copilot Technical Blog</a></li>
+<li><a href="https://platform.openai.com/docs/guides/function-calling">OpenAI Function Calling Guide</a></li>
+<li><a href="https://git-scm.com/docs/git-diff">Git Diff Format Specification</a></li>
+<li><a href="https://microsoft.github.io/language-server-protocol/">Language Server Protocol (LSP) Specification</a></li>
+</ol>
+<h2>Next Episode</h2>
+<p>In Episode 6, we will explore how the patterns established by coding agents apply to infrastructure management, focusing on agents that handle cloud resources and DevOps workflows.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 05:04:32 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_05.mp3#v3-1772937542</guid>
+      <itunes:duration>18:35</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>action_items, adapt_plan, agent_endpoint, agent_overhead, agent_workspace, Agentic Loop, AI, AM, analyzer_agent, API, apollo_agent, AST</itunes:keywords>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_05.mp3" length="17851079" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 6/8: Autonomous Agents and Multi-Agent Systems</title>
+      <description>Move beyond single-model interactions to autonomous agents that pursue goals and multi-agent systems that collaborate. We'll cover agent architectures (ReAct, Plan-and-Execute), communication patterns, and the orchestrator vs peer-to-peer debate.</description>
+      <itunes:summary>Move beyond single-model interactions to autonomous agents that pursue goals and multi-agent systems that collaborate. We'll cover agent architectures (ReAct, Plan-and-Execute), communication patterns, and the orchestrator vs peer-to-peer debate.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 6: &quot;Autonomous Agents and Multi-Agent Systems&quot;</h1>
+<p>Welcome to Episode 6 of The Agentic Stack, where we explore the orchestration layer of our AI agent stack. In this episode, we delve into autonomous agents and multi-agent systems, examining how they differ from simple chatbots and how they can achieve complex goals through coordination and specialization.</p>
+<h2>Key Concepts</h2>
+<ul>
+<li><strong>Autonomous Agents vs. Chatbots</strong>: Autonomous agents pursue goals, decomposing tasks and self-correcting, unlike chatbots that react to inputs.</li>
+<li><strong>Agent Architectures</strong>:<ul>
+<li><strong>ReAct (Reasoning and Acting)</strong>: Interleaves thinking and acting.</li>
+<li><strong>Plan-and-Execute</strong>: Plans upfront and executes sequentially.</li>
+<li><strong>Hybrid Approaches</strong>: Combines planning with reactive adaptation.</li>
+</ul>
+</li>
+<li><strong>Multi-Agent Patterns</strong>:<ul>
+<li><strong>Orchestrator-Worker</strong>: Central coordinator delegates tasks to specialized agents.</li>
+<li><strong>Peer-to-Peer</strong>: Agents collaborate as equals.</li>
+<li><strong>Pipeline</strong>: Sequential handoff of tasks.</li>
+</ul>
+</li>
+<li><strong>Communication Protocols</strong>: Shared memory, message passing, and artifact handoff.</li>
+<li><strong>Failure Modes</strong>: Infinite loops, goal drift, cascading errors, and communication deadlock.</li>
+</ul>
+<h2>Practical Insights</h2>
+<ul>
+<li><strong>Trade-offs</strong>: ReAct offers flexibility but is inefficient; Plan-and-Execute is efficient but less adaptable.</li>
+<li><strong>Agent Tax</strong>: Consider latency, cost, and complexity when deciding to use agents.</li>
+<li><strong>Decision Framework</strong>: Use agents for tasks requiring decomposition, specialization, and parallel processing.</li>
+</ul>
+<h2>Real-World Application</h2>
+<ul>
+<li><strong>Podcast Pipeline Example</strong>: Demonstrates orchestrator-worker pattern with specialized agents handling curriculum design, content generation, quality audit, audio production, and publishing.</li>
+<li><strong>Debugging and Monitoring</strong>: Importance of observability, structured logging, and circuit breakers to manage complex systems.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Multi-agent systems orchestrate the capabilities of individual agents to solve complex problems through specialization and collaboration.</p>
+<h2>Resources</h2>
+<ol>
+<li><a href="https://langchain-ai.github.io/langgraph/">LangGraph Documentation</a></li>
+<li><a href="https://microsoft.github.io/autogen/">AutoGen Framework</a></li>
+<li><a href="https://github.com/ysymyth/ReAct">ReAct Paper Implementation</a></li>
+<li><a href="https://docs.crewai.com/">CrewAI Documentation</a></li>
+<li><a href="http://www.multiagent.com/">Multi-Agent Systems: A Modern Approach</a></li>
+</ol>
+<h2>Next Episode</h2>
+<p>Join us next time as we explore the evaluation and monitoring layer of our stack, ensuring agents work correctly in production environments.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 06:04:32 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_06.mp3#v3-1772937542</guid>
+      <itunes:duration>13:12</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>action_items, adapt_plan, agent_endpoint, agent_overhead, agent_workspace, Agentic Loop, AI, AM, analyzer_agent, API, apollo_agent, AST</itunes:keywords>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_06.mp3" length="12683431" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 7/8: The Agent Runtime — Memory, Planning, and Evaluation</title>
+      <description>Dive into the runtime infrastructure that makes agents reliable: memory systems (short-term, working, long-term), planning strategies (task decomposition, tree-of-thought), and evaluation frameworks. The difference between a demo and production.</description>
+      <itunes:summary>Dive into the runtime infrastructure that makes agents reliable: memory systems (short-term, working, long-term), planning strategies (task decomposition, tree-of-thought), and evaluation frameworks. The difference between a demo and production.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 7: The Agent Runtime — Memory, Planning, and Evaluation</h1>
+<h2>Introduction</h2>
+<ul>
+<li><strong>Host &amp; Expert</strong>: Discuss the importance of the agent runtime in transitioning from demos to production systems.</li>
+<li><strong>Key Story</strong>: An agent successfully resolves 47 tickets but fails on the 48th due to lack of memory.</li>
+</ul>
+<h2>The Three Pillars of Agent Runtime</h2>
+<ol>
+<li><strong>Memory</strong>: Persistence across timescales; includes conversation context, working memory, long-term vector storage, episodic memory, and shared memory.</li>
+<li><strong>Planning</strong>: Systematic goal decomposition; strategies include task decomposition, tree-of-thought, plan-then-execute, and iterative refinement.</li>
+<li><strong>Evaluation</strong>: Measuring success and learning from failures; involves functional and operational metrics.</li>
+</ol>
+<h2>Memory Hierarchies</h2>
+<ul>
+<li><strong>Types of Memory</strong>:<ul>
+<li>Conversation context (short-term)</li>
+<li>Working memory (scratchpad)</li>
+<li>Long-term vector storage</li>
+<li>Episodic files/DB</li>
+<li>Shared memory for multi-agent systems</li>
+</ul>
+</li>
+<li><strong>Implementation</strong>: Use JSON files for working memory, vector databases for long-term storage, and SQLite for episodic memory.</li>
+</ul>
+<h2>Planning Strategies</h2>
+<ul>
+<li><strong>Task Decomposition</strong>: For clear goals and well-understood domains.</li>
+<li><strong>Tree-of-Thought</strong>: For exploring multiple paths.</li>
+<li><strong>Plan-then-Execute</strong>: For predictable environments.</li>
+<li><strong>Iterative Refinement</strong>: For dynamic environments.</li>
+</ul>
+<h2>Evaluation and Observability</h2>
+<ul>
+<li><strong>Metrics</strong>: Task completion rate, cost per task, latency, error recovery, safety violations, human escalation.</li>
+<li><strong>Observability</strong>: Log prompts, tool calls, reasoning steps; use distributed tracing and decision trees.</li>
+</ul>
+<h2>Context Window Management</h2>
+<ul>
+<li><strong>Strategies</strong>: Summarization, compression, selective memory.</li>
+<li><strong>Example</strong>: Coding agents use hybrid approaches for context management.</li>
+</ul>
+<h2>State Management and Error Recovery</h2>
+<ul>
+<li><strong>Patterns</strong>: File-based, in-memory, database state management.</li>
+<li><strong>Error Handling</strong>: Automated detection and confidence-based escalation.</li>
+</ul>
+<h2>Engineering Trade-offs</h2>
+<ul>
+<li><strong>Memory Consistency vs. Performance</strong></li>
+<li><strong>Planning Depth vs. Execution Speed</strong></li>
+<li><strong>Evaluation Rigor vs. Operational Overhead</strong></li>
+</ul>
+<h2>Key Takeaways</h2>
+<ul>
+<li>Memory, planning, and evaluation are essential for production agents.</li>
+<li>Start with a minimal viable runtime and iterate based on real usage.</li>
+<li>The runtime is where agent theory meets engineering reality.</li>
+</ul>
+<h2>Action Items</h2>
+<ol>
+<li>Audit the memory strategy of an agent tool.</li>
+<li>Design an evaluation rubric for an agent task.</li>
+<li>Set up basic observability for an LLM call.</li>
+</ol>
+<h2>Conclusion</h2>
+<ul>
+<li>The runtime layer completes the agentic stack, enabling reliable production systems.</li>
+<li>Sets up Episode 8 on deployment, scaling, and production operations.</li>
+</ul>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://python.langchain.com/docs/modules/memory/">LangChain Memory Documentation</a></li>
+<li><a href="https://platform.openai.com/docs/guides/function-calling">OpenAI Function Calling Best Practices</a></li>
+<li><a href="https://wandb.ai/site/articles/evaluating-llms">Weights &amp; Biases Agent Evaluation Guide</a></li>
+<li><a href="https://www.pinecone.io/learn/vector-database/">Vector Database Comparison (Pinecone Learning Center)</a></li>
+<li><a href="https://opentelemetry.io/docs/">OpenTelemetry Documentation</a></li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_07/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_07/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_07/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_07/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 07:04:32 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_07.mp3#v3-1772937542</guid>
+      <itunes:duration>19:55</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>action_items, adapt_plan, agent_endpoint, agent_overhead, agent_workspace, Agentic Loop, AI, AM, analyzer_agent, API, apollo_agent, AST</itunes:keywords>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_07.mp3" length="19125434" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 8/8: Building Your Own Agentic Stack — Architecture Patterns</title>
+      <description>Capstone episode: synthesize everything into actionable architecture patterns. We'll walk through designing an agent system from requirements to deployment, covering technology selection, the build-vs-buy decision, production hardening, and where the field is heading.</description>
+      <itunes:summary>Capstone episode: synthesize everything into actionable architecture patterns. We'll walk through designing an agent system from requirements to deployment, covering technology selection, the build-vs-buy decision, production hardening, and where the field is heading.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 8: Building Your Own Agentic Stack — Architecture Patterns</h1>
+<h2>Overview</h2>
+<p>In the final episode of The Agentic Stack series, we synthesize the seven layers covered in previous episodes into four core architectural patterns that dominate production use cases. Our expert guest provides insights into how to effectively build, buy, and integrate these layers into a cohesive system, along with practical advice on production hardening and future trends.</p>
+<h2>Key Topics</h2>
+<h3>Core Architectural Patterns</h3>
+<ol>
+<li><p><strong>RAG-Powered Q&amp;A Bot</strong>: Uses LLM, prompt, and RAG layers for knowledge retrieval. Ideal for internal documentation search and support bots.</p>
+<ul>
+<li><strong>Flow</strong>: User Query → Embedding Model → Vector Search → Context Assembly → LLM Generation → Response</li>
+<li><strong>Example</strong>: Law firm case file search.</li>
+</ul>
+</li>
+<li><p><strong>Tool-Using Assistant</strong>: Integrates the tool layer for task automation, using LLMs for planning and executing tool calls.</p>
+<ul>
+<li><strong>Flow</strong>: User Request → LLM Planning → Tool Selection → Tool Execution → Result Integration → Response</li>
+<li><strong>Example</strong>: Calendar scheduling with Google Calendar API.</li>
+</ul>
+</li>
+<li><p><strong>Autonomous Coding Agent</strong>: Combines coding and agent layers for development tasks, such as code generation and bug fixes.</p>
+<ul>
+<li><strong>Flow</strong>: Task Description → Codebase Exploration → Change Planning → File Editing → Test Execution → Verification Loop</li>
+<li><strong>Example</strong>: GitHub issue resolution.</li>
+</ul>
+</li>
+<li><p><strong>Multi-Agent Pipeline</strong>: Utilizes multiple specialized agents for complex workflows, enhancing quality through task specialization.</p>
+<ul>
+<li><strong>Flow</strong>: Input → Research Agent → Analysis Agent → Review Agent → Synthesis Agent → Output</li>
+<li><strong>Example</strong>: Market research report generation.</li>
+</ul>
+</li>
+</ol>
+<h3>Build vs Buy Decisions</h3>
+<ul>
+<li><strong>LLM</strong>: Buy for most use cases; consider OpenAI, Anthropic, or local Llama models.</li>
+<li><strong>Vector Database</strong>: Build with pgvector for simple needs; buy Pinecone or Weaviate for scale.</li>
+<li><strong>Orchestration</strong>: Use frameworks like LangGraph for standard patterns; custom code for specific workflows.</li>
+</ul>
+<h3>Production Hardening</h3>
+<ul>
+<li>Implement rate limiting, cost controls, fallback models, circuit breakers, and comprehensive monitoring.</li>
+<li>Address security with data residency, PII handling, and permission models.</li>
+<li>Monitor cost, performance, and quality metrics to ensure system reliability.</li>
+</ul>
+<h3>Future Trends</h3>
+<ul>
+<li>Multi-modal agents, computer use capabilities, real-time voice processing, smaller models for edge deployment, and privacy-first on-device agents.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>The fundamental architecture patterns discussed are essential for building reliable, production-ready agentic systems that augment human capabilities while maintaining control and trust.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://platform.openai.com/docs/guides/function-calling">OpenAI Function Calling Guide</a></li>
+<li><a href="https://langchain-ai.github.io/langgraph/">LangGraph Documentation</a></li>
+<li><a href="https://docs.pinecone.io/">Pinecone Vector Database Docs</a></li>
+<li><a href="https://github.com/pgvector/pgvector">pgvector Documentation</a></li>
+<li><a href="https://prometheus.io/docs/introduction/overview/">Prometheus Monitoring Guide</a></li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_08/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_08/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_08/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_08/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Wed, 25 Mar 2026 08:04:32 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_08.mp3#v3-1772937542</guid>
+      <itunes:duration>18:03</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:keywords>action_items, adapt_plan, agent_endpoint, agent_overhead, agent_workspace, Agentic Loop, AI, AM, analyzer_agent, API, apollo_agent, AST</itunes:keywords>
+      <itunes:image href="https://idallasjlabs.github.io/pke-podcast/pke/cover.png" />
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/audio/episode_08.mp3" length="17331555" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

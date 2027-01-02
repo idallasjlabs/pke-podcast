@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOC 3 Reports and Other Attestation Engagements — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_18/show_notes.html">← Ep. 18</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_20/show_notes.html">Ep. 20 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — Information Systems and Controls&quot;
+episode: 19
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;Episode 17: SOC 1 Engagements: ICFR-Relevant Controls&quot;, &quot;Episode 18: SOC 2 Engagements: Trust Services Criteria&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;5.3&quot;
+coverage_type: gap_fill
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 19 Curriculum: SOC 3 Reports and Other Attestation Engagements</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 19: SOC 3 Reports and Other Attestation Engagements&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> ISC SOC Engagements (Series 5 of 6, Episode 19 of 20 — Episode 3 of 4 in this series)
+<strong>Target Audience:</strong> CPA candidate actively studying with Gleim CPA Review for the Information Systems and Controls (ISC) Discipline section
+<strong>Gleim Study Unit:</strong> 5.3 — SOC 3 Reports and Other Attestation Engagements
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)
+<strong>Coverage Type:</strong> Gap-fill — this episode targets commonly under-covered distinctions (general-use vs. restricted-use, and the newer SOC for Cybersecurity/Supply Chain frameworks) that candidates frequently miss</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 17 (Gleim SU 5.1): SOC 1 report structure, AT-C 320, Type 1/Type 2</li>
+<li>Episode 18 (Gleim SU 5.2): SOC 2 report structure, Trust Services Criteria, restricted-use distribution</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Explain how a SOC 3 report differs from a SOC 2 report in content and distribution</li>
+<li><strong>LO2:</strong> Identify when a general-use SOC 3 report is appropriate for public marketing purposes</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO3:</strong> Distinguish SOC for Cybersecurity and SOC for Supply Chain from the traditional SOC 1/2/3 framework</li>
+<li><strong>LO4:</strong> Explain the practitioner's attestation standards framework (AT-C sections) governing these engagements</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li>Determine, given a scenario where an organization wants to publicly market its security posture, whether a SOC 2 or a SOC 3 report is the appropriate deliverable</li>
+<li>Identify which AT-C section(s) govern a described attestation engagement (SOC 1 vs. SOC 2/3 vs. broader attestation subject matter)</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li>Compare the audience, content depth, and distribution rules across SOC 1, SOC 2, and SOC 3 reports in a single framework</li>
+<li>Analyze how SOC for Cybersecurity's entity-wide scope differs from SOC 2's system-specific scope, and how SOC for Supply Chain's scope differs from both</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li>Assess whether a described attestation engagement (e.g., an examination of an organization's entire cybersecurity risk management program) fits within SOC 1/2/3 or requires the SOC for Cybersecurity framework — a common ISC exam discrimination pattern</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Marketing Problem — Why You Can't Just Post Your SOC 2 Report Online&quot;</p>
+<ul>
+<li>Quick callback: Episode 18 established that SOC 2 reports are restricted-use — only for specified parties with sufficient system knowledge</li>
+<li>Set up the tension: what does a company do if it WANTS to tell the world, including prospective customers who've never even talked to them, &quot;we take security seriously, here's proof&quot;?</li>
+<li>Introduce SOC 3 as the answer, and preview that the attestation universe extends even further with SOC for Cybersecurity and SOC for Supply Chain</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>SOC 3: The General-Use Report</strong></p>
+<ul>
+<li>Define SOC 3 as a general-use report built on the same underlying Trust Services Criteria examination as a SOC 2 engagement, but presented without the detailed system description and without the practitioner's detailed tests and results</li>
+<li>Explain that a SOC 3 report typically accompanies (or is derived from) an underlying SOC 2 Type 2 examination — the practitioner performs the same rigorous testing, but the SOC 3 report itself is a short-form summary suitable for public distribution</li>
+<li>Clarify: SOC 3 is not a &quot;lesser&quot; examination — the underlying work is the same as SOC 2; the difference is in what's disclosed in the report, not in the rigor of the engagement</li>
+<li>Explain the appropriate use case: general marketing, public trust pages, responding to prospective-customer security questionnaires before a nondisclosure agreement is in place</li>
+<li>Reinforce the exam-critical rule: SOC 1 and SOC 2 = restricted-use; SOC 3 = general-use</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>Beyond the Traditional Framework: SOC for Cybersecurity and SOC for Supply Chain, and the AT-C Standards Governing All of It</strong></p>
+<ul>
+<li>Introduce SOC for Cybersecurity: an examination of an entity's ENTIRE cybersecurity risk management program (not just one system or service), reported against management's description of the program and a cybersecurity control framework — resulting in a general-use report intended for a broad range of stakeholders (boards, investors, business partners)</li>
+<li>Contrast scope: SOC 2 examines a specific system supporting a specific service; SOC for Cybersecurity examines the entity-wide cybersecurity risk management program</li>
+<li>Introduce SOC for Supply Chain: an examination of an entity's system for producing, manufacturing, or distributing products, intended to provide those in the entity's supply chain (customers, business partners) assurance about controls over that production and distribution system — addresses a completely different subject matter (physical/logistics supply chain risk) than SOC 1/2/3's IT/service-organization focus</li>
+<li>Tie all engagements back to the governing attestation standards framework: the overarching attestation standards are the Statements on Standards for Attestation Engagements (SSAE), codified as AT-C sections. AT-C Section 105 provides concepts common to ALL attestation engagements; AT-C Section 205 governs examination engagements generally; AT-C Section 320 is the SOC-1-specific standard for ICFR-relevant engagements. SOC 2, SOC 3, SOC for Cybersecurity, and SOC for Supply Chain are all performed as examination engagements under AT-C 105/205, using different suitable criteria (Trust Services Criteria for SOC 2/3, the AICPA's cybersecurity risk management framework for SOC for Cybersecurity, and supply-chain-specific criteria for SOC for Supply Chain)</li>
+<li>Emphasize for the exam: AT-C 320 is the ONLY one of these tied to a single, specific SOC report type (SOC 1). Everything else in the SOC family flows through the general attestation engagement standards (AT-C 105/205) applied to different suitable criteria</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through a full CPA exam-style MCQ requiring the candidate to select the correct SOC report type given a described audience and purpose, with wrong-answer elimination</li>
+<li>Exam tip: &quot;general use,&quot; &quot;marketing,&quot; &quot;public website,&quot; or &quot;prospective customers&quot; signal SOC 3</li>
+<li>Exam tip: &quot;entity-wide,&quot; &quot;cybersecurity risk management program&quot; (not tied to one system) signals SOC for Cybersecurity</li>
+<li>Exam tip: &quot;supply chain,&quot; &quot;manufacturing,&quot; &quot;production and distribution system&quot; signals SOC for Supply Chain</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>SOC 3 = general-use summary of an underlying SOC 2-level examination — same rigor, less disclosed detail, public audience</li>
+<li>SOC for Cybersecurity = entity-wide cybersecurity risk management program examination, not tied to one system</li>
+<li>SOC for Supply Chain = examination of production/manufacturing/distribution systems for supply chain assurance</li>
+<li>All are examination engagements under AT-C 105/205; only SOC 1 uses the SOC-specific AT-C 320</li>
+<li>Preview: Episode 20 covers SOC engagement planning and reporting — scoping the system description, subservice organizations (carve-out vs. inclusive method), management's written assertion, and the opinion types (Gleim SU 5.4)</li>
+<li>Gleim MCQ call-to-action: Study Unit 5.3 MCQs focusing on SOC 3 vs. SOC 2 distribution rules, and correctly discriminating SOC for Cybersecurity and SOC for Supply Chain from the traditional SOC 1/2/3 family</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>SOC 3 Report</strong> — A general-use report summarizing the results of an underlying SOC 2-level Trust Services Criteria examination, without the detailed system description or test results, suitable for public distribution</li>
+<li><strong>General-Use Report</strong> — A report (like SOC 3) that can be freely distributed to any reader, since it does not assume specialized knowledge of the underlying system</li>
+<li><strong>SOC for Cybersecurity</strong> — An examination and report on an entity's entity-wide cybersecurity risk management program, evaluated against management's description and a cybersecurity control framework</li>
+<li><strong>SOC for Supply Chain</strong> — An examination and report on an entity's system for producing, manufacturing, or distributing products, intended to provide supply chain partners assurance over that system's controls</li>
+<li><strong>AT-C Section 105</strong> — Concepts common to all attestation engagements; the foundational standard underlying every SOC engagement type</li>
+<li><strong>AT-C Section 205</strong> — Governs examination-level attestation engagements generally (the highest level of attestation assurance, comparable to an audit)</li>
+<li><strong>AT-C Section 320</strong> — The SOC-1-specific standard; the only AT-C section tied to one particular SOC report type</li>
+<li><strong>Suitable Criteria</strong> — The benchmark against which subject matter is measured in an attestation engagement (Trust Services Criteria for SOC 2/3; cybersecurity risk management framework for SOC for Cybersecurity; supply-chain-specific criteria for SOC for Supply Chain)</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands SOC 1 (Episode 17) and SOC 2 (Episode 18), including restricted-use distribution rules for both</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can explain how SOC 3 differs from SOC 2 in content and audience</li>
+<li>Can identify appropriate use cases for a general-use SOC 3 report</li>
+<li>Can distinguish SOC for Cybersecurity and SOC for Supply Chain from the traditional SOC 1/2/3 family by scope and subject matter</li>
+<li>Can map each SOC report type to its governing AT-C section(s)</li>
+</ul>
+<h3>Short-Term (After Gleim SU 5.3 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on SOC 3 vs. SOC 2 distribution rules with 75%+ accuracy</li>
+<li>Can correctly discriminate SOC for Cybersecurity and SOC for Supply Chain scenarios from traditional SOC engagements</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>AICPA — SOC 3 Report Overview</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-3</li>
+<li>Official AICPA guidance on the general-use SOC 3 report</li>
+</ul>
+</li>
+<li><p><strong>AICPA — SOC for Cybersecurity</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-for-cybersecurity</li>
+<li>Overview of the cybersecurity risk management reporting framework</li>
+</ul>
+</li>
+<li><p><strong>AICPA — SOC for Supply Chain</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-for-supply-chain</li>
+<li>Overview of the supply chain risk management reporting framework</li>
+</ul>
+</li>
+<li><p><strong>AT-C Section 105: Concepts Common to All Attestation Engagements</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/at-c-105-concepts-common-to-all-attestation-engagements</li>
+<li>Foundational requirements applicable to every SOC and non-SOC attestation engagement</li>
+</ul>
+</li>
+<li><p><strong>AT-C Section 205: Examination Engagements</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/at-c-205-examination-engagements</li>
+<li>Governs the highest level of attestation assurance (examination engagements)</li>
+</ul>
+</li>
+<li><p><strong>AICPA CPA Exam Blueprints — ISC Section</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/isc-cpa-exam-blueprint</li>
+<li>Official content specification outlining what's tested on the ISC section</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>What's different between a SOC 2 report and a SOC 3 report — content, not rigor?</li>
+<li>When would a company want a SOC 3 report instead of (or in addition to) a SOC 2 report?</li>
+<li>What does SOC for Cybersecurity examine that SOC 2 does not?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a scenario where a company wants to post proof of its security controls on its public website, which report is appropriate?</li>
+<li>Given a scenario describing an examination of an entity's overall cybersecurity risk management program (not tied to one system), which SOC framework applies?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you eliminate wrong answers that describe SOC 3 as a &quot;lesser&quot; or &quot;less rigorous&quot; examination than SOC 2?</li>
+<li>Can you correctly identify when a scenario describes SOC for Supply Chain rather than a traditional SOC 1/2/3 engagement?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 5.3</h2>
+<ol>
+<li><strong>SOC 3 vs. SOC 2</strong> — content and distribution differences, not rigor differences</li>
+<li><strong>SOC for Cybersecurity vs. SOC 2</strong> — entity-wide program vs. system-specific scope</li>
+<li><strong>SOC for Supply Chain</strong> — recognizing this distinct, non-IT-service-organization-focused engagement type</li>
+<li><strong>Mapping SOC report types to their governing AT-C sections</strong></li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

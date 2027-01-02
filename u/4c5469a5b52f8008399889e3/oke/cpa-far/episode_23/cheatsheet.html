@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foreign Currency Translation and Segment Reporting — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-far/episode_22/show_notes.html">← Ep. 22</a> <a href="https://idallasj.github.io/pke/oke/cpa-far/episode_24/show_notes.html">Ep. 24 →</a></nav>
+<h1>Episode 23 Cheat Sheet: Foreign Currency Translation and Segment Reporting</h1>
+<h2>Functional Currency Decision Tree</h2>
+<pre><code>What is the foreign subsidiary's functional currency?
+│
+├── Local currency (self-contained, local financing/customers)
+│     → CURRENT RATE METHOD (Translation)
+│     → Plug = Cumulative Translation Adjustment → OCI/AOCI
+│
+└── Parent's currency / USD (extension of parent's operations)
+      → REMEASUREMENT METHOD
+      → Plug = Remeasurement Gain/Loss → NET INCOME
+</code></pre>
+<h2>Current Rate Method vs. Remeasurement — Side by Side</h2>
+<table>
+<thead>
+<tr>
+  <th>Account Type</th>
+  <th>Current Rate Method</th>
+  <th>Remeasurement Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>All Assets/Liabilities</td>
+  <td>Current rate</td>
+  <td>—</td>
+</tr>
+<tr>
+  <td>Monetary Assets/Liabilities (cash, A/R, A/P, debt)</td>
+  <td>—</td>
+  <td>Current rate</td>
+</tr>
+<tr>
+  <td>Nonmonetary Assets/Liabilities (inventory, PP&amp;E)</td>
+  <td>—</td>
+  <td>Historical rate</td>
+</tr>
+<tr>
+  <td>Revenues/Expenses</td>
+  <td>Weighted-average rate</td>
+  <td>Mixed (COGS/depreciation at historical)</td>
+</tr>
+<tr>
+  <td>Common Stock/APIC</td>
+  <td>Historical rate</td>
+  <td>Historical rate</td>
+</tr>
+<tr>
+  <td><strong>Resulting Plug</strong></td>
+  <td>Cumulative Translation Adjustment (CTA)</td>
+  <td>Remeasurement Gain/Loss</td>
+</tr>
+<tr>
+  <td><strong>Where Reported</strong></td>
+  <td>OCI → AOCI</td>
+  <td>Net Income</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;<strong>T</strong>ranslation = <strong>T</strong>otal balance sheet, current rate, <strong>T</strong>ucked into OCI (out of net income's way). <strong>R</strong>emeasurement = mixed <strong>R</strong>ates by account type, <strong>R</strong>ight into net income.&quot;</p>
+</blockquote>
+<h2>Segment Reportability — 10% Tests (Meet ANY ONE)</h2>
+<table>
+<thead>
+<tr>
+  <th>Test</th>
+  <th>Threshold</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Revenue</strong></td>
+  <td>Segment revenue (incl. intersegment) ≥ 10% of combined segment revenue</td>
+</tr>
+<tr>
+  <td><strong>Profit/Loss</strong></td>
+  <td>|Segment profit/loss| ≥ 10% of greater of (combined profit of profitable segments) or (combined loss of loss segments)</td>
+</tr>
+<tr>
+  <td><strong>Assets</strong></td>
+  <td>Segment assets ≥ 10% of combined segment assets</td>
+</tr>
+</tbody>
+</table>
+<h2>The 75% Reporting Sufficiency Test</h2>
+<pre><code>Step 1: Apply the 10% tests → identify reportable segments
+Step 2: Sum revenue of all reportable segments
+Step 3: Is that sum ≥ 75% of total consolidated revenue?
+    Yes → Done
+    No  → Add more segments until 75% is reached
+</code></pre>
+<h2>Required Segment Disclosures</h2>
+<ul>
+<li>General information: how segments were identified, products/services of each</li>
+<li>Segment profit or loss and segment assets</li>
+<li>Reconciliation of segment totals to consolidated financial statement totals</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>CTA (translation adjustment) placed in net income</strong> → WRONG. Belongs in OCI/AOCI</li>
+<li><strong>Remeasurement gain/loss placed in OCI</strong> → WRONG. Belongs in net income</li>
+<li><strong>Assuming all 3 segment tests must be met</strong> → WRONG. Meeting ANY ONE of the three 10% tests makes a segment reportable</li>
+<li><strong>Skipping the 75% reporting sufficiency test</strong> → WRONG. Always check this after applying the 10% tests</li>
+<li><strong>Self-contained foreign sub treated with remeasurement</strong> → WRONG. Self-contained + local currency = current rate method</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ASC</td>
+  <td>Accounting Standards Codification</td>
+</tr>
+<tr>
+  <td>CTA</td>
+  <td>Cumulative Translation Adjustment</td>
+</tr>
+<tr>
+  <td>OCI</td>
+  <td>Other Comprehensive Income</td>
+</tr>
+<tr>
+  <td>AOCI</td>
+  <td>Accumulated Other Comprehensive Income</td>
+</tr>
+<tr>
+  <td>CODM</td>
+  <td>Chief Operating Decision Maker</td>
+</tr>
+<tr>
+  <td>APIC</td>
+  <td>Additional Paid-In Capital</td>
+</tr>
+<tr>
+  <td>PP&amp;E</td>
+  <td>Property, Plant, and Equipment</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 6.3 MCQ Focus Areas</h2>
+<ol>
+<li>Determine current rate vs. remeasurement method from functional currency facts</li>
+<li>Place the resulting adjustment correctly — OCI vs. net income</li>
+<li>Apply the 10% thresholds and 75% reporting sufficiency test for segment reportability</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

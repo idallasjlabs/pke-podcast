@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 6/24: [Gleim 2.2] Inventory: Cost Flow Assumptions and Valuation — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_05/script.html">← Ep. 5</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_07/script.html">Ep. 7 →</a></nav>
+<h1>Episode 6: Inventory — Cost Flow Assumptions and Valuation</h1>
+<p>[HOST]: Welcome back to CPA FAR Prep. I'm your host, and joining me again is Professor Matilda Reyes, CPA, former Big Four audit manager, and your guide through the Financial Accounting and Reporting section. Matilda, last episode we built an allowance for credit losses bucket by bucket. Today?</p>
+<p>[EXPERT]: Today we're tackling inventory — Gleim Study Unit 2.2. And I want to open with a scenario that I think really captures why this topic trips people up. [pauses] Imagine a warehouse. Same units, same purchases, same sales, same everything physically. And yet, depending on which accounting method the company chooses, you can get three completely different numbers for cost of goods sold and three completely different numbers for ending inventory.</p>
+<p>[HOST]: Wait — the same physical inventory gives different financial results depending on the accounting method? That feels almost like a trick.</p>
+<p>[EXPERT]: It's not a trick — it's the nature of a &quot;cost flow assumption.&quot; [laughs] That phrase is doing a lot of work. These methods are assumptions about how costs flow through the accounting records — they don't have to match how the physical units actually flow off the shelf. A company can sell its oldest physical units first but still use LIFO for accounting purposes. The two are completely independent.</p>
+<p>[HOST]: Okay, let's get the three assumptions on the table first.</p>
+<p>[EXPERT]: Sure. First: FIFO, first-in first-out. The oldest costs — the ones from beginning inventory or the earliest purchases — are the first ones assigned to cost of goods sold. Ending inventory ends up reflecting your most recent, and typically higher, costs. Second: LIFO, last-in first-out. The most recent costs are assigned to cost of goods sold first, so ending inventory reflects your oldest costs. And important exam note: LIFO is permitted under U.S. GAAP but it is NOT permitted under International Financial Reporting Standards, or IFRS.</p>
+<p>[HOST]: That's a big difference between the two frameworks.</p>
+<p>[EXPERT]: Huge difference, and definitely testable. Third method: weighted-average. You take the total cost of everything available for sale and divide by the total units available, getting one average cost per unit, and you apply that single average to both cost of goods sold and ending inventory.</p>
+<p>[HOST]: Alright, let's actually run the numbers, because I think this is exactly the kind of thing that needs hands-on practice.</p>
+<p>[EXPERT]: Let's do it — grab a pen, and let's build one shared data set and run all three methods against it. Here's our setup: beginning inventory is 100 units at ten dollars each. Then Purchase 1: 200 units at twelve dollars each. Then Purchase 2: 150 units at fourteen dollars each. Total units available for sale?</p>
+<p>[HOST]: 100 plus 200 plus 150... that's 450 units.</p>
+<p>[EXPERT]: Correct. And total cost of those units available for sale?</p>
+<p>[HOST]: Let me work through it. 100 times 10 is 1,000. 200 times 12 is 2,400. 150 times 14 is 2,100. Adding those: 1,000 plus 2,400 is 3,400, plus 2,100 is 5,500.</p>
+<p>[EXPERT]: Five thousand five hundred dollars total — perfect. Now, during the period, the company sells 300 units. That leaves 450 minus 300, which is 150 units in ending inventory.</p>
+<p>[HOST]: Got it. 450 available, 300 sold, 150 remaining.</p>
+<p>[EXPERT]: Now let's compute FIFO first. Under FIFO, the oldest costs go to cost of goods sold first. So we use up the 100 beginning units at ten dollars — that's 1,000 dollars — and then we still need 200 more units to reach our 300 sold, so we pull all 200 units from Purchase 1 at twelve dollars each.</p>
+<p>[HOST]: 200 times 12 is 2,400.</p>
+<p>[EXPERT]: Right. So FIFO cost of goods sold is 1,000 plus 2,400.</p>
+<p>[HOST]: That's 3,400 dollars.</p>
+<p>[EXPERT]: Exactly — FIFO COGS equals $3,400. And what's left in ending inventory?</p>
+<p>[HOST]: We used all of beginning inventory and all of Purchase 1, so what's left is all 150 units from Purchase 2, at fourteen dollars each. 150 times 14 is 2,100.</p>
+<p>[EXPERT]: FIFO ending inventory equals $2,100. And notice — 3,400 plus 2,100 equals 5,500, which ties back exactly to our total goods available for sale. That's always a good check on your work.</p>
+<p>[HOST]: Nice, that's a built-in error check. Now let's do LIFO.</p>
+<p>[EXPERT]: Under LIFO, the most recent costs go to cost of goods sold first. So we start with Purchase 2 — the newest layer — all 150 units at fourteen dollars.</p>
+<p>[HOST]: 150 times 14 is 2,100.</p>
+<p>[EXPERT]: Right, and we still need 150 more units to reach 300 sold, so we go to the next most recent layer, Purchase 1, and take 150 of those 200 units at twelve dollars each.</p>
+<p>[HOST]: 150 times 12 is 1,800.</p>
+<p>[EXPERT]: So LIFO cost of goods sold is 2,100 plus 1,800.</p>
+<p>[HOST]: That's 3,900 dollars.</p>
+<p>[EXPERT]: LIFO COGS equals $3,900 — notice that's higher than FIFO's $3,400, because we're using the more expensive, more recent costs first. And ending inventory?</p>
+<p>[HOST]: We used all of Purchase 2 and 150 of the 200 units from Purchase 1, so what's left is the 100 beginning units at ten dollars, plus 50 remaining units from Purchase 1 at twelve dollars. 100 times 10 is 1,000. 50 times 12 is 600. 1,000 plus 600 is 1,600.</p>
+<p>[EXPERT]: LIFO ending inventory equals $1,600. And again, check: 3,900 plus 1,600 equals 5,500 — ties out perfectly.</p>
+<p>[HOST]: So FIFO gave us COGS of 3,400 and ending inventory of 2,100. LIFO gave us COGS of 3,900 and ending inventory of 1,600. LIFO's cost of goods sold is higher.</p>
+<p>[EXPERT]: And that's the single most important relationship to memorize for the exam. In a period of rising prices — which is what we have here, since costs went from ten to twelve to fourteen dollars — LIFO produces the highest cost of goods sold, and therefore the lowest gross profit and the lowest net income. FIFO produces the lowest cost of goods sold and the highest net income. That's exactly why so many U.S. companies with rising costs elect LIFO — it minimizes taxable income and, therefore, income taxes paid.</p>
+<p>[HOST]: But there's a catch, right? I recall something about a conformity requirement.</p>
+<p>[EXPERT]: Good memory — the LIFO conformity rule. If a company uses LIFO for tax purposes, the Internal Revenue Service requires it to also use LIFO for external financial reporting. You can't have your cake and eat it too — you can't report high income to shareholders with FIFO while reporting low income to the IRS with LIFO.</p>
+<p>[HOST]: That makes sense. Okay, last one — weighted-average.</p>
+<p>[EXPERT]: Weighted-average takes that total cost of goods available for sale — 5,500 dollars — and divides it by the total units available — 450 units.</p>
+<p>[HOST]: 5,500 divided by 450... let me work that out... that's about 12.2222 dollars per unit.</p>
+<p>[EXPERT]: Exactly — $12.2222, repeating. Now apply that single average cost to both cost of goods sold and ending inventory. Cost of goods sold is 300 units times $12.2222.</p>
+<p>[HOST]: 300 times 12.2222 is 3,666.67, roughly.</p>
+<p>[EXPERT]: Correct — weighted-average COGS is $3,666.67. And ending inventory is 150 units times that same $12.2222 average.</p>
+<p>[HOST]: 150 times 12.2222 is 1,833.33.</p>
+<p>[EXPERT]: Exactly right — $1,833.33. And notice where it lands: FIFO gave us COGS of $3,400, LIFO gave us $3,900, and weighted-average gives us $3,666.67 — right in between. That's exactly what you'd expect. Weighted-average always falls between FIFO and LIFO when prices are moving in one consistent direction.</p>
+<p>[HOST]: That's such a clean way to remember it — weighted-average is the middle ground, literally and numerically.</p>
+<p>[EXPERT]: Exactly. Now let's talk about valuing that ending inventory once you've got it, because the rule depends on which method you used.</p>
+<p>[HOST]: Wait, there's a different rule depending on the cost flow method?</p>
+<p>[EXPERT]: There is, and this is a favorite exam distinction. If you're using FIFO, weighted-average, or really any non-LIFO method, you apply the lower of cost or net realizable value rule — LCNRV. You compare your inventory's cost to its net realizable value, which is the estimated selling price in the ordinary course of business, less any reasonably predictable costs of completion and disposal. If NRV is lower than cost, you write the inventory down to NRV, and that write-down hits the income statement as a loss.</p>
+<p>[HOST]: Okay, and for LIFO?</p>
+<p>[EXPERT]: For LIFO — and also for the retail inventory method — you use a different rule: lower of cost or market, sometimes abbreviated LCM. Here, &quot;market&quot; generally means replacement cost, but it's bounded. There's a ceiling, which is net realizable value, and a floor, which is net realizable value minus a normal profit margin. You compare cost to whichever value — the ceiling, the floor, or replacement cost itself — falls in the middle of those three, and that becomes your &quot;market&quot; figure for comparison against cost.</p>
+<p>[HOST]: So non-LIFO uses LCNRV — a simpler, single comparison. LIFO and retail method use LCM — cost versus a bounded market figure.</p>
+<p>[EXPERT]: Exactly. That's a very commonly tested distinction, and candidates frequently mix it up because it sounds like it should just be &quot;lower of cost or market&quot; for everything.</p>
+<p>[HOST]: Let's talk about dollar-value LIFO — I know that's on the learning objectives, but I don't fully understand why a company would use it over regular unit LIFO.</p>
+<p>[EXPERT]: Great question. Under unit LIFO, you're tracking physical units in specific cost layers — like we just did with our 100, 200, and 150 unit purchases. But that becomes really impractical for a company with thousands of different SKUs, and it also creates a risk called LIFO liquidation.</p>
+<p>[HOST]: What's LIFO liquidation?</p>
+<p>[EXPERT]: If inventory quantities decline during a period — say the company sells more than it purchases — you end up dipping into those old, low-cost LIFO layers from years ago. That can create an artificial spike in net income and a mismatch between current revenues and old historical costs. Dollar-value LIFO solves this by grouping similar inventory items into pools and measuring the pool's value in terms of base-year dollars, adjusted by a price index, rather than tracking individual physical units in separate layers. It lets a company treat, say, &quot;all raw materials&quot; as one pool measured in dollar terms, which smooths out a lot of that liquidation risk when the mix of inventory shifts from year to year.</p>
+<p>[HOST]: So it's less about individual unit tracking and more about a dollar-denominated pool that adjusts for price-level changes.</p>
+<p>[EXPERT]: Exactly right. Let's put this all together with an exam-style question.</p>
+<p>[HOST]: Let's do it. &quot;A company has beginning inventory of 100 units at $10 per unit, and during the year purchases 200 units at $12 per unit and 150 units at $14 per unit. If 300 units are sold during the year, what is cost of goods sold under the LIFO method?&quot;</p>
+<p>[EXPERT]: Let's work through it just like we did a minute ago. Under LIFO, we use the newest costs first. That's the 150 units from the most recent purchase at $14, plus 150 more units from the next most recent layer at $12, since we still need 150 more to reach 300 units sold total.</p>
+<p>[HOST]: 150 times 14 is 2,100. 150 times 12 is 1,800. Adding those gives 3,900.</p>
+<p>[EXPERT]: Correct — $3,900. If this were a multiple-choice question, the wrong answers would likely include $3,400 — that's the FIFO answer, for candidates who mixed up which layers to use first — and maybe $3,666.67, the weighted-average answer, for candidates who defaulted to averaging instead of applying LIFO's specific layer logic. The exam wants to see that you can correctly sequence which cost layer gets consumed first under each method.</p>
+<p>[HOST]: That's such a useful reminder — always double check which method the question is actually asking for before grabbing a number.</p>
+<p>[EXPERT]: Every time. Let's wrap up with the big takeaways.</p>
+<p>[HOST]: What are the must-knows from today?</p>
+<p>[EXPERT]: Three things. First: FIFO, LIFO, and weighted-average all start from the same goods-available-for-sale pool, but allocate costs to COGS and ending inventory differently — and in our example, FIFO gave the lowest COGS at $3,400, weighted-average landed in the middle at $3,666.67, and LIFO gave the highest COGS at $3,900. Second: in periods of rising prices, remember that relationship — FIFO means higher net income, LIFO means lower net income but lower taxes, thanks to the LIFO conformity rule locking financial reporting to the tax method. Third: LCNRV applies to FIFO and weighted-average; lower of cost or market applies to LIFO and the retail inventory method — and dollar-value LIFO exists specifically to reduce LIFO liquidation risk by measuring pools in base-year dollars instead of tracking individual unit layers.</p>
+<p>[HOST]: Perfect. And what's next?</p>
+<p>[EXPERT]: Episode 7 moves into property, plant, and equipment — depreciation methods including straight-line, declining-balance, and units-of-production, plus asset disposals, exchanges, and the two-step impairment test. We'll walk through a full depreciation schedule with real numbers, so bring your calculator. That covers Gleim Study Unit 2.3.</p>
+<p>[HOST]: Sounds great. Matilda, homework before we go?</p>
+<p>[EXPERT]: Open Gleim and work Study Unit 2.2 MCQs. Focus on three things: computing cost of goods sold and ending inventory under all three cost flow methods from a shared data set — practice building the layers yourself; knowing when LCNRV applies versus when lower of cost or market applies; and understanding why and how a company would use dollar-value LIFO instead of unit LIFO.</p>
+<p>[HOST]: Great advice. Listeners, the show notes include the full side-by-side comparison table of FIFO, LIFO, and weighted-average from today's example, along with the LCNRV versus LCM decision guide. Until next time — keep those cost layers straight, and we'll see you in Episode 7!</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

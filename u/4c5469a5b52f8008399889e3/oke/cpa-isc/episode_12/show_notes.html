@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testing IT Controls: Design vs. Operating Effectiveness</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_11/show_notes.html">← Ep. 11</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_13/show_notes.html">Ep. 13 →</a></nav>
+<h1>Episode 12 Show Notes: Testing IT Controls — Design vs. Operating Effectiveness</h1>
+<h2>Episode Summary</h2>
+<p>In the final episode of the &quot;ISC IT General Controls &amp; Application Controls&quot; sub-series, Professor Matilda Reyes shifts the focus from <em>what</em> IT controls are (Episodes 9-11) to <em>how</em> auditors actually test whether those controls work. We cover the critical distinction between design and operating effectiveness, the four test procedures auditors use to gather evidence, how sampling logic differs for automated versus manual controls, and how control failures get classified as a deficiency, significant deficiency, or material weakness. The episode closes with a full recap of the four-episode sub-series and a preview of Series 4.</p>
+<p><strong>Gleim Study Unit:</strong> 3.4 — Testing IT Controls
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Design effectiveness asks &quot;could it work&quot;; operating effectiveness asks &quot;did it work&quot;</strong> — you must test both, and design comes first, because a poorly designed control that operates perfectly is still a bad control</li>
+<li><strong>Four test procedures, ranked weakest to strongest evidence:</strong> inquiry, observation, inspection, reperformance</li>
+<li><strong>Sampling logic depends on frequency and automation:</strong> frequent controls get a period-spanning sample; infrequent controls may get tested in full; automated controls can often be tested once (plus confirmation of no unauthorized program change); manual and IT-dependent manual controls require sampling across the period every time</li>
+<li><strong>A control deficiency has two root causes:</strong> a design deficiency (control missing or inadequate) or an operating deficiency (good design, poor or absent execution)</li>
+<li><strong>Three severity tiers exist:</strong> deficiency, significant deficiency, and material weakness — the &quot;reasonable possibility of an undetected material misstatement&quot; threshold separates a material weakness from a significant deficiency</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Design Effectiveness vs. Operating Effectiveness</h3>
+<ul>
+<li><strong>Design effectiveness:</strong> Would this control, if operated as prescribed, actually prevent or detect a material misstatement? Evaluates the control's blueprint against the risk it targets.</li>
+<li><strong>Operating effectiveness:</strong> Did this control actually operate as designed, consistently, throughout the period? Evaluates whether the blueprint was actually followed, every time.</li>
+<li>A control can pass design and fail operation (e.g., a well-designed quarterly access review that was never performed). A control that operates flawlessly but was poorly designed to begin with is still deficient — design is tested first.</li>
+</ul>
+<h3>The Four Test Procedures — Evidence Strength Comparison</h3>
+<table>
+<thead>
+<tr>
+  <th>Procedure</th>
+  <th>Description</th>
+  <th>Evidence Strength</th>
+  <th>Key Limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Inquiry</strong></td>
+  <td>Asking client personnel about the control</td>
+  <td>Weakest</td>
+  <td>Must be corroborated; relies on memory/honesty</td>
+</tr>
+<tr>
+  <td><strong>Observation</strong></td>
+  <td>Watching the control being performed</td>
+  <td>Weak-to-Moderate</td>
+  <td>Point-in-time only; subject to the &quot;observer effect&quot;</td>
+</tr>
+<tr>
+  <td><strong>Inspection</strong></td>
+  <td>Examining documents, records, or system configurations (sign-offs, tickets, logs)</td>
+  <td>Strong</td>
+  <td>Requires the evidence to actually exist and be retained</td>
+</tr>
+<tr>
+  <td><strong>Reperformance</strong></td>
+  <td>Auditor independently re-executes the control</td>
+  <td>Strongest</td>
+  <td>Can be resource-intensive without CAATs/data analytics</td>
+</tr>
+</tbody>
+</table>
+<p>Computer-Assisted Audit Techniques (CAATs) let auditors extend inspection and reperformance across full data populations rather than small samples — especially useful for IT controls.</p>
+<h3>Sampling Logic by Control Type</h3>
+<table>
+<thead>
+<tr>
+  <th>Control Type</th>
+  <th>Testing Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Frequent manual/IT-dependent manual control (e.g., daily)</td>
+  <td>Sample spread across the period</td>
+</tr>
+<tr>
+  <td>Infrequent manual control (e.g., quarterly access review)</td>
+  <td>Test all or nearly all instances (small population)</td>
+</tr>
+<tr>
+  <td>Automated application control</td>
+  <td>Test once, provided ITGC change management confirms no unauthorized program change since</td>
+</tr>
+<tr>
+  <td>Manual / IT-dependent manual control (any frequency involving human judgment)</td>
+  <td>Always sample across the period — no &quot;test once&quot; shortcut</td>
+</tr>
+</tbody>
+</table>
+<h3>Deficiency Classification</h3>
+<ul>
+<li><strong>Control Deficiency:</strong> Design or operation of a control does not allow timely prevention or detection/correction of misstatements.<ul>
+<li><em>Design deficiency</em> — a needed control is missing or inadequately designed, even if operated as intended.</li>
+<li><em>Operating deficiency</em> — a properly designed control doesn't operate as designed, or the person performing it lacks authority or competence.</li>
+</ul>
+</li>
+<li><strong>Significant Deficiency:</strong> Less severe than a material weakness, but important enough to merit the attention of those charged with governance.</li>
+<li><strong>Material Weakness:</strong> A reasonable possibility that a material misstatement will not be prevented, or detected and corrected, on a timely basis.</li>
+<li>Governing standards: <strong>PCAOB AS 2201</strong> (integrated audits of issuers) and <strong>AU-C 265</strong> (nonissuers) — same three-tier framework, different citation depending on issuer status.</li>
+</ul>
+<h2>Exam Tips</h2>
+<ul>
+<li>&quot;Design asks could it, operation asks did it&quot; — always test design first</li>
+<li>Never rely on inquiry alone — it must be corroborated by another procedure</li>
+<li>Automated controls: test once + confirm no unauthorized program change (ties back to Episode 9's change management coverage)</li>
+<li>Manual/IT-dependent manual controls: always sample across the period, regardless of frequency</li>
+<li>Not every deficiency is a material weakness — look for the &quot;reasonable possibility of an undetected material misstatement&quot; language before jumping to that conclusion</li>
+<li>Watch for questions that test whether you can identify design vs. operating deficiency <em>before</em> asking about severity</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 3.4)</h2>
+<ol>
+<li>Design effectiveness vs. operating effectiveness identification</li>
+<li>Test procedure identification and evidence-strength ranking</li>
+<li>Sampling approach for automated vs. manual/IT-dependent manual controls</li>
+<li>Deficiency severity classification (deficiency / significant deficiency / material weakness)</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201">PCAOB Auditing Standard AS 2201: An Audit of Internal Control Over Financial Reporting</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 265: Communicating Internal Control Related Matters Identified in an Audit</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 330: Performing Audit Procedures in Response to Assessed Risks</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS1105">PCAOB Auditing Standard AS 1105: Audit Evidence</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — ISC Section</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 13:</strong> Information Security Fundamentals: The CIA Triad and Threat Landscape — the start of Series 4, covering confidentiality, integrity, and availability, plus common threat actors and attack vectors (Gleim SU 4.1)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_12/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_12/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_12/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.4</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Constitutional Supercooling and the Instability of Flat Fronts — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<hr />
+<p>topic: "Constitutional Supercooling and the Instability of Flat Fronts"</p>
+<p>episode: 4</p>
+<p>channel: oke2</p>
+<p>series: "The Transformation Files"</p>
+<p>type: cheatsheet</p>
+<p>created: "2026-03-24"</p>
+<hr />
+
+<h1>Cheatsheet: Episode 4 — Constitutional Supercooling</h1>
+
+<hr />
+
+<h2>Key Terms — One-Line Definitions</h2>
+
+<table>
+<thead><tr>
+<th>Term</th>
+<th>Definition</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Constitutional supercooling (CS)</strong></td>
+<td>Condition where liquid ahead of the solidification front is below its LOCAL liquidus temperature due to solute enrichment depressing that liquidus — NOT thermal supercooling</td>
+</tr>
+<tr>
+<td><strong>Thermal supercooling</strong></td>
+<td>Temperature drop below the BULK liquidus of the nominal alloy composition; requires no composition gradient; occurs in pure metals and in bulk undercooling</td>
+</tr>
+<tr>
+<td><strong>Partition coefficient K</strong></td>
+<td>K = C_S/C_L at interface equilibrium; for K < 1, solute is rejected into the liquid on solidification; K controls degree of enrichment</td>
+</tr>
+<tr>
+<td><strong>Diffusion boundary layer (delta)</strong></td>
+<td>Solute-enriched zone of thickness D_L/v ahead of the solidification front; region where C_L(x) > C_0</td>
+</tr>
+<tr>
+<td><strong>Planar solidification front</strong></td>
+<td>Flat stable interface; requires G/v above the CS threshold; any protrusion melts back because it enters non-supercooled liquid</td>
+</tr>
+<tr>
+<td><strong>Cellular solidification</strong></td>
+<td>Mild CS; regular scallop-shaped cells without side branches; solute trapped in intercell grooves</td>
+</tr>
+<tr>
+<td><strong>Columnar dendritic solidification</strong></td>
+<td>Moderate to severe CS; primary arms + secondary branches; preferential crystallographic growth direction</td>
+</tr>
+<tr>
+<td><strong>Equiaxed dendritic solidification</strong></td>
+<td>Severe CS or grain refiner addition; randomly oriented dendrites nucleate ahead of front; equiaxed grain structure</td>
+</tr>
+<tr>
+<td><strong>Interface composition</strong></td>
+<td>C_L(0) = C_0/K; steady-state solute concentration at the solid-liquid interface; always enriched above C_0 for K < 1</td>
+</tr>
+<tr>
+<td><strong>Moving reference frame</strong></td>
+<td>Coordinate system moving with the front at velocity v; converts time-dependent diffusion to a steady-state ODE with a convective v×dC/dx term</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>Equations Reference</h2>
+
+<h3>1. Constitutional Supercooling Criterion</h3>
+
+<pre><code>
+CS occurs when:
+G/v &lt; -m_L × C_0 × (1 - K) / (D_L × K)
+
+To AVOID CS (maintain planar front):
+G/v &gt; -m_L × C_0 × (1 - K) / (D_L × K)
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Symbol</th>
+<th>Meaning</th>
+<th>Units</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>G</td>
+<td>Temperature gradient in liquid at the front</td>
+<td>K/m</td>
+</tr>
+<tr>
+<td>v</td>
+<td>Front velocity</td>
+<td>m/s</td>
+</tr>
+<tr>
+<td>m_L</td>
+<td>Slope of liquidus line (NEGATIVE for solute-depressing systems)</td>
+<td>K/wt%</td>
+</tr>
+<tr>
+<td>C_0</td>
+<td>Bulk alloy composition</td>
+<td>wt%</td>
+</tr>
+<tr>
+<td>K</td>
+<td>Partition coefficient = C_S/C_L at interface</td>
+<td>dimensionless</td>
+</tr>
+<tr>
+<td>D_L</td>
+<td>Diffusivity of solute in liquid</td>
+<td>m²/s</td>
+</tr>
+</tbody></table>
+
+<p><strong>Key facts:</strong></p>
+<ul>
+<li>m_L is NEGATIVE — watch the sign</li>
+<li>The RHS is a positive number (negative × negative = positive)</li>
+<li>Higher G, lower v, higher K, higher D_L all push toward stability</li>
+<li>CS is more severe for higher C_0, more negative m_L, lower K</li>
+</ul>
+
+<hr />
+
+<h3>2. Steady-State Solute Profile (HW7 Q7 result)</h3>
+
+<pre><code>
+C_L(x) = (C_0/K) × [K + (1 - K) × exp(-vx/D_L)]
+</code></pre>
+
+<p>Equivalent forms:</p>
+
+<pre><code>
+C_L(x) = C_0 + (C_0/K)(1 - K) × exp(-vx/D_L)
+C_L(x) = (C_0/K) × [1 - (1-K)(1 - exp(-vx/D_L))]
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Symbol</th>
+<th>Meaning</th>
+<th>Units</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>x</td>
+<td>Distance from interface into liquid (x = 0 at interface, x > 0 into liquid)</td>
+<td>m</td>
+</tr>
+<tr>
+<td>C_L(x)</td>
+<td>Solute concentration in liquid at position x</td>
+<td>wt%</td>
+</tr>
+<tr>
+<td>C_0/K</td>
+<td>Interface concentration (maximum enrichment)</td>
+<td>wt%</td>
+</tr>
+<tr>
+<td>D_L/v</td>
+<td>Boundary layer thickness delta (decay length)</td>
+<td>m</td>
+</tr>
+</tbody></table>
+
+<p><strong>Profile checkpoints:</strong></p>
+<ul>
+<li>At x = 0: C_L(0) = C_0/K (enriched — always > C_0 for K < 1)</li>
+<li>At x = D_L/v: C_L = C_0 + (C_0/K − C_0) × e⁻¹ ≈ 37% of maximum enrichment above C_0</li>
+<li>At x → ∞: C_L → C_0 (bulk composition)</li>
+</ul>
+
+<hr />
+
+<h3>3. Diffusion Boundary Layer Thickness</h3>
+
+<pre><code>
+delta = D_L / v
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Symbol</th>
+<th>Meaning</th>
+<th>Units</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>delta</td>
+<td>Boundary layer thickness; decay length of solute profile</td>
+<td>m</td>
+</tr>
+<tr>
+<td>D_L</td>
+<td>Solute diffusivity in liquid</td>
+<td>m²/s</td>
+</tr>
+<tr>
+<td>v</td>
+<td>Front velocity</td>
+<td>m/s</td>
+</tr>
+</tbody></table>
+
+<p><strong>Key fact:</strong> Fast growth (large v) → thin layer (small delta). Slow growth (small v) → thick layer (large delta) → wider CS zone in the liquid.</p>
+
+<hr />
+
+<h3>4. Diffusion Equation in the Moving Frame (derivation starting point)</h3>
+
+<pre><code>
+D_L × d²C/dx² + v × dC/dx = 0
+</code></pre>
+
+<p>This is the steady-state (∂C/∂t = 0) diffusion equation in the reference frame moving with the front at velocity v. The v × dC/dx term is the convective term from the frame transformation.</p>
+
+<hr />
+
+<h2>Boundary Layer Thickness — Quick Reference Table</h2>
+
+<table>
+<thead><tr>
+<th>System</th>
+<th>D_L (m²/s)</th>
+<th>v (m/s)</th>
+<th>delta = D_L/v</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Cu in liquid Al — fast casting</td>
+<td>3×10⁻⁹</td>
+<td>10⁻³</td>
+<td>3 μm</td>
+</tr>
+<tr>
+<td>Cu in liquid Al — slow casting</td>
+<td>3×10⁻⁹</td>
+<td>10⁻⁵</td>
+<td>300 μm</td>
+</tr>
+<tr>
+<td>Dopant in liquid Si (Czochralski)</td>
+<td>10⁻⁸</td>
+<td>10⁻⁴</td>
+<td>100 μm</td>
+</tr>
+<tr>
+<td>C in liquid Fe (continuous casting)</td>
+<td>2×10⁻⁸</td>
+<td>0.02</td>
+<td>1 μm</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>Morphological Transition Summary</h2>
+
+<pre><code>
+INCREASING CONSTITUTIONAL SUPERCOOLING SEVERITY
+(decreasing G/v relative to CS threshold)
+
+Planar
+  → Cellular      (mild CS; scalloped cells, no branches)
+    → Columnar dendritic  (moderate CS; primary arms + secondary branches)
+      → Equiaxed dendritic  (severe CS + grain refiner; random orientation)
+</code></pre>
+
+<table>
+<thead><tr>
+<th>Regime</th>
+<th>Stability condition</th>
+<th>Key microstructural feature</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Planar</td>
+<td>G/v above CS threshold</td>
+<td>Flat S/L interface; protrusions melt back</td>
+</tr>
+<tr>
+<td>Cellular</td>
+<td>G/v slightly below threshold</td>
+<td>Rounded cells; solute in intercell grooves</td>
+</tr>
+<tr>
+<td>Columnar dendritic</td>
+<td>G/v well below threshold</td>
+<td>Primary + secondary arms; interdendritic solute trapping</td>
+</tr>
+<tr>
+<td>Equiaxed dendritic</td>
+<td>Far below threshold + nuclei</td>
+<td>Random grain orientation; uniform properties</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>HW7 Q6 — Answer Framework</h2>
+
+<p><strong>Question type:</strong> Given G, v, m_L, C_0, K, D_L — determine if CS occurs; or find critical v_crit or G_crit.</p>
+
+<p><strong>Steps:</strong></p>
+<ol>
+<li>Write: G/v < −m_L × C_0 × (1−K) / (D_L × K)</li>
+<li>Compute RHS with given values (confirm sign: should be positive)</li>
+<li>Compute G/v</li>
+<li>Compare: if G/v < RHS → CS occurs → dendritic/cellular morphology</li>
+<li>For critical conditions: set G/v = RHS and solve for the unknown</li>
+</ol>
+
+<p><strong>Watch out:</strong> m_L is negative in the formula. If given magnitude, apply the negative sign.</p>
+
+<hr />
+
+<h2>HW7 Q7 — Derivation Checklist</h2>
+
+<pre><code>
+[ ] State all 6 assumptions (steady state, planar, no convection, D_S=0, const D_L, local equilibrium)
+[ ] Write ODE: D_L C'' + v C' = 0
+[ ] Write general solution: C_L(x) = A₁ + A₂ exp(-vx/D_L)
+[ ] BC1 (x→∞): A₁ = C_0
+[ ] BC2 (mass balance at x=0): v C_L(0)(1-K) = v A₂  →  A₂ = C_L(0)(1-K)
+[ ] Solve for C_L(0): C_L(0) = C_0/K
+[ ] Find A₂: A₂ = (C_0/K)(1-K)
+[ ] Final result: C_L(x) = (C_0/K)[K + (1-K)exp(-vx/D_L)]
+[ ] Physical check: C_L(0) = C_0/K ✓   C_L(∞) = C_0 ✓
+</code></pre>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

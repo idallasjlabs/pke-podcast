@@ -1,0 +1,101 @@
+[
+  {
+    "term": "Atomic scattering factor",
+    "technical_def": "A dimensionless quantity f that measures the amplitude of X-rays scattered by a single atom relative to the amplitude scattered by a single free electron. At sin(theta)/lambda = 0, f equals the atomic number Z because all Z electrons scatter in phase. As sin(theta)/lambda increases, f decreases because electrons at different positions within the atom go progressively out of phase. Tabulated in the International Tables for Crystallography and in Cullity Appendix 3.",
+    "layman_def": "A number that tells you how strongly an atom scatters X-rays compared to a single electron. Bigger atoms (more electrons) scatter more strongly. At low angles, f equals the number of electrons; at high angles, the electrons start canceling each other out and f drops.",
+    "examples": [
+      "Aluminum (Z=13): f = 13 at sin(theta)/lambda = 0, decreasing to approximately 5 at sin(theta)/lambda = 0.6 Angstroms^-1.",
+      "Iron (Z=26): f = 26 at forward scattering, nearly double that of aluminum, which is why iron-containing phases produce stronger diffraction peaks.",
+      "Copper (Z=29): f = 29 at sin(theta)/lambda = 0; used as a reference in many XRD textbook problems.",
+      "Hydrogen (Z=1): f = 1 at forward scattering and drops rapidly; X-ray diffraction is essentially blind to hydrogen, which is why neutron diffraction is preferred for locating hydrogen atoms in crystal structures."
+    ]
+  },
+  {
+    "term": "Structure factor",
+    "technical_def": "A complex-valued quantity F_hkl that describes the resultant amplitude and phase of X-rays scattered by all atoms in one unit cell for a given reflection (hkl). Defined as F_hkl = sum over all atoms m of f_m * exp(2*pi*i*(h*u_m + k*v_m + l*w_m)), where f_m is the atomic scattering factor and (u_m, v_m, w_m) are the fractional coordinates of atom m. The diffracted intensity is proportional to |F_hkl|^2.",
+    "layman_def": "A mathematical recipe that adds up the X-ray waves scattered by every atom in the unit cell, accounting for how much each atom scatters (its f value) and the phase shift caused by its position. If the waves add up constructively, F is large and you get a strong peak. If they cancel, F is zero and the peak is absent.",
+    "examples": [
+      "For BCC iron with atoms at (0,0,0) and (1/2,1/2,1/2): F = f_Fe * [1 + exp(i*pi*(h+k+l))], giving F = 2f_Fe when h+k+l is even and F = 0 when h+k+l is odd.",
+      "For FCC copper with atoms at (0,0,0), (1/2,1/2,0), (1/2,0,1/2), (0,1/2,1/2): F = 4f_Cu when h,k,l are all even or all odd (unmixed), and F = 0 when h,k,l are mixed.",
+      "For GaAs (zinc-blende): the structure factor involves both f_Ga and f_As with different phases, producing reflections whose intensity depends on the difference (f_Ga - f_As) for certain hkl families.",
+      "For NaCl: F depends on both f_Na and f_Cl; when all hkl are odd, F is proportional to (f_Na - f_Cl), producing weak but detectable peaks."
+    ]
+  },
+  {
+    "term": "Systematic absence",
+    "technical_def": "A reflection (hkl) for which the structure factor F_hkl is exactly zero due to the symmetry of the crystal structure, causing the corresponding diffraction peak to be completely absent from the pattern regardless of the specific atoms involved. Systematic absences arise from translational symmetry elements: centering operations (body-centering, face-centering), glide planes, and screw axes. They are distinct from accidentally weak peaks where |F|^2 is small but nonzero.",
+    "layman_def": "A peak that should appear based on Bragg's Law and the d-spacing formula but is completely missing from the diffraction pattern because atoms within the unit cell scatter X-rays that perfectly cancel each other out for that particular set of planes. The cancellation is guaranteed by symmetry, not by coincidence.",
+    "examples": [
+      "BCC metals: all reflections with h+k+l = odd are systematically absent. The (100), (111), (210) peaks are missing.",
+      "FCC metals: all reflections with mixed indices (some even, some odd) are absent. The (100), (110), (210) peaks are missing, but (111), (200), (220) are present.",
+      "Diamond cubic (Si, Ge): FCC absences apply, plus additional absences when h+k+l = 4n+2 (e.g., 222 with h+k+l=6 is absent).",
+      "The (100) reflection is present in simple cubic but absent in both BCC and FCC — this is how you distinguish lattice types from a powder pattern."
+    ]
+  },
+  {
+    "term": "Selection rule",
+    "technical_def": "An algebraic condition on the Miller indices (h,k,l) that determines whether a particular reflection is allowed (|F|^2 > 0) or forbidden (|F|^2 = 0) for a given crystal structure. Selection rules are derived directly from the structure factor by evaluating which combinations of h,k,l cause F_hkl to equal zero. They encode the translational symmetry of the lattice and basis.",
+    "layman_def": "A simple rule that tells you which peaks are allowed and which are forbidden for a given crystal type. For BCC: h+k+l must be even. For FCC: h,k,l must be all odd or all even. If a peak violates the rule, it will not appear in the diffraction pattern.",
+    "examples": [
+      "cP (simple cubic): no selection rule — all (hkl) reflections are allowed.",
+      "cI (BCC): h+k+l = even required. First allowed reflections: (110), (200), (211), (220), (310).",
+      "cF (FCC): h,k,l must be unmixed (all even or all odd). First allowed: (111), (200), (220), (311), (222).",
+      "Diamond cubic: FCC rules plus h+k+l cannot equal 4n+2. First allowed: (111), (220), (311), (400), (331)."
+    ]
+  },
+  {
+    "term": "Extinction condition",
+    "technical_def": "Synonymous with the condition for a systematic absence: the specific algebraic relationship among h, k, and l for which F_hkl = 0. The term 'extinction' refers to the complete cancellation of the diffracted wave for that reflection. Extinction conditions are tabulated in the International Tables for Crystallography for every space group.",
+    "layman_def": "The mathematical condition that tells you exactly when a peak disappears. It is the flip side of the selection rule: the selection rule says what is allowed, and the extinction condition says what is forbidden.",
+    "examples": [
+      "BCC extinction condition: h+k+l = odd (the peak is extinct).",
+      "FCC extinction condition: h,k,l mixed (e.g., h even but k odd) — the peak is extinct.",
+      "Body-centered tetragonal: same as BCC — h+k+l = odd is extinct.",
+      "Zinc-blende: mixed indices are extinct; additionally, when h,k,l are all odd and h+k+l is not divisible by 4, the intensity depends on |f_A - f_B|^2."
+    ]
+  },
+  {
+    "term": "Constructive interference",
+    "technical_def": "The condition in which scattered X-ray waves from different scattering centers arrive at the detector with phase differences that are integer multiples of 2*pi, causing their amplitudes to add. In the context of Bragg diffraction, constructive interference occurs when the path difference 2d*sin(theta) equals n*lambda. In the context of the structure factor, constructive interference among atoms in the unit cell occurs when the exponential phase terms in F_hkl combine to give a large resultant amplitude.",
+    "layman_def": "When the crests of all the scattered X-ray waves line up perfectly, they reinforce each other and you get a strong signal at the detector. This is what produces a diffraction peak.",
+    "examples": [
+      "Bragg's Law: 2d*sin(theta) = n*lambda is the condition for constructive interference from adjacent crystal planes.",
+      "FCC (111) reflection: the four atoms in the unit cell all contribute waves that add constructively, giving F = 4f and |F|^2 = 16f^2.",
+      "BCC (110): the body-center atom scatters in phase with the corner atom (h+k+l = 2, even), giving F = 2f.",
+      "All atoms at the origin (simple cubic): only one wave, always constructive, F = f for all hkl."
+    ]
+  },
+  {
+    "term": "Destructive interference",
+    "technical_def": "The condition in which scattered X-ray waves from different scattering centers arrive with phase differences that cause partial or complete cancellation of amplitudes. Complete destructive interference (F_hkl = 0) produces systematic absences. Partial destructive interference reduces |F|^2 below its maximum possible value.",
+    "layman_def": "When the crests of some waves line up with the troughs of others, they cancel out. If the cancellation is perfect, the peak disappears entirely — that is a systematic absence.",
+    "examples": [
+      "BCC (100): the corner atom scatters a wave, and the body-center atom scatters a wave exactly half a wavelength out of phase (h+k+l = 1, odd). The two waves cancel perfectly: F = f - f = 0.",
+      "FCC (110): two of the four FCC atoms scatter in phase and two scatter out of phase; the four terms sum to zero.",
+      "KCl (111): because f_K+ is nearly equal to f_Cl-, the waves from the two sublattices nearly cancel, making the peak effectively absent.",
+      "Diamond cubic (200): the two interpenetrating FCC sublattices scatter waves that cancel for h+k+l = 2, even though FCC rules alone would allow it."
+    ]
+  },
+  {
+    "term": "Motif (basis)",
+    "technical_def": "The set of atoms associated with each lattice point in a crystal structure. The crystal structure equals the Bravais lattice plus the motif (basis). For a monatomic FCC metal, the motif is one atom at (0,0,0). For diamond cubic, the motif is two atoms at (0,0,0) and (1/4,1/4,1/4). For NaCl, the motif is one Na at (0,0,0) and one Cl at (1/2,0,0). The structure factor integrates over all atoms in the motif multiplied by the lattice factor.",
+    "layman_def": "The group of atoms that gets repeated at every lattice point to build the full crystal. Think of the lattice as a wallpaper pattern of dots, and the motif as the picture that gets stamped at each dot. A simple metal has one atom per stamp. Diamond has two atoms per stamp. NaCl has two different atoms per stamp.",
+    "examples": [
+      "Copper (FCC): motif is a single Cu atom at (0,0,0); the FCC lattice places copies at all face-centered positions.",
+      "Diamond cubic (Si): motif is two Si atoms at (0,0,0) and (1/4,1/4,1/4); combined with the FCC lattice, this gives 8 atoms per conventional unit cell.",
+      "GaAs (zinc-blende): motif is one Ga at (0,0,0) and one As at (1/4,1/4,1/4); same geometry as diamond but with two different species, breaking the extra diamond extinction rule.",
+      "CaF2 (fluorite): motif is one Ca at (0,0,0) and two F atoms at (1/4,1/4,1/4) and (3/4,3/4,3/4); combined with FCC lattice, 4 Ca and 8 F per unit cell."
+    ]
+  },
+  {
+    "term": "Bravais lattice",
+    "technical_def": "One of the 14 distinct three-dimensional lattice types that describe the translational symmetry of a crystal. Each Bravais lattice specifies the arrangement of lattice points (not atoms) in space. The centering type (P, I, F, C, R) determines the systematic absences in the diffraction pattern. For cubic systems: cP (simple cubic) has no absences; cI (body-centered cubic) requires h+k+l even; cF (face-centered cubic) requires h,k,l unmixed.",
+    "layman_def": "The underlying grid pattern of a crystal — the repeating framework of points in space before you place any atoms on it. There are exactly 14 possible grid patterns in three dimensions. The type of grid directly controls which diffraction peaks are allowed and which are forbidden.",
+    "examples": [
+      "cP (simple cubic): only polonium crystallizes in this lattice at room temperature. All reflections allowed.",
+      "cI (body-centered cubic): tungsten, molybdenum, alpha-iron (ferrite). Reflections only when h+k+l is even.",
+      "cF (face-centered cubic): copper, aluminum, nickel, gold, gamma-iron (austenite). Reflections only when h,k,l are all even or all odd.",
+      "The Bravais lattice is determined from the diffraction pattern by examining the sequence of present and absent reflections — this is one of the most powerful applications of systematic absence analysis."
+    ]
+  }
+]

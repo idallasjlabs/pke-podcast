@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Analytics and Continuous Auditing/Monitoring</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_21/show_notes.html">← Ep. 21</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_23/show_notes.html">Ep. 23 →</a></nav>
+<h1>Episode 22 Show Notes: Data Analytics and Continuous Auditing/Monitoring</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes tackles one of the most commonly mistested distinctions on the ISC (Information Systems and Controls) section: continuous auditing versus continuous monitoring. Building on Episode 21's data governance foundation, we cover who performs each activity and why, walk through data analytics techniques used in fraud risk assessment (outlier detection, Benford's Law, duplicate payment testing, journal entry testing, trend analysis), distinguish key risk indicators (KRIs) from key performance indicators (KPIs), and examine the real limitations of relying on automated analytics without professional judgment. We close with a full CPA (Certified Public Accountant) exam-style MCQ (multiple choice question) walkthrough testing the auditor-vs-management distinction.</p>
+<p><strong>Gleim Study Unit:</strong> 6.2 — Data Analytics and Continuous Auditing/Monitoring
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)
+<strong>Coverage Type:</strong> Gap-fill (builds on Episode 21's data governance and data quality foundation)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Continuous auditing is performed by the auditor</strong> (internal or external) — an audit methodology using technology to perform audit procedures continuously, for independent assurance</li>
+<li><strong>Continuous monitoring is performed by management</strong> — an operational activity under COSO's (Committee of Sponsoring Organizations) monitoring component, for operational risk management</li>
+<li><strong>The exam tests WHO and WHY</strong> — same technology can support either activity; the party performing it and the purpose determine the correct answer</li>
+<li><strong>Data analytics techniques for fraud risk assessment</strong> include outlier/anomaly detection, Benford's Law analysis, duplicate payment testing, journal entry testing, and trend/ratio analysis</li>
+<li><strong>KRIs (key risk indicators) are forward-looking/leading</strong>; <strong>KPIs (key performance indicators) are lagging/performance-based</strong> — both feed continuous monitoring dashboards</li>
+<li><strong>Automated analytics flag anomalies but cannot determine intent or root cause</strong> — professional judgment and skepticism remain essential</li>
+<li><strong>Good, governed data (Episode 21) is the precondition</strong> for any analytics program to produce trustworthy results</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Continuous Auditing vs. Continuous Monitoring</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Continuous Auditing</th>
+  <th>Continuous Monitoring</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Who performs it</strong></td>
+  <td>The auditor (internal or external)</td>
+  <td>Management</td>
+</tr>
+<tr>
+  <td><strong>Purpose</strong></td>
+  <td>Independent assurance — testing controls/transactions objectively</td>
+  <td>Operational risk management — management overseeing its own controls</td>
+</tr>
+<tr>
+  <td><strong>Timing</strong></td>
+  <td>Continuous/near-continuous audit procedures replacing periodic (e.g., annual) testing</td>
+  <td>Ongoing, real-time or near-real-time monitoring as part of daily operations</td>
+</tr>
+<tr>
+  <td><strong>Framework tie-in</strong></td>
+  <td>Audit methodology; may test whether management's monitoring is itself effective</td>
+  <td>COSO's monitoring component (Internal Control–Integrated Framework)</td>
+</tr>
+<tr>
+  <td><strong>Analogy</strong></td>
+  <td>The independent fire marshal testing the smoke detectors</td>
+  <td>Management's smoke detector in every room</td>
+</tr>
+</tbody>
+</table>
+<h3>Data Analytics Techniques for Fraud Risk Assessment</h3>
+<ul>
+<li><strong>Outlier/anomaly detection</strong> — statistical analysis flagging transactions that deviate from expected patterns (e.g., an abnormally large vendor payment)</li>
+<li><strong>Benford's Law analysis</strong> — a statistical principle describing the expected frequency distribution of leading digits in naturally occurring numerical datasets; deviations from the expected distribution can indicate fabricated or manipulated numbers</li>
+<li><strong>Duplicate payment testing</strong> — identifying transactions with matching (or near-matching, via fuzzy logic) vendor, amount, invoice number, or date combinations</li>
+<li><strong>Journal entry testing</strong> — flagging entries posted by unusual users, at unusual times, to unusual accounts, or with round-dollar amounts (ties to AU-C Section 240, the auditor's consideration of fraud, from AUD)</li>
+<li><strong>Trend/ratio analysis</strong> — comparing current-period data to historical trends or expected ratios to flag unexplained variances</li>
+</ul>
+<h3>KRIs vs. KPIs</h3>
+<ul>
+<li><strong>Key Risk Indicator (KRI)</strong> — forward-looking, leading metric signaling increasing risk exposure before a problem materializes (e.g., rising system downtime, increasing failed login attempts)</li>
+<li><strong>Key Performance Indicator (KPI)</strong> — lagging metric measuring how well a process or control is performing against a target (e.g., percentage of reconciliations completed on time)</li>
+<li>Both feed continuous monitoring dashboards, giving management and those charged with governance near-real-time visibility into risk and performance trends</li>
+</ul>
+<h3>Limitations of Automated Analytics</h3>
+<ul>
+<li>Analytics can flag anomalies but cannot determine intent or root cause — a flag is a lead, not a conclusion</li>
+<li>False positives and false negatives are common; over-tuned or under-tuned thresholds distort results</li>
+<li>Alert fatigue — excessive false positives desensitize reviewers, causing genuine risks to be dismissed</li>
+<li>Professional judgment and skepticism remain necessary to investigate, corroborate, and conclude</li>
+<li>Over-reliance on automation can miss well-disguised fraud, especially collusion or management override of controls</li>
+</ul>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>&quot;Management&quot; or &quot;as part of ongoing operations&quot; = continuous monitoring.</strong> <strong>&quot;The auditor&quot; or &quot;independent assurance&quot; = continuous auditing.</strong> Identify the actor before anything else.</li>
+<li>Don't be fooled by identical-looking technology (dashboards, automated alerts) — the correct answer depends on who is running it and why</li>
+<li>Benford's Law is about detecting fabricated numbers, not just unusual-but-real transactions — don't confuse it with outlier detection</li>
+<li>Journal entry testing traits to remember: unusual user, unusual time, unusual account, round-dollar amounts</li>
+<li>KRI = forward-looking/leading; KPI = backward-looking/lagging performance vs. target</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 6.2)</h2>
+<ol>
+<li>Continuous auditing vs. continuous monitoring — who performs it and why</li>
+<li>Matching a fraud scenario to the correct data analytics technique</li>
+<li>Classifying a metric as a KRI or a KPI</li>
+<li>Limitations of automated analytics and the continued need for professional judgment</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa.org/resources/download/guide-to-audit-data-analytics">AICPA Guide to Audit Data Analytics</a></li>
+<li><a href="https://www.coso.org/guidance-on-ic">COSO Internal Control–Integrated Framework (Monitoring Component)</a></li>
+<li><a href="https://www.isaca.org/resources/continuous-auditing">ISACA — Continuous Auditing and Continuous Monitoring Guidance</a></li>
+<li><a href="https://www.theiia.org/en/content/guidance/recommended/supplemental/gtag/gtag-continuous-auditing/">IIA Global Technology Audit Guide on Continuous Auditing</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — ISC Section</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 23:</strong> Emerging Technology: AI, Blockchain, and RPA in Business Processes — how artificial intelligence, blockchain, and robotic process automation show up in business processes and the controls around them (Gleim SU 6.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_22/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_22/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_22/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 6.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

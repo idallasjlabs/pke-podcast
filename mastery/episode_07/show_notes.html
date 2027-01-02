@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The protocol map: MCP, ACP, AG-UI, A2A and where skills sit</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<h1>Mastery Plan, Episode 7: The Agent Protocol Map (MCP, ACP, AG-UI, A2A) and Where Skills Sit</h1>
+<h2>Summary</h2>
+<ul>
+<li>MCP (Model Context Protocol) is agent-to-tool: current spec version 2026-07-28, transports stdio and Streamable HTTP, optional OAuth 2.1 (draft) authorization for HTTP only; the spec says tool annotations are untrusted unless from a trusted server.</li>
+<li>ACP is two things: the Agent Client Protocol (editor to coding agent; JSON-RPC over stdio for local agents; stable protocol version 1; Hermes Agent and OpenClaw are on its agent list) and IBM's Agent Communication Protocol, which per the Linux Foundation post (2025-08-29) merged into A2A and is no longer a separate target.</li>
+<li>A2A (Agent2Agent) is agent-to-agent: spec 1.0.0, Linux Foundation project, Agent Card at a well-known path, security schemes declared in the card, optional signed cards.</li>
+<li>AG-UI (Agent-User Interaction) is agent-to-user-interface: created by CopilotKit, MIT, described as 1.0 stable with 31 events; no authentication guidance in the pages read. OpenBot's own pages mention AG-UI and MCP only.</li>
+<li>Skills are not a wire protocol (a folder with SKILL.md); an official MCP extension can serve them. A proxy can stand on HTTP-based MCP, A2A and AG-UI, but not on stdio MCP or local ACP at the network level (host judgment).</li>
+</ul>
+<h2>One-minute map</h2>
+<table>
+<thead>
+<tr>
+  <th>Layer</th>
+  <th>Protocol</th>
+  <th>Maintainer / governance (as stated)</th>
+  <th>Version seen</th>
+  <th>In your tools</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Agent to tool</td>
+  <td>MCP</td>
+  <td>LF Projects series; lead and core maintainers; Apache-2.0</td>
+  <td>2026-07-28 (current)</td>
+  <td>Claude Code: yes (stdio, HTTP, SSE deprecated, WebSocket). Antigravity CLI: yes (stdio, Streamable HTTP only)</td>
+</tr>
+<tr>
+  <td>Editor to agent</td>
+  <td>ACP (Agent Client Protocol)</td>
+  <td>Governance and maintainer files exist, not read; Apache-2.0</td>
+  <td>protocol version 1</td>
+  <td>Hermes Agent and OpenClaw listed as ACP agents; Claude Code not listed by name; Antigravity CLI not confirmed</td>
+</tr>
+<tr>
+  <td>Agent to user interface</td>
+  <td>AG-UI</td>
+  <td>CopilotKit; MIT</td>
+  <td>1.0 (per README)</td>
+  <td>OpenBot (own pages)</td>
+</tr>
+<tr>
+  <td>Agent to agent</td>
+  <td>A2A</td>
+  <td>Linux Foundation; banner says part of the Agentic AI Foundation; Apache-2.0</td>
+  <td>1.0.0</td>
+  <td>Not confirmed in any of your tools</td>
+</tr>
+<tr>
+  <td>Agent to agent (old)</td>
+  <td>IBM Agent Communication Protocol</td>
+  <td>merged into A2A (2025-08-29)</td>
+  <td>n/a</td>
+  <td>n/a</td>
+</tr>
+<tr>
+  <td>Instructions, not wire</td>
+  <td>Agent Skills</td>
+  <td>originally Anthropic, released as open standard</td>
+  <td>n/a</td>
+  <td>Claude Code skills; MCP Skills extension (SEP-2640, Final, host support still being implemented)</td>
+</tr>
+</tbody>
+</table>
+<h2>Exercises (run on your Mac)</h2>
+<p>Block 1 tie-in: knowledge-check point 9 (protocol map: MCP, ACP, AG-UI, A2A and where skills sit) and point 7 (chokepoints a proxy must cover and what cannot be proxied).</p>
+<h3>1. Draw your own protocol map</h3>
+<ol>
+<li><code>claude mcp list</code> and copy every server, transport and status.</li>
+<li><code>agy mcp list</code> and copy the same.</li>
+<li>Read the config files: Claude Code project and user MCP config; Antigravity <code>~/.gemini/config/mcp_config.json</code> and the workspace <code>.agents/mcp_config.json</code>.</li>
+<li>Make a table: tool | protocol | direction | transport | who launches it. Add your editor and the local agents (Hermes, OpenClaw, OpenBot). Mark each cell confirmed or unknown; mark ACP or A2A only if that tool's own documentation says so.</li>
+</ol>
+<ul>
+<li>Improvement: save the table in your settings repo and date it.</li>
+</ul>
+<h3>2. One page: what the proxy can see</h3>
+<ol>
+<li>Rows: MCP over stdio, MCP over HTTP, ACP (local), A2A, AG-UI, skills.</li>
+<li>Columns: network-visible yes/no | what is visible | credentials that pass | what cannot be trusted.</li>
+<li>Fill only from the sources below; write &quot;guess&quot; where you are guessing (episode judgment: stdio and local ACP have no network hop; HTTP-based MCP, A2A and AG-UI do).</li>
+<li>Add the rule: never use a tool's own read-only or destructive annotation as a permission decision (the MCP tools page says annotations are untrusted unless the server is trusted).</li>
+</ol>
+<ul>
+<li>Improvement: put the rule in the proxy's design notes.</li>
+</ul>
+<h3>3. Record one MCP server's auth flow</h3>
+<ol>
+<li>Pick one remote MCP server you use. <code>claude mcp get &lt;name&gt;</code> for its transport and URL.</li>
+<li>In a session run <code>/mcp</code> and note its status. Record: how you signed in, which authorization server issued the token, scopes granted, where the token is stored.</li>
+<li><code>claude mcp logout &lt;name&gt;</code>, confirm <code>/mcp</code> shows it needs authentication, then <code>claude mcp login &lt;name&gt;</code>.</li>
+<li>Compare with the spec flow: 401 with resource metadata, authorization server discovery, client registration, PKCE, resource parameter, Bearer header on every request.</li>
+</ol>
+<ul>
+<li>Improvement: write one line per remote server in the audit table naming issuer, scope and token location.</li>
+</ul>
+<h3>4. Check agent cards and AG-UI endpoints</h3>
+<ol>
+<li>For Hermes, OpenClaw and OpenBot, search each project's own documentation for: agent card, A2A, AG-UI, ACP.</li>
+<li>Record &quot;found (page)&quot; or &quot;not documented&quot; per protocol.</li>
+<li>For anything found, fetch the card or endpoint on your own machine and save the response.</li>
+<li>Do not infer one protocol from another.</li>
+</ol>
+<ul>
+<li>Improvement: add the result as a column in the protocol map before the March proxy work.</li>
+</ul>
+<h2>Sources (all seen 2026-12-31)</h2>
+<ul>
+<li>https://modelcontextprotocol.io/specification/latest (spec overview, security principles)</li>
+<li>https://modelcontextprotocol.io/specification/versioning (current version 2026-07-28)</li>
+<li>https://modelcontextprotocol.io/specification/2026-07-28/basic/transports.md (stdio, Streamable HTTP, header mirroring)</li>
+<li>https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization.md (optional; stdio should use environment; OAuth 2.1 draft, RFC 9728, PKCE, resource parameter, no token passthrough)</li>
+<li>https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md (human in the loop; annotations untrusted; x-mcp-header warning)</li>
+<li>https://modelcontextprotocol.io/community/governance (LF Projects series, maintainers, Apache-2.0)</li>
+<li>https://modelcontextprotocol.io/extensions/skills/overview.md (Skills over MCP, SEP-2640 Final)</li>
+<li>https://agentclientprotocol.com/overview/introduction, /overview/clients, /overview/agents (editors and agents lists, transports)</li>
+<li>https://github.com/agentclientprotocol/agent-client-protocol (protocol version 1, Apache-2.0, SDKs; governance files linked, not read)</li>
+<li>https://hermes-agent.nousresearch.com/docs/user-guide/features/acp (seen only as a search result summary)</li>
+<li>https://docs.openclaw.ai/cli/acp.md (seen only as search results, partly mirrors)</li>
+<li>https://lfaidata.foundation/?p=7689 (2025-08-29: ACP merging with A2A)</li>
+<li>https://research.ibm.com/projects/agent-communication-protocol (banner: ACP now part of A2A)</li>
+<li>https://a2a-protocol.org/latest/ and https://a2a-protocol.org/latest/specification/ (1.0.0, bindings, Agent Card, security schemes, signed cards; first 200,000 of 257,811 characters read)</li>
+<li>https://a2a-protocol.org/latest/topics/a2a-and-mcp/ (A2A and MCP complementary)</li>
+<li>https://github.com/a2aproject/A2A (Linux Foundation, Apache-2.0, Agentic AI Foundation logo)</li>
+<li>https://docs.ag-ui.com/introduction and https://github.com/ag-ui-protocol/ag-ui (CopilotKit, MIT, 1.0, 31 events; adoption claim VENDOR-REPORTED)</li>
+<li>https://open.bot/ and https://raw.githubusercontent.com/CopilotKit/OpenBot/main/README.md (AG-UI, MCP, MIT code, gateway and policy claims VENDOR-REPORTED, local Intelligence setup is a preview)</li>
+<li>https://agentskills.io/home (skills format, progressive disclosure, originated at Anthropic)</li>
+<li>https://code.claude.com/docs/en/mcp (transports, OAuth, login and logout; first 100,000 of 196,000 characters read)</li>
+<li>https://code.claude.com/docs/en/skills (seen for episode 6; descriptions at start, body on invocation)</li>
+<li>https://www.antigravity.google/docs/cli/mcp (agy mcp subcommands, config paths, Streamable HTTP only, OAuth with PKCE; ACP not mentioned in the CLI section)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Who maintains and governs the Agent Client Protocol (maintainer and governance files not read; the introduction names no maintainer).</li>
+<li>Whether Claude Code or Antigravity CLI speaks ACP (Claude Code is not listed by name; the Claude Agent SDK adapter is).</li>
+<li>A2A 1.0.0 release date; the last part of the A2A specification (including Appendix B on MCP, section 13 and section 14.3).</li>
+<li>Whether IBM's ACP repository is archived (only a third-party write-up said so).</li>
+<li>AG-UI 1.0 release date, any governance statement, and any authentication guidance; the adoption claim and the 1.0 &quot;frozen&quot; description are from the project's own README.</li>
+<li>OpenBot launch date and maturity label (only third-party pages gave them); OpenBot's security claims were not tested.</li>
+<li>Whether Hermes, OpenClaw or OpenBot expose an A2A agent card or an AG-UI endpoint.</li>
+<li>Whether Claude Code can act as an MCP server (not in the part of the page read).</li>
+<li>Hermes and OpenClaw ACP details came from search summaries and mirrors, not fetched pages.</li>
+<li>All statements about where a proxy can and cannot stand are host judgment built on the specs; none was tested.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_07/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/mastery/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

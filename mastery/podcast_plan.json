@@ -1,0 +1,67 @@
+{
+  "podcast_title": "Mastery Plan",
+  "podcast_description": "A Q1 2027 study series for one engineer working on one Mac: agent harnesses, local inference, and agents behind a security proxy. Each episode ends with exercises built for your own setup, and says plainly what could not be verified.",
+  "channel": "mastery",
+  "series_id": "mastery-plan",
+  "format": "dialogue",
+  "voices": {
+    "host": {
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "name": "George"
+    },
+    "expert": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "name": "Matilda"
+    }
+  },
+  "episodes": [
+    {
+      "episode_number": 0,
+      "title": "Series trailer: how the Mastery Plan works",
+      "summary": "A six-minute tour of the Q1 2027 Mastery Plan: three blocks, a weekly background track, and how each episode ends with exercises on your own setup.",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 1,
+      "title": "Claude Code: settings, permissions, auto mode and headless jobs",
+      "summary": "How Claude Code layers settings and permissions, what auto mode does and does not guarantee, worktrees, instruction files, headless runs, and exercises on your own repos.",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 2,
+      "title": "Antigravity CLI (agy): one layout for two agents",
+      "summary": "What Google's Antigravity CLI is, how it relates to Gemini CLI, where it reads instructions and skills, and how to share one layout with Claude Code.",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 3,
+      "title": "Agent Skills, hooks and subagents: the harness around the model",
+      "summary": "How skills load on demand, why hooks must exit 2 to block, fail-open versus fail-closed, and when a subagent is worth it.",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 4,
+      "title": "One instructions layout, and Code Mode: AGENTS.md, CLAUDE.md and loading tools on demand",
+      "summary": "How to share one instructions layout between Claude Code and Antigravity CLI, what Code Mode and tool search change about context, which numbers are vendor-reported, and exercises on your own repos and MCP servers.",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 5,
+      "title": "herdr: a runtime for your coding agents, and whether it replaces tmux",
+      "summary": "What herdr is, what its docs say it does, how it compares with tmux, worktrees and Claude Code's own background sessions, and a decision test on your own setup.",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 6,
+      "title": "Your MCP servers and command-line tools: keep, replace or drop",
+      "summary": "An audit of macuse, Artifacts, the Atlassian tools, the AWS tools, GitHub's gh and MCP server and the Easel chart plugin, with the case for CLI plus skill versus MCP.",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 7,
+      "title": "The protocol map: MCP, ACP, AG-UI, A2A and where skills sit",
+      "summary": "What each agent protocol covers and does not, which ones your tools speak, the two things called ACP, and where a security proxy can and cannot sit, with sources and what could not be verified.",
+      "coverage_type": "overview"
+    }
+  ]
+}

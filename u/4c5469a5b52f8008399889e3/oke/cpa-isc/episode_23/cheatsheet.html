@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emerging Technology: AI, Blockchain, and RPA in Business Processes — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_22/show_notes.html">← Ep. 22</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_24/show_notes.html">Ep. 24 →</a></nav>
+<h1>Episode 23 Cheat Sheet: Emerging Technology — AI, Blockchain, and RPA</h1>
+<h2>Artificial Intelligence (AI) / Machine Learning (ML) — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Use Case</th>
+  <th>What It Does</th>
+  <th>Audit Risk Consideration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Anomaly/outlier detection</td>
+  <td>Flags journal entries that don't fit learned &quot;normal&quot; patterns</td>
+  <td>Auditor must evaluate reliability of flags, not just accept them</td>
+</tr>
+<tr>
+  <td>Predictive analytics</td>
+  <td>Predicts risk areas using historical data</td>
+  <td>Model quality depends on data quality and relevance</td>
+</tr>
+<tr>
+  <td>Natural language processing (NLP)</td>
+  <td>Reads/interprets contracts and documents</td>
+  <td>Still requires human review of flagged clauses</td>
+</tr>
+<tr>
+  <td>Automating repetitive procedures</td>
+  <td>E.g., confirmation matching</td>
+  <td>Reduces manual effort, but underlying matching logic must be tested</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Core rule:</strong> AI/ML output = audit evidence, NOT an audit conclusion. The auditor must always evaluate it — same concept as evaluating a specialist's work or system-generated data reliability.</p>
+</blockquote>
+<h3>AI/ML Risk Factors</h3>
+<table>
+<thead>
+<tr>
+  <th>Risk</th>
+  <th>Why It Matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>&quot;Black box&quot; models</td>
+  <td>Model can't explain its own reasoning — an explainability problem</td>
+</tr>
+<tr>
+  <td>Training data bias</td>
+  <td>Historical bias in data can produce systematically skewed outputs</td>
+</tr>
+</tbody>
+</table>
+<h2>Blockchain / Distributed Ledger Technology (DLT) — Characteristics and Control Implications</h2>
+<table>
+<thead>
+<tr>
+  <th>Characteristic</th>
+  <th>Definition</th>
+  <th>Control Implication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Immutability</td>
+  <td>Once recorded, transactions are very hard to alter</td>
+  <td>Strengthens evidence of occurrence; errors require a <strong>reversing/offsetting entry</strong>, not deletion</td>
+</tr>
+<tr>
+  <td>Decentralization</td>
+  <td>No single party controls the ledger</td>
+  <td>Raises segregation-of-duties and authority/access questions</td>
+</tr>
+<tr>
+  <td>Consensus mechanisms</td>
+  <td>How the network validates a transaction (e.g., proof of work, proof of stake)</td>
+  <td>Validation gatekeeper before permanent record</td>
+</tr>
+<tr>
+  <td>Smart contracts</td>
+  <td>Self-executing code triggered by conditions</td>
+  <td>Controls must focus on code accuracy <strong>before</strong> deployment — hard to change after</td>
+</tr>
+<tr>
+  <td>Permissioned vs. permissionless</td>
+  <td>Private (restricted) vs. public (open) blockchains</td>
+  <td>Permissioned = far more common/controllable in enterprise settings; supports access control testing</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;Reverse, don't erase.&quot; Blockchain errors get corrected the same way a closed-period ledger error would — an offsetting/reversing entry followed by the correct entry.</p>
+</blockquote>
+<h2>Robotic Process Automation (RPA) — Risks and Controls</h2>
+<table>
+<thead>
+<tr>
+  <th>Risk</th>
+  <th>Description</th>
+  <th>Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Shared/generic credentials</td>
+  <td>Bots often run under one service account, not an individual user</td>
+  <td>Credential vaulting; consider individual bot accountability logging</td>
+</tr>
+<tr>
+  <td>Error propagation at scale</td>
+  <td>Wrong logic = errors at high speed and volume</td>
+  <td>Periodic testing of bot logic against expected outcomes</td>
+</tr>
+<tr>
+  <td>Change management failure</td>
+  <td>Underlying app/process changes but bot isn't reconfigured</td>
+  <td>Formal change management over bot scripts</td>
+</tr>
+<tr>
+  <td>Lack of monitoring</td>
+  <td>Bot actions go unreviewed</td>
+  <td>Reconciliation and exception reporting</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;SEC-C&quot; — <strong>S</strong>hared credentials, <strong>E</strong>rror propagation, <strong>C</strong>hange management, <strong>C</strong>omputer operations/monitoring — the four RPA risk/control pairs.</p>
+</blockquote>
+<h2>Emerging Technology Governance Checklist</h2>
+<table>
+<thead>
+<tr>
+  <th>Governance Element</th>
+  <th>What It Covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Risk assessment</td>
+  <td>Performed <strong>before</strong> deployment of any new technology</td>
+</tr>
+<tr>
+  <td>Documented business case</td>
+  <td>Justifies why the technology is being adopted</td>
+</tr>
+<tr>
+  <td>Extended IT General Controls (ITGCs)</td>
+  <td>Change management, access controls, computer operations — applied to AI models, blockchain nodes, RPA bots</td>
+</tr>
+<tr>
+  <td>Vendor/third-party risk management</td>
+  <td>Required when using external AI models or joining blockchain networks not fully controlled internally</td>
+</tr>
+<tr>
+  <td>Ongoing monitoring</td>
+  <td>Governance continues after go-live, not just at launch</td>
+</tr>
+<tr>
+  <td>Risk appetite alignment</td>
+  <td>Adoption decisions must match organizational risk tolerance</td>
+</tr>
+<tr>
+  <td>Ethics and explainability (AI-specific)</td>
+  <td>Can the organization explain why the model reached its conclusions?</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;The auditor can rely on the AI tool's output without further testing&quot;</strong> → WRONG. Always requires auditor evaluation</li>
+<li><strong>&quot;Correct a blockchain error by deleting/editing the original entry&quot;</strong> → WRONG. Use a reversing/offsetting entry</li>
+<li><strong>&quot;RPA bots need only security controls, not segregation of duties&quot;</strong> → WRONG. Shared credentials directly threaten segregation of duties</li>
+<li><strong>&quot;Smart contracts can be easily patched after deployment&quot;</strong> → WRONG. Often very difficult to change once live — pre-deployment testing is critical</li>
+<li><strong>&quot;Public/permissionless blockchains are the norm in enterprise financial reporting&quot;</strong> → WRONG. Permissioned/private blockchains are far more common and controllable</li>
+<li><strong>Vocabulary mixing</strong> — an RPA scenario using blockchain vocabulary (e.g., &quot;consensus mechanism&quot;) in an answer choice is usually a trap — eliminate it</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>AI</td>
+  <td>Artificial Intelligence</td>
+</tr>
+<tr>
+  <td>ML</td>
+  <td>Machine Learning</td>
+</tr>
+<tr>
+  <td>NLP</td>
+  <td>Natural Language Processing</td>
+</tr>
+<tr>
+  <td>RPA</td>
+  <td>Robotic Process Automation</td>
+</tr>
+<tr>
+  <td>DLT</td>
+  <td>Distributed Ledger Technology</td>
+</tr>
+<tr>
+  <td>ITGC</td>
+  <td>IT General Controls</td>
+</tr>
+<tr>
+  <td>ERP</td>
+  <td>Enterprise Resource Planning</td>
+</tr>
+<tr>
+  <td>SOC</td>
+  <td>System and Organization Controls</td>
+</tr>
+<tr>
+  <td>CPA</td>
+  <td>Certified Public Accountant</td>
+</tr>
+<tr>
+  <td>ISC</td>
+  <td>Information Systems and Controls</td>
+</tr>
+<tr>
+  <td>NIST</td>
+  <td>National Institute of Standards and Technology</td>
+</tr>
+<tr>
+  <td>COBIT</td>
+  <td>Control Objectives for Information and Related Technologies</td>
+</tr>
+<tr>
+  <td>AICPA</td>
+  <td>American Institute of Certified Public Accountants</td>
+</tr>
+<tr>
+  <td>ISACA</td>
+  <td>Information Systems Audit and Control Association</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 6.3 MCQ Focus Areas</h2>
+<ol>
+<li>Why AI/ML outputs still require auditor evaluation (black box, bias)</li>
+<li>Blockchain error correction — reversing/offsetting entry vs. deletion</li>
+<li>RPA shared-credential risk and segregation-of-duties impact</li>
+<li>Emerging technology governance elements — risk assessment, business case, extended ITGCs, vendor risk, explainability</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

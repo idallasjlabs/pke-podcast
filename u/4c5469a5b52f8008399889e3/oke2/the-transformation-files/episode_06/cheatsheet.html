@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diffusion — The Engine Behind Every Phase Transformation — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<hr />
+<p>channel: oke2</p>
+<p>series: "The Transformation Files"</p>
+<p>episode: 6</p>
+<p>title: "Diffusion Cheat Sheet"</p>
+<p>format: cheatsheet</p>
+<p>created: "2026-03-24"</p>
+<hr />
+
+<h1>Episode 6 Cheat Sheet — Diffusion</h1>
+<p><strong>MEMS 1063 Exam 2 | Chapter 2</strong></p>
+
+<hr />
+
+<h2>THE TWO FICK'S LAWS</h2>
+
+<table>
+<thead><tr>
+<th>Law</th>
+<th>Equation</th>
+<th>When to Use</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>First Law</strong></td>
+<td>J = −D × (dC/dx)</td>
+<td>Steady state — profile not changing with time</td>
+</tr>
+<tr>
+<td><strong>Second Law</strong></td>
+<td>∂C/∂t = D × ∂²C/∂x²</td>
+<td>Transient — profile evolving with time</td>
+</tr>
+</tbody></table>
+
+<p><strong>Units:</strong> J [mol/m²·s] · D [m²/s] · dC/dx [mol/m⁴] · C [mol/m³ or wt%]</p>
+
+<hr />
+
+<h2>SEMI-INFINITE SOLID SOLUTION (most common exam equation)</h2>
+
+<p>$$\frac{C(x,t) - C_0}{C_s - C_0} = 1 - \text{erf}\!\left(\frac{x}{2\sqrt{Dt}}\right)$$</p>
+
+<ul>
+<li><strong>C₀</strong> = initial bulk composition (throughout material before treatment)</li>
+<li><strong>Cₛ</strong> = surface composition (held constant; boundary condition)</li>
+<li><strong>x</strong> = depth [<strong>meters</strong>]</li>
+<li><strong>t</strong> = time [<strong>seconds</strong>]</li>
+<li><strong>D</strong> = diffusivity [m²/s] at temperature T</li>
+<li><strong>2√(Dt)</strong> = diffusion length — memorize this expression</li>
+</ul>
+
+<h3>erf Table (Exam Essential)</h3>
+
+<table>
+<thead><tr>
+<th>z</th>
+<th>erf(z)</th>
+<th></th>
+<th>z</th>
+<th>erf(z)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td></td>
+<td>1.00</td>
+<td>0.843</td>
+</tr>
+<tr>
+<td>0.25</td>
+<td>0.276</td>
+<td></td>
+<td>1.25</td>
+<td>0.923</td>
+</tr>
+<tr>
+<td>0.50</td>
+<td>0.520</td>
+<td></td>
+<td>1.50</td>
+<td>0.966</td>
+</tr>
+<tr>
+<td>0.75</td>
+<td>0.711</td>
+<td></td>
+<td>2.00</td>
+<td>0.995</td>
+</tr>
+</tbody></table>
+
+<p><strong>Memory anchors:</strong> erf(0) = 0 · erf(0.5) ≈ 0.52 · erf(1.0) ≈ 0.84 · erf(∞) = 1</p>
+
+<hr />
+
+<h2>ARRHENIUS EQUATION</h2>
+
+<p>$$D = D_0 \exp\!\left(\frac{-Q}{RT}\right)$$</p>
+
+<ul>
+<li><strong>D₀</strong> = pre-exponential [m²/s]</li>
+<li><strong>Q</strong> = activation energy [J/mol] — always positive</li>
+<li><strong>R</strong> = 8.314 J/mol·K — memorize</li>
+<li><strong>T</strong> = <strong>Kelvin</strong> — ALWAYS convert (T[K] = T[°C] + 273)</li>
+</ul>
+
+<h3>Q from Two Measurements (Problem 2.2 type)</h3>
+
+<p>$$Q = \frac{-R \cdot \ln(D_1/D_2)}{1/T_1 - 1/T_2}$$</p>
+
+<p><strong>Sign check:</strong> If D₁ < D₂ and T₁ < T₂, then D₁/D₂ < 1, ln is negative, denominator is positive → Q is positive. ✓</p>
+
+<hr />
+
+<h2>REFERENCE D₀ AND Q VALUES</h2>
+
+<table>
+<thead><tr>
+<th>System</th>
+<th>D₀ (m²/s)</th>
+<th>Q (kJ/mol)</th>
+<th>Mechanism</th>
+<th>Key Application</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>C in γ-Fe</td>
+<td>2.0 × 10⁻⁵</td>
+<td>142</td>
+<td>Interstitial</td>
+<td>Carburizing</td>
+</tr>
+<tr>
+<td>Fe self-diff. in γ-Fe</td>
+<td>4.9 × 10⁻⁵</td>
+<td>284</td>
+<td>Vacancy</td>
+<td>Sintering, grain growth</td>
+</tr>
+<tr>
+<td>Cu in Al</td>
+<td>6.5 × 10⁻⁵</td>
+<td>136</td>
+<td>Vacancy</td>
+<td>Age hardening</td>
+</tr>
+<tr>
+<td>Al self-diff.</td>
+<td>1.7 × 10⁻⁴</td>
+<td>142</td>
+<td>Vacancy</td>
+<td>Recovery, creep</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>HOMOGENIZATION TIME</h2>
+
+<p>$$t_{\text{hom}} \approx \frac{(\lambda/2)^2}{\pi^2 \cdot D_S}$$</p>
+
+<ul>
+<li><strong>λ</strong> = secondary dendrite arm spacing [m]</li>
+<li><strong>D_S</strong> = solid diffusivity at homogenization T [m²/s]</li>
+<li><strong>π²</strong> ≈ 9.87</li>
+<li><strong>Scaling rule:</strong> t ∝ λ² — halving dendrite arm spacing cuts time by <strong>4×</strong></li>
+</ul>
+
+<hr />
+
+<h2>DIFFUSION MECHANISMS</h2>
+
+<table>
+<thead><tr>
+<th>Mechanism</th>
+<th>Diffuser</th>
+<th>Q</th>
+<th>Speed</th>
+<th>Vacancy?</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Vacancy</strong></td>
+<td>Substitutional metals</td>
+<td>High</td>
+<td>Slow</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><strong>Interstitial</strong></td>
+<td>C, N, H</td>
+<td>Low</td>
+<td>Fast</td>
+<td>No</td>
+</tr>
+<tr>
+<td><strong>Grain boundary</strong></td>
+<td>Any along GB</td>
+<td>Very low</td>
+<td>Very fast</td>
+<td>No</td>
+</tr>
+</tbody></table>
+
+<p><strong>Interstitial is faster because:</strong> no vacancy required + lower Q + more available jump sites</p>
+
+<hr />
+
+<h2>WORKED PROBLEM ANSWERS</h2>
+
+<h3>Problem 2.1 — Carburization (950°C, 4 h, x = 1 mm)</h3>
+<ul>
+<li>Given: C₀ = 0.2 wt%, Cₛ = 1.0 wt%, T = 1223 K, t = 14,400 s</li>
+<li>D = 1.72 × 10⁻¹¹ m²/s</li>
+<li>Dt = 2.47 × 10⁻⁷ m² → 2√(Dt) = 9.94 × 10⁻⁴ m</li>
+<li>z = 0.001 / 0.000994 = 1.006 → erf(1.006) ≈ 0.847</li>
+<li><strong>(C − 0.2)/(0.8) = 0.153 → C = 0.322 wt% C</strong></li>
+</ul>
+
+<h3>Problem 2.2 — Find Q from two D values</h3>
+<ul>
+<li>D₁ = 5.9 × 10⁻¹² at 1173 K; D₂ = 2.3 × 10⁻¹¹ at 1273 K</li>
+<li>ln(D₁/D₂) = −1.360</li>
+<li>1/T₁ − 1/T₂ = 6.70 × 10⁻⁵ K⁻¹</li>
+<li><strong>Q = 8.314 × 1.360 / 6.70 × 10⁻⁵ = 169 kJ/mol</strong></li>
+</ul>
+
+<h3>Problem 2.6 — Homogenization (Al-4Cu, λ = 100 μm, 500°C)</h3>
+<ul>
+<li>D_S(500°C) = 6.5 × 10⁻⁵ × exp(−21.16) = 4.16 × 10⁻¹⁴ m²/s</li>
+<li>(λ/2)² = 2.5 × 10⁻⁹ m²</li>
+<li><strong>t_hom = 2.5 × 10⁻⁹ / (9.87 × 4.16 × 10⁻¹⁴) ≈ 6,080 s ≈ 100 min</strong></li>
+<li>Industry uses 8–24 h for full homogenization with margin</li>
+</ul>
+
+<hr />
+
+<h2>COMMON EXAM MISTAKES</h2>
+
+<table>
+<thead><tr>
+<th>Mistake</th>
+<th>Fix</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Using T in °C in Arrhenius</td>
+<td>Always add 273: T[K] = T[°C] + 273</td>
+</tr>
+<tr>
+<td>Using x in mm in erf solution</td>
+<td>Convert: x[m] = x[mm] / 1000</td>
+</tr>
+<tr>
+<td>Using t in hours</td>
+<td>Convert: t[s] = t[h] × 3600</td>
+</tr>
+<tr>
+<td>Q comes out negative</td>
+<td>Recheck 1/T₁ − 1/T₂ sign — should be positive if T₁ < T₂</td>
+</tr>
+<tr>
+<td>Wrong D system</td>
+<td>Identify mechanism: interstitial (C,N,H) vs. substitutional (metals)</td>
+</tr>
+<tr>
+<td>Forgetting π² in homogenization</td>
+<td>t_hom = (λ/2)² / (π² × D_S), NOT (λ/2)²/D_S</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>CONNECTION TO SOLIDIFICATION (Exam Integrative Questions)</h2>
+
+<table>
+<thead><tr>
+<th>Solidification Concept</th>
+<th>Diffusion Connection</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Scheil equation (D_S = 0)</td>
+<td>D_L / D_S ≈ 10⁸ at melting point — assumption valid</td>
+</tr>
+<tr>
+<td>Constitutional supercooling δ = D_L/v</td>
+<td>Liquid diffusivity sets boundary layer thickness</td>
+</tr>
+<tr>
+<td>Homogenization after casting</td>
+<td>t ∝ (λ/2)² / D_S — finer dendrites → faster</td>
+</tr>
+<tr>
+<td>Age hardening (Al-Cu)</td>
+<td>D_Cu too small at RT to form precipitates; significant at 130–180°C</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<p><em>Cheat Sheet — Episode 6 | The Transformation Files | OKE2 | 2026-03-24</em></p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Structure Factor — What Controls Whether a Peak Exists — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasj.github.io/pke/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<hr />
+<h2>topic: &quot;The Structure Factor — What Controls Whether a Peak Exists&quot;
+episode: 4
+channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+type: cheatsheet
+created: &quot;2026-03-26&quot;</h2>
+<h1>Cheatsheet: Episode 4 — The Structure Factor</h1>
+<hr />
+<h2>Key Terms — One-Line Definitions</h2>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Atomic scattering factor (f)</strong></td>
+  <td>Ratio of X-ray amplitude scattered by one atom to that scattered by one electron; f = Z at sin(theta)/lambda = 0; decreases with angle</td>
+</tr>
+<tr>
+  <td><strong>Structure factor (F_hkl)</strong></td>
+  <td>Complex-valued sum of scattered waves from all atoms in the unit cell for reflection (hkl); intensity proportional to |F|^2</td>
+</tr>
+<tr>
+  <td><strong>Systematic absence</strong></td>
+  <td>A reflection for which F_hkl = 0 exactly due to crystal symmetry; the peak is completely missing</td>
+</tr>
+<tr>
+  <td><strong>Selection rule</strong></td>
+  <td>Algebraic condition on h,k,l that determines whether a reflection is allowed or forbidden</td>
+</tr>
+<tr>
+  <td><strong>Extinction condition</strong></td>
+  <td>The condition under which F = 0; the complement of the selection rule</td>
+</tr>
+<tr>
+  <td><strong>Constructive interference</strong></td>
+  <td>Waves add in phase; F is large; peak is strong</td>
+</tr>
+<tr>
+  <td><strong>Destructive interference</strong></td>
+  <td>Waves cancel; if complete, F = 0 and peak is absent</td>
+</tr>
+<tr>
+  <td><strong>Motif (basis)</strong></td>
+  <td>Set of atoms associated with each lattice point; crystal = lattice + motif</td>
+</tr>
+<tr>
+  <td><strong>Bravais lattice</strong></td>
+  <td>One of 14 translational symmetry types; centering determines systematic absences</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Master Equations</h2>
+<h3>Structure Factor</h3>
+<pre><code>F_hkl = SUM_m  f_m * exp(2*pi*i*(h*u_m + k*v_m + l*w_m))
+</code></pre>
+<h3>Trigonometric Form</h3>
+<pre><code>F = SUM_m  f_m * [cos(2*pi*(hu+kv+lw)) + i*sin(2*pi*(hu+kv+lw))]
+F = a + ib
+</code></pre>
+<h3>Intensity</h3>
+<pre><code>|F|^2 = a^2 + b^2 = F * F*_conjugate
+I_hkl  proportional to  |F_hkl|^2
+</code></pre>
+<h3>Key Identity</h3>
+<pre><code>e^(n*pi*i) = (-1)^n     (n integer)
+
+n even  --&gt;  +1
+n odd   --&gt;  -1
+</code></pre>
+<hr />
+<h2>Selection Rules Table</h2>
+<table>
+<thead>
+<tr>
+  <th>Lattice</th>
+  <th>Symbol</th>
+  <th>Atom Positions</th>
+  <th>F (allowed)</th>
+  <th>F (forbidden)</th>
+  <th>Selection Rule</th>
+  <th>First Allowed N</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Simple cubic</td>
+  <td>cP</td>
+  <td>(0,0,0)</td>
+  <td>f</td>
+  <td>—</td>
+  <td>ALL hkl allowed</td>
+  <td>1,2,3,4,5,6,8...</td>
+</tr>
+<tr>
+  <td>BCC</td>
+  <td>cI</td>
+  <td>(0,0,0), (1/2,1/2,1/2)</td>
+  <td>2f</td>
+  <td>0</td>
+  <td>h+k+l = even</td>
+  <td>2,4,6,8,10,12...</td>
+</tr>
+<tr>
+  <td>FCC</td>
+  <td>cF</td>
+  <td>(0,0,0), (1/2,1/2,0), (1/2,0,1/2), (0,1/2,1/2)</td>
+  <td>4f</td>
+  <td>0</td>
+  <td>h,k,l unmixed</td>
+  <td>3,4,8,11,12,16...</td>
+</tr>
+<tr>
+  <td>Diamond</td>
+  <td>cF+motif</td>
+  <td>FCC + (1/4,1/4,1/4)</td>
+  <td>8f or 4f*sqrt(2)</td>
+  <td>0</td>
+  <td>FCC rules + h+k+l != 4n+2</td>
+  <td>3,8,11,16,19...</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Common |F|^2 Values</h2>
+<p>| Structure | Allowed |F|^2 | Notes |
+|-----------|---------|-------|-------|
+| cP (1 atom) | f^2 | Same for all hkl |
+| cI / BCC (monatomic) | 4f^2 | h+k+l even only |
+| cF / FCC (monatomic) | 16f^2 | Unmixed hkl only |
+| Diamond cubic | 64f^2 (h+k+l=4n) or 32f^2 (h+k+l=odd) | (200), (222) absent |</p>
+<hr />
+<h2>HW6 Q2 Quick Reference</h2>
+<h3>Al (cF, a = 4.05 A)</h3>
+<p>| hkl | N | F | |F|^2 |
+|-----|---|---|------|
+| 111 | 3 | 4f_Al | 16f_Al^2 |
+| 200 | 4 | 4f_Al | 16f_Al^2 |
+| 220 | 8 | 4f_Al | 16f_Al^2 |
+| 311 | 11 | 4f_Al | 16f_Al^2 |
+| 222 | 12 | 4f_Al | 16f_Al^2 |</p>
+<h3>Ta (cI, a = 3.30 A)</h3>
+<p>| hkl | N | F | |F|^2 |
+|-----|---|---|------|
+| 110 | 2 | 2f_Ta | 4f_Ta^2 |
+| 200 | 4 | 2f_Ta | 4f_Ta^2 |
+| 211 | 6 | 2f_Ta | 4f_Ta^2 |
+| 220 | 8 | 2f_Ta | 4f_Ta^2 |
+| 310 | 10 | 2f_Ta | 4f_Ta^2 |
+| 222 | 12 | 2f_Ta | 4f_Ta^2 |</p>
+<h3>GaAs (zinc-blende, a = 5.65 A)</h3>
+<p>| hkl | N | h+k+l | Motif Factor | |F|^2 |
+|-----|---|-------|-------------|------|
+| 111 | 3 | 3 (odd) | f_Ga + i<em>f_As | 16(f_Ga^2 + f_As^2) |
+| 200 | 4 | 2 (4n+2) | f_Ga - f_As | 16(f_Ga - f_As)^2 |
+| 220 | 8 | 4 (4n) | f_Ga + f_As | 16(f_Ga + f_As)^2 |
+| 311 | 11 | 5 (odd) | f_Ga - i</em>f_As | 16(f_Ga^2 + f_As^2) |
+| 222 | 12 | 6 (4n+2) | f_Ga - f_As | 16(f_Ga - f_As)^2 |</p>
+<h3>CaF2 (fluorite, a = 5.46 A)</h3>
+<table>
+<thead>
+<tr>
+  <th>hkl</th>
+  <th>N</th>
+  <th>h,k,l parity</th>
+  <th>F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>111</td>
+  <td>3</td>
+  <td>all odd</td>
+  <td>4f_Ca (F^- sum = 0)</td>
+</tr>
+<tr>
+  <td>200</td>
+  <td>4</td>
+  <td>all even</td>
+  <td>4f_Ca + 8f_F</td>
+</tr>
+<tr>
+  <td>220</td>
+  <td>8</td>
+  <td>all even</td>
+  <td>4f_Ca + 8f_F</td>
+</tr>
+<tr>
+  <td>311</td>
+  <td>11</td>
+  <td>all odd</td>
+  <td>4f_Ca</td>
+</tr>
+<tr>
+  <td>222</td>
+  <td>12</td>
+  <td>all even</td>
+  <td>4f_Ca - 8f_F</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>NaCl vs KCl Paradox</h2>
+<p>| | NaCl | KCl |
+|---|------|-----|
+| Cation e^- | 10 | 18 |
+| Anion e^- | 18 | 18 |
+| f_cat - f_an | ~-8 (large) | ~0 |
+| All-odd peaks | PRESENT (weak) | ABSENT |
+| Apparent lattice | FCC, a ~ 5.64 A | cP, a ~ 3.15 A |
+| Reality | Both are NaCl-type FCC |</p>
+<p><strong>Exam rule</strong>: When f_A approximately equals f_B, peaks that depend on (f_A - f_B) vanish. The apparent symmetry increases and the apparent lattice parameter decreases.</p>
+<hr />
+<h2>Exam Traps</h2>
+<ol>
+<li><strong>F = 0 does not mean the planes do not exist</strong> — it means the atoms scatter waves that perfectly cancel for those planes</li>
+<li><strong>Mixed indices</strong> means some even and some odd — not &quot;different values&quot;</li>
+<li><strong>Diamond cubic is NOT just FCC</strong> — the (1/4,1/4,1/4) motif atom creates additional extinctions</li>
+<li><strong>For multi-species structures, you cannot factor out f</strong> — each species has its own scattering factor</li>
+<li><strong>|F|^2, not |F|</strong> — intensity is proportional to the square, not the magnitude</li>
+<li><strong>KCl is FCC, not simple cubic</strong> — the apparent simple cubic pattern is an accidental extinction from f_K+ approximately equaling f_Cl-</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

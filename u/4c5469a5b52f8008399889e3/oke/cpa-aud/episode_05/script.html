@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 5/24: [Gleim 2.1] The Audit Risk Model: IR, CR, and DR Explained — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_04/script.html">← Ep. 4</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_06/script.html">Ep. 6 →</a></nav>
+<h1>CPA AUD Episode 5: The Audit Risk Model — IR, CR, and DR Explained</h1>
+<p>[HOST]: Welcome back to CPA AUD Mastery! I'm your host, and we're diving into Episode 5 today. We've covered GAAS foundations, basic risk assessment, standards hierarchies, and independence rules. Now we're getting into the meat and potatoes of audit risk. [pauses] But before we jump in, I want to start with something that might keep you up at night if you're an auditor.</p>
+<p>[EXPERT]: [laughs] Oh, I think I know where this is going.</p>
+<p>[HOST]: Picture this: You're auditing a manufacturing company. You assessed inherent risk as high because inventory is complex, control risk as moderate because their systems seemed decent, so you set detection risk low and did extensive substantive testing. Six months later, boom — a fifty million dollar inventory fraud gets discovered. [pauses] What went wrong?</p>
+<p>[EXPERT]: That's the nightmare scenario every auditor faces, and it perfectly illustrates why understanding the audit risk model isn't just academic — it's literally about protecting your career and your firm. The issue here probably wasn't the math, it was likely the quality of the risk assessment itself.</p>
+<p>[HOST]: Right, so today we're breaking down AR equals IR times CR times DR. But I have to ask — why is this multiplication and not addition? That seems weird to me.</p>
+<p>[EXPERT]: Great question! Think about it this way — if you have a ten percent chance of getting rained on, and a twenty percent chance your umbrella breaks, what's the chance you get wet? It's not thirty percent, right? It's two percent — ten percent times twenty percent. [pauses] Each risk component acts as a filter, and they compound each other.</p>
+<p>[HOST]: Ah, so they're independent probabilities. That makes sense. But let's start with the basics. What exactly is audit risk?</p>
+<p>[EXPERT]: Audit risk is the risk that we, as auditors, express an inappropriate audit opinion when the financial statements are materially misstated. Think of it as the chance we give a clean opinion on financial statements that are actually wrong in a significant way.</p>
+<p>[HOST]: And we want this to be really low, right?</p>
+<p>[EXPERT]: Exactly. Most firms set acceptable audit risk at five percent or lower. Some go as low as one percent for high-profile public companies. [pauses] The key insight is that we can't eliminate this risk entirely — there's always some chance we'll miss something — but we can control it through our audit procedures.</p>
+<p>[HOST]: Okay, so that's the AR in our equation. Now let's break down the three components. Starting with inherent risk — what is that exactly?</p>
+<p>[EXPERT]: Inherent risk is the susceptibility of an assertion to material misstatement, assuming there are no related internal controls. [pauses] Think of it as asking: &quot;If this company had no controls whatsoever, how likely is this account or assertion to be misstated?&quot;</p>
+<p>[HOST]: Can you give me some examples of things that would make inherent risk high?</p>
+<p>[EXPERT]: Absolutely. Complex accounting estimates — like fair value measurements or pension obligations. Accounts involving significant judgment, like loan loss reserves at banks. [pauses] Cash is typically low inherent risk because it's pretty straightforward, but something like revenue recognition for a software company with multiple deliverables? That's high inherent risk territory.</p>
+<p>[HOST]: What about industry factors?</p>
+<p>[EXPERT]: Oh, huge factor. [laughs] I always tell my students — if you're auditing a cryptocurrency exchange, your inherent risk is through the roof just because of the nature of the business. Compare that to auditing a simple retail operation with straightforward cash sales. The complexity of the business model directly impacts inherent risk.</p>
+<p>[HOST]: Now, here's where I get confused. Can auditors control inherent risk?</p>
+<p>[EXPERT]: No, and this is crucial to understand. Inherent risk is baked into the client's business and the nature of the accounts. We assess it, but we can't change it. [pauses] If you're auditing derivatives at an investment bank, the inherent risk is what it is — we just have to deal with it.</p>
+<p>[HOST]: Alright, moving to control risk. This one seems more straightforward to me.</p>
+<p>[EXPERT]: Control risk is the risk that a material misstatement will not be prevented or detected by the entity's internal controls. [pauses] Unlike inherent risk, this one the client actually has some control over — they can improve their controls.</p>
+<p>[HOST]: But we still can't control it as auditors, right?</p>
+<p>[EXPERT]: Correct. We can assess it and test it, but we can't improve the client's controls for them. [laughs] Though sometimes we want to! The key decision here is whether we're going to rely on controls or not.</p>
+<p>[HOST]: What do you mean by that?</p>
+<p>[EXPERT]: Well, we can take two approaches. We can assume control risk is at maximum — meaning we assume controls are completely ineffective — and just plan to do a lot of substantive testing. [pauses] Or we can test the controls first, and if they're working well, we can assess control risk as lower, which means we can do less substantive testing.</p>
+<p>[HOST]: So there's a trade-off between control testing and substantive testing?</p>
+<p>[EXPERT]: Exactly! If controls are strong and we can rely on them, we can reduce our substantive procedures. But if controls are weak or we choose not to test them, we need to do more substantive work to get the same level of assurance.</p>
+<p>[HOST]: Now we get to detection risk, and this is the one we actually control, right?</p>
+<p>[EXPERT]: Yes! Detection risk is the risk that our audit procedures will fail to detect a material misstatement. [pauses] This is entirely within our control through the nature, timing, and extent of our audit procedures.</p>
+<p>[HOST]: Can you break down what you mean by nature, timing, and extent?</p>
+<p>[EXPERT]: Sure. Nature refers to what type of procedures we perform — are we doing analytical procedures, detailed testing, confirmations? Timing is when we perform them — interim testing versus year-end testing. [pauses] And extent is how much testing we do — are we testing fifty items or five hundred items?</p>
+<p>[HOST]: So if I have high inherent risk and high control risk, I need to set detection risk low, which means more extensive procedures?</p>
+<p>[EXPERT]: Exactly! You're getting it. There's an inverse relationship here. [pauses] As your risk of material misstatement goes up — that's inherent risk times control risk — your detection risk has to go down to maintain the same overall audit risk level.</p>
+<p>[HOST]: Wait, let me make sure I understand this with an example. If inherent risk is eighty percent and control risk is fifty percent, what's my risk of material misstatement?</p>
+<p>[EXPERT]: Eighty percent times fifty percent equals forty percent. That's your RMM — risk of material misstatement.</p>
+<p>[HOST]: And if I want to keep my overall audit risk at five percent?</p>
+<p>[EXPERT]: You'd need detection risk of about twelve and a half percent. Five percent divided by forty percent equals twelve and a half percent.</p>
+<p>[HOST]: [pauses] Okay, but what does twelve and a half percent detection risk actually mean in terms of audit procedures?</p>
+<p>[EXPERT]: Great question! Lower detection risk means more extensive procedures. [pauses] You might test larger sample sizes, use more reliable forms of evidence like confirmations instead of just analytical procedures, or perform procedures closer to year-end instead of at interim.</p>
+<p>[HOST]: This is starting to click. But I'm curious about something — what happens if you get your risk assessment wrong?</p>
+<p>[EXPERT]: [sighs] That's where things get dangerous. Remember our opening scenario? If you underestimate inherent risk or control risk, you might set detection risk too high and not perform enough substantive procedures. [pauses] That's how material misstatements slip through.</p>
+<p>[HOST]: Is there a way to build in safety margins?</p>
+<p>[EXPERT]: Absolutely. Many auditors are conservative in their risk assessments. [pauses] If you're unsure about control risk, you might assess it at maximum rather than trying to rely on controls. It means more work, but it's safer.</p>
+<p>[HOST]: Let's work through a practical scenario. I'm auditing accounts receivable at a company with good controls but operating in a declining industry with lots of customer bankruptcies. How would I assess the risks?</p>
+<p>[EXPERT]: Interesting scenario! [pauses] Inherent risk would be high because of the industry conditions and the subjectivity involved in assessing collectibility. But if the controls around credit approval and collection are strong, control risk might be low.</p>
+<p>[HOST]: So high inherent risk, low control risk. What's that mean for my audit approach?</p>
+<p>[EXPERT]: You'd probably want to rely on those controls since they're good — so you'd test them first. [pauses] But even with low control risk, the high inherent risk means you'll still need fairly extensive substantive procedures. Maybe detailed testing of older receivables, confirmation procedures, and careful review of subsequent collections.</p>
+<p>[HOST]: What if I decided not to test controls and just assumed control risk was at maximum?</p>
+<p>[EXPERT]: Then you'd need to do much more substantive testing. [pauses] Instead of being able to rely on the client's credit approval processes, you'd need to do that evaluation yourself through your audit procedures.</p>
+<p>[HOST]: I think I'm getting confused about something. Earlier you said we can't control inherent risk or control risk, but doesn't our assessment of them affect our audit plan?</p>
+<p>[EXPERT]: [laughs] You're absolutely right to be confused — that's a subtle but important point. We can't control the actual level of these risks, but our assessment of them definitely drives our audit strategy. [pauses] If we assess inherent risk as high when it's actually moderate, we'll do more work than necessary, but that's usually better than the reverse.</p>
+<p>[HOST]: So it's better to be conservative?</p>
+<p>[EXPERT]: Generally, yes. The cost of doing extra audit work is usually much less than the cost of missing a material misstatement. [pauses] But there's a balance — you can't just assess everything as maximum risk or you'll be doing unnecessary work and your audits won't be efficient.</p>
+<p>[HOST]: This brings up something I've been wondering about. How do these risk assessments change as the audit progresses?</p>
+<p>[EXPERT]: Great question! Risk assessment isn't a one-time thing at the beginning of the audit. [pauses] As we perform procedures and gather evidence, we might revise our risk assessments. Maybe we find that controls we thought were effective actually have significant deficiencies.</p>
+<p>[HOST]: And if that happens?</p>
+<p>[EXPERT]: We'd need to revise our risk assessments and possibly perform additional procedures. [pauses] The standards require us to revise our risk assessments when we obtain audit evidence that contradicts our original assessments.</p>
+<p>[HOST]: Let me throw out another scenario. I'm auditing a tech startup with rapid growth, limited controls, and complex revenue recognition. How do I think about the risk components?</p>
+<p>[EXPERT]: [laughs] Sounds like a challenging audit! Inherent risk would be very high — rapid growth creates opportunities for error, complex revenue recognition is subjective, and tech companies often have unusual transactions. [pauses] Control risk would likely be high too because startups typically have limited resources for robust controls.</p>
+<p>[HOST]: So both inherent and control risk are high. That means...</p>
+<p>[EXPERT]: Detection risk needs to be very low. You'd need extensive substantive procedures — detailed testing of revenue transactions, careful review of contracts, maybe even more frequent testing throughout the year instead of just at year-end.</p>
+<p>[HOST]: This is making me think about efficiency. Is there ever a situation where it's better to just assume maximum control risk instead of testing controls?</p>
+<p>[EXPERT]: Absolutely! If controls are obviously weak, or if the cost of testing controls exceeds the savings from reduced substantive procedures, you might choose the substantive approach. [pauses] Also, for smaller audits, it's often more efficient to just do substantive procedures rather than spending time understanding and testing controls.</p>
+<p>[HOST]: Before we wrap up, I want to make sure I understand the big picture. How does this audit risk model connect to everything else we've learned in previous episodes?</p>
+<p>[EXPERT]: It's really the foundation that ties everything together. [pauses] The GAAS requirements we talked about in Episode 1 require us to assess risks. The independence rules from Episode 4 ensure we can make objective risk assessments. And this risk model drives all of our subsequent audit procedures.</p>
+<p>[HOST]: So this is like the engine that powers the whole audit?</p>
+<p>[EXPERT]: Perfect analogy! The risk assessment drives the nature, timing, and extent of our audit procedures. [pauses] It determines how much evidence we need to gather and what types of procedures we need to perform.</p>
+<p>[HOST]: Any final thoughts on common mistakes students make with the audit risk model?</p>
+<p>[EXPERT]: The biggest mistake is treating it as just a mathematical formula instead of understanding the practical implications. [pauses] Yes, you need to know that AR equals IR times CR times DR, but more importantly, you need to understand how changes in risk assessments affect your audit approach.</p>
+<p>[HOST]: [laughs] So don't just memorize the formula, understand what it means for planning the audit.</p>
+<p>[EXPERT]: Exactly! And remember, this is just the foundation. In our next episodes, we'll dive into specific audit procedures and how we actually gather and evaluate audit evidence based on these risk assessments.</p>
+<p>[HOST]: Perfect! So to recap for our listeners: the audit risk model has three components — inherent risk and control risk, which we assess but can't control, and detection risk, which we control through our audit procedures. The higher the risk of material misstatement, the lower we need to set detection risk, which means more extensive audit procedures.</p>
+<p>[EXPERT]: And the key insight is that this isn't just academic — it's the fundamental framework that drives every audit decision you'll make in practice.</p>
+<p>[HOST]: Fantastic. In our next episode, we'll start diving into specific audit procedures and evidence evaluation. [pauses] We'll explore how the risk assessments we've discussed today translate into actual audit work. Thanks for joining us, and we'll see you next time on CPA AUD Mastery!</p>
+<p>[EXPERT]: Thanks for having me. Good luck with your studies, everyone!</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

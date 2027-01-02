@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 3/8: Tool Use, Function Calling, and the Action Layer — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_02/script.html">← Ep. 2</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_04/script.html">Ep. 4 →</a></nav>
+<h1>Episode 3: Tool Use, Function Calling, and the Action Layer</h1>
+<p>[HOST]: Welcome back to The Agentic Stack! I'm your host, and we're building up our understanding of AI systems layer by layer. In our first two episodes, we covered the foundation - what LLMs actually are - and the reasoning layer with prompt engineering. Today we're adding what might be the most game-changing layer yet: the action layer. [pauses] And with me is our expert who's going to help us understand how LLMs go from just talking to actually doing things in the real world.</p>
+<p>[EXPERT]: Thanks for having me back! [laughs] You know, this episode is where things get really exciting because we're moving from &quot;text in, text out&quot; to what I like to call &quot;thought in, action out.&quot;</p>
+<p>[HOST]: Okay, that sounds powerful, but I have to admit I'm not entirely sure what that means. Can you show me what this looks like in practice?</p>
+<p>[EXPERT]: Absolutely. Let me give you a concrete example. Imagine you ask an AI assistant: &quot;Do I need an umbrella for my 3pm meeting?&quot; Now, in episodes 1 and 2, we learned how an LLM could give you a generic response about checking the weather. But with tool use - what we're covering today - watch what happens. [pauses] The LLM actually calls your calendar API to find out where your 3pm meeting is, then calls a weather API to check conditions at that location, then synthesizes both pieces of information to give you actionable advice.</p>
+<p>[HOST]: Wait, so the LLM is actually making API calls? Like, real HTTP requests to external services?</p>
+<p>[EXPERT]: Exactly! This is the fundamental shift. Instead of just generating text tokens, the LLM generates structured JSON that tells our runtime environment: &quot;Hey, I need to call this specific function with these specific parameters.&quot; The runtime executes that call, gets the result, and feeds it back to the LLM, which then generates the final response.</p>
+<p>[HOST]: That's... that's huge. So we're basically giving LLMs the ability to interact with any software system?</p>
+<p>[EXPERT]: [laughs] You're getting it! And this is why I call it the action layer in our stack. We built the foundation with LLMs, added reasoning with prompts, and now we're adding the ability to take actions in the real world. Let me walk you through what this tool-use loop actually looks like under the hood.</p>
+<p>[HOST]: Please do, because I'm trying to picture how this JSON generation works.</p>
+<p>[EXPERT]: So the flow goes like this: User asks &quot;What's the weather in Seattle?&quot; The LLM, instead of hallucinating a weather report, generates a structured tool call in JSON format. Something like: <code>{&quot;name&quot;: &quot;get_weather&quot;, &quot;arguments&quot;: {&quot;location&quot;: &quot;Seattle&quot;}}</code>. Our runtime sees this, executes the actual weather API call, gets back real data like <code>{&quot;temp&quot;: 72, &quot;condition&quot;: &quot;sunny&quot;}</code>, and feeds that back to the LLM. Then the LLM generates the final response: &quot;It's 72 degrees and sunny in Seattle today.&quot;</p>
+<p>[HOST]: Okay, but how does the LLM know what tools are available? And how does it know the right format for calling them?</p>
+<p>[EXPERT]: Great question! This is where function calling schema comes in. We have to teach the LLM about our tools using JSON Schema definitions. Let me show you what a weather tool definition looks like. [pauses] We define the name, a clear description, and the parameters it accepts. The description is crucial - it's basically API documentation for the LLM.</p>
+<p>[HOST]: So it's like... the tool descriptions are specialized prompts that tell the LLM when and how to use each tool?</p>
+<p>[EXPERT]: [laughs] You just connected this back to episode 2 perfectly! Yes, tool descriptions are essentially prompts, and all our prompt engineering principles apply. Clarity, context, constraints - they all matter when writing tool descriptions. A vague description like &quot;gets weather&quot; versus a precise one like &quot;gets current weather conditions for a specific city or address&quot; can make the difference between the LLM using the tool correctly or not at all.</p>
+<p>[HOST]: This is making sense now. But I'm curious about performance. If the LLM has to make these API calls one by one, wouldn't that be really slow for complex tasks?</p>
+<p>[EXPERT]: You've hit on one of the most important optimizations in modern tool use: parallel tool calls. Instead of calling tools sequentially, advanced models can generate multiple tool calls simultaneously. So for your umbrella question, the LLM might generate both the calendar call and the weather call at the same time, execute them in parallel, then synthesize the results. This turns what could be a 3x latency penalty into just 1x.</p>
+<p>[HOST]: That's clever! But I'm starting to think about error handling. What happens when one of these tool calls fails?</p>
+<p>[EXPERT]: [sighs] This is where production systems get tricky. You need robust error handling patterns. Let's say your weather API is down. The LLM needs to get meaningful error information back, not just a generic failure. I usually implement retry patterns with exponential backoff, and for critical failures, graceful degradation. Maybe the LLM says &quot;I can't check the current weather, but based on yesterday's forecast...&quot;</p>
+<p>[HOST]: Okay, this is all starting to sound pretty complex. Are there standards or frameworks that make this easier?</p>
+<p>[EXPERT]: Yes! This is where the Model Context Protocol, or MCP, comes in. It's an emerging standard that's trying to solve exactly this problem. Instead of every developer building their own tool integration from scratch, MCP provides a standardized server-client architecture. Think of it like... [pauses] remember how HTTP standardized web communication? MCP is trying to do that for tool connectivity across different LLM providers.</p>
+<p>[HOST]: So with MCP, I could write a tool once and use it with OpenAI, Anthropic, Google's models?</p>
+<p>[EXPERT]: That's the vision, yes. Right now, each provider has their own implementation details. OpenAI calls it &quot;function calling,&quot; Anthropic calls it &quot;tool use,&quot; Google has &quot;function calling&quot; too but with different nuances. MCP aims to abstract away those differences.</p>
+<p>[HOST]: Let me ask about the different providers - are there meaningful differences in how they handle tools?</p>
+<p>[EXPERT]: Absolutely. Let me break down the key differences. OpenAI supports up to 128 tools per conversation and has excellent parallel calling. Anthropic's Claude is limited to 64 tools but has really sophisticated reasoning about when to use them. Google's Gemini is somewhere in between. The open source ecosystem varies widely depending on which framework you're using.</p>
+<p>[HOST]: What about forcing the LLM to use specific tools? Sometimes I might want to ensure certain functions get called.</p>
+<p>[EXPERT]: Great question! Most providers support what's called &quot;forced tool use&quot; through parameters like <code>tool_choice</code>. You can say &quot;you must use the calculator tool for this math problem&quot; instead of letting the LLM try to do arithmetic in its head. [laughs] Trust me, you want to force calculator usage for anything beyond basic math.</p>
+<p>[HOST]: [laughs] Noted! Now, let me try to build something concrete. Walk me through creating a simple multi-tool agent step by step.</p>
+<p>[EXPERT]: Perfect! Let's build that weather and calendar assistant. First, we define our tools using JSON Schema. For the weather tool, we specify the name &quot;get_weather,&quot; a description that explains it gets current conditions, and parameters that require a location string. For the calendar tool, same pattern but with a timeframe parameter.</p>
+<p>[HOST]: And then when someone asks &quot;Do I need an umbrella for my 3pm meeting?&quot; what's the JSON that gets generated?</p>
+<p>[EXPERT]: The LLM would generate an array of parallel tool calls. Something like: first call to get_calendar with timeframe &quot;today&quot; to find the meeting location, second call to get_weather with whatever location it determines. The beauty is that these execute simultaneously, so we get both results quickly.</p>
+<p>[HOST]: And then the LLM looks at both results and synthesizes them?</p>
+<p>[EXPERT]: Exactly! It might see that your 3pm meeting is at the downtown office and the weather shows rain starting at 2pm, so it responds: &quot;Yes, you'll need an umbrella. Your meeting is downtown and rain is expected to start at 2pm.&quot;</p>
+<p>[HOST]: This is really cool, but I'm starting to worry about security. We're basically giving an LLM the ability to call any API we define. What if someone tricks it into doing something malicious?</p>
+<p>[EXPERT]: [pauses] You've identified one of the biggest challenges in production agent systems: tool call injection. A malicious user might craft a prompt that tricks the LLM into calling dangerous tools or calling safe tools with dangerous parameters. This is why production systems need strict permission boundaries.</p>
+<p>[HOST]: What does that look like in practice?</p>
+<p>[EXPERT]: Think principle of least privilege. If your agent only needs to read calendar events, don't give it the ability to create or delete them. Use sandboxing to isolate tool execution from your core systems. Implement rate limiting so a compromised agent can't make thousands of expensive API calls. And always validate tool parameters before execution - don't just trust what the LLM generates.</p>
+<p>[HOST]: So it's not just about getting the tools to work, it's about making sure they can't be abused.</p>
+<p>[EXPERT]: Exactly. And this extends to monitoring and observability too. You need to track which tools are being called, how often, what the costs are. Tool usage can get expensive fast if you're not careful, especially with APIs that charge per request.</p>
+<p>[HOST]: Speaking of production, what about versioning? If I update a tool, how do I make sure existing agents don't break?</p>
+<p>[EXPERT]: Tool versioning is crucial. I usually recommend semantic versioning for your tool schemas and maintaining backward compatibility whenever possible. If you need to make breaking changes, you might run multiple versions of the same tool temporarily while you update all the agents that depend on it.</p>
+<p>[HOST]: This is making me think about our stack metaphor. We've got the foundation layer with LLMs, the reasoning layer with prompts, and now this action layer with tools. How do they all work together?</p>
+<p>[EXPERT]: [laughs] Perfect question to wrap up! The action layer sits on top of everything we've built. The LLM foundation gives us the ability to understand and generate language. The prompt reasoning layer helps the LLM decide when and how to use tools. And now the action layer lets those decisions turn into real-world actions. It's like... the LLM is the brain, prompts are the thought process, and tools are the hands and eyes.</p>
+<p>[HOST]: I love that analogy. So what should our listeners do to practice this?</p>
+<p>[EXPERT]: Three concrete action items. First, define JSON schemas for three tools you use regularly - maybe email, calendar, weather. Practice writing clear descriptions and parameter specifications. Second, try the OpenAI or Anthropic tool-use API with a simple calculator tool - just observe that request-response cycle. And third, read the MCP specification overview at modelcontextprotocol.io to see where the industry is heading.</p>
+<p>[HOST]: Those sound very doable. Before we wrap up, what's coming next in our stack?</p>
+<p>[EXPERT]: Next episode, we're tackling memory and state management - how agents remember what they've done and maintain context across conversations. Because right now, our agents are essentially stateless. Every interaction starts from scratch. We'll explore how to give them memory so they can learn and improve over time.</p>
+<p>[HOST]: That sounds fascinating. I'm already wondering how you store and retrieve memories for an AI agent. [pauses] Thank you for walking us through the action layer - this really does feel like the moment everything changes for AI systems.</p>
+<p>[EXPERT]: [laughs] It absolutely is! Once you add tool use, you're not building chatbots anymore. You're building digital assistants that can actually get things done in the real world. Thanks for having me!</p>
+<p>[HOST]: And thank you all for listening to The Agentic Stack. We're building this understanding layer by layer, and next time we'll see how to give our agents memory. Until then, go build some tools and watch your LLMs come to life!</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

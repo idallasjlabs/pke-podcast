@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your MCP servers and command-line tools: keep, replace or drop</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<h1>Mastery Plan, Episode 6: The MCP Audit, Keep, Replace with CLI Plus Skill, or Drop</h1>
+<h2>Summary</h2>
+<ul>
+<li>Claude Code defers MCP tool definitions by default (tool names and server instructions only at session start), so the audit is about credentials, write power, duplicates and unattended jobs as much as tokens.</li>
+<li>Six groups audited from primary docs: Macuse (local macOS MCP server), the built-in Artifacts server, twg CLI vs Atlassian remote MCP server, AWS CLI vs the AWS API MCP server (README says it is superseded by the official AWS MCP Server), gh vs the GitHub MCP server, and the Easel chart plugin (no primary doc found).</li>
+<li>Comparison: MCP deferral, skills loaded by description, hooks; Anthropic's &quot;Code execution with MCP&quot; (2025-11-04) example 150,000 to 2,000 tokens (98.7%) is VENDOR-REPORTED.</li>
+<li>MCP stays right for authenticated live systems (OAuth), remote shared servers, and local capabilities with no CLI; for text from a CLI you trust, a skill is the cheaper default (host judgment).</li>
+<li>Unattended <code>claude -p</code> jobs should name their own servers with <code>--mcp-config</code> and <code>--strict-mcp-config</code> (the rule is from the engineer's own repo instructions, not verified in a vendor doc).</li>
+</ul>
+<h2>Exercises (run on your Mac)</h2>
+<p>Block 1 tie-in: exit criterion &quot;audit of every MCP server (keep, replace by CLI plus skill, or drop) with context tokens before and after&quot;. Knowledge-check point 1: the harness matters as much as the model. Point 2: load tools on demand, and know when MCP is still right.</p>
+<h3>1. Build the MCP audit table</h3>
+<ol>
+<li><code>claude mcp list</code> and copy every server name and status.</li>
+<li>Fresh session, no prompt, run <code>/context</code> and note the total.</li>
+<li>Make a table: server | group | tools | auth method | write tools | tokens at start | verdict.</li>
+<li>Repeat step 2 with <code>ENABLE_TOOL_SEARCH=false claude</code> and note the total (what the default saves). Record the total; the per-server breakdown of <code>/context</code> is not verified.</li>
+</ol>
+<ul>
+<li>Improvement: save the table in your settings repo and date it.</li>
+</ul>
+<h3>2. Decide keep, replace or drop for the six groups</h3>
+<ol>
+<li>For Macuse, Artifacts, Atlassian (twg and MCP), AWS (CLI and MCP), GitHub (gh and MCP), Easel chart plugin: write the verdict and one sentence of reason.</li>
+<li>Use four questions: cost at start; what it can do (write tools); how it authenticates; is there a simpler path.</li>
+<li>Suggested defaults from the episode (host judgment): Macuse keep with deny rules; Artifacts keep; one Atlassian path; deprecated AWS API server drop; GitHub reads to gh; chart plugin undecided until its manifest is read.</li>
+</ol>
+<ul>
+<li>Improvement: one documented path per system.</li>
+</ul>
+<h3>3. Replace one server with CLI plus skill</h3>
+<ol>
+<li><code>/context</code>, note the total with the GitHub MCP server connected.</li>
+<li><code>claude mcp remove &lt;github-server-name&gt;</code>.</li>
+<li>Create <code>.claude/skills/gh-read/SKILL.md</code>: a description that starts with the key use case (&quot;read pull requests, issues and checks with gh&quot;), five exact <code>gh</code> commands using <code>--json</code>, and the rule: never merge or delete without explicit instruction.</li>
+<li>Fresh session, <code>/context</code>, note the total; ask for the status of an open pull request and confirm the skill was used.</li>
+<li>Label both totals as your own measurements.</li>
+</ol>
+<ul>
+<li>Improvement: remove the deprecated AWS API server and any duplicate GitHub or Atlassian server in the same pass.</li>
+</ul>
+<h3>4. Scopes and least privilege</h3>
+<ol>
+<li>For each kept server write: credential, who issued it, scope, where stored.</li>
+<li>GitHub: compare the token to the README's documented minimum scopes (repo, read:packages, read:org); where possible use read-only mode and a narrow toolset.</li>
+<li>AWS: confirm the profile and that its policy does not allow deletes you do not need.</li>
+<li>Atlassian: check which sites you selected at sign-in.</li>
+<li>Macuse: System Settings, Privacy and Security: list apps with Accessibility and Full Disk Access; revoke unused ones. Deny unused Macuse tools in permission rules.</li>
+<li>Where read-only mode exists, switch it on and confirm a write tool is skipped.</li>
+</ol>
+<ul>
+<li>Improvement: one line per server in the audit table naming its scope.</li>
+</ul>
+<h3>5. Unattended jobs name their own servers</h3>
+<ol>
+<li>List launchd jobs and cron lines that run <code>claude -p</code>.</li>
+<li>Each should pass <code>--mcp-config &lt;file&gt;</code> naming only the servers it needs, plus <code>--strict-mcp-config</code>.</li>
+<li>Run one by hand and check no other server connects. Note the documented exception: the built-in claude-artifacts server can still load unless artifacts are turned off.</li>
+</ol>
+<ul>
+<li>Improvement: fix the job's command line, not the global config.</li>
+</ul>
+<h2>Sources (all seen 2026-12-31)</h2>
+<ul>
+<li>https://code.claude.com/docs/en/mcp (undated; tool search, <code>ENABLE_TOOL_SEARCH</code>, scopes, OAuth, <code>claude mcp</code> commands, -p behaviour, security warning)</li>
+<li>https://code.claude.com/docs/en/cli-reference (undated; <code>--mcp-config</code>, <code>--strict-mcp-config</code>, built-in claude-artifacts server)</li>
+<li>https://code.claude.com/docs/en/skills (undated; descriptions load at start, body on invocation, 1,536-character cap)</li>
+<li>https://code.claude.com/docs/en/artifacts (undated; Artifact tool, privacy, limits, connectors, how to disable)</li>
+<li>https://code.claude.com/docs/en/plugins-reference (undated; plugin components, namespacing, name rules)</li>
+<li>https://code.claude.com/docs/en/plugins/mods/reference.md (undated; what a mod is)</li>
+<li>https://www.anthropic.com/engineering/code-execution-with-mcp (published 2025-11-04; 98.7% is vendor-reported)</li>
+<li>https://macuse.app/ and https://macuse.app/docs (undated; permissions, privacy statements)</li>
+<li>https://developer.atlassian.com/platform/teamwork-graph/twg-cli/ (undated)</li>
+<li>https://developer.atlassian.com/cloud/twg-cli/agents/skills/ (undated)</li>
+<li>https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/ (undated)</li>
+<li>https://github.com/awslabs/mcp/tree/main/src/aws-api-mcp-server (README, undated; supersession notice, security notes, Apache-2.0)</li>
+<li>https://docs.aws.amazon.com/aws-mcp/latest/userguide/mcp-server.html and https://aws.amazon.com/about-aws/whats-new/2026/05/aws-mcp-server/ (seen only as search results, not read in full: GA 2026-05-06, IAM SigV4, AWS CLI 2.32.0 or later)</li>
+<li>https://cli.github.com/manual/ (undated)</li>
+<li>https://github.com/github/github-mcp-server (README, undated; first 100,000 of 146,331 characters read)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Macuse: license terms, whether it is open source, how its access token works (the pages read did not say).</li>
+<li>Built-in claude-artifacts server: individual tool names and token cost (it timed out in the research session).</li>
+<li>twg: beta status (from a search snippet only) and authentication details (guide not read).</li>
+<li>Full tool lists of the Atlassian server and the AWS MCP Server; any token comparison of either with its CLI.</li>
+<li>GitHub MCP README beyond the first 100,000 characters (lockdown mode, dynamic toolsets); the <code>gh</code> manual page said nothing on token scopes.</li>
+<li>Easel chart plugin: no primary documentation found; the statement that it is registered by a plugin named cc-plugin-easel comes from the running session's own server instructions, not a document. How a plugin registers a tool (type declarations on GitHub not read). Not the website easel.sh.</li>
+<li>Methodology behind the 150,000 to 2,000 token example; any independent figure.</li>
+<li>What <code>/context</code> breaks down per server.</li>
+<li>The scheduled-job rule is from the engineer's own repository instructions, not a vendor document.</li>
+<li>All keep/replace/drop verdicts and the &quot;CLI plus skill is the cheaper default&quot; claim are host judgment; no vendor document compares them.</li>
+<li>Pages were fetched through a summarizing tool; the MCP and CLI reference pages were partly read from saved copies, and some figures (for example the AWS GA date) came through search summaries.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_06/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/mastery/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

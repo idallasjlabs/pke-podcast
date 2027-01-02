@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory: Cost Flow Assumptions and Valuation — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-far/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/oke/cpa-far/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<h1>Episode 6 Cheat Sheet: Inventory — Cost Flow Assumptions and Valuation</h1>
+<h2>Worked Example: FIFO vs. LIFO vs. Weighted-Average — Side by Side</h2>
+<p><strong>Data:</strong> Beginning Inventory 100 units @ $10.00 | Purchase 1: 200 units @ $12.00 | Purchase 2: 150 units @ $14.00
+<strong>Total goods available for sale: 450 units / $5,500 | Units sold: 300 | Units remaining: 150</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Layers Used for COGS</th>
+  <th>COGS</th>
+  <th>Layers Left for Ending Inventory</th>
+  <th>Ending Inventory</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>FIFO</strong></td>
+  <td>100 @ $10 + 200 @ $12</td>
+  <td><strong>$3,400</strong></td>
+  <td>150 @ $14</td>
+  <td><strong>$2,100</strong></td>
+</tr>
+<tr>
+  <td><strong>Weighted-Average</strong></td>
+  <td>300 @ $12.2222 avg</td>
+  <td><strong>$3,666.67</strong></td>
+  <td>150 @ $12.2222 avg</td>
+  <td><strong>$1,833.33</strong></td>
+</tr>
+<tr>
+  <td><strong>LIFO</strong></td>
+  <td>150 @ $14 + 150 @ $12</td>
+  <td><strong>$3,900</strong></td>
+  <td>100 @ $10 + 50 @ $12</td>
+  <td><strong>$1,600</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Check every time:</strong> COGS + Ending Inventory = $5,500 (total goods available for sale) for all three methods.</p>
+</blockquote>
+<blockquote>
+<p><strong>Memory trick:</strong> In rising prices — &quot;FIFO Fattens income, LIFO Lowers it.&quot; Weighted-average always lands in the middle.</p>
+</blockquote>
+<h2>Income Statement Effects (Rising Price Environment)</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>FIFO</th>
+  <th>Weighted-Avg</th>
+  <th>LIFO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>COGS</td>
+  <td>Lowest</td>
+  <td>Middle</td>
+  <td>Highest</td>
+</tr>
+<tr>
+  <td>Gross Profit / Net Income</td>
+  <td>Highest</td>
+  <td>Middle</td>
+  <td>Lowest</td>
+</tr>
+<tr>
+  <td>Income Tax Expense</td>
+  <td>Highest</td>
+  <td>Middle</td>
+  <td>Lowest</td>
+</tr>
+<tr>
+  <td>Ending Inventory (B/S)</td>
+  <td>Highest</td>
+  <td>Middle</td>
+  <td>Lowest</td>
+</tr>
+</tbody>
+</table>
+<h2>LCNRV vs. Lower of Cost or Market (LCM)</h2>
+<table>
+<thead>
+<tr>
+  <th>Rule</th>
+  <th>Applies To</th>
+  <th>Compares Cost To</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>LCNRV</strong></td>
+  <td>FIFO, weighted-average, all non-LIFO methods</td>
+  <td>Net Realizable Value (NRV)</td>
+</tr>
+<tr>
+  <td><strong>LCM</strong></td>
+  <td>LIFO, retail inventory method</td>
+  <td>&quot;Market&quot; = Replacement cost, bounded by NRV ceiling / (NRV − normal profit) floor</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;LIFO gets the Ceiling-and-Floor treatment (LCM); everyone else just needs NRV (LCNRV).&quot;</p>
+</blockquote>
+<h2>Dollar-Value LIFO — Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Concept</th>
+  <th>Explanation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Problem it solves</strong></td>
+  <td>LIFO liquidation — old, low-cost layers hitting COGS when inventory quantities shrink, distorting net income</td>
+</tr>
+<tr>
+  <td><strong>Mechanism</strong></td>
+  <td>Groups similar items into pools; measures pools in base-year dollars adjusted by a price index</td>
+</tr>
+<tr>
+  <td><strong>Benefit</strong></td>
+  <td>Reduces the practical burden of tracking individual unit layers; smooths liquidation distortions</td>
+</tr>
+<tr>
+  <td><strong>LIFO Conformity Rule</strong></td>
+  <td>If LIFO is used for tax, it must also be used for financial reporting (IRS requirement)</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;LIFO always applies LCNRV&quot;</strong> → WRONG. LIFO uses lower of cost or MARKET, not LCNRV</li>
+<li><strong>&quot;Cost flow assumption must match physical flow of goods&quot;</strong> → WRONG. It's an accounting assumption, independent of physical unit movement</li>
+<li><strong>&quot;LIFO is allowed under IFRS&quot;</strong> → WRONG. LIFO is permitted under U.S. GAAP only, not IFRS</li>
+<li><strong>&quot;A company can use FIFO for books and LIFO for taxes&quot;</strong> → WRONG. LIFO conformity rule prohibits this</li>
+<li><strong>&quot;Weighted-average COGS should equal FIFO or LIFO COGS&quot;</strong> → WRONG. It falls strictly between the two in a consistent price trend</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>FIFO</td>
+  <td>First-In, First-Out</td>
+</tr>
+<tr>
+  <td>LIFO</td>
+  <td>Last-In, First-Out</td>
+</tr>
+<tr>
+  <td>LCNRV</td>
+  <td>Lower of Cost or Net Realizable Value</td>
+</tr>
+<tr>
+  <td>LCM</td>
+  <td>Lower of Cost or Market</td>
+</tr>
+<tr>
+  <td>NRV</td>
+  <td>Net Realizable Value</td>
+</tr>
+<tr>
+  <td>GAAP</td>
+  <td>Generally Accepted Accounting Principles</td>
+</tr>
+<tr>
+  <td>IFRS</td>
+  <td>International Financial Reporting Standards</td>
+</tr>
+<tr>
+  <td>IRS</td>
+  <td>Internal Revenue Service</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.2 MCQ Focus Areas</h2>
+<ol>
+<li>Computing COGS and ending inventory under FIFO, LIFO, and weighted-average from a shared transaction set</li>
+<li>LCNRV vs. lower of cost or market — knowing which rule applies to which method</li>
+<li>Dollar-value LIFO — purpose and mechanics relative to unit LIFO</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

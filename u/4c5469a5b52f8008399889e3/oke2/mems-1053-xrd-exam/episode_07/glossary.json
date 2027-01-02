@@ -1,0 +1,122 @@
+[
+  {
+    "term": "perovskite",
+    "display": "Perovskite (ABX3)",
+    "technical_def": "A crystal structure type with general formula ABX3, where A is a large cation at the cube corners (0,0,0), B is a smaller cation at the body center (1/2,1/2,1/2), and X is an anion at three face-center positions. Space group Pm-3m for the ideal cubic form. The lattice is primitive cubic (cP) with a 5-atom motif. BaTiO3 is the prototypical example.",
+    "layman_def": "A crystal arrangement where one big atom sits at the corners of a cube, one small atom sits dead center, and three oxygen atoms sit on each face. Named after the mineral perovskite (CaTiO3), this structure shows up in everything from capacitors to solar cells.",
+    "examples": [
+      "BaTiO3: ferroelectric perovskite used in multilayer ceramic capacitors (MLCCs) — billions manufactured annually",
+      "SrTiO3: cubic perovskite used as a substrate for thin film growth and as a dielectric in microelectronics",
+      "CH3NH3PbI3 (methylammonium lead iodide): hybrid organic-inorganic perovskite used in next-generation solar cells with >25% efficiency",
+      "PbZrxTi(1-x)O3 (PZT): piezoelectric perovskite used in ultrasonic transducers, actuators, and sonar systems"
+    ]
+  },
+  {
+    "term": "l1_0_ordered_alloy",
+    "display": "L1₀ Ordered Alloy",
+    "technical_def": "A tetragonal ordered intermetallic structure (space group P4/mmm) in which two atomic species alternate in layers along the c-axis. In FePt L1₀, Fe occupies (0,0,0) and (1/2,1/2,0) while Pt occupies (0,1/2,1/2) and (1/2,0,1/2). The structure factor produces three classes of reflections: extinct (h+k odd), fundamental (h+k even, h+k+l even, F ∝ f_A + f_B), and superstructure (h+k even, h+k+l odd, F ∝ f_A − f_B).",
+    "layman_def": "A crystal where two different metals take turns occupying alternating layers — like a perfectly organized layer cake. The strict ordering creates extra diffraction peaks that vanish if the metals randomly shuffle positions.",
+    "examples": [
+      "FePt L1₀: highest magnetocrystalline anisotropy among binary alloys (K_u ≈ 7 × 10⁶ J/m³), used in heat-assisted magnetic recording (HAMR) for hard disk drives",
+      "CoPt L1₀: hard magnetic material used in permanent magnets and magnetic recording media",
+      "CuAu L1₀: the original L1₀ prototype — first ordered alloy structure solved by Johansson and Linde in 1925",
+      "FePd L1₀: magnetically softer variant used in shape memory alloy research and magnetic actuators"
+    ]
+  },
+  {
+    "term": "superstructure_reflection",
+    "display": "Superstructure Reflection",
+    "technical_def": "A diffraction peak that appears only when atoms of different species are ordered on distinct sublattice sites, producing intensity proportional to |f_A − f_B|². These reflections are absent in the disordered (random) alloy where the average scattering factor f_avg = (f_A + f_B)/2 applies to all sites, and they vanish identically when f_A = f_B regardless of ordering.",
+    "layman_def": "Extra diffraction peaks that only show up when atoms are sitting in their assigned seats rather than randomly scattered. They are the XRD fingerprint of chemical order — if you see them, the alloy is ordered; if you do not, it is either disordered or the two atoms scatter too similarly to tell apart.",
+    "examples": [
+      "FePt L1₀ (001) reflection: appears only in ordered phase, absent in disordered FCC FePt; used as the primary quality metric for HAMR media deposition",
+      "Cu3Au (100) reflection: classic superlattice peak that appears below the order-disorder transition temperature of 390°C",
+      "Ni3Fe L1₂ (100): superstructure peak used to quantify long-range order parameter in permalloy heat treatments",
+      "Fe3Al DO3 (111): superstructure reflection used to study ordering kinetics in iron-aluminum intermetallics"
+    ]
+  },
+  {
+    "term": "superlattice",
+    "display": "Superlattice",
+    "technical_def": "A crystal structure with a periodicity larger than that of its constituent sublattices, formed either by chemical ordering (alternating atomic layers in an alloy) or by self-assembly of distinct building blocks (e.g., nanoparticle arrays). The superlattice introduces new Bragg reflections at reciprocal lattice points corresponding to the larger repeat distance.",
+    "layman_def": "A crystal made of two different building blocks arranged in a repeating pattern bigger than either block alone. Like stacking red and blue LEGO bricks in strict alternation — the double-layer repeat creates a new periodicity that shows up as new peaks in diffraction.",
+    "examples": [
+      "Polymer-nanoparticle superlattice: FCC polymer spheres with nanoparticles in interstitial sites creating a rocksalt-type arrangement (HW6 Q3)",
+      "GaAs/AlAs semiconductor superlattice: alternating layers grown by MBE for quantum well lasers and infrared detectors",
+      "DNA-nanoparticle superlattices: gold nanoparticles linked by DNA strands into programmable BCC or FCC arrangements for photonic applications",
+      "Magnetic multilayer superlattices (Co/Pt): alternating layers of cobalt and platinum showing perpendicular magnetic anisotropy for recording media"
+    ]
+  },
+  {
+    "term": "tetragonal_distortion",
+    "display": "Tetragonal Distortion",
+    "technical_def": "A symmetry-lowering deformation of a cubic unit cell in which one axis (conventionally c) changes length while the other two remain equal (a = b ≠ c). This breaks the equivalence of planes like (100) and (001), splitting single cubic diffraction peaks into doublets. Quantified by the c/a ratio: c/a > 1 is elongated, c/a < 1 is compressed.",
+    "layman_def": "When a perfect cube gets stretched or squished along one direction, turning into a rectangular box with a square base. This small shape change splits X-ray peaks because the spacing of crystal planes is no longer the same in all directions.",
+    "examples": [
+      "BaTiO3 below 125°C: c/a = 4.036/3.992 = 1.011 — slight elongation creates ferroelectricity and splits the {100} cubic peak into (001) and (100) tetragonal doublet",
+      "FePt L1₀: c/a = 3.71/3.85 = 0.964 — compression along the ordering axis due to Fe-Pt layer alternation",
+      "Martensite in carbon steel: body-centered tetragonal (BCT) with c/a up to 1.06 depending on carbon content — the distortion directly causes hardness",
+      "Epitaxial thin films on mismatched substrates: in-plane compression and out-of-plane expansion create tetragonal distortion detectable by asymmetric XRD peak positions"
+    ]
+  },
+  {
+    "term": "tolerance_factor",
+    "display": "Tolerance Factor (Goldschmidt)",
+    "technical_def": "A dimensionless geometric ratio t = (R_A + R_X) / [√2 × (R_B + R_X)] that predicts whether an ABX3 compound will adopt the ideal cubic perovskite structure. When t = 1, the A-X and B-X bond lengths are perfectly compatible with cubic symmetry. When t deviates from 1, the structure distorts: t < 1 causes octahedral tilting (orthorhombic), t > 1 causes hexagonal stacking. Stable perovskites typically have 0.8 < t < 1.05.",
+    "layman_def": "A number that tells you whether three different-sized atoms can fit together into a perfect cubic perovskite box. If the number is exactly 1, everything fits perfectly. If it is off, the box warps and tilts to accommodate the mismatch.",
+    "examples": [
+      "BaTiO3: t ≈ 1.06 — slightly above ideal, leading to tetragonal distortion below 125°C and the ferroelectric phase transition",
+      "SrTiO3: t ≈ 1.00 — nearly ideal cubic perovskite, remains cubic down to very low temperatures",
+      "CaTiO3: t ≈ 0.97 — slightly below ideal, adopts an orthorhombic (Pnma) structure with tilted octahedra at room temperature",
+      "LaMnO3: t ≈ 0.95 — significant octahedral tilting creates Jahn-Teller distortions important for colossal magnetoresistance"
+    ]
+  },
+  {
+    "term": "magnetic_anisotropy",
+    "display": "Magnetocrystalline Anisotropy",
+    "technical_def": "The dependence of magnetic energy on the direction of magnetization relative to the crystal axes, quantified by the anisotropy constant K_u (J/m³). In L1₀ FePt, K_u ≈ 7 × 10⁶ J/m³ along the c-axis, making it energetically favorable for magnetization to align along c. This anisotropy determines the minimum stable grain size for magnetic recording: V_min = 60 k_B T / K_u.",
+    "layman_def": "How strongly a magnetic material prefers to be magnetized in one specific crystal direction over any other. FePt has such strong preference that even a 3-nanometer grain can hold its magnetic direction against thermal scrambling — perfect for packing data onto hard drives.",
+    "examples": [
+      "FePt L1₀: K_u ≈ 7 × 10⁶ J/m³ — among the highest known; enables HAMR technology for >1 Tb/in² areal density",
+      "Cobalt hcp: K_u ≈ 5 × 10⁵ J/m³ along the c-axis — used in traditional permanent magnets and recording media",
+      "Nd2Fe14B: K_u ≈ 5 × 10⁶ J/m³ — the basis of modern rare-earth permanent magnets in electric vehicle motors",
+      "Iron bcc: K_u ≈ 5 × 10⁴ J/m³ — relatively weak anisotropy, which is why pure iron is magnetically soft"
+    ]
+  },
+  {
+    "term": "interstitial_site",
+    "display": "Interstitial Site",
+    "technical_def": "A void space within a crystal lattice between the host atoms, classified by the coordination geometry of the surrounding atoms. In FCC: tetrahedral sites (coordinated by 4 atoms, radius ratio r/R = 0.225, 8 per unit cell) and octahedral sites (coordinated by 6 atoms, radius ratio r/R = 0.414, 4 per unit cell). A guest atom or particle fits without distortion only if its radius is ≤ the site radius.",
+    "layman_def": "The empty gaps between atoms in a crystal — like the spaces between oranges stacked in a crate. Tetrahedral gaps are smaller (surrounded by 4 atoms) and octahedral gaps are larger (surrounded by 6 atoms). If you try to stuff something too big into a gap, the whole structure has to stretch.",
+    "examples": [
+      "Carbon in FCC iron (austenite): C atoms (r = 0.077 nm) occupy octahedral sites (r_oct = 0.053 nm) — a tight fit that limits carbon solubility to 2.14 wt%",
+      "Hydrogen in palladium: H atoms in octahedral sites of FCC Pd — small enough to diffuse rapidly (D ≈ 10⁻⁹ m²/s at 25°C)",
+      "Nanoparticles in polymer superlattice (HW6 Q3): 0.25 nm radius particles exceed both tetrahedral (0.080 nm) and octahedral (0.147 nm) site capacity → lattice expansion",
+      "Lithium in graphite: Li⁺ intercalates into octahedral sites between graphene layers in lithium-ion battery anodes"
+    ]
+  },
+  {
+    "term": "rocksalt_structure",
+    "display": "Rocksalt (NaCl) Structure",
+    "technical_def": "A crystal structure consisting of two interpenetrating FCC sublattices offset by (1/2, 0, 0). Equivalently: one species at FCC positions and the other at all octahedral interstitial sites. Space group Fm-3m. Each atom is octahedrally coordinated by 6 atoms of the opposite species. Structure factor: F = 4(f_A + f_B) when h,k,l all even; F = 4(f_A − f_B) when all odd; F = 0 when mixed.",
+    "layman_def": "The crystal structure of table salt — two sets of atoms woven together so that each atom is surrounded by 6 of the other kind, forming a perfect checkerboard pattern in 3D.",
+    "examples": [
+      "NaCl: the prototype — f_Na ≠ f_Cl so both all-even and all-odd reflections appear with different intensities",
+      "KCl: f_K⁺ ≈ f_Cl⁻ (both have 18 electrons) so all-odd reflections nearly vanish, making it look simple cubic in XRD",
+      "MgO: refractory oxide with rocksalt structure, used as crucible material and substrate for thin film growth",
+      "Polymer-nanoparticle superlattice (HW6 Q3): FCC polymer spheres + one nanoparticle per formula unit in octahedral sites → rocksalt-type arrangement"
+    ]
+  },
+  {
+    "term": "extinction_rule",
+    "display": "Extinction Rule (Selection Rule / Systematic Absence)",
+    "technical_def": "A condition on Miller indices (h, k, l) that causes the structure factor F_hkl to be exactly zero, making the corresponding diffraction peak absent. Lattice-type extinctions arise from centering translations (e.g., cI requires h+k+l even, cF requires unmixed hkl). Motif-based extinctions arise from specific atomic arrangements within the unit cell (e.g., diamond cubic h+k+l = 4n+2 absent). In FePt L1₀, h+k odd reflections are extinct.",
+    "layman_def": "The rules that tell you which X-ray peaks are forbidden — completely missing from the pattern because the scattered waves from different atoms cancel each other perfectly. Like noise-canceling headphones for X-rays: certain combinations of atom positions produce perfectly destructive interference.",
+    "examples": [
+      "BCC (cI): all reflections with h+k+l = odd are absent — explains why the first BCC peak is (110), not (100)",
+      "FCC (cF): reflections with mixed (some even, some odd) Miller indices are absent — first peak is (111)",
+      "FePt L1₀: h+k = odd reflections extinct — a systematic absence from the base-centered arrangement of each species in the a-b plane",
+      "Diamond cubic (Si, Ge): FCC rules plus h+k+l = 4n+2 absent — the (200) peak is forbidden even though it passes FCC rules"
+    ]
+  }
+]

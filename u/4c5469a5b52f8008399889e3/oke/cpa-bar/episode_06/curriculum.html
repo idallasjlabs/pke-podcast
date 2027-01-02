@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Order and Process Costing — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<hr />
+<p>topic: &quot;CPA BAR — Business Analysis and Reporting&quot;
+episode: 6
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites:</p>
+<ul>
+<li>&quot;Episode 5: Cost Behavior and Cost-Volume-Profit Analysis (Gleim SU 2.1)&quot;
+channel: oke
+exam: CPA
+section: BAR
+gleim_unit: &quot;2.2&quot;
+coverage_type: overview
+exam_weight_pct: 100
+created: 2026-07-11</li>
+</ul>
+<hr />
+<h1>Episode 6 Curriculum: Job Order and Process Costing</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA BAR Episode 6: Job Order and Process Costing&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> BAR Managerial &amp; Cost Accounting (Series 2 of 6, Episode 6 of 8 overall — Episode 2 of 4 in this series)
+<strong>Target Audience:</strong> CPA candidate actively studying Business Analysis and Reporting (BAR) with Gleim CPA Review
+<strong>Gleim Study Unit:</strong> 2.2 — Job Order and Process Costing
+<strong>Exam Section:</strong> Business Analysis and Reporting (BAR), a CPA Evolution Discipline section</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 5: Cost behavior classification, contribution margin, and break-even analysis (Gleim SU 2.1)</li>
+<li>Basic understanding of manufacturing cost flows (direct materials, direct labor, manufacturing overhead)</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Distinguish job order costing from process costing and identify when each applies</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO2:</strong> Explain how predetermined overhead rates are calculated and applied to allocate manufacturing overhead in job order costing</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>LO3:</strong> Calculate equivalent units of production under the weighted-average method</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>LO4:</strong> Prepare a cost of production report for a process costing system</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Custom Furniture Maker vs. the Cereal Factory&quot;</p>
+<ul>
+<li>Contrast a custom cabinet shop building one-off pieces against a cereal plant running a continuous production line</li>
+<li>The core question: how do you assign cost to a product when every unit is different, versus when every unit is basically identical?</li>
+<li>Bridge from Episode 5: CVP told us how many units we need to sell; now we need to know what each unit actually costs to make</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>Job Order Costing vs. Process Costing</strong></p>
+<ul>
+<li>Job order costing: costs accumulated by individual job or batch — used when products are distinct, customized, or produced in low volume (construction, custom furniture, professional services, shipbuilding)</li>
+<li>Process costing: costs accumulated by department or process over a period, then averaged across all units — used when products are homogeneous and mass-produced in continuous flow (chemicals, food processing, oil refining)</li>
+<li>Job cost sheet as the primary subsidiary record in job order costing</li>
+<li>Cost of production report as the primary subsidiary record in process costing</li>
+<li>Both systems track the same three cost elements: direct materials, direct labor, and manufacturing overhead — the difference is <em>how</em> those costs are accumulated and averaged</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>Predetermined Overhead Rates and Equivalent Units</strong></p>
+<ul>
+<li>Why actual overhead can't be applied in real time — overhead costs and activity levels fluctuate throughout the year, and job costs are needed before actual year-end costs are known</li>
+<li>Predetermined overhead rate = Estimated total manufacturing overhead ÷ Estimated total allocation base (direct labor hours, machine hours, etc.), calculated at the start of the period</li>
+<li>Applied overhead = Predetermined overhead rate × Actual allocation base incurred on the job</li>
+<li>Full worked numeric example: predetermined overhead rate calculation and application to a specific job (Job 101)</li>
+<li>Transition to process costing: the problem of partially completed units at period-end — you can't just count physical units when some are only half-finished</li>
+<li>Equivalent units of production (EUP): physical units expressed in terms of fully completed units, based on percentage of completion</li>
+<li>Weighted-average method: EUP = Units completed and transferred out + (Ending work-in-process units × % complete)</li>
+<li>Full worked numeric example: equivalent units calculation and a complete cost of production report reconciling total costs to account for</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through a full CPA exam-style MCQ computing equivalent units under the weighted-average method</li>
+<li>Wrong-answer elimination: candidates often forget to apply different percentage-of-completion rates to materials versus conversion costs</li>
+<li>Exam tip: materials are often added at the start of the process (100% complete even in ending WIP), while conversion costs accrue evenly throughout</li>
+<li>Practice recognizing which costing system applies based on scenario descriptions (custom vs. continuous production)</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>Job order and process costing are two ends of a spectrum for assigning the same three cost elements — the choice depends on how homogeneous the product is</li>
+<li>Predetermined overhead rates let companies apply overhead consistently throughout the year without waiting for actual year-end figures</li>
+<li>Equivalent units are the mechanism that lets process costing &quot;count&quot; partially completed work fairly</li>
+<li>Preview: Episode 7 covers standard costing and variance analysis — how companies measure the gap between what costs <em>should</em> have been and what they actually were (Gleim SU 2.3)</li>
+<li>Gleim MCQ call-to-action: Study Unit 2.2 MCQs focusing on costing system selection, predetermined overhead rate application, and equivalent units computation</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>Job Order Costing</strong> — A costing system that accumulates costs by individual job or batch, used for distinct, customized, or low-volume production</li>
+<li><strong>Process Costing</strong> — A costing system that accumulates costs by department or process and averages them across all units produced, used for homogeneous, continuous-flow production</li>
+<li><strong>Job Cost Sheet</strong> — The subsidiary record used in job order costing to accumulate direct materials, direct labor, and applied overhead for a specific job</li>
+<li><strong>Predetermined Overhead Rate</strong> — A rate calculated before the period begins, equal to estimated total manufacturing overhead divided by an estimated allocation base, used to apply overhead to jobs throughout the year</li>
+<li><strong>Applied Overhead</strong> — Manufacturing overhead assigned to production using the predetermined overhead rate multiplied by actual activity</li>
+<li><strong>Equivalent Units of Production (EUP)</strong> — A measure that restates partially completed units in terms of fully completed unit equivalents, based on percentage of completion</li>
+<li><strong>Weighted-Average Method</strong> — An EUP calculation method that combines beginning work-in-process costs with current period costs, without separating them by when they were incurred</li>
+<li><strong>Cost of Production Report</strong> — The subsidiary record in process costing showing physical units, equivalent units, costs to account for, and cost per equivalent unit, reconciled to costs transferred out and ending work-in-process</li>
+<li><strong>Conversion Costs</strong> — Direct labor plus manufacturing overhead combined; often tracked as a single cost category in process costing because both accrue similarly throughout production</li>
+<li><strong>Work-in-Process (WIP)</strong> — Inventory of partially completed units, tracked at the beginning and end of each period in a process costing system</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands the three manufacturing cost elements: direct materials, direct labor, manufacturing overhead</li>
+<li>Can compute contribution margin and break-even from Episode 5</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can identify whether job order costing or process costing applies to a given production scenario</li>
+<li>Can calculate a predetermined overhead rate and apply it to a specific job</li>
+<li>Can calculate equivalent units of production under the weighted-average method</li>
+<li>Can prepare a basic cost of production report reconciling total costs</li>
+</ul>
+<h3>Short-Term (After Gleim SU 2.2 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on costing system selection with 75%+ accuracy</li>
+<li>Can compute predetermined overhead rates and applied overhead under time pressure</li>
+<li>Can compute equivalent units separately for materials and conversion costs</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>AICPA CPA Exam Blueprints — BAR Section</strong></p>
+<ul>
+<li>https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html</li>
+<li>Official content specification outlining what's tested on the BAR Discipline section</li>
+</ul>
+</li>
+<li><p><strong>IMA (Institute of Management Accountants) — CMA Body of Knowledge, Cost Management Section</strong></p>
+<ul>
+<li>https://www.imanet.org/cma-certification/cma-exam</li>
+<li>Cross-reference resource for job order and process costing tested similarly on the CMA exam</li>
+</ul>
+</li>
+<li><p><strong>FASB Accounting Standards Codification — Topic 330, Inventory</strong></p>
+<ul>
+<li>https://asc.fasb.org/</li>
+<li>Reference for how manufacturing costs are capitalized into inventory under GAAP</li>
+</ul>
+</li>
+<li><p><strong>AICPA — Management Accounting Resource Center</strong></p>
+<ul>
+<li>https://www.aicpa.org/resources/landing/management-accounting</li>
+<li>Practitioner-oriented resources on cost accounting systems and their business applications</li>
+</ul>
+</li>
+<li><p><strong>Gleim CPA Review — BAR Study Unit 2</strong></p>
+<ul>
+<li>https://www.gleim.com/cpa-review/</li>
+<li>Primary MCQ bank for this episode's content — Study Unit 2.2</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you identify whether a business would use job order costing or process costing based on its production process?</li>
+<li>How is a predetermined overhead rate calculated, and why is it calculated in advance rather than using actual costs?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given estimated overhead and an allocation base, can you compute a predetermined overhead rate and apply it to a specific job?</li>
+<li>Given beginning WIP, units started, units completed, and ending WIP with percentage-of-completion data, can you compute equivalent units under the weighted-average method?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you apply different percentage-of-completion assumptions to materials versus conversion costs?</li>
+<li>Can you reconcile a cost of production report so that costs transferred out plus ending WIP costs equal total costs to account for?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 2.2</h2>
+<ol>
+<li><strong>Costing system selection</strong> — Job order vs. process costing based on scenario</li>
+<li><strong>Predetermined overhead rate</strong> — Calculation and application to a job</li>
+<li><strong>Equivalent units of production</strong> — Weighted-average method computation</li>
+<li><strong>Cost of production report</strong> — Reconciling costs to account for with costs transferred out and ending WIP</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

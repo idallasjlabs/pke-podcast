@@ -1,0 +1,74 @@
+{
+  "episode_number": 3,
+  "title": "Crystal Systems, Miller Indices, and Indexing Powder Patterns",
+  "chapter": "3-4, 10",
+  "hw_questions": ["HW6 Q1", "Study Problem ii", "Study Problem iii"],
+  "runtime_estimate_min": 48,
+  "key_terms": [
+    "crystal system",
+    "Bravais lattice",
+    "Miller indices",
+    "cP (simple cubic)",
+    "cI (body-centered cubic)",
+    "cF (face-centered cubic)",
+    "N value",
+    "systematic absence",
+    "powder diffraction indexing",
+    "Nelson-Riley extrapolation",
+    "lattice parameter",
+    "d-spacing"
+  ],
+  "created": "2026-03-26",
+  "channel": "oke2",
+  "feed": "mems-1053-xrd-exam",
+  "series": "X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide",
+  "host_persona": "PROFESSOR_T",
+  "format": "solo",
+  "bloom_levels": ["Remember", "Understand", "Apply", "Analyze"],
+  "prerequisites": [
+    "Bragg's Law derivation and application (Episode 2)",
+    "d-spacing formula for cubic crystals (Episode 2)",
+    "Basic crystallography: unit cells, lattice parameters",
+    "Trigonometry: sine, cosine, tangent, inverse functions"
+  ],
+  "cold_open_hook": "Why N=7 is impossible — try every combination of h, k, l and you will never get h-squared plus k-squared plus l-squared equal to seven",
+  "exam_connection": {
+    "course": "MEMS 1053",
+    "hw_assignments": ["HW6", "Study Problems"],
+    "question_breakdown": {
+      "HW6_Q1": {
+        "topic": "Index 7-peak powder pattern with Cu K-alpha, identify cI Bravais lattice, calculate lattice parameter a"
+      },
+      "Study_Problem_ii": {
+        "topic": "Verify crystal is cubic from 3 given 2-theta values, find a"
+      },
+      "Study_Problem_iii": {
+        "topic": "Cubic crystal a=0.408 nm, find hkl for largest 2-theta with Cu and Mo radiation"
+      }
+    }
+  },
+  "further_reading": [
+    {
+      "title": "Elements of X-Ray Diffraction",
+      "authors": "Cullity & Stock",
+      "chapter": "3, 4, 10",
+      "verified": true
+    },
+    {
+      "title": "Structure of Materials — An Introduction to Crystallography, Diffraction, and Symmetry",
+      "authors": "De Graef & McHenry",
+      "chapter": "11, 12",
+      "verified": true
+    }
+  ],
+  "files": [
+    "curriculum.md",
+    "script.md",
+    "transcript.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "equations.md",
+    "glossary.json",
+    "metadata.json"
+  ]
+}

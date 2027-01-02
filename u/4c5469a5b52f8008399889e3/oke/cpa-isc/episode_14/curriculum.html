@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Access Controls and Identity Management — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_13/show_notes.html">← Ep. 13</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_15/show_notes.html">Ep. 15 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — Information Systems and Controls&quot;
+episode: 14
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;ISC Episode 13: Information Security Fundamentals (Gleim SU 4.1)&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;4.2&quot;
+coverage_type: overview
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 14 Curriculum: Access Controls and Identity Management</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 14: Access Controls and Identity Management&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> ISC Security, Confidentiality &amp; Privacy (Series 4 of 6, Episode 14 of 24 overall)
+<strong>Target Audience:</strong> CPA candidate actively studying with Gleim CPA Review
+<strong>Gleim Study Unit:</strong> 4.2 — Access Controls and Identity Management
+<strong>Exam Section:</strong> Information Systems and Controls (ISC), a CPA Evolution Discipline section</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 13: CIA triad, threat/vulnerability/risk vocabulary, threat actors and attack vectors</li>
+<li>Familiarity with segregation of duties concepts from Episode 11 (Gleim SU 3.3) is helpful but not required</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Distinguish authentication from authorization</li>
+<li><strong>LO2:</strong> Explain multi-factor authentication (MFA) and its role in reducing credential-based attacks</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO3:</strong> Apply the principle of least privilege to access provisioning</li>
+<li><strong>LO4:</strong> Explain single sign-on (SSO) and federated identity management concepts</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li>Given a login scenario, identify which step is authentication and which is authorization</li>
+<li>Given an access request scenario, evaluate whether the principle of least privilege was properly applied</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li>Compare the three MFA factor categories (something you know, something you have, something you are) and analyze why combining factors reduces credential-based attack success</li>
+<li>Analyze how SSO and federated identity management change the risk profile of a single compromised credential</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li>Assess whether a described access-provisioning process meets least-privilege and segregation-of-duties expectations</li>
+<li>Evaluate whether a described authentication scheme actually qualifies as MFA versus merely two-step verification of the same factor</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Password That Wasn't Enough&quot;</p>
+<ul>
+<li>Callback to Episode 13's CIA triad and threat actor discussion — credential theft is the single most common way threats meet vulnerabilities</li>
+<li>Cold open: a compromised password alone let an attacker into a payroll system, no additional friction required</li>
+<li>Frame the question: how do organizations make sure that &quot;who you say you are&quot; and &quot;what you're allowed to do&quot; are both verified — and verified well?</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>Authentication vs. Authorization</strong></p>
+<ul>
+<li>Authentication: proving identity — &quot;who are you?&quot; (passwords, biometrics, tokens)</li>
+<li>Authorization: determining permitted actions once identity is confirmed — &quot;what are you allowed to do?&quot;</li>
+<li>Common exam trap: treating authentication and authorization as interchangeable</li>
+<li>Introduce the three authentication factor categories: knowledge (something you know), possession (something you have), inherence (something you are)</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>MFA, Least Privilege, and Identity Management at Scale</strong></p>
+<ul>
+<li>Multi-factor authentication (MFA): requiring two or more independent factor categories; why a password + a second password isn't MFA (same factor category twice)</li>
+<li>Why MFA meaningfully reduces credential-based attacks (phishing, credential stuffing, brute force) — even a stolen password is insufficient alone</li>
+<li>Principle of least privilege: users/systems granted only the minimum access needed to perform their function</li>
+<li>Least privilege in provisioning: role-based access control (RBAC), periodic access reviews/recertification, prompt deprovisioning on role change or termination</li>
+<li>Toxic combinations and tie-back to segregation of duties (callback to Episode 11)</li>
+<li>Single sign-on (SSO): one authentication event grants access to multiple systems/applications</li>
+<li>Federated identity management: trust relationship between organizations/identity providers allowing credentials from one domain to authenticate across domains (e.g., SAML, OAuth/OpenID Connect concepts at a conceptual level)</li>
+<li>Trade-off the exam tests: SSO/federation improves user experience and centralizes control, but a single compromised credential now has broader blast radius — which is exactly why MFA is paired with SSO in practice</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through an MCQ distinguishing authentication from authorization with wrong-answer elimination</li>
+<li>Walk through a scenario MCQ testing whether a described two-step login truly qualifies as MFA</li>
+<li>Exam tip: &quot;something you know + something you know&quot; is not MFA; look for a genuine mix of factor categories</li>
+<li>Common wrong-answer trap: assuming SSO reduces overall risk with no caveats — the exam wants you to recognize the concentrated-risk trade-off</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>Authentication answers &quot;who are you&quot;; authorization answers &quot;what can you do&quot; — never conflate the two</li>
+<li>MFA requires genuinely independent factor categories, not just an extra step of the same type</li>
+<li>Least privilege means minimum necessary access, enforced through RBAC and regular recertification</li>
+<li>SSO and federated identity improve usability and central control but concentrate risk in a single credential — MFA is the standard mitigation</li>
+<li>Preview: Episode 15 covers encryption and data protection — symmetric vs. asymmetric encryption, PKI, and data loss prevention (Gleim SU 4.3)</li>
+<li>Gleim MCQ call-to-action: Study Unit 4.2 MCQs focusing on authentication vs. authorization, genuine MFA identification, and least-privilege scenario analysis</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>Authentication</strong> — The process of verifying that a user, system, or entity is who it claims to be</li>
+<li><strong>Authorization</strong> — The process of determining and enforcing what an authenticated identity is permitted to do</li>
+<li><strong>Multi-Factor Authentication (MFA)</strong> — Authentication requiring two or more independent factor categories (knowledge, possession, inherence) to verify identity</li>
+<li><strong>Knowledge Factor</strong> — &quot;Something you know&quot; — passwords, PINs, security questions</li>
+<li><strong>Possession Factor</strong> — &quot;Something you have&quot; — hardware tokens, smartphone authenticator apps, smart cards</li>
+<li><strong>Inherence Factor</strong> — &quot;Something you are&quot; — biometrics such as fingerprints, facial recognition, iris scans</li>
+<li><strong>Principle of Least Privilege</strong> — Users and systems should be granted only the minimum access necessary to perform their assigned function</li>
+<li><strong>Role-Based Access Control (RBAC)</strong> — Access rights assigned based on a user's role within the organization rather than granted individually</li>
+<li><strong>Single Sign-On (SSO)</strong> — An authentication scheme allowing a user to log in once and gain access to multiple independent systems or applications without re-authenticating</li>
+<li><strong>Federated Identity Management</strong> — An arrangement allowing identity credentials issued by one organization or identity provider to be trusted and used to authenticate across affiliated systems or organizations</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands the CIA triad and basic threat/vulnerability/risk vocabulary from Episode 13</li>
+<li>Has everyday familiarity with logging into systems but no formal access-control vocabulary</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can clearly distinguish authentication from authorization</li>
+<li>Can identify genuine MFA versus a false two-step-same-factor scheme</li>
+<li>Can apply least privilege reasoning to an access-provisioning scenario</li>
+<li>Can explain SSO and federated identity, including their risk trade-offs</li>
+</ul>
+<h3>Short-Term (After Gleim SU 4.2 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on authentication vs. authorization with 75%+ accuracy</li>
+<li>Can correctly identify MFA factor categories in a scenario</li>
+<li>Can evaluate whether a provisioning process satisfies least privilege</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>NIST Special Publication 800-63B: Digital Identity Guidelines — Authentication and Lifecycle Management</strong></p>
+<ul>
+<li>https://pages.nist.gov/800-63-3/sp800-63b.html</li>
+<li>Authoritative source on authentication factors and MFA requirements</li>
+</ul>
+</li>
+<li><p><strong>NIST Special Publication 800-53: Security and Privacy Controls (Access Control family)</strong></p>
+<ul>
+<li>https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final</li>
+<li>Federal control catalog defining least privilege and access control requirements</li>
+</ul>
+</li>
+<li><p><strong>CISA Multi-Factor Authentication Guidance</strong></p>
+<ul>
+<li>https://www.cisa.gov/MFA</li>
+<li>Practical guidance on MFA implementation and why it defeats common credential attacks</li>
+</ul>
+</li>
+<li><p><strong>AICPA CPA Exam Blueprints — ISC Section</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-isc-discipline</li>
+<li>Official content specification outlining what's tested on the ISC discipline section</li>
+</ul>
+</li>
+<li><p><strong>NIST Special Publication 800-63C: Digital Identity Guidelines — Federation and Assertions</strong></p>
+<ul>
+<li>https://pages.nist.gov/800-63-3/sp800-63c.html</li>
+<li>Reference for federated identity and single sign-on concepts</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you state, in one sentence each, the difference between authentication and authorization?</li>
+<li>What are the three MFA factor categories?</li>
+<li>What does the principle of least privilege require?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a login scenario requiring a password and a security question, does this qualify as MFA? Why or why not?</li>
+<li>Given an employee who changed roles but retained old access, what least-privilege failure occurred?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you eliminate wrong answers that confuse authentication with authorization?</li>
+<li>Can you correctly assess whether a described identity scheme is true MFA, SSO, or federated identity?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 4.2</h2>
+<ol>
+<li><strong>Authentication vs. authorization</strong> — Correctly labeling each step of an access scenario</li>
+<li><strong>Genuine MFA identification</strong> — Distinguishing real multi-factor schemes from same-factor two-step schemes</li>
+<li><strong>Least privilege application</strong> — Evaluating whether access provisioning/deprovisioning meets least-privilege standards</li>
+<li><strong>SSO and federated identity</strong> — Recognizing benefits and risk trade-offs of centralized authentication</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

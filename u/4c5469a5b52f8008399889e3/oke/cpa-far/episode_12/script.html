@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 12/24: [Gleim 3.4] Stockholders' Equity and Earnings Per Share — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_11/script.html">← Ep. 11</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_13/script.html">Ep. 13 →</a></nav>
+<h1>Episode 12: Stockholders' Equity and Earnings Per Share</h1>
+<p>[HOST]: Welcome back to CPA FAR Prep. I'm your host, and with me as always is Professor Matilda Reyes, CPA and former Big Four audit manager. Matilda, this is a big one — we're closing out Series 3, Liabilities and Equity, today.</p>
+<p>[EXPERT]: That's right! [laughs] We started this series with current liabilities and contingencies, moved through bonds, then leases, and today we finish with stockholders' equity and earnings per share. And I have to warn our listeners right up front — diluted EPS is consistently one of the most-missed calculations on the entire FAR section.</p>
+<p>[HOST]: That's a strong claim. What makes it so hard?</p>
+<p>[EXPERT]: It's not that any single piece is conceptually difficult — it's that you have to combine TWO completely different mechanisms into one final number. Stock options use something called the treasury stock method. Convertible bonds use something called the if-converted method. And on top of that, you have to figure out which securities even belong in the calculation, because some of them can actually be excluded.</p>
+<p>[HOST]: Excluded? Why would you exclude a security from the EPS calculation?</p>
+<p>[EXPERT]: Because of something called antidilution — we'll get there, I promise. But let's build up to it properly. First, let's cover the equity side of the balance sheet, because EPS is calculated FROM figures on that statement.</p>
+<p>[HOST]: Sounds good. Let's start with basics — issuing stock.</p>
+<p>[EXPERT]: When a company issues common or preferred stock, the cash or other consideration received gets split between two accounts: the par value goes into the common stock — or preferred stock — account, and anything above par value goes into additional paid-in capital. Straightforward enough. Now here's one that trips people up: treasury stock.</p>
+<p>[HOST]: Treasury stock — that's when a company buys back its own shares, right?</p>
+<p>[EXPERT]: Exactly. And here's the key exam point: treasury stock is recorded at COST under the predominant method — the cost method — and it's a CONTRA-EQUITY account. That means it REDUCES total stockholders' equity. It is absolutely NOT an asset, even though the company is technically &quot;buying&quot; something. Candidates sometimes want to treat it like an investment asset, and that's wrong — it just shrinks equity.</p>
+<p>[HOST]: Got it — a subtraction within equity, not an asset on the other side of the balance sheet. What about dividends?</p>
+<p>[EXPERT]: Cash dividends reduce retained earnings at the point of DECLARATION, not payment. Stock dividends are different — they reclassify an amount from retained earnings into common stock and additional paid-in capital, but total stockholders' equity doesn't change at all; you're just moving dollars between equity sub-accounts.</p>
+<p>[HOST]: Now, preferred stock — I know there are some important distinctions there for the exam.</p>
+<p>[EXPERT]: Two big ones. First: cumulative versus noncumulative. With CUMULATIVE preferred stock, if the company skips a dividend in a given year, that unpaid amount doesn't disappear — it accumulates as &quot;dividends in arrears,&quot; and the company must pay ALL of it before paying anything to common shareholders in a future year. With NONCUMULATIVE preferred stock, a skipped dividend is just gone — forfeited permanently, no catch-up required.</p>
+<p>[HOST]: So cumulative preferred stock is much more protective of the shareholder.</p>
+<p>[EXPERT]: Exactly. Second distinction: participating versus nonparticipating. Nonparticipating preferred stock is capped — it only ever gets its stated dividend rate, nothing more. Participating preferred stock can share in ADDITIONAL distributions beyond its stated rate, under conditions specified in the stock agreement — essentially getting a piece of the upside alongside common shareholders.</p>
+<p>[HOST]: Okay, now let's get into EPS. What's the basic formula?</p>
+<p>[EXPERT]: Basic EPS equals net income, minus preferred dividends, divided by weighted-average common shares outstanding. And here's the nuance that ties directly back to what we just covered: for CUMULATIVE preferred stock, you subtract the CURRENT YEAR'S preferred dividend whether or not it was actually declared — because it's owed regardless. For NONCUMULATIVE preferred stock, you only subtract it if it was ACTUALLY declared during the year.</p>
+<p>[HOST]: That's a subtle but important distinction — cumulative always reduces the numerator for the current year; noncumulative only if declared.</p>
+<p>[EXPERT]: Exactly, and that's a favorite exam trap — testing whether you know cumulative dividends reduce EPS even when the company skipped paying them.</p>
+<p>[HOST]: Okay, let's build toward diluted EPS. Start with the treasury stock method for options.</p>
+<p>[EXPERT]: Here's the logic. The treasury stock method assumes that at the beginning of the period — or the issuance date, if later — all in-the-money options are exercised. The company receives cash proceeds equal to the number of options times the exercise price. Then, we assume the company uses those proceeds to hypothetically buy back its OWN shares, at the AVERAGE market price for the period. The number of shares repurchased will be LESS than the number of options exercised — as long as the exercise price is below the average market price — and that NET difference, the incremental shares, gets added to the diluted EPS denominator.</p>
+<p>[HOST]: So the numerator doesn't change at all for options — it's purely a denominator effect?</p>
+<p>[EXPERT]: Exactly right, for stock options there's no earnings adjustment — just additional shares in the denominator. Now, convertible securities work differently. The if-converted method assumes the convertible bond, or convertible preferred stock, converts into common shares at the beginning of the period. You add the &quot;as-if-converted&quot; shares to the denominator, AND you adjust the numerator — for convertible bonds, you add BACK the after-tax interest expense the company would have paid on the bonds, since if they'd converted, that interest never would have been incurred. For convertible preferred stock, you'd eliminate the preferred dividend from the numerator instead.</p>
+<p>[HOST]: So convertibles touch BOTH the numerator and the denominator, but options only touch the denominator?</p>
+<p>[EXPERT]: That's the key structural difference between the two methods, yes.</p>
+<p>[HOST]: You mentioned antidilution earlier. When does a security get excluded?</p>
+<p>[EXPERT]: The rule is simple in concept: a potential common share is only included in diluted EPS if including it makes EPS GO DOWN — that's dilutive, by definition, it dilutes existing shareholders' claim on earnings. If including a security would make EPS go UP, that security is antidilutive, and GAAP requires you to EXCLUDE it entirely from the calculation. You never round toward a worse-for-the-company number; the rule protects against inflating the apparent dilution.</p>
+<p>[HOST]: Let's put real numbers to all of this. Can we build a full example?</p>
+<p>[EXPERT]: Let's do it — this is the centerpiece of today's episode. Here are our facts: net income of $500,000. Noncumulative preferred stock with $40,000 of dividends actually declared during the year. Weighted-average common shares outstanding of 200,000. Then we have two potentially dilutive securities: 20,000 stock options with a $25 exercise price, and the average market price for the year was $40. And $1,000,000 of 6% convertible bonds, convertible into 40,000 common shares, with a 25% tax rate.</p>
+<p>[HOST]: Okay, let's start with basic EPS.</p>
+<p>[EXPERT]: Basic EPS: net income $500,000, minus preferred dividends $40,000, equals $460,000. Divide by 200,000 weighted-average shares. $460,000 divided by 200,000 equals $2.30 basic EPS.</p>
+<p>[HOST]: Got it — $2.30 basic. Now the options, using the treasury stock method?</p>
+<p>[EXPERT]: Step one: proceeds from assumed exercise. 20,000 options times the $25 exercise price equals $500,000 in assumed proceeds. Step two: use those proceeds to hypothetically repurchase shares at the average market price of $40. $500,000 divided by $40 equals 12,500 shares repurchased. Step three: the incremental shares are the difference — 20,000 options exercised, minus 12,500 shares repurchased, equals 7,500 incremental shares added to the denominator.</p>
+<p>[HOST]: And since the exercise price, $25, is below the average market price, $40, that confirms the options are &quot;in the money&quot; and dilutive?</p>
+<p>[EXPERT]: Exactly — that's the qualifying condition for the treasury stock method to even apply. If the exercise price were ABOVE the average market price, exercising would be irrational, and those options would simply be excluded as antidilutive from the start.</p>
+<p>[HOST]: Now the convertible bonds, using the if-converted method?</p>
+<p>[EXPERT]: Step one: the numerator adjustment. The bonds have a $1,000,000 face value at a 6% coupon rate, so annual interest expense is $60,000. If the bonds converted, that $60,000 of interest would disappear — but we have to add it back NET OF TAX, since the company would also lose the tax deduction on that interest. After-tax interest addback: $60,000 times, one minus the 25% tax rate — so $60,000 times 0.75 — equals $45,000. Step two: the denominator adjustment is simply the 40,000 shares the bonds convert into, added directly, no proceeds calculation needed like with options.</p>
+<p>[HOST]: So now we combine everything into the diluted EPS numerator and denominator?</p>
+<p>[EXPERT]: Let's do it. Diluted numerator: start with the basic EPS numerator, $460,000, and add the after-tax interest addback of $45,000. $460,000 plus $45,000 equals $505,000. Diluted denominator: start with 200,000 weighted-average shares, add the 7,500 incremental option shares, add the 40,000 as-if-converted bond shares. $200,000 — sorry, 200,000 shares, plus 7,500, plus 40,000, equals 247,500 total diluted shares.</p>
+<p>[HOST]: And diluted EPS is the diluted numerator over the diluted denominator?</p>
+<p>[EXPERT]: $505,000 divided by 247,500 equals $2.04 diluted EPS, rounding to the nearest cent.</p>
+<p>[HOST]: So we went from $2.30 basic EPS down to $2.04 diluted EPS. That confirms both securities were dilutive, right? Since EPS dropped?</p>
+<p>[EXPERT]: Exactly — and that's a great final sanity check. If you ever compute a &quot;diluted&quot; EPS that's HIGHER than basic EPS, stop immediately — you've made an error somewhere, likely by including an antidilutive security that should have been excluded, or a math mistake in the addback. Diluted EPS should never exceed basic EPS by definition.</p>
+<p>[HOST]: That's a great rule of thumb to catch mistakes. Let's do a quick MCQ to reinforce the concepts before we wrap up.</p>
+<p>[EXPERT]: Let's do it.</p>
+<p>[HOST]: &quot;Iris Corp has cumulative preferred stock outstanding, with an annual dividend requirement of $50,000. During the current year, Iris declared no dividends of any kind. Net income for the year was $300,000, and weighted-average common shares outstanding were 100,000. What is basic EPS?</p>
+<p>A) $3.00, because no dividends were declared, so nothing is subtracted from net income.
+B) $2.50, because the $50,000 cumulative preferred dividend requirement is subtracted regardless of declaration.
+C) $3.50, because the preferred dividend should be added back to net income.
+D) Cannot be calculated because no dividends were declared.&quot;</p>
+<p>[EXPERT]: Let's eliminate. Option A assumes that since nothing was declared, nothing gets subtracted — but that's the noncumulative rule, not cumulative. This preferred stock is explicitly cumulative, so eliminate A. Option C says add the dividend back to net income — that's backwards; you always subtract preferred dividends when computing EPS for common shareholders, never add them. Eliminate C. Option D says it can't be calculated — that's simply false, EPS is calculable regardless of whether dividends were declared, especially for cumulative stock where the amount is fixed and known. Eliminate D.</p>
+<p>[HOST]: So that leaves B — $2.50, because the cumulative dividend requirement is subtracted regardless of whether it was actually declared.</p>
+<p>[EXPERT]: Exactly right. Let's verify the math: $300,000 net income, minus $50,000 cumulative preferred dividend requirement, equals $250,000. Divide by 100,000 weighted-average shares: $250,000 divided by 100,000 equals $2.50. That confirms B.</p>
+<p>[HOST]: Great, that locks in the cumulative-dividend rule with real numbers. Let's wrap up the episode, and honestly, the whole series. What are the big takeaways?</p>
+<p>[EXPERT]: Four things. First: treasury stock is a contra-equity account recorded at cost — it reduces total equity and is never an asset. Second: cumulative preferred dividends reduce the basic EPS numerator for the current year whether declared or not; noncumulative dividends only reduce it if actually declared. Third: the treasury stock method handles options and warrants by adding incremental shares to the denominator only, based on assumed proceeds and average market price; the if-converted method handles convertibles by adjusting BOTH the numerator, through an after-tax interest or dividend addback, AND the denominator. And fourth: only include a security in diluted EPS if it's actually dilutive — if it would increase EPS, it's antidilutive and gets excluded.</p>
+<p>[HOST]: Great summary, and what a series — current liabilities through equity and EPS. What's coming up next?</p>
+<p>[EXPERT]: We're moving into Series 4, and Episode 13 kicks it off with Revenue Recognition — the five-step model under ASC 606. That's Gleim Study Unit 4.1. It's one of the most heavily tested topics in all of FAR, covering how companies identify performance obligations, allocate transaction price, and recognize revenue as those obligations are satisfied. If you thought EPS was calculation-heavy, revenue recognition brings its own set of judgment calls and multi-step problems.</p>
+<p>[HOST]: Sounds like another episode to bring a pencil for. What's the homework to close out Series 3?</p>
+<p>[EXPERT]: Open Gleim Study Unit 3.4 and work through the MCQs with four themes in mind: preferred stock features, especially cumulative versus noncumulative; the basic EPS formula and how the preferred dividend adjustment works; the treasury stock method for options; and the if-converted method plus the antidilution test for convertible securities. Practice building at least two or three full diluted EPS calculations by hand — that repetition is what makes the mechanics stick.</p>
+<p>[HOST]: Perfect. Listeners, the show notes have links to ASC 505 on equity and ASC 260 on earnings per share, and the cheat sheet has the complete worked diluted EPS example we built today, laid out table by table. Until next time — remember, diluted EPS should never be higher than basic EPS. See you in Episode 13, as we start Series 4 with revenue recognition!</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

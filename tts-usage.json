@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2026-12-31T12:25:04-0500",
+    "output": "Podcast/mastery/audio/episode_00.mp3",
+    "characters": 5383
+  },
+  {
+    "date": "2026-12-31T12:32:15-0500",
+    "output": "Podcast/mastery/audio/episode_01.mp3",
+    "characters": 18025
+  },
+  {
+    "date": "2026-12-31T12:40:01-0500",
+    "output": "Podcast/mastery/audio/episode_02.mp3",
+    "characters": 17906
+  },
+  {
+    "date": "2026-12-31T12:47:03-0500",
+    "output": "Podcast/mastery/audio/episode_03.mp3",
+    "characters": 17204
+  },
+  {
+    "date": "2026-12-31T13:14:03-0500",
+    "output": "Podcast/mastery/audio/episode_04.mp3",
+    "characters": 18929
+  },
+  {
+    "date": "2026-12-31T13:34:49-0500",
+    "output": "Podcast/mastery/audio/episode_05.mp3",
+    "characters": 18093
+  },
+  {
+    "date": "2026-12-31T13:41:19-0500",
+    "output": "Podcast/mastery/audio/episode_06.mp3",
+    "characters": 18955
+  },
+  {
+    "date": "2026-12-31T13:55:55-0500",
+    "output": "Podcast/mastery/audio/episode_07.mp3",
+    "characters": 19160
+  }
+]

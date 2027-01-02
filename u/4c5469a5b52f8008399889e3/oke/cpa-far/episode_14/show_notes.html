@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Income Taxes: Deferred Tax Assets and Liabilities</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_13/show_notes.html">← Ep. 13</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_15/show_notes.html">Ep. 15 →</a></nav>
+<h1>Episode 14 Show Notes: Income Taxes — Deferred Tax Assets and Liabilities (ASC 740)</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes walks through Accounting Standards Codification (ASC) 740, &quot;Income Taxes&quot; — the standard governing why book income and taxable income diverge, and how that divergence is accounted for. We distinguish permanent from temporary differences, work a full numeric example computing taxable income, current tax expense, deferred tax assets and liabilities, and reconcile the effective tax rate to the statutory rate. We close with the valuation allowance test and an MCQ on measuring deferred taxes at the correct enacted rate.</p>
+<p><strong>Gleim Study Unit:</strong> 4.2 — Income Taxes
+<strong>Exam Section:</strong> Financial Accounting and Reporting (FAR)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Permanent differences never create deferred tax accounts</strong> — they only affect the relationship between the effective tax rate and the statutory rate</li>
+<li><strong>Temporary differences create deferred tax assets (DTA) or liabilities (DTL)</strong> — DTL when a difference causes MORE future taxable income; DTA when it causes LESS future taxable income</li>
+<li><strong>Deferred taxes are measured at the enacted future tax rate</strong> — not necessarily the current year's rate — expected to apply when the temporary difference reverses</li>
+<li><strong>A valuation allowance is required when realization of a DTA is not &quot;more likely than not&quot;</strong> (probability greater than 50%) — evaluated using four sources of evidence</li>
+<li><strong>The effective tax rate reconciles to the statutory rate through permanent differences only</strong> — temporary differences do not move the effective rate</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Permanent vs. Temporary Differences</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Permanent Differences</th>
+  <th>Temporary Differences</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Reverses over time?</strong></td>
+  <td>No — never reverses</td>
+  <td>Yes — reverses in future periods</td>
+</tr>
+<tr>
+  <td><strong>Creates deferred tax account?</strong></td>
+  <td>No</td>
+  <td>Yes (DTA or DTL)</td>
+</tr>
+<tr>
+  <td><strong>Affects effective tax rate?</strong></td>
+  <td>Yes</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td><strong>Examples</strong></td>
+  <td>Municipal bond interest, key-person life insurance proceeds, fines/penalties, 50% meals &amp; entertainment disallowance</td>
+  <td>Depreciation timing (book vs. tax), warranty accruals, unearned revenue</td>
+</tr>
+</tbody>
+</table>
+<h3>Deferred Tax Liability vs. Deferred Tax Asset</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Deferred Tax Liability (DTL)</th>
+  <th>Deferred Tax Asset (DTA)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Arises when</strong></td>
+  <td>Temporary difference causes MORE taxable income in the future</td>
+  <td>Temporary difference causes LESS taxable income in the future</td>
+</tr>
+<tr>
+  <td><strong>Example</strong></td>
+  <td>Excess tax depreciation now (accelerated methods)</td>
+  <td>Warranty expense accrued for books, not yet tax-deductible</td>
+</tr>
+<tr>
+  <td><strong>Measurement</strong></td>
+  <td>Future taxable amount × enacted future tax rate</td>
+  <td>Future deductible amount × enacted future tax rate</td>
+</tr>
+</tbody>
+</table>
+<h2>Worked Numeric Example — Deferred Tax Computation</h2>
+<p><strong>Facts:</strong> Pretax book income $500,000. Municipal bond interest (permanent) $20,000. Excess tax depreciation over book depreciation (temporary) $80,000. Warranty expense accrued for books, not yet deductible (temporary) $30,000. Enacted tax rate (current and future): 25%.</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Calculation</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Taxable income</td>
+  <td>$500,000 − $20,000 (permanent) − $80,000 (temp., DTL) + $30,000 (temp., DTA)</td>
+  <td>$430,000</td>
+</tr>
+<tr>
+  <td>Current tax expense</td>
+  <td>$430,000 × 25%</td>
+  <td>$107,500</td>
+</tr>
+<tr>
+  <td>Deferred tax liability</td>
+  <td>$80,000 × 25%</td>
+  <td>$20,000</td>
+</tr>
+<tr>
+  <td>Deferred tax asset</td>
+  <td>$30,000 × 25%</td>
+  <td>$7,500</td>
+</tr>
+<tr>
+  <td>Net deferred tax expense</td>
+  <td>$20,000 − $7,500</td>
+  <td>$12,500</td>
+</tr>
+<tr>
+  <td><strong>Total income tax expense</strong></td>
+  <td>$107,500 + $12,500</td>
+  <td><strong>$120,000</strong></td>
+</tr>
+<tr>
+  <td>Effective tax rate</td>
+  <td>$120,000 / $500,000</td>
+  <td><strong>24.0%</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reconciliation check:</strong> Statutory tax expense ($500,000 × 25%) = $125,000. Less permanent difference effect ($20,000 × 25%) = $5,000. $125,000 − $5,000 = $120,000, which matches computed total tax expense exactly.</p>
+<h2>Exam Tips</h2>
+<ul>
+<li>Always check whether a problem gives a future <em>enacted</em> tax rate different from the current rate — deferred taxes use the future enacted rate, not the current one</li>
+<li>No deferred tax liability or asset is ever created by a permanent difference — if you find yourself computing a deferred balance from a permanent item, stop and recheck your classification</li>
+<li>Deferred tax liabilities/assets are recognized in the period the temporary difference arises — not deferred until the reversal occurs</li>
+<li>Cumulative losses in recent years are strong negative evidence against DTA realizability — a red flag for valuation allowance questions</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 4.2)</h2>
+<ol>
+<li>Classifying a book-tax difference as permanent or temporary</li>
+<li>Computing deferred tax assets/liabilities using the correct enacted tax rate</li>
+<li>Determining whether a valuation allowance is required and its amount</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://asc.fasb.org/740/">FASB ASC 740: Income Taxes</a></li>
+<li><a href="https://www.fasb.org/topics/income-taxes">FASB Topic: Income Taxes</a></li>
+<li><a href="https://www.irs.gov/publications/p542">IRS Publication 542: Corporations</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — FAR</a></li>
+<li><a href="https://www.sec.gov/interps/account/sabcodet6.htm">SEC Staff Accounting Bulletin Topic 6.I</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 15:</strong> Pension Accounting Under ASC 715 — defined benefit vs. defined contribution plans and net periodic pension cost (Gleim SU 4.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_14/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_14/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_14/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

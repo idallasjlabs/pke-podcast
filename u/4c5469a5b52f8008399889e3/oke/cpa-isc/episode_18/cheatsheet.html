@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOC 2 Engagements: Trust Services Criteria — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_17/show_notes.html">← Ep. 17</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_19/show_notes.html">Ep. 19 →</a></nav>
+<h1>Episode 18 Cheat Sheet: SOC 2 Engagements — Trust Services Criteria</h1>
+<h2>The Five Trust Services Criteria — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Criterion</th>
+  <th>Focus</th>
+  <th>Mandatory?</th>
+  <th>Memory Cue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Security</td>
+  <td>Protection against unauthorized access</td>
+  <td><strong>Yes — always</strong></td>
+  <td>The &quot;common criteria&quot;</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Availability</td>
+  <td>System operational/usable as agreed</td>
+  <td>Optional</td>
+  <td>Uptime</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Processing Integrity</td>
+  <td>Complete, valid, accurate, timely, authorized</td>
+  <td>Optional</td>
+  <td>&quot;CVATA&quot;</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Confidentiality</td>
+  <td>Protects designated confidential info</td>
+  <td>Optional</td>
+  <td>Trade secrets, biz data</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Privacy</td>
+  <td>Personal info per privacy commitments</td>
+  <td>Optional</td>
+  <td>GDPR/CCPA territory</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick — &quot;SAP-CP&quot;:</strong> <strong>S</strong>ecurity (mandatory) - <strong>A</strong>vailability - <strong>P</strong>rocessing Integrity - <strong>C</strong>onfidentiality - <strong>P</strong>rivacy. Security always shows up; the rest are a-la-carte.</p>
+</blockquote>
+<h2>SOC 1 vs. SOC 2 — Full Comparison</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>SOC 1</th>
+  <th>SOC 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Governing standard</td>
+  <td>AT-C 320 (SSAE 18)</td>
+  <td>AT-C 105 / AT-C 205 + Trust Services Criteria</td>
+</tr>
+<tr>
+  <td>Subject matter</td>
+  <td>Internal Control over Financial Reporting (ICFR)</td>
+  <td>Trust Services Criteria (security + optional others)</td>
+</tr>
+<tr>
+  <td>Mandatory element</td>
+  <td>N/A</td>
+  <td>Security</td>
+</tr>
+<tr>
+  <td>Audience</td>
+  <td>User auditors, user entities</td>
+  <td>Management, customers, risk/security/procurement teams</td>
+</tr>
+<tr>
+  <td>Trigger words</td>
+  <td>Transaction processing, general ledger, financial statement assertions</td>
+  <td>Data security, uptime, confidential/personal data</td>
+</tr>
+<tr>
+  <td>Type 1</td>
+  <td>Design, point in time</td>
+  <td>Design, point in time</td>
+</tr>
+<tr>
+  <td>Type 2</td>
+  <td>Design + operating effectiveness, period of time</td>
+  <td>Design + operating effectiveness, period of time</td>
+</tr>
+<tr>
+  <td>Distribution</td>
+  <td>Restricted-use</td>
+  <td>Restricted-use</td>
+</tr>
+</tbody>
+</table>
+<h2>SOC 2 Type 1 vs. Type 2</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Type 1</th>
+  <th>Type 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Addresses</td>
+  <td>Fair presentation + suitable design</td>
+  <td>Fair presentation + suitable design + <strong>operating effectiveness</strong></td>
+</tr>
+<tr>
+  <td>Timeframe</td>
+  <td>Point in time</td>
+  <td>Period of time (typically 6+ months)</td>
+</tr>
+</tbody>
+</table>
+<h2>Restricted-Use Audience for SOC 2</h2>
+<ul>
+<li>Management of the service organization</li>
+<li><strong>Existing</strong> user entities (current customers)</li>
+<li>Other <strong>specified parties</strong> with sufficient knowledge of the system and criteria</li>
+<li><strong>NOT</strong> the general public (that's SOC 3 — next episode)</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;SOC 2 covers financial reporting&quot;</strong> → WRONG. That's SOC 1. SOC 2 = Trust Services Criteria</li>
+<li><strong>&quot;A SOC 2 scope can exclude security&quot;</strong> → WRONG. Security is always included</li>
+<li><strong>&quot;Confidentiality and privacy are the same thing&quot;</strong> → WRONG. Confidentiality = any designated confidential info; privacy = personal information specifically</li>
+<li><strong>&quot;SOC 2 reports can be posted publicly&quot;</strong> → WRONG. Restricted-use only (unless it's SOC 3)</li>
+<li><strong>&quot;A company can only have SOC 1 or SOC 2, never both&quot;</strong> → WRONG. A service organization can commission both if it needs to address different stakeholder needs</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>SOC</td>
+  <td>Service Organization Control</td>
+</tr>
+<tr>
+  <td>TSC</td>
+  <td>Trust Services Criteria</td>
+</tr>
+<tr>
+  <td>AT-C</td>
+  <td>Attestation Standards — Clarified</td>
+</tr>
+<tr>
+  <td>ICFR</td>
+  <td>Internal Control over Financial Reporting</td>
+</tr>
+<tr>
+  <td>SaaS</td>
+  <td>Software as a Service</td>
+</tr>
+<tr>
+  <td>AICPA</td>
+  <td>American Institute of Certified Public Accountants</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 5.2 MCQ Focus Areas</h2>
+<ol>
+<li>List and apply the five Trust Services Criteria to a given scenario</li>
+<li>Discriminate SOC 1 vs. SOC 2 based on subject matter, not the vendor's industry</li>
+<li>Restricted-use distribution rules — who qualifies as a specified party</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

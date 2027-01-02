@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alternative Minimum Tax (AMT) for Individuals — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<h1>Episode 3 Cheat Sheet: Alternative Minimum Tax (AMT) for Individuals</h1>
+<h2>The AMT Computation — Five Steps</h2>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Start with regular taxable income</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Add back adjustments and preferences → AMTI (Alternative Minimum Taxable Income)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Subtract AMT exemption (phased out 25¢ per $1 of AMTI above threshold) → AMT base</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Apply 26%/28% rate structure to AMT base → Tentative Minimum Tax (TMT)</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>AMT owed = TMT − regular tax (if positive); Total liability = greater of TMT or regular tax</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;Build, Strip, Tax, Compare&quot; — Build AMTI, strip the exemption, tax the base, compare to regular tax.</p>
+</blockquote>
+<h2>Common AMT Preference and Adjustment Items</h2>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Type</th>
+  <th>Added Back?</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>State and local tax (SALT) deduction</td>
+  <td>Adjustment</td>
+  <td>Yes — always</td>
+  <td>Most commonly tested addback</td>
+</tr>
+<tr>
+  <td>Standard deduction (if not itemizing)</td>
+  <td>Adjustment</td>
+  <td>Yes</td>
+  <td>Only if taxpayer didn't itemize</td>
+</tr>
+<tr>
+  <td>Private activity bond interest</td>
+  <td>Preference</td>
+  <td>Yes</td>
+  <td>Normally tax-exempt for regular tax; exclusion-type preference</td>
+</tr>
+<tr>
+  <td>ISO bargain element (exercised &amp; held)</td>
+  <td>Preference</td>
+  <td>Yes, in exercise year</td>
+  <td>Deferral-type preference; disqualifying disposition in same year converts to ordinary income instead</td>
+</tr>
+<tr>
+  <td>Excess accelerated depreciation</td>
+  <td>Preference</td>
+  <td>Yes (excess over AMT method)</td>
+  <td>Deferral-type preference</td>
+</tr>
+<tr>
+  <td>Certain miscellaneous itemized deductions</td>
+  <td>Adjustment</td>
+  <td>Yes</td>
+  <td>Not allowed for AMT</td>
+</tr>
+</tbody>
+</table>
+<h2>Deferral vs. Exclusion Preferences — Generates MTC?</h2>
+<table>
+<thead>
+<tr>
+  <th>Preference Type</th>
+  <th>Examples</th>
+  <th>Generates Minimum Tax Credit (MTC)?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Deferral (timing difference)</td>
+  <td>ISO bargain element, accelerated depreciation</td>
+  <td><strong>YES</strong></td>
+</tr>
+<tr>
+  <td>Exclusion (permanent difference)</td>
+  <td>SALT deduction, private activity bond interest</td>
+  <td><strong>NO</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;Deferral defers, so it deserves a credit later. Exclusion excludes, forever — no credit.&quot;</p>
+</blockquote>
+<h2>AMT Exemption Phase-Out Mechanism</h2>
+<ul>
+<li>Formula: Exemption reduced by <strong>$0.25 for every $1</strong> of AMTI above the phase-out threshold</li>
+<li>Both the <strong>exemption amount</strong> and the <strong>phase-out threshold</strong> are inflation-indexed annually — use the figures given in the question, don't memorize a specific year's number</li>
+<li>Rate structure: <strong>26%</strong> up to a statutory breakpoint, <strong>28%</strong> above it — breakpoint also inflation-indexed</li>
+</ul>
+<h2>Worked Example Recap (Raj)</h2>
+<ul>
+<li>Regular taxable income: $220,000 | Add SALT $15,000 + PAB interest $4,000 + ISO bargain element $20,000</li>
+<li><strong>AMTI = $259,000</strong></li>
+<li>Illustrative exemption $90,000 (AMTI below illustrative $500,000 threshold → no phase-out)</li>
+<li><strong>AMT base = $259,000 − $90,000 = $169,000</strong> (entirely below illustrative $232,600 breakpoint → all at 26%)</li>
+<li><strong>TMT = $169,000 × 0.26 = $43,940</strong></li>
+<li>Regular tax = $42,000 → <strong>AMT owed = $43,940 − $42,000 = $1,940</strong></li>
+<li><strong>Total liability = $43,940</strong> (= TMT, confirming the &quot;greater of&quot; rule)</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;AMT replaces regular tax&quot;</strong> → WRONG. It's a floor — you pay regular tax plus any TMT excess</li>
+<li><strong>Forgetting the exemption subtraction before applying the rate</strong> → WRONG. Always subtract exemption first (see MCQ distractor C in the episode)</li>
+<li><strong>Treating ISO bargain element as a preference in a same-year disqualifying disposition</strong> → WRONG. That converts it to ordinary income instead</li>
+<li><strong>Assuming SALT addback generates a minimum tax credit</strong> → WRONG. SALT is an exclusion preference — no MTC</li>
+<li><strong>Memorizing last year's exact exemption/threshold dollar figures as permanent facts</strong> → WRONG. These are inflation-indexed annually</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>AMT</td>
+  <td>Alternative Minimum Tax</td>
+</tr>
+<tr>
+  <td>AMTI</td>
+  <td>Alternative Minimum Taxable Income</td>
+</tr>
+<tr>
+  <td>TMT</td>
+  <td>Tentative Minimum Tax</td>
+</tr>
+<tr>
+  <td>MTC</td>
+  <td>Minimum Tax Credit</td>
+</tr>
+<tr>
+  <td>SALT</td>
+  <td>State and Local Tax (deduction)</td>
+</tr>
+<tr>
+  <td>ISO</td>
+  <td>Incentive Stock Option</td>
+</tr>
+<tr>
+  <td>PAB</td>
+  <td>Private Activity Bond</td>
+</tr>
+<tr>
+  <td>IRC</td>
+  <td>Internal Revenue Code</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 1.3 MCQ Focus Areas</h2>
+<ol>
+<li>Build AMTI correctly from a list of adjustments and preference items</li>
+<li>Compute tentative minimum tax using exemption phase-out and rate structure figures given in the question</li>
+<li>Identify which preference items (deferral vs. exclusion) generate a minimum tax credit carryforward</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT General Controls: Access, Change Management, and Operations — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_08/show_notes.html">← Ep. 8</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_10/show_notes.html">Ep. 10 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — IT General Controls: Access, Change Management, and Operations&quot;
+episode: 9
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;cpa-isc/episode_08&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;3.1&quot;
+coverage_type: overview
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 9 Curriculum: IT General Controls — Access, Change Management, and Operations</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 9: IT General Controls — Access, Change Management, and Operations&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> ISC IT General Controls &amp; Application Controls (Series 3 of 6, Episode 1 of 4)
+<strong>Target Audience:</strong> CPA candidate actively studying with Gleim CPA Review
+<strong>Gleim Study Unit:</strong> 3.1 — IT General Controls
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 8: Business Continuity Planning (BCP) and Disaster Recovery Planning (DRP) — Gleim SU 2.4</li>
+<li>General familiarity with IT infrastructure concepts from Series 2 (networks, cloud, infrastructure layers)</li>
+<li>Basic understanding that automated systems process financial transactions (from Episode 4, Business Process Automation)</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Identify the four categories of IT general controls (ITGCs): access to programs and data, change management, program development, and computer operations</li>
+<li><strong>LO1a:</strong> Recall the standard components within each ITGC category (e.g., provisioning/deprovisioning under access; patching and emergency changes under change management)</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO2:</strong> Explain how ITGC deficiencies can undermine the reliability of automated application controls</li>
+<li><strong>LO2a:</strong> Describe why ITGCs are considered the &quot;foundation&quot; that automated and IT-dependent manual controls sit on top of</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>LO3:</strong> Apply the concept of user access provisioning, periodic access review, and deprovisioning to a given scenario</li>
+<li><strong>LO3a:</strong> Determine whether a described access control process (e.g., a termination scenario) meets or fails a well-designed access lifecycle</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>LO4:</strong> Explain the auditor's responsibility for evaluating ITGCs as part of an integrated audit</li>
+<li><strong>LO4a:</strong> Compare the auditor's ITGC evaluation responsibilities under PCAOB AS 2201 (issuers, integrated audits) versus AU-C 315/330 (nonissuers, financial statement audits only)</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>LO5:</strong> Assess a described control environment to determine which of the four ITGC categories is deficient and what downstream audit response is warranted (e.g., increased substantive testing)</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Automated Control That Wasn't&quot;</p>
+<ul>
+<li>Brief callback: Episode 8 closed out Series 2 with Business Continuity Planning (BCP) and Disaster Recovery Planning (DRP)</li>
+<li>Pivot: today begins Series 3 — IT General Controls and Application Controls, a four-episode arc</li>
+<li>Cold open scenario: an auditor relies on an automated three-way match control, but a programmer with unrestricted production access silently altered the matching logic — nobody caught it because there was no change control</li>
+<li>The question for today: what's underneath every automated control, and why does the CPA exam care so much about it?</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>The Four ITGC Categories</strong></p>
+<ul>
+<li>Define IT general controls (ITGCs): controls over the IT environment that support the continued proper operation of automated controls and the applications that run them</li>
+<li>Category 1: Access to Programs and Data — logical and physical access security (authentication, authorization, physical data center access)</li>
+<li>Category 2: Change Management — controls over changes to programs, including emergency changes and patching</li>
+<li>Category 3: Program Development — System Development Life Cycle (SDLC) controls governing new systems and major system replacements</li>
+<li>Category 4: Computer Operations — job scheduling, batch processing, backup, and incident management</li>
+<li>Memory framing: &quot;Access, Change, Development, Operations&quot; — ACDO, or think of it as the four pillars holding up every automated control</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>Why ITGCs Matter and the Access Lifecycle</strong></p>
+<ul>
+<li>Explain the &quot;foundation&quot; concept: automated application controls (e.g., three-way match, edit checks, automated approval workflows) can only be relied upon if the IT environment around them is controlled</li>
+<li>Walk through the failure mode: weak change management → unauthorized program change → automated control silently altered; weak access controls → excessive access → user can override an edit check or approve their own transaction</li>
+<li>The user access lifecycle in three stages:<ol>
+<li><strong>Provisioning</strong> — new access requests go through an approval workflow, granted on a least-privilege / need-to-know basis</li>
+<li><strong>Periodic access review (recertification)</strong> — manager or system owner attests to continued appropriateness of access, typically quarterly or semi-annually</li>
+<li><strong>Deprovisioning</strong> — timely removal of access upon termination or role change; classic audit test is &quot;terminated employee access removed within X days&quot;</li>
+</ol>
+</li>
+<li>Auditor's responsibility for evaluating ITGCs:<ul>
+<li>Integrated audits of issuers under PCAOB AS 2201 (An Audit of Internal Control Over Financial Reporting That Is Integrated with An Audit of Financial Statements) — auditor must evaluate ITGCs to support reliance on automated controls within the internal control opinion</li>
+<li>Nonissuer audits under AU-C 315 (Understanding the Entity and Its Environment and Assessing the Risks of Material Misstatement) — auditor obtains an understanding of IT general controls as part of understanding internal control, even without opining on internal control itself</li>
+<li>AU-C 330 (Performing Audit Procedures in Response to Assessed Risks) — if ITGCs are deficient, the auditor cannot rely on automated controls and must respond with increased substantive testing</li>
+<li>COBIT referenced as an IT governance framework auditors may draw on for ITGC concepts and control objectives</li>
+</ul>
+</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Full MCQ walkthrough: identifying which ITGC category a described control belongs to (access vs. change management vs. operations)</li>
+<li>Second MCQ walkthrough: consequence of an ITGC deficiency on the auditor's reliance strategy</li>
+<li>Common wrong-answer traps: confusing program development (SDLC for new systems) with change management (changes to existing systems); assuming ITGC deficiencies mean automatic material weaknesses</li>
+<li>Exam tip: &quot;If access isn't removed timely, that's Access; if a program was changed without approval, that's Change Management; if a batch job failed and nobody noticed, that's Computer Operations&quot;</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>Four ITGC categories: Access, Change Management, Program Development, Computer Operations</li>
+<li>ITGCs are the foundation — if they're broken, you cannot rely on the automated controls sitting on top of them</li>
+<li>Access lifecycle: provision → review → deprovision, all on a least-privilege basis</li>
+<li>Auditor's responsibility scales with entity type: PCAOB AS 2201 for integrated audits of issuers, AU-C 315/330 for understanding and responding to risk in nonissuer audits</li>
+<li>Preview: Episode 10 dives into Application Controls — input, processing, and output controls that sit on top of the ITGC foundation we just built</li>
+<li>Gleim MCQ call-to-action: Study Unit 3.1 MCQs focusing on the four ITGC categories, the access lifecycle, and auditor responsibility under an integrated audit</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>IT General Controls (ITGCs)</strong> — Controls over the IT environment (access, change management, program development, computer operations) that support the continued, reliable operation of automated application controls</li>
+<li><strong>Access to Programs and Data</strong> — The ITGC category covering logical and physical access security, including authentication and authorization</li>
+<li><strong>Change Management</strong> — The ITGC category governing controls over changes to existing programs, including patching and emergency changes</li>
+<li><strong>Program Development (SDLC)</strong> — The ITGC category covering System Development Life Cycle controls for new systems or major system replacements</li>
+<li><strong>Computer Operations</strong> — The ITGC category covering job scheduling, batch processing, backup procedures, and incident management</li>
+<li><strong>User Access Provisioning</strong> — The process of granting new user access through an approval workflow on a least-privilege, need-to-know basis</li>
+<li><strong>Periodic Access Review (Recertification)</strong> — Manager or system owner attestation, typically quarterly or semi-annually, confirming that existing access remains appropriate</li>
+<li><strong>Deprovisioning</strong> — Timely removal of user access upon termination or role change; a common audit test for effectiveness</li>
+<li><strong>PCAOB AS 2201</strong> — &quot;An Audit of Internal Control Over Financial Reporting That Is Integrated with An Audit of Financial Statements,&quot; which requires evaluation of ITGCs supporting automated controls in an integrated audit</li>
+<li><strong>AU-C 315 / AU-C 330</strong> — Nonissuer auditing standards requiring an understanding of IT general controls (AU-C 315) and a risk-responsive audit strategy when those controls are weak (AU-C 330)</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands basic IT infrastructure concepts (networks, cloud, on-premises systems) from Series 2</li>
+<li>Knows that automated systems process financial transactions but hasn't connected this to control reliance</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can list and describe the four ITGC categories</li>
+<li>Can explain why ITGC deficiencies undermine automated application controls</li>
+<li>Can apply the access lifecycle (provisioning, review, deprovisioning) to a scenario</li>
+<li>Can distinguish the auditor's ITGC responsibilities under an integrated audit (PCAOB AS 2201) versus a nonissuer audit (AU-C 315/330)</li>
+</ul>
+<h3>Short-Term (After Gleim SU 3.1 MCQs)</h3>
+<ul>
+<li>Can categorize a described control into the correct ITGC category with 75%+ accuracy</li>
+<li>Can identify the correct audit response (increased substantive testing) when ITGCs are deficient</li>
+<li>Can distinguish program development (new systems) from change management (existing systems) on the exam</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>PCAOB Auditing Standard AS 2201: An Audit of Internal Control Over Financial Reporting</strong></p>
+<ul>
+<li>https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201</li>
+<li>The foundational integrated-audit standard requiring evaluation of ITGCs supporting automated controls</li>
+</ul>
+</li>
+<li><p><strong>AU-C Section 315: Understanding the Entity and Its Environment and Assessing the Risks of Material Misstatement</strong></p>
+<ul>
+<li>https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html</li>
+<li>Requires the auditor to obtain an understanding of IT general controls relevant to the audit of nonissuers</li>
+</ul>
+</li>
+<li><p><strong>AU-C Section 330: Performing Audit Procedures in Response to Assessed Risks</strong></p>
+<ul>
+<li>https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html</li>
+<li>Governs how the auditor responds — including increased substantive testing — when ITGCs cannot be relied upon</li>
+</ul>
+</li>
+<li><p><strong>COBIT 2019 Framework Overview — ISACA</strong></p>
+<ul>
+<li>https://www.isaca.org/resources/cobit</li>
+<li>IT governance and management framework frequently referenced for ITGC control objectives</li>
+</ul>
+</li>
+<li><p><strong>AICPA CPA Exam Blueprints — ISC Section</strong></p>
+<ul>
+<li>https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html</li>
+<li>Official content specification outlining what's tested on the ISC section, including Area III (IT General and Application Controls)</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you name the four ITGC categories without hesitation?</li>
+<li>Why does a change management deficiency threaten reliance on an automated control even if the control itself was designed correctly?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a scenario where a terminated employee's access was removed 45 days after termination, what ITGC category is implicated, and is this a deficiency?</li>
+<li>When would an auditor need to increase substantive testing because of ITGC weaknesses?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you distinguish &quot;changes to existing programs&quot; (change management) from &quot;building a new system&quot; (program development/SDLC) in an MCQ scenario?</li>
+<li>Can you correctly apply PCAOB AS 2201 versus AU-C 315/330 depending on whether the entity is an issuer or nonissuer?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 3.1</h2>
+<ol>
+<li><strong>Categorizing ITGCs</strong> — Which of the four categories does a described control belong to?</li>
+<li><strong>ITGC deficiency consequences</strong> — How does a weak ITGC affect reliance on automated application controls?</li>
+<li><strong>Access lifecycle testing</strong> — Provisioning, periodic review, and deprovisioning scenario questions</li>
+<li><strong>Auditor responsibility under integrated audits</strong> — PCAOB AS 2201 versus AU-C 315/330 depending on issuer status</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,189 @@
+{
+  "podcast_title": "CPA REG Exam Prep — Taxation and Regulation",
+  "podcast_description": "CPA exam prep companion for the Taxation and Regulation (REG) section. Pairs with Gleim CPA Review.",
+  "channel": "oke",
+  "exam_section": "REG",
+  "episodes": [
+    {
+      "episode_number": 1,
+      "title": "The AICPA Code of Professional Conduct and Circular 230",
+      "summary": "Explain the AICPA Code of Professional Conduct as applied to tax practice, identify Circular 230 requirements for practitioners before the IRS, and distinguish preparer standards from planning advice. Covers Gleim Study Unit 1.1.",
+      "gleim_unit": "1.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 2,
+      "title": "Federal Tax Procedures: Filing, Extensions, and the Statute of Limitations",
+      "summary": "Identify federal filing due dates and extensions, apply the three-year statute of limitations and its exceptions, and explain estimated tax and underpayment penalties. Covers Gleim Study Unit 1.2.",
+      "gleim_unit": "1.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 3,
+      "title": "IRS Audits, Appeals, and Penalties",
+      "summary": "Describe the IRS audit and appeals process, distinguish taxpayer penalties for failure to file/pay and accuracy-related issues, and separate negligence from civil fraud. Covers Gleim Study Unit 1.3.",
+      "gleim_unit": "1.3",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 4,
+      "title": "Tax Preparer Penalties and Due Diligence",
+      "summary": "Identify preparer penalties for understatement of liability, apply the reasonable basis/substantial authority/more-likely-than-not standards, and explain due diligence for refundable credits. Covers Gleim Study Unit 1.4.",
+      "gleim_unit": "1.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 5,
+      "title": "Contract Formation: Offer, Acceptance, and Consideration",
+      "summary": "Identify the elements of a valid contract, apply the mirror image and mailbox rules, and distinguish consideration from illusory promises. Covers Gleim Study Unit 2.1.",
+      "gleim_unit": "2.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 6,
+      "title": "Contract Defenses, Performance, and Discharge",
+      "summary": "Identify contract defenses (fraud, duress, mistake), apply the Statute of Frauds, and distinguish substantial performance from material breach. Covers Gleim Study Unit 2.2.",
+      "gleim_unit": "2.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 7,
+      "title": "Sales Contracts Under UCC Article 2",
+      "summary": "Distinguish UCC Article 2 contracts from common law contracts, apply the battle-of-the-forms rule, and identify express and implied warranties. Covers Gleim Study Unit 2.3.",
+      "gleim_unit": "2.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 8,
+      "title": "Agency Law: Formation, Authority, and Liability",
+      "summary": "Identify how agency relationships form and terminate, distinguish actual from apparent authority, and apply respondeat superior. Covers Gleim Study Unit 2.4.",
+      "gleim_unit": "2.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 9,
+      "title": "Secured Transactions Under UCC Article 9",
+      "summary": "Identify attachment requirements for a security interest, explain perfection methods, and apply priority rules among competing secured creditors. Covers Gleim Study Unit 3.1.",
+      "gleim_unit": "3.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 10,
+      "title": "Bankruptcy: Chapter 7 Liquidation and Chapter 11 Reorganization",
+      "summary": "Distinguish voluntary from involuntary bankruptcy, identify property of the estate, and apply the priority order of claims under Chapter 7. Covers Gleim Study Unit 3.2.",
+      "gleim_unit": "3.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 11,
+      "title": "Suretyship and Debtor-Creditor Relationships",
+      "summary": "Distinguish a surety from a guarantor, identify a surety's defenses and rights of subrogation/reimbursement/contribution, and explain discharge of surety obligations. Covers Gleim Study Unit 3.3.",
+      "gleim_unit": "3.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 12,
+      "title": "Business Structures: Formation and Characteristics",
+      "summary": "Compare liability, management, and tax characteristics across sole proprietorships, partnerships, corporations, and LLCs, and explain piercing the corporate veil. Covers Gleim Study Unit 3.4.",
+      "gleim_unit": "3.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 13,
+      "title": "Gross Income: Inclusions and Exclusions",
+      "summary": "Apply Section 61's definition of gross income, identify statutory exclusions, and distinguish taxable from nontaxable fringe benefits. Covers Gleim Study Unit 4.1.",
+      "gleim_unit": "4.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 14,
+      "title": "Adjustments, Deductions, and Individual Tax Credits",
+      "summary": "Distinguish above-the-line adjustments from itemized deductions, apply the standard vs. itemized decision, and identify major tax credits. Covers Gleim Study Unit 4.2.",
+      "gleim_unit": "4.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 15,
+      "title": "Filing Status, Dependents, and the Individual Tax Formula",
+      "summary": "Determine correct filing status, apply qualifying child/relative tests, and walk through the individual tax formula including the kiddie tax. Covers Gleim Study Unit 4.3.",
+      "gleim_unit": "4.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 16,
+      "title": "Self-Employment Tax and the QBI Deduction (Section 199A)",
+      "summary": "Calculate self-employment tax and its above-the-line deduction, and apply the Section 199A qualified business income deduction including SSTB limitations. Covers Gleim Study Unit 4.4.",
+      "gleim_unit": "4.4",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 17,
+      "title": "C Corporation Taxation: Formation and Income",
+      "summary": "Apply Section 351 nonrecognition rules, calculate corporate taxable income, and explain the dividends-received deduction. Covers Gleim Study Unit 5.1.",
+      "gleim_unit": "5.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 18,
+      "title": "S Corporation Taxation: Eligibility and Basis",
+      "summary": "Identify S corporation eligibility and termination events, calculate shareholder stock and debt basis, and apply the basis limitation on losses. Covers Gleim Study Unit 5.2.",
+      "gleim_unit": "5.2",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 19,
+      "title": "Partnership Taxation: Formation and Basis",
+      "summary": "Apply Section 721 nonrecognition rules, calculate a partner's initial and adjusted basis, and distinguish outside from inside basis. Covers Gleim Study Unit 5.3.",
+      "gleim_unit": "5.3",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 20,
+      "title": "Partnership Distributions and Termination",
+      "summary": "Distinguish current from liquidating distributions, apply nonrecognition rules and exceptions, and identify events that terminate a partnership. Covers Gleim Study Unit 5.4.",
+      "gleim_unit": "5.4",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 21,
+      "title": "Property Transactions: Basis, Gain, and Loss",
+      "summary": "Calculate realized and recognized gain or loss, determine adjusted basis for gifted and inherited property, and apply Sections 1231, 1245, and 1250. Covers Gleim Study Unit 6.1.",
+      "gleim_unit": "6.1",
+      "coverage_type": "overview"
+    },
+    {
+      "episode_number": 22,
+      "title": "Nonrecognition Transactions: Like-Kind Exchanges and Involuntary Conversions",
+      "summary": "Apply Section 1031 like-kind exchange rules, calculate gain and basis with boot, and explain Section 1033 involuntary conversions and installment sales. Covers Gleim Study Unit 6.2.",
+      "gleim_unit": "6.2",
+      "coverage_type": "gap_fill"
+    },
+    {
+      "episode_number": 23,
+      "title": "Federal Gift and Estate Tax",
+      "summary": "Apply the annual gift tax exclusion and unified transfer tax credit, calculate the gross and taxable estate, and identify marital and charitable deductions. Covers Gleim Study Unit 6.3.",
+      "gleim_unit": "6.3",
+      "coverage_type": "reinforcement"
+    },
+    {
+      "episode_number": 24,
+      "title": "REG Comprehensive Review: Putting It All Together",
+      "summary": "Synthesize key REG concepts across all study units; apply multi-topic scenarios to exam-style questions; identify high-weight areas and common exam traps. Covers Gleim Study Unit 6.4.",
+      "gleim_unit": "6.4",
+      "coverage_type": "practice_breakdown"
+    }
+  ],
+  "voices": {
+    "host": {
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "name": "George",
+      "description": "Warm, curious guide"
+    },
+    "expert": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "name": "Matilda",
+      "description": "Knowledgeable CPA exam tutor",
+      "persona": "Professor Matilda Reyes, a CPA and former Big Four audit manager with 15 years of experience"
+    }
+  }
+}

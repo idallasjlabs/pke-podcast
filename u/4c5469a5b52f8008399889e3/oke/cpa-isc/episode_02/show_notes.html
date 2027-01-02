@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Management: Databases, Data Warehouses, and Data Lakes</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<h1>Episode 2 Show Notes: Data Management — Databases, Data Warehouses, and Data Lakes</h1>
+<h2>Episode Summary</h2>
+<p>Professor Matilda Reyes walks through the three core data storage architectures tested on ISC (Information Systems and Controls): relational databases, data warehouses, and data lakes. The episode covers normalization and referential integrity in relational database design, the ETL (extract, transform, load) process for moving data into a warehouse, and master data management (MDM) for keeping core reference data consistent across systems — all grounded in why data integrity matters for financial reporting and audit data analytics.</p>
+<p><strong>Gleim Study Unit:</strong> 1.2 — Data Management
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Relational databases</strong> organize data into tables using primary keys (unique row identifiers) and foreign keys (references to other tables)</li>
+<li><strong>Normalization</strong> reduces data redundancy within a database; <strong>referential integrity</strong> ensures foreign keys always reference valid, existing primary keys</li>
+<li><strong>Data warehouses</strong> consolidate structured data from multiple systems for historical reporting (schema-on-write, OLAP); <strong>data lakes</strong> store raw structured, semi-structured, and unstructured data without a predefined schema (schema-on-read)</li>
+<li><strong>ETL (extract, transform, load)</strong> moves and standardizes data from source systems into a warehouse; <strong>ELT</strong> (extract, load, transform) reverses the last two steps and is common in cloud/data lake architectures</li>
+<li><strong>Master data management (MDM)</strong> maintains a single, consistent, authoritative version of core business data (customers, vendors, products) across multiple systems</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Relational Database Building Blocks</h3>
+<ul>
+<li><strong>Table (Relation):</strong> Rows (records) and columns (fields/attributes)</li>
+<li><strong>Primary Key:</strong> Uniquely identifies each row</li>
+<li><strong>Foreign Key:</strong> Field referencing another table's primary key, creating relationships</li>
+<li><strong>Normalization:</strong> Structuring tables to reduce redundancy (1NF, 2NF, 3NF)</li>
+<li><strong>Referential Integrity:</strong> Foreign key values must always correspond to an existing primary key value</li>
+</ul>
+<h3>Database vs. Warehouse vs. Lake</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Relational Database</th>
+  <th>Data Warehouse</th>
+  <th>Data Lake</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Optimized For</strong></td>
+  <td>OLTP (transaction processing)</td>
+  <td>OLAP (analysis/reporting)</td>
+  <td>Flexible storage of any data type</td>
+</tr>
+<tr>
+  <td><strong>Data Type</strong></td>
+  <td>Structured, single-source</td>
+  <td>Structured, consolidated, multi-source</td>
+  <td>Structured, semi-structured, unstructured</td>
+</tr>
+<tr>
+  <td><strong>Schema</strong></td>
+  <td>Defined (schema-on-write)</td>
+  <td>Defined before load (schema-on-write)</td>
+  <td>Defined at query time (schema-on-read)</td>
+</tr>
+<tr>
+  <td><strong>Use Case</strong></td>
+  <td>Day-to-day transaction recording</td>
+  <td>Historical reporting and analysis</td>
+  <td>Raw data storage, big data, analytics flexibility</td>
+</tr>
+</tbody>
+</table>
+<h3>ETL vs. ELT</h3>
+<ul>
+<li><strong>ETL (Extract, Transform, Load):</strong> Data is transformed/cleaned before loading into the warehouse — traditional model</li>
+<li><strong>ELT (Extract, Load, Transform):</strong> Raw data is loaded first (often into a data lake); transformation happens later, closer to query time — common in modern cloud architectures</li>
+</ul>
+<h3>Master Data Management (MDM)</h3>
+<p>MDM creates one authoritative version of core reference data (customers, vendors, products, chart of accounts) shared consistently across all systems that use it — preventing the same entity from appearing inconsistently (e.g., &quot;Acme Corp&quot; vs. &quot;ACME Corporation&quot;) in different systems.</p>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>&quot;Structured, consolidated, historical, used for reporting&quot;</strong> → data warehouse</li>
+<li><strong>&quot;Raw, native format, structured and unstructured, no schema before storage&quot;</strong> → data lake</li>
+<li>Normalization = redundancy reduction <strong>within one database</strong>; MDM = consistency <strong>across multiple systems</strong> — don't conflate the two</li>
+<li>An &quot;orphaned record&quot; (foreign key with no matching primary key) is a referential integrity violation, not a normalization issue</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 1.2)</h2>
+<ol>
+<li>Distinguishing relational database, data warehouse, and data lake by characteristics described in a scenario</li>
+<li>Identifying normalization and referential integrity concepts (and violations)</li>
+<li>Understanding the roles of ETL and master data management in data reliability</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — ISC Section</a></li>
+<li><a href="https://www.nist.gov/programs-projects/nist-big-data-public-working-group-nbd-pwg">NIST Big Data Interoperability Framework</a></li>
+<li><a href="https://www.isaca.org/resources/data-privacy">ISACA — Data Governance and Management Resources</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final">NIST Special Publication 800-53 Rev. 5 — Data Integrity Controls</a></li>
+<li><a href="https://www.aicpa.org/resources/toolkit/audit-data-analytics">AICPA — Data and Analytics Resources for the Accounting Profession</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 3:</strong> Systems Development Life Cycle (SDLC) — waterfall vs. Agile methodologies, user acceptance testing, and change management controls (Gleim SU 1.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_02/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_02/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_02/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 1.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

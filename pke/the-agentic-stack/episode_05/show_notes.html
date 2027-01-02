@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coding Agents — From Autocomplete to Autonomous</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<h1>Episode 5: Coding Agents — From Autocomplete to Autonomous</h1>
+<p>Welcome to Episode 5 of The Agentic Stack, where we explore the evolution of coding agents from simple autocomplete tools to fully autonomous systems that can refactor entire codebases. This episode builds on the foundational concepts from previous episodes, including LLMs, prompting, tool use, and RAG, to demonstrate how these technologies converge in the realm of coding agents.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><p><strong>Stages of Coding Agents</strong>:</p>
+<ul>
+<li><strong>Stage 1: Autocomplete</strong> - Tools like GitHub Copilot that predict the next lines of code.</li>
+<li><strong>Stage 2: Chat</strong> - AI like ChatGPT that provides code snippets based on queries.</li>
+<li><strong>Stage 3: Edit</strong> - Tools such as Cursor that make targeted changes to code.</li>
+<li><strong>Stage 4: Autonomous</strong> - Agents like Aider that plan and execute complex changes autonomously.</li>
+</ul>
+</li>
+<li><p><strong>Agentic Coding Loop</strong>: The core cycle of Explore, Plan, Edit, Verify, and Iterate, which mirrors the development process of human developers.</p>
+</li>
+<li><p><strong>Diff-Based Editing</strong>: A reliable method where agents make targeted changes rather than rewriting entire files, ensuring minimal disruption and easy rollback.</p>
+</li>
+<li><p><strong>Context Management</strong>: Techniques for managing limited context windows in large codebases, including repository maps and relevance filtering.</p>
+</li>
+<li><p><strong>Verification and Trust Models</strong>: Strategies for ensuring code changes are correct, including manual approval, auto-apply, and tiered trust models.</p>
+</li>
+<li><p><strong>Practical Application with Aider</strong>: A step-by-step guide on using Aider for autonomous coding tasks, from installation to executing multi-file refactoring.</p>
+</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Coding agents automate the repetitive aspects of software development, allowing developers to focus on complex problem-solving, while the agentic loop of explore, plan, edit, verify, and iterate serves as a universal pattern for all autonomous agents.</p>
+<h2>Resources</h2>
+<ol>
+<li><a href="https://aider.chat/docs/">Aider Documentation</a></li>
+<li><a href="https://github.blog/2021-06-29-introducing-github-copilot-ai-pair-programmer/">GitHub Copilot Technical Blog</a></li>
+<li><a href="https://platform.openai.com/docs/guides/function-calling">OpenAI Function Calling Guide</a></li>
+<li><a href="https://git-scm.com/docs/git-diff">Git Diff Format Specification</a></li>
+<li><a href="https://microsoft.github.io/language-server-protocol/">Language Server Protocol (LSP) Specification</a></li>
+</ol>
+<h2>Next Episode</h2>
+<p>In Episode 6, we will explore how the patterns established by coding agents apply to infrastructure management, focusing on agents that handle cloud resources and DevOps workflows.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_05/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/consolidated-glossary.json">Glossary</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

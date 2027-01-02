@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eutectic and Off-Eutectic Solidification — Why Al-4%Cu Has Eutectic In It — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<hr />
+<h2>channel: oke2
+series: &quot;The Transformation Files&quot;
+episode: 5
+title: &quot;Episode 5 Equations Reference&quot;
+created: &quot;2026-03-24&quot;
+type: equations</h2>
+<h1>Episode 5 Equations Reference</h1>
+<hr />
+<h2>Equation 1: Gibbs Phase Rule (constant pressure form)</h2>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">F = C - P + 1
+</code></pre>
+<h3>Symbolic Expansion</h3>
+<p>$$F = C - P + 1$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;F equals C minus P plus one&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>F</td>
+  <td>Degrees of freedom</td>
+  <td>dimensionless</td>
+  <td>Number of intensive variables (temperature, composition) that can be independently varied while keeping all phases present</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>Number of components</td>
+  <td>dimensionless</td>
+  <td>Number of chemically independent species needed to describe all phases; for a binary alloy, C = 2</td>
+</tr>
+<tr>
+  <td>P</td>
+  <td>Number of phases</td>
+  <td>dimensionless</td>
+  <td>Number of distinct phases simultaneously present in equilibrium</td>
+</tr>
+<tr>
+  <td>1</td>
+  <td>Constant</td>
+  <td>—</td>
+  <td>Replaces the &quot;2&quot; in the full Gibbs rule; the reduction by 1 comes from fixing pressure at 1 atm</td>
+</tr>
+</tbody>
+</table>
+<h3>Application to Eutectic</h3>
+<p>At the eutectic point in a binary system (C = 2) with three phases present (L + α + β, so P = 3):</p>
+<pre><code>F = 2 - 3 + 1 = 0
+</code></pre>
+<p>Zero degrees of freedom → the eutectic reaction is <strong>invariant</strong>: fixed temperature, fixed composition, no freedom to change either variable while all three phases coexist.</p>
+<hr />
+<h2>Equation 2: Scheil Equation</h2>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">C_S^* = K \cdot C_0 \cdot (1 - f_S)^{(K-1)}
+</code></pre>
+<h3>Symbolic Expansion</h3>
+<p>$$C_S^* = K \cdot C_0 \cdot (1 - f_S)^{(K-1)}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;C S star equals K times C naught times the quantity one minus f S, raised to the power K minus one&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C_S*</td>
+  <td>Instantaneous solid composition</td>
+  <td>wt% (or mol%)</td>
+  <td>The solute concentration in the layer of solid that is forming at this exact moment during solidification</td>
+</tr>
+<tr>
+  <td>K</td>
+  <td>Partition coefficient</td>
+  <td>dimensionless</td>
+  <td>Ratio of solute in solid to solute in liquid at the interface under local equilibrium: K = C_S / C_L; for K &lt; 1, solute prefers liquid</td>
+</tr>
+<tr>
+  <td>C_0</td>
+  <td>Initial alloy composition</td>
+  <td>wt% (or mol%)</td>
+  <td>The bulk solute concentration of the starting alloy before any solidification begins</td>
+</tr>
+<tr>
+  <td>f_S</td>
+  <td>Fraction solid</td>
+  <td>dimensionless, 0 ≤ f_S ≤ 1</td>
+  <td>The fraction of the total alloy volume that has already solidified; f_S = 0 at the start, f_S = 1 at complete solidification</td>
+</tr>
+<tr>
+  <td>(K-1)</td>
+  <td>Exponent</td>
+  <td>dimensionless</td>
+  <td>For K &lt; 1 (most solutes), K-1 is negative; raising (1-f_S) to a negative exponent causes C_S* to increase as f_S increases</td>
+</tr>
+</tbody>
+</table>
+<h3>Three Assumptions</h3>
+<ol>
+<li><strong>Perfect liquid mixing:</strong> Liquid composition is spatially uniform at all times (D_L large + convection)</li>
+<li><strong>No solid back-diffusion:</strong> D_S = 0; each layer of solid retains its composition at time of formation</li>
+<li><strong>Local equilibrium at interface:</strong> C_S / C_L = K at the solid-liquid interface at all times</li>
+</ol>
+<h3>Physical Interpretation</h3>
+<ul>
+<li>When f_S = 0: C_S*(first solid) = K × C_0 (the very first solid is K times the liquid composition = K × C_0)</li>
+<li>As f_S increases toward 1: (1 - f_S) → 0 and C_S* → ∞ (physically terminated when last liquid reaches eutectic)</li>
+<li>The solid composition monotonically increases throughout solidification: early layers are lean, late layers are rich</li>
+<li>Solute rejected from each layer enriches the remaining liquid → later layers form in contact with progressively richer liquid</li>
+</ul>
+<h3>Companion Expression: Liquid Composition</h3>
+<p>The Scheil equation also implies the following expression for the liquid composition at any fraction solid:</p>
+<pre><code class="language-latex">C_L = C_0 \cdot (1 - f_S)^{(K-1)}
+</code></pre>
+<p>$$C_L = C_0 \cdot (1 - f_S)^{(K-1)}$$</p>
+<p>&quot;C L equals C naught times the quantity one minus f S, raised to the power K minus one&quot;</p>
+<p>This follows directly from local equilibrium: C_S* = K × C_L, so C_L = C_S* / K = C_0 × (1 - f_S)^(K-1).</p>
+<hr />
+<h2>Equation 3: Scheil — First Solid Composition</h2>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">C_S^*(f_S=0) = K \cdot C_0
+</code></pre>
+<h3>Spoken Form</h3>
+<p>&quot;At fraction solid equals zero, C S star equals K times C naught&quot;</p>
+<h3>Application (Al-4%Cu)</h3>
+<pre><code>C_S*(f_S=0) = 0.17 × 4 = 0.68 wt% Cu
+</code></pre>
+<p>The very first solid to nucleate contains only 0.68 wt% Cu, even though the alloy bulk is 4 wt% Cu.</p>
+<hr />
+<h2>Equation 4: Fraction Solid at Eutectic Trigger (Scheil)</h2>
+<p>Solve for f_S when C_L = C_eutectic:</p>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">f_{S,\text{eut}} = 1 - \left(\frac{C_{\text{eut}}}{C_0}\right)^{\frac{1}{K-1}}
+</code></pre>
+<h3>Spoken Form</h3>
+<p>&quot;f S eutectic equals one minus the quantity C eutectic divided by C naught, all raised to the power one over K minus one&quot;</p>
+<h3>Derivation Steps</h3>
+<p>Set C_L = C_eutectic in the companion Scheil liquid expression:</p>
+<pre><code>C_eutectic = C_0 × (1 - f_S)^(K-1)
+</code></pre>
+<p>Divide both sides by C_0:</p>
+<pre><code>C_eutectic / C_0 = (1 - f_S)^(K-1)
+</code></pre>
+<p>Raise both sides to the power 1/(K-1):</p>
+<pre><code>(C_eutectic / C_0)^[1/(K-1)] = (1 - f_S)
+</code></pre>
+<p>Solve for f_S:</p>
+<pre><code>f_S,eut = 1 - (C_eutectic / C_0)^[1/(K-1)]
+</code></pre>
+<h3>Application (Al-4%Cu)</h3>
+<pre><code>K = 0.17         → K-1 = -0.83      → 1/(K-1) = -1.205
+C_eutectic = 33 wt% Cu
+C_0 = 4 wt% Cu
+
+(33/4) = 8.25
+8.25^(-1.205) ≈ 0.079
+
+f_S,eut = 1 - 0.079 = 0.921
+</code></pre>
+<p><strong>Result:</strong> The eutectic reaction triggers when f_S ≈ 0.921 — after 92.1% of the alloy has solidified. Approximately 7.9% of the volume remains as liquid in the interdendritic channels, at composition 33 wt% Cu.</p>
+<hr />
+<h2>Equation 5: Partition Coefficient Definition</h2>
+<h3>LaTeX</h3>
+<pre><code class="language-latex">K = \frac{C_S}{C_L}\bigg|_{\text{interface}}
+</code></pre>
+<h3>Spoken Form</h3>
+<p>&quot;K equals C S divided by C L, evaluated at the solid-liquid interface&quot;</p>
+<h3>Physical Meaning</h3>
+<p>K is derived from the binary phase diagram at a given temperature:</p>
+<ul>
+<li>At temperature T in the two-phase (L + α) region:<ul>
+<li>C_S = composition of alpha at temperature T (read from solidus line)</li>
+<li>C_L = composition of liquid at temperature T (read from liquidus line)</li>
+<li>K = C_S / C_L</li>
+</ul>
+</li>
+</ul>
+<p>For the <strong>linear approximation</strong> (constant K over the solidification range):</p>
+<pre><code>K ≈ slope of solidus / slope of liquidus  (for dilute solutions)
+</code></pre>
+<h3>Al-Cu System Values</h3>
+<table>
+<thead>
+<tr>
+  <th>Temperature</th>
+  <th>C_S (solidus)</th>
+  <th>C_L (liquidus)</th>
+  <th>K</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>~648°C</td>
+  <td>~0.68% Cu</td>
+  <td>~4% Cu</td>
+  <td>~0.17</td>
+</tr>
+<tr>
+  <td>~600°C</td>
+  <td>~2.8% Cu</td>
+  <td>~16% Cu</td>
+  <td>~0.175</td>
+</tr>
+<tr>
+  <td>~548.2°C</td>
+  <td>~5.65% Cu</td>
+  <td>~33% Cu</td>
+  <td>~0.171</td>
+</tr>
+</tbody>
+</table>
+<p>K ≈ 0.17 is a good constant approximation across the full solidification range for Al-Cu.</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crystal Systems, Miller Indices, and Indexing Powder Patterns — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasj.github.io/pke/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<hr />
+<h2>topic: &quot;Crystal Systems, Miller Indices, and Indexing Powder Patterns&quot;
+episode: 3
+channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+type: equations_reference
+created: &quot;2026-03-26&quot;</h2>
+<h1>Equations Reference: Episode 3 — Crystal Systems, Miller Indices, and Indexing Powder Patterns</h1>
+<hr />
+<h2>Equation 1: N Value Definition</h2>
+<h3>Name</h3>
+<p>N value (sum of squared Miller indices)</p>
+<h3>LaTeX</h3>
+<p>$$N = h^2 + k^2 + l^2$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;N equals h squared plus k squared plus l squared&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>N</td>
+  <td>N value</td>
+  <td>Dimensionless (positive integer)</td>
+  <td>The sum of the squares of the Miller indices for a given reflection; determines the d-spacing and diffraction angle for cubic crystals</td>
+</tr>
+<tr>
+  <td>h, k, l</td>
+  <td>Miller indices</td>
+  <td>Dimensionless (integers)</td>
+  <td>The three integers that identify a specific crystallographic plane</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>N can take values 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20...</li>
+<li>N = 7 and N = 15 are impossible — no combination of three squared integers sums to these values</li>
+<li>Multiple hkl combinations can give the same N (e.g., N = 9: (300) and (221))</li>
+</ul>
+<hr />
+<h2>Equation 2: Cubic Indexing Master Equation</h2>
+<h3>Name</h3>
+<p>Sine-squared-theta relation for cubic crystals</p>
+<h3>LaTeX</h3>
+<p>$$\sin^2\theta = \frac{\lambda^2 N}{4a^2}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;sine squared theta equals lambda squared times N, divided by 4 times a squared&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>sin^2(theta)</td>
+  <td>Sine squared of Bragg angle</td>
+  <td>Dimensionless</td>
+  <td>The square of the sine of the Bragg angle for a given peak</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>Angstroms or nm</td>
+  <td>The wavelength of the incident X-ray radiation; Cu K-alpha = 1.5406 Angstroms; Mo K-alpha = 0.7107 Angstroms</td>
+</tr>
+<tr>
+  <td>N</td>
+  <td>N value</td>
+  <td>Dimensionless</td>
+  <td>h^2 + k^2 + l^2 for the reflecting plane</td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>Lattice parameter</td>
+  <td>Same units as lambda</td>
+  <td>The cubic unit cell edge length</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>This equation is derived by combining Bragg's Law (2d sin theta = lambda) with the cubic d-spacing formula (d = a / sqrt(N))</li>
+<li>The key property: sin^2(theta) is directly proportional to N, with the proportionality constant lambda^2 / (4a^2) being the same for all peaks</li>
+<li>This proportionality is the basis for the ratio method used in indexing</li>
+</ul>
+<hr />
+<h2>Equation 3: Lattice Parameter from Single Peak</h2>
+<h3>Name</h3>
+<p>Lattice parameter calculation for cubic crystals</p>
+<h3>LaTeX</h3>
+<p>$$a = \frac{\lambda \sqrt{N}}{2\sin\theta}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;a equals lambda times the square root of N, divided by 2 times sine theta&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>a</td>
+  <td>Lattice parameter</td>
+  <td>Angstroms or nm</td>
+  <td>The cubic unit cell edge length being determined</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>Angstroms or nm</td>
+  <td>Incident radiation wavelength; must use same units as desired for a</td>
+</tr>
+<tr>
+  <td>sqrt(N)</td>
+  <td>Square root of N</td>
+  <td>Dimensionless</td>
+  <td>Square root of h^2 + k^2 + l^2 for the peak being analyzed</td>
+</tr>
+<tr>
+  <td>sin(theta)</td>
+  <td>Sine of Bragg angle</td>
+  <td>Dimensionless</td>
+  <td>Sine of the Bragg angle theta (not 2-theta!) for the peak</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>This is the rearrangement of Equation 2 solved for a</li>
+<li>Apply this to every peak after assigning N values — all calculated a values must agree for the indexing to be correct</li>
+<li>If a values scatter significantly, the N assignments are wrong or the crystal is not cubic</li>
+<li>Average all a values for the best estimate</li>
+</ul>
+<hr />
+<h2>Equation 4: d-Spacing for Cubic Crystals</h2>
+<h3>Name</h3>
+<p>Interplanar spacing for cubic crystal system</p>
+<h3>LaTeX</h3>
+<p>$$d_{hkl} = \frac{a}{\sqrt{h^2 + k^2 + l^2}} = \frac{a}{\sqrt{N}}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;d sub h-k-l equals a divided by the square root of h squared plus k squared plus l squared&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>d_hkl</td>
+  <td>Interplanar spacing</td>
+  <td>Angstroms or nm</td>
+  <td>The perpendicular distance between adjacent (hkl) planes</td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>Lattice parameter</td>
+  <td>Same units as d</td>
+  <td>The cubic unit cell edge length</td>
+</tr>
+<tr>
+  <td>h, k, l</td>
+  <td>Miller indices</td>
+  <td>Dimensionless</td>
+  <td>Integers identifying the crystallographic plane</td>
+</tr>
+<tr>
+  <td>N</td>
+  <td>N value</td>
+  <td>Dimensionless</td>
+  <td>h^2 + k^2 + l^2</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>This formula applies ONLY to cubic crystals (a = b = c, all angles 90 degrees)</li>
+<li>For tetragonal: 1/d^2 = (h^2 + k^2)/a^2 + l^2/c^2</li>
+<li>For orthorhombic: 1/d^2 = h^2/a^2 + k^2/b^2 + l^2/c^2</li>
+<li>Higher N means smaller d-spacing means larger diffraction angle</li>
+</ul>
+<hr />
+<h2>Equation 5: Maximum Accessible N Value</h2>
+<h3>Name</h3>
+<p>Maximum N value for a given wavelength and lattice parameter</p>
+<h3>LaTeX</h3>
+<p>$$N_{\max} = \left\lfloor \frac{4a^2}{\lambda^2} \right\rfloor$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;N max equals the floor of 4 times a squared, divided by lambda squared&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>N_max</td>
+  <td>Maximum N value</td>
+  <td>Dimensionless</td>
+  <td>The largest N value for which sin(theta) &lt;= 1</td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>Lattice parameter</td>
+  <td>Angstroms or nm</td>
+  <td>Cubic unit cell edge length</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>Same units as a</td>
+  <td>Incident radiation wavelength</td>
+</tr>
+<tr>
+  <td>floor()</td>
+  <td>Floor function</td>
+  <td>--</td>
+  <td>Round down to nearest integer</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>Derived from the constraint sin(theta) &lt;= 1 applied to Equation 2</li>
+<li>Not every integer up to N_max is achievable — must verify that N can be expressed as h^2 + k^2 + l^2</li>
+<li>Shorter wavelength (e.g., Mo vs Cu) gives much larger N_max and more accessible reflections</li>
+<li>Example: a = 0.408 nm, Cu K-alpha: N_max = 28; Mo K-alpha: N_max = 131</li>
+</ul>
+<hr />
+<h2>Equation 6: Nelson-Riley Extrapolation Function</h2>
+<h3>Name</h3>
+<p>Nelson-Riley function for precision lattice parameter determination</p>
+<h3>LaTeX</h3>
+<p>$$f(\theta) = \frac{\cos^2\theta}{\sin\theta} + \frac{\cos^2\theta}{\theta}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;f of theta equals cosine squared theta divided by sine theta, plus cosine squared theta divided by theta&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>f(theta)</td>
+  <td>Nelson-Riley function</td>
+  <td>Dimensionless</td>
+  <td>A function that captures the systematic error dependence on diffraction angle</td>
+</tr>
+<tr>
+  <td>cos^2(theta)</td>
+  <td>Cosine squared of Bragg angle</td>
+  <td>Dimensionless</td>
+  <td>Square of cosine of the Bragg angle</td>
+</tr>
+<tr>
+  <td>sin(theta)</td>
+  <td>Sine of Bragg angle</td>
+  <td>Dimensionless</td>
+  <td>Sine of the Bragg angle</td>
+</tr>
+<tr>
+  <td>theta</td>
+  <td>Bragg angle</td>
+  <td>Radians (in the second term)</td>
+  <td>The Bragg angle; must be in radians for the second term</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>Procedure: calculate a from each peak using Equation 3; plot a (y-axis) vs f(theta) (x-axis); fit a straight line; y-intercept (where f = 0, corresponding to theta = 90 degrees) is the best estimate of a</li>
+<li>The function approaches zero as theta approaches 90 degrees, where systematic errors vanish</li>
+<li>High-angle peaks (large theta) give f(theta) closer to zero and therefore more accurate a values</li>
+<li>This method eliminates systematic errors from specimen displacement, absorption, and beam divergence without requiring measurement at theta = 90 degrees (which is physically impossible)</li>
+</ul>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emerging Technology: AI, Blockchain, and RPA in Business Processes</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_22/show_notes.html">← Ep. 22</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_24/show_notes.html">Ep. 24 →</a></nav>
+<h1>Episode 23 Show Notes: Emerging Technology — AI, Blockchain, and RPA in Business Processes</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes walks through Gleim Study Unit 6.3 — Emerging Technology, connecting Episode 22's discussion of data analytics and continuous auditing/monitoring to the artificial intelligence (AI) and machine learning (ML) engines that increasingly power those tools. We cover how AI/ML is used in financial reporting and audit, the unique control considerations of blockchain/distributed ledger technology (DLT), the risks and controls associated with robotic process automation (RPA) bots, and the governance framework organizations need before adopting any emerging technology. We close with two full CPA exam-style multiple choice question (MCQ) walkthroughs.</p>
+<p><strong>Gleim Study Unit:</strong> 6.3 — Emerging Technology
+<strong>Exam Section:</strong> Information Systems and Controls (ISC) — a CPA Evolution Discipline section
+<strong>Overall Episode:</strong> 23 of 24 (Series 6 of 6, Episode 3 of 4 in this series)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>AI/ML outputs are audit evidence, not audit conclusions</strong> — the auditor must still evaluate the reliability, explainability, and potential bias of any AI/ML tool before relying on its output</li>
+<li><strong>Blockchain immutability cuts both ways</strong> — it strengthens evidence of transaction occurrence but complicates error correction; corrections require an offsetting/reversing entry, not deletion or direct editing</li>
+<li><strong>Blockchain decentralization raises segregation-of-duties questions</strong> — with no single point of control, access and authority must be evaluated differently than in a centralized system</li>
+<li><strong>RPA bots running under shared/generic credentials break individual accountability</strong> — this is a segregation-of-duties and access control problem, not just a &quot;security&quot; issue</li>
+<li><strong>Emerging technology governance extends existing IT General Controls (ITGCs)</strong> — change management, access controls, and computer operations concepts apply to AI models, blockchain nodes, and RPA bots, plus new considerations like vendor risk, ethics, and explainability</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Artificial Intelligence (AI) and Machine Learning (ML) in Audit</h3>
+<p>AI is the broad discipline of building systems that perform tasks normally requiring human intelligence; ML is a subset where models learn patterns from data. Common audit and financial reporting use cases:</p>
+<ul>
+<li>Anomaly/outlier detection in journal entries</li>
+<li>Predictive analytics for risk assessment</li>
+<li>Natural language processing (NLP) for contract review and document analysis</li>
+<li>Automating repetitive procedures (e.g., confirmation matching)</li>
+</ul>
+<p>The key nuance: &quot;black box&quot; models can lack explainability, and training data can carry bias — so the auditor must evaluate the tool the same way they'd evaluate a specialist's work or system-generated data reliability, rather than accepting its output at face value.</p>
+<h3>Blockchain / Distributed Ledger Technology (DLT)</h3>
+<p>A decentralized, shared digital ledger where confirmed transactions are extremely difficult to alter. Core characteristics: immutability, decentralization, consensus mechanisms (e.g., proof of work, proof of stake), smart contracts (self-executing code, hard to change post-deployment), and permissioned (private) vs. permissionless (public) models — permissioned is far more common and controllable in enterprise settings.</p>
+<h3>Robotic Process Automation (RPA)</h3>
+<p>Software &quot;robots&quot; that mimic human user actions to automate rule-based, repetitive tasks like data entry and reconciliations. Key risks: shared/generic credentials (breaks traceability to an individual), error propagation at speed and volume, and change management failures when the underlying application changes and the bot isn't reconfigured.</p>
+<h3>Comparison Table: Control Considerations by Technology</h3>
+<table>
+<thead>
+<tr>
+  <th>Dimension</th>
+  <th>Artificial Intelligence (AI) / Machine Learning (ML)</th>
+  <th>Blockchain / Distributed Ledger Technology (DLT)</th>
+  <th>Robotic Process Automation (RPA)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Core risk</strong></td>
+  <td>Black-box explainability; bias in training data</td>
+  <td>Immutability complicates error correction; decentralization complicates authority/access</td>
+  <td>Shared/generic credentials break individual accountability</td>
+</tr>
+<tr>
+  <td><strong>Accountability challenge</strong></td>
+  <td>Auditor must evaluate model reliability, not just accept output</td>
+  <td>No single administrator; segregation of duties must be re-evaluated across network participants</td>
+  <td>Bot actions can't be traced to an individual user</td>
+</tr>
+<tr>
+  <td><strong>Change control focus</strong></td>
+  <td>Ongoing monitoring of model performance and drift</td>
+  <td>Smart contract logic must be validated <strong>before</strong> deployment (hard to change after)</td>
+  <td>Bot scripts must be updated whenever the underlying process/application changes</td>
+</tr>
+<tr>
+  <td><strong>Primary control response</strong></td>
+  <td>Evaluate tool reliability like a specialist's work; test for bias; require explainability</td>
+  <td>Use permissioned (not permissionless) networks; correct errors via reversing entries; restrict read/write access</td>
+  <td>Change management, credential vaulting, exception reporting, periodic logic testing</td>
+</tr>
+<tr>
+  <td><strong>Governance extension needed</strong></td>
+  <td>Ethics and explainability standards</td>
+  <td>Access governance for network participants</td>
+  <td>Extended ITGC (IT General Controls) applied to bot &quot;users&quot;</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>AI/ML nuance:</strong> Never pick an answer that says the auditor can simply &quot;rely on&quot; or &quot;accept&quot; an AI tool's output without evaluation — that's always wrong</li>
+<li><strong>Blockchain error correction:</strong> The correct fix is always a reversing/offsetting entry, never deletion or direct editing of the original record</li>
+<li><strong>RPA shared credentials:</strong> When a scenario describes bots on a shared service account, think segregation of duties and traceability, not just &quot;security&quot;</li>
+<li><strong>Vocabulary traps:</strong> The exam often borrows correct-sounding vocabulary from an adjacent sub-topic (e.g., &quot;consensus mechanism&quot; in an RPA question) — if the term doesn't match the scenario's technology, eliminate it</li>
+<li><strong>Permissioned vs. permissionless:</strong> Enterprise financial reporting scenarios almost always point to permissioned (private) blockchains as the more controllable, testable model</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 6.3)</h2>
+<ol>
+<li>AI/ML evaluation nuance — why auditor evaluation of model outputs is still required</li>
+<li>Blockchain error correction — reversing/offsetting entry vs. deletion</li>
+<li>RPA shared-credential risk — segregation of duties and traceability</li>
+<li>Emerging technology governance — risk assessment, business case, extended ITGCs, vendor risk, explainability</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI Risk Management Framework (AI RMF 1.0)</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA &amp; CIMA — ISC Exam Blueprints</a></li>
+<li><a href="https://www.isaca.org/resources">ISACA — Blockchain and Distributed Ledger Technology Audit Guidance</a></li>
+<li><a href="https://www.aicpa.org/resources/toolkit/emerging-technologies">AICPA — Guide to Auditing With Emerging Technologies (RPA and AI)</a></li>
+<li><a href="https://www.isaca.org/resources/cobit">ISACA — COBIT Governance Framework</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 24: ISC Comprehensive Review: Putting It All Together</strong> — the final episode of the entire ISC (Information Systems and Controls) podcast. A comprehensive review synthesizing all six series, applying multi-topic scenarios to exam-style questions, and identifying high-weight areas and common exam traps (Gleim SU 6.4).</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_23/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_23/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_23/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 6.3</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diffusion — The Engine Behind Every Phase Transformation — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<hr />
+<h2>channel: oke2
+series: &quot;The Transformation Files&quot;
+episode: 6
+title: &quot;Equations Reference — Diffusion&quot;
+format: equations
+created: &quot;2026-03-24&quot;</h2>
+<h1>Episode 6 Equations Reference</h1>
+<h2>Diffusion — Chapter 2 | MEMS 1063 Exam 2</h2>
+<hr />
+<h2>Equation 1 — Fick's First Law</h2>
+<h3>LaTeX</h3>
+<p>$$J = -D \frac{dC}{dx}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;J equals negative D times the concentration gradient dC-over-dx.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>J</td>
+  <td>Diffusion flux</td>
+  <td>mol/m²·s or kg/m²·s</td>
+  <td>Amount of material crossing 1 m² of cross-section per second</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Diffusivity / diffusion coefficient</td>
+  <td>m²/s</td>
+  <td>Atomic mobility in this host at this temperature</td>
+</tr>
+<tr>
+  <td>dC/dx</td>
+  <td>Concentration gradient</td>
+  <td>mol/m⁴ or kg/m⁴</td>
+  <td>Spatial rate of change of composition</td>
+</tr>
+<tr>
+  <td>− sign</td>
+  <td>Direction convention</td>
+  <td>—</td>
+  <td>Flux flows DOWN the gradient (high → low concentration)</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p><strong>Steady-state diffusion only</strong> — composition profile is not changing with time.</p>
+<h3>Derivation Note</h3>
+<p>Analogous to Fourier's Law of heat conduction (q = −k × dT/dx) and Darcy's Law for fluid flow. The minus sign is universal across all gradient-driven transport phenomena.</p>
+<hr />
+<h2>Equation 2 — Fick's Second Law</h2>
+<h3>LaTeX</h3>
+<p>$$\frac{\partial C}{\partial t} = D \frac{\partial^2 C}{\partial x^2}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;The time rate of change of concentration equals D times the second derivative of C with respect to x squared.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>∂C/∂t</td>
+  <td>Time derivative of concentration</td>
+  <td>mol/m³·s</td>
+  <td>Rate at which composition changes at a fixed point</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Diffusivity</td>
+  <td>m²/s</td>
+  <td>Assumed constant (concentration-independent)</td>
+</tr>
+<tr>
+  <td>∂²C/∂x²</td>
+  <td>Second spatial derivative of C</td>
+  <td>mol/m⁵</td>
+  <td>Curvature of the concentration profile at a point</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p><strong>Non-steady-state (transient) diffusion</strong> — composition profile is evolving with time.</p>
+<h3>Physical Interpretation</h3>
+<ul>
+<li>Positive curvature (concave up, valley): ∂C/∂t &gt; 0, concentration increases — valleys fill in</li>
+<li>Negative curvature (concave down, peak): ∂C/∂t &lt; 0, concentration decreases — peaks are eroded</li>
+<li>D assumed independent of composition — valid for dilute solutions</li>
+</ul>
+<h3>Derivation from First Law</h3>
+<p>Apply continuity (conservation of mass) to a volume element: ∂C/∂t = −∂J/∂x. Substitute Fick's First Law J = −D × ∂C/∂x: ∂C/∂t = ∂/∂x [D × ∂C/∂x] = D × ∂²C/∂x² (if D is constant).</p>
+<hr />
+<h2>Equation 3 — Semi-Infinite Solid Solution (Error Function)</h2>
+<h3>LaTeX</h3>
+<p>$$\frac{C(x,t) - C_0}{C_s - C_0} = 1 - \text{erf}!\left(\frac{x}{2\sqrt{Dt}}\right)$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;C at position x and time t, minus C-naught, all divided by C-sub-s minus C-naught, equals one minus the error function of x divided by two times the square root of D-t.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C(x,t)</td>
+  <td>Concentration at depth x after time t</td>
+  <td>wt% or mol/m³</td>
+  <td>The unknown we solve for</td>
+</tr>
+<tr>
+  <td>C₀</td>
+  <td>Initial bulk concentration</td>
+  <td>wt%</td>
+  <td>Composition before diffusion treatment begins</td>
+</tr>
+<tr>
+  <td>Cₛ</td>
+  <td>Surface concentration</td>
+  <td>wt%</td>
+  <td>Boundary condition — held constant at x = 0</td>
+</tr>
+<tr>
+  <td>x</td>
+  <td>Depth from surface</td>
+  <td><strong>m</strong> (must convert from mm)</td>
+  <td>Spatial coordinate measured inward from surface</td>
+</tr>
+<tr>
+  <td>t</td>
+  <td>Time</td>
+  <td><strong>s</strong> (must convert from hours)</td>
+  <td>Duration of diffusion treatment</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>Diffusivity at temperature T</td>
+  <td>m²/s</td>
+  <td>Calculated from Arrhenius equation</td>
+</tr>
+<tr>
+  <td>2√(Dt)</td>
+  <td>Diffusion length</td>
+  <td>m</td>
+  <td>Characteristic penetration depth</td>
+</tr>
+<tr>
+  <td>erf</td>
+  <td>Error function</td>
+  <td>dimensionless</td>
+  <td>Tabulated mathematical function</td>
+</tr>
+</tbody>
+</table>
+<h3>Boundary Conditions Satisfied</h3>
+<ul>
+<li>At x = 0: erf(0) = 0, so C(0,t) = C₀ + (Cₛ−C₀)×1 = Cₛ ✓</li>
+<li>At x → ∞: erf(∞) = 1, so C(∞,t) = C₀ + (Cₛ−C₀)×0 = C₀ ✓</li>
+<li>At t = 0: erf(x/0) = erf(∞) = 1, so C(x,0) = C₀ ✓</li>
+</ul>
+<h3>Error Function Definition</h3>
+<p>$$\text{erf}(z) = \frac{2}{\sqrt{\pi}} \int_0^z e^{-u^2}, du$$</p>
+<h3>Key erf Values (Memorize)</h3>
+<table>
+<thead>
+<tr>
+  <th>z</th>
+  <th>erf(z)</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>0</td>
+  <td>0.000</td>
+  <td>Surface — full surface composition</td>
+</tr>
+<tr>
+  <td>0.25</td>
+  <td>0.276</td>
+  <td></td>
+</tr>
+<tr>
+  <td>0.50</td>
+  <td>0.520</td>
+  <td>About half of composition change</td>
+</tr>
+<tr>
+  <td>0.75</td>
+  <td>0.711</td>
+  <td></td>
+</tr>
+<tr>
+  <td>1.00</td>
+  <td>0.843</td>
+  <td></td>
+</tr>
+<tr>
+  <td>1.25</td>
+  <td>0.923</td>
+  <td></td>
+</tr>
+<tr>
+  <td>1.50</td>
+  <td>0.966</td>
+  <td></td>
+</tr>
+<tr>
+  <td>2.00</td>
+  <td>0.995</td>
+  <td>Essentially fully unchanged below this depth</td>
+</tr>
+<tr>
+  <td>∞</td>
+  <td>1.000</td>
+  <td>Bulk — original composition</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Equation 4 — Arrhenius Equation for Diffusivity</h2>
+<h3>LaTeX</h3>
+<p>$$D = D_0 \exp!\left(\frac{-Q}{RT}\right)$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;D equals D-naught times e to the negative Q over R T.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>D</td>
+  <td>Diffusivity</td>
+  <td>m²/s</td>
+  <td>What we calculate at temperature T</td>
+</tr>
+<tr>
+  <td>D₀</td>
+  <td>Pre-exponential factor</td>
+  <td>m²/s</td>
+  <td>Jump attempt frequency × geometry; ~temperature-independent</td>
+</tr>
+<tr>
+  <td>Q</td>
+  <td>Activation energy</td>
+  <td>J/mol</td>
+  <td>Energy barrier for one atomic jump</td>
+</tr>
+<tr>
+  <td>R</td>
+  <td>Universal gas constant = 8.314</td>
+  <td>J/mol·K</td>
+  <td>Always 8.314 — memorize</td>
+</tr>
+<tr>
+  <td>T</td>
+  <td>Absolute temperature</td>
+  <td><strong>K</strong> (must convert: T[K] = T[°C] + 273)</td>
+  <td>Never use Celsius</td>
+</tr>
+<tr>
+  <td>exp</td>
+  <td>Natural exponential (e^x)</td>
+  <td>dimensionless</td>
+  <td>Always between 0 and 1 for negative argument</td>
+</tr>
+</tbody>
+</table>
+<h3>Linearized Form (Arrhenius Plot)</h3>
+<p>$$\ln D = \ln D_0 - \frac{Q}{R} \cdot \frac{1}{T}$$</p>
+<p>Plot <strong>ln(D)</strong> on y-axis vs. <strong>1/T</strong> on x-axis:</p>
+<ul>
+<li>Slope = −Q/R → Q = −R × slope</li>
+<li>Intercept = ln(D₀) → D₀ = e^(intercept)</li>
+</ul>
+<hr />
+<h2>Equation 5 — Activation Energy from Two D Measurements</h2>
+<h3>LaTeX</h3>
+<p>$$Q = \frac{-R \cdot \ln(D_1/D_2)}{1/T_1 - 1/T_2}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;Q equals negative R times the natural log of D-one over D-two, divided by one-over-T-one minus one-over-T-two.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Q</td>
+  <td>Activation energy (to find)</td>
+  <td>J/mol</td>
+</tr>
+<tr>
+  <td>R</td>
+  <td>8.314</td>
+  <td>J/mol·K</td>
+</tr>
+<tr>
+  <td>D₁</td>
+  <td>Diffusivity measured at temperature T₁</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>D₂</td>
+  <td>Diffusivity measured at temperature T₂</td>
+  <td>m²/s</td>
+</tr>
+<tr>
+  <td>T₁, T₂</td>
+  <td>Temperatures in <strong>Kelvin</strong></td>
+  <td>K</td>
+</tr>
+</tbody>
+</table>
+<h3>Derivation</h3>
+<p>Write Arrhenius for each temperature, take natural log, subtract to eliminate ln(D₀):</p>
+<ul>
+<li>ln(D₁) − ln(D₂) = −Q/R × (1/T₁ − 1/T₂)</li>
+<li>Rearrange: Q = −R × [ln(D₁) − ln(D₂)] / (1/T₁ − 1/T₂) = −R × ln(D₁/D₂) / (1/T₁ − 1/T₂)</li>
+</ul>
+<h3>Sign Check</h3>
+<ul>
+<li>If T₁ &lt; T₂ → D₁ &lt; D₂ → D₁/D₂ &lt; 1 → ln(D₁/D₂) &lt; 0 → numerator is positive (two negatives) → Q &gt; 0 ✓</li>
+<li>Q must always be <strong>positive</strong> — if negative, recheck sign of (1/T₁ − 1/T₂)</li>
+</ul>
+<hr />
+<h2>Equation 6 — Homogenization Time</h2>
+<h3>LaTeX</h3>
+<p>$$t_{\text{hom}} \approx \frac{(\lambda/2)^2}{\pi^2 D_S}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;The homogenization time equals lambda-over-two squared, divided by pi-squared times D-sub-S.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>t_hom</td>
+  <td>Homogenization time</td>
+  <td>s</td>
+  <td>Time to substantially smooth composition fluctuation</td>
+</tr>
+<tr>
+  <td>λ</td>
+  <td>Secondary dendrite arm spacing</td>
+  <td>m</td>
+  <td>Full wavelength of composition wave from Scheil segregation</td>
+</tr>
+<tr>
+  <td>λ/2</td>
+  <td>Half-spacing</td>
+  <td>m</td>
+  <td>Diffusion distance required (core to boundary)</td>
+</tr>
+<tr>
+  <td>π² ≈ 9.87</td>
+  <td>Geometric factor</td>
+  <td>—</td>
+  <td>From Fourier series solution for sinusoidal profile</td>
+</tr>
+<tr>
+  <td>D_S</td>
+  <td>Solid-state diffusivity at T_hom</td>
+  <td>m²/s</td>
+  <td>Calculated from Arrhenius equation</td>
+</tr>
+</tbody>
+</table>
+<h3>Scaling Rules</h3>
+<ul>
+<li>t_hom ∝ λ² — halving dendrite arm spacing cuts required time by <strong>4×</strong></li>
+<li>t_hom ∝ 1/D_S — increasing T by 50°C can reduce time by <strong>2–5×</strong> via Arrhenius</li>
+</ul>
+<h3>Practical Note</h3>
+<p>This equation gives the time to reduce composition amplitude to ~1/e (37%) of initial. For full homogenization (&gt;95%), multiply t_hom by ~4 to 10. Industrial Al-Cu homogenization: 8–24 h at 460–520°C.</p>
+<hr />
+<h2>Equation Summary Table</h2>
+<table>
+<thead>
+<tr>
+  <th>Equation</th>
+  <th>Name</th>
+  <th>Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>J = −D × dC/dx</td>
+  <td>Fick's First Law</td>
+  <td>Steady-state flux calculation</td>
+</tr>
+<tr>
+  <td>∂C/∂t = D × ∂²C/∂x²</td>
+  <td>Fick's Second Law</td>
+  <td>Transient diffusion setup</td>
+</tr>
+<tr>
+  <td>(C−C₀)/(Cₛ−C₀) = 1−erf(x/2√Dt)</td>
+  <td>Error function solution</td>
+  <td>Find C(x,t) with constant surface BC</td>
+</tr>
+<tr>
+  <td>D = D₀ exp(−Q/RT)</td>
+  <td>Arrhenius</td>
+  <td>Calculate D at any T</td>
+</tr>
+<tr>
+  <td>Q = −R × ln(D₁/D₂) / (1/T₁−1/T₂)</td>
+  <td>Q extraction</td>
+  <td>Find Q from two measurements</td>
+</tr>
+<tr>
+  <td>t_hom = (λ/2)² / (π²D_S)</td>
+  <td>Homogenization time</td>
+  <td>Time to eliminate coring</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p>*Equations Reference — Episode 6 | The Transformation Files | OKE2 | 2026-03-24*</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Analytics in Financial Reporting</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_21/show_notes.html">← Ep. 21</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_23/show_notes.html">Ep. 23 →</a></nav>
+<h1>Episode 22 Show Notes: Data Analytics in Financial Reporting</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes covers the data analytics content tested on the BAR (Business Analysis and Reporting) Discipline section. We break down the four types of analytics — descriptive, diagnostic, predictive, and prescriptive — explore how data visualization supports financial analysis, walk through a worked regression example for cost estimation and variance investigation, and cover the data governance and data quality dimensions that underpin trustworthy analytics.</p>
+<p><strong>Gleim Study Unit:</strong> 6.2 — Data Analytics
+<strong>Exam Section:</strong> Business Analysis and Reporting (BAR)
+<strong>Series:</strong> Series 6 — Forecasting, Data Analytics, and Comprehensive Review (Episode 2 of 4 in this series; Episode 22 of 24 overall)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Four types of analytics, increasing in sophistication:</strong> descriptive (&quot;what happened&quot;), diagnostic (&quot;why did it happen&quot;), predictive (&quot;what's likely to happen&quot;), prescriptive (&quot;what should we do&quot;)</li>
+<li><strong>Data visualization</strong> (dashboards, trend lines, heat maps) surfaces patterns and outliers faster than raw tabular data, supporting both descriptive summary and diagnostic drill-down</li>
+<li><strong>Regression analysis</strong> estimates the relationship between a dependent variable and one or more independent variables — simple regression (one independent variable) vs. multiple regression (two or more)</li>
+<li><strong>R-squared measures goodness of fit, not causation</strong> — a high R-squared means the model explains a large share of variation, but correlation is not causation</li>
+<li><strong>Data governance dimensions</strong> — accuracy, completeness, consistency, timeliness, validity, data lineage, and access controls — are the foundation all analytics depend on</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>The Four Types of Analytics</h3>
+<table>
+<thead>
+<tr>
+  <th>Type</th>
+  <th>Question Answered</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Descriptive</strong></td>
+  <td>What happened?</td>
+  <td>Dashboard showing revenue was $12M last quarter</td>
+</tr>
+<tr>
+  <td><strong>Diagnostic</strong></td>
+  <td>Why did it happen?</td>
+  <td>Drill-down showing the revenue jump was one large customer contract</td>
+</tr>
+<tr>
+  <td><strong>Predictive</strong></td>
+  <td>What's likely to happen?</td>
+  <td>Regression-based cost or revenue forecast; the AFN formula from Episode 21</td>
+</tr>
+<tr>
+  <td><strong>Prescriptive</strong></td>
+  <td>What should we do?</td>
+  <td>Optimization model recommending an inventory order quantity</td>
+</tr>
+</tbody>
+</table>
+<h3>Regression Analysis</h3>
+<p>A statistical method estimating the relationship between a dependent variable (e.g., total cost) and one or more independent variables (e.g., units produced, machine hours).</p>
+<ul>
+<li><strong>Simple regression:</strong> one independent variable</li>
+<li><strong>Multiple regression:</strong> two or more independent variables</li>
+<li><strong>R-squared:</strong> the proportion of variation in the dependent variable explained by the independent variable(s); ranges 0 to 1; higher = better fit, but does NOT prove causation</li>
+</ul>
+<h3>Worked Regression Example</h3>
+<table>
+<thead>
+<tr>
+  <th>Input</th>
+  <th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Fitted cost equation</td>
+  <td>Total cost = $50,000 + $12 × units produced</td>
+</tr>
+<tr>
+  <td>R-squared</td>
+  <td>0.90</td>
+</tr>
+<tr>
+  <td>Units produced (forecast)</td>
+  <td>8,000</td>
+</tr>
+<tr>
+  <td><strong>Predicted cost</strong></td>
+  <td>$50,000 + ($12 × 8,000) = <strong>$146,000</strong></td>
+</tr>
+<tr>
+  <td>Actual cost</td>
+  <td>$155,000</td>
+</tr>
+<tr>
+  <td><strong>Variance</strong></td>
+  <td>$155,000 − $146,000 = <strong>$9,000 unfavorable</strong> — triggers diagnostic follow-up</td>
+</tr>
+</tbody>
+</table>
+<h3>Data Governance and Data Quality Dimensions</h3>
+<table>
+<thead>
+<tr>
+  <th>Dimension</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Accuracy</strong></td>
+  <td>Data correctly reflects reality</td>
+</tr>
+<tr>
+  <td><strong>Completeness</strong></td>
+  <td>No missing records or gaps</td>
+</tr>
+<tr>
+  <td><strong>Consistency</strong></td>
+  <td>Data agrees across systems</td>
+</tr>
+<tr>
+  <td><strong>Timeliness</strong></td>
+  <td>Data is current enough to support decisions</td>
+</tr>
+<tr>
+  <td><strong>Validity</strong></td>
+  <td>Data conforms to expected formats/business rules</td>
+</tr>
+<tr>
+  <td><strong>Data Lineage</strong></td>
+  <td>Traceable path of data from source through transformations to final report</td>
+</tr>
+<tr>
+  <td><strong>Access Controls</strong></td>
+  <td>Governs who can view, edit, or extract data</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li>The word &quot;why&quot; in a scenario signals diagnostic analytics; &quot;what's likely to happen&quot; signals predictive; a recommended action signals prescriptive</li>
+<li>Never interpret R-squared as proof of causation — it only measures the strength of fit/explained variation</li>
+<li>If a question tests whether a low R-squared makes a regression &quot;invalid,&quot; remember: there's no fixed threshold — it just means weaker explanatory power, not that the model is useless</li>
+<li>Watch for scenarios describing inconsistent data across systems, missing records, or unauthorized data changes — these test data governance dimensions directly</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 6.2)</h2>
+<ol>
+<li>Classifying analytics types — descriptive vs. diagnostic vs. predictive vs. prescriptive</li>
+<li>Interpreting regression output — fitted equations, R-squared, simple vs. multiple regression</li>
+<li>Data governance and data quality — identifying accuracy, completeness, consistency, timeliness, or validity issues</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — BAR Section</a></li>
+<li><a href="https://www.aicpa.org/resources/toolkit/audit-data-analytics">AICPA — Guide to Data Analytics in Audit and Assurance</a></li>
+<li><a href="https://www.nist.gov/programs-projects/nist-big-data-public-working-group-nbd-pwg">NIST Big Data Interoperability Framework — Data Quality</a></li>
+<li><a href="https://www.sec.gov/corpfin/cf-financial-reporting-manual">SEC Financial Reporting Manual</a></li>
+<li><a href="https://www.aicpa.org/cpaevolution">AICPA — CPA Evolution Overview</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 23:</strong> Economic Concepts for Business Analysis — Interest rates and cost of capital, supply and demand, inflation, and macroeconomic indicators (Gleim SU 6.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_22/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_22/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_22/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 6.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

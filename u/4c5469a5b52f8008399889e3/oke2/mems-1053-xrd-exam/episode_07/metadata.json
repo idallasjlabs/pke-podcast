@@ -1,0 +1,150 @@
+{
+  "episode_number": 7,
+  "title": "Complex Structures — Perovskites, Ordered Alloys, and Superlattices",
+  "chapter": "5, 10",
+  "hw_questions": ["HW7_Q2", "HW7_Q3", "HW6_Q3d", "StudyProb_iv"],
+  "runtime_estimate_min": 40,
+  "key_terms": [
+    "perovskite",
+    "l1_0_ordered_alloy",
+    "superstructure_reflection",
+    "superlattice",
+    "tetragonal_distortion",
+    "tolerance_factor",
+    "magnetic_anisotropy",
+    "interstitial_site",
+    "rocksalt_structure",
+    "extinction_rule"
+  ],
+  "created": "2026-03-26",
+  "channel": "oke2",
+  "feed": "mems-1053-xrd-exam",
+  "series": "X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide",
+  "persona": "Professor T",
+  "learning_objectives": [
+    "Derive and evaluate the structure factor for BaTiO3 cubic perovskite (5-atom, 3-species motif)",
+    "Calculate d-spacings and 2θ positions for tetragonal BaTiO3 using 1/d² = (h²+k²)/a² + l²/c²",
+    "Calculate relative intensity ratios using |F|² × p × LP for tetragonal peak doublets",
+    "Estimate perovskite lattice parameter from ionic radii and discuss tolerance factor",
+    "Derive the FePt L1₀ structure factor and classify reflections as extinct, fundamental, or superstructure",
+    "Explain why superstructure reflections vanish when f_A = f_B and the ordered alloy mimics disordered FCC",
+    "Assess interstitial site capacity using radius ratios (0.225 tet, 0.414 oct) and identify rocksalt superlattice"
+  ],
+  "equations": [
+    "F_hkl = f_Ba + f_Ti*exp(iπ(h+k+l)) + f_O*[exp(iπ(h+k)) + exp(iπ(h+l)) + exp(iπ(k+l))]",
+    "1/d² = (h²+k²)/a² + l²/c²",
+    "F_hkl = f_Fe*[1 + exp(iπ(h+k))] + f_Pt*[exp(iπ(k+l)) + exp(iπ(h+l))]",
+    "I₁/I₂ = (|F₁|²·p₁·LP₁) / (|F₂|²·p₂·LP₂)",
+    "t = (R_A + R_X) / [√2·(R_B + R_X)]",
+    "a = √2·(R_A + R_X)",
+    "r_tet = 0.225·R_sphere; r_oct = 0.414·R_sphere",
+    "I_super/I_fund ∝ [(f_A − f_B)/(f_A + f_B)]²"
+  ],
+  "worked_problems": {
+    "HW7_Q2a": {
+      "type": "structure_factor_derivation",
+      "system": "BaTiO3 cubic perovskite",
+      "result": "F = f_Ba + f_Ti·(-1)^(h+k+l) + f_O·[(-1)^(h+k) + (-1)^(h+l) + (-1)^(k+l)]; no systematic absences"
+    },
+    "HW7_Q2b": {
+      "type": "tetragonal_peak_positions",
+      "given": {
+        "a_angstrom": 3.992,
+        "c_angstrom": 4.036,
+        "lambda_angstrom": 1.5412
+      },
+      "answer": {
+        "first_peak_hkl": "001",
+        "first_peak_d_angstrom": 4.036,
+        "first_peak_2theta_deg": 22.0,
+        "second_peak_hkl": "100",
+        "second_peak_d_angstrom": 3.992,
+        "second_peak_2theta_deg": 22.3,
+        "splitting_deg": 0.3
+      }
+    },
+    "HW7_Q2c": {
+      "type": "relative_intensity",
+      "given": {
+        "f_Ba": 50,
+        "f_Ti": 18,
+        "f_O": 7,
+        "sin_theta_over_lambda": 0.124
+      },
+      "answer": {
+        "F_001": 25,
+        "F_100": 25,
+        "F_sq_001": 625,
+        "F_sq_100": 625,
+        "p_001": 2,
+        "p_100": 4,
+        "LP_001": 52.0,
+        "LP_100": 50.8,
+        "I_001_over_I_100": 0.51
+      }
+    },
+    "HW7_Q2d": {
+      "type": "ionic_radii_estimate",
+      "given": {
+        "R_Ba_nm": 0.136,
+        "R_O_nm": 0.140
+      },
+      "answer": {
+        "a_estimated_angstrom": 3.90,
+        "a_experimental_angstrom": 4.00,
+        "discrepancy_percent": 2.5
+      }
+    },
+    "HW7_Q3a": {
+      "type": "structure_factor_derivation",
+      "system": "FePt L1_0",
+      "result": "F = f_Fe[1 + exp(iπ(h+k))] + f_Pt[exp(iπ(k+l)) + exp(iπ(h+l))]"
+    },
+    "HW7_Q3b": {
+      "type": "extinction_conditions",
+      "result": "Extinct when h+k = odd. Fundamental when h+k even, h+k+l even. Superstructure when h+k even, h+k+l odd."
+    },
+    "HW7_Q3c": {
+      "type": "equal_scattering_factors",
+      "result": "Superstructure peaks vanish (F ∝ f_A − f_B = 0). Surviving peaks match FCC selection rules. Ordered structure indistinguishable from disordered FCC."
+    }
+  },
+  "connections_to_previous_episodes": [
+    {
+      "episode": 4,
+      "topic": "Structure Factor Basics",
+      "connection": "Single-species F_hkl extended to multi-species with different f values per atom type"
+    },
+    {
+      "episode": 4,
+      "topic": "NaCl vs KCl",
+      "connection": "Same f_A ≈ f_B concept: KCl looks simple cubic because K⁺ and Cl⁻ have nearly equal f"
+    },
+    {
+      "episode": 5,
+      "topic": "Multiplicity and LP Factor",
+      "connection": "Applied to tetragonal BaTiO3 intensity ratio: p and LP control I(001)/I(100)"
+    },
+    {
+      "episode": 2,
+      "topic": "Bragg's Law and d-spacing",
+      "connection": "Tetragonal d-spacing formula combined with Bragg's Law for 2θ calculation"
+    }
+  ],
+  "real_world_applications": [
+    "BaTiO3 multilayer ceramic capacitors (MLCCs): phase transition detected by XRD peak splitting",
+    "FePt thin films for HAMR hard disk drives: L1₀ ordering confirmed by superstructure reflections",
+    "Gold nanoparticle superlattices: FCC/BCC self-assembly characterized by small-angle XRD",
+    "Pharmaceutical cocrystals: new peaks distinguish cocrystal from physical mixture"
+  ],
+  "files": [
+    "curriculum.md",
+    "script.md",
+    "transcript.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "glossary.json",
+    "equations.md",
+    "metadata.json"
+  ]
+}

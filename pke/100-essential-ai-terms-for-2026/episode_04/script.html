@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 4/10: Domain 3: Model Efficiency &amp; Deployment — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_03/script.html">← Ep. 3</a> <a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/episode_05/script.html">Ep. 5 →</a></nav>
+<h1>Episode 4: Domain 3: Model Efficiency &amp; Deployment</h1>
+<p>[HOST]: I'm George, and today we're continuing our PKE 2026 AI terms deep dive with one full episode dedicated to a single domain. [pauses] Matilda, let's make this practical for builders.</p>
+<p>[EXPERT]: Perfect. We'll define each term, then connect it to production decisions on performance, reliability, safety, and cost.</p>
+<p>[HOST]: Let's rapid-fire through the terms first, then we'll discuss architecture implications.</p>
+<p>[EXPERT]: <strong>Inference</strong> — Runtime generation using trained weights.</p>
+<p>[EXPERT]: <strong>Quantization</strong> — Reducing numeric precision to lower memory/compute costs.</p>
+<p>[EXPERT]: <strong>Distillation</strong> — Training smaller student models from larger teacher outputs.</p>
+<p>[EXPERT]: <strong>Pruning</strong> — Removing low-importance parameters or structures.</p>
+<p>[EXPERT]: <strong>FP16 / BF16 / INT8</strong> — Numeric formats with different precision-performance tradeoffs.</p>
+<p>[EXPERT]: <strong>VRAM</strong> — Video Random Access Memory capacity on graphics processors.</p>
+<p>[EXPERT]: <strong>Throughput</strong> — Tokens generated per second under load.</p>
+<p>[EXPERT]: <strong>Latency</strong> — Time to first token and full response completion.</p>
+<p>[EXPERT]: <strong>Speculative Decoding</strong> — Draft-and-verify generation using small+large model pairing.</p>
+<p>[EXPERT]: <strong>KV Cache</strong> — Stored key-value attention states for faster continuation.</p>
+<p>[HOST]: Great. Now give us implementation guidance. If someone is building now, what should they prioritize?</p>
+<p>[EXPERT]: First, define service-level objectives early: latency, throughput, quality, and safety. Second, instrument your pipeline so every term we discussed maps to a measurable metric. Third, avoid isolated optimization—model, retrieval, runtime, and policy controls must be tuned as one system.</p>
+<p>[HOST]: What are the common failure modes in this domain?</p>
+<p>[EXPERT]: Teams usually fail by optimizing one layer and ignoring dependencies. That creates brittle systems: fast but wrong, powerful but unsafe, or accurate but too expensive. The fix is disciplined evaluation loops with regression suites and operational guardrails.</p>
+<p>[HOST]: Close us out with three actions listeners can take today.</p>
+<p>[EXPERT]: Action one: map your current stack against these terms and mark unknowns. Action two: pick one term and run a measurable experiment this week. Action three: document findings in your internal playbook so improvements become organizational knowledge, not one-off wins.</p>
+<p>[HOST]: I'm George, this is the PKE feed, and that was our dedicated domain episode. See you in the next one.</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/100-essential-ai-terms-for-2026/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

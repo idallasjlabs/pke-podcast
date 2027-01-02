@@ -1,0 +1,302 @@
+[
+  {
+    "term": "coherent interface",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "An interphase boundary where the crystal lattices of two adjacent phases are continuous across the interface, with one-to-one atomic matching and no structural discontinuity, resulting in low interfacial energy but potentially high coherency strain energy due to lattice parameter mismatch.",
+    "layman_definition": "A boundary between two crystal regions where the atoms line up perfectly on both sides, like two brick walls built with the same brick size — smooth and low-energy, but stressed if the bricks are slightly different sizes.",
+    "examples": [
+      "Early-stage GP zones in Al-Cu alloys, where the Cu-rich clusters are fully coherent with the Al matrix",
+      "Small coherent precipitates of gamma-prime (Ni3Al) in nickel-based superalloys",
+      "Thin epitaxial films grown on substrates with very small lattice mismatch (<1%)",
+      "Initial stages of precipitation in age-hardening aluminum alloys before misfit dislocations form"
+    ],
+    "related_terms": ["semi-coherent interface", "incoherent interface", "misfit strain", "interfacial free energy"],
+    "equations": ["gamma = excess free energy per unit area (J/m^2)"]
+  },
+  {
+    "term": "semi-coherent interface",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "An interphase boundary that maintains partial lattice matching between two phases but accommodates the residual misfit through a periodic array of misfit dislocations, with regions of good fit separated by dislocation cores where the lattice match breaks down.",
+    "layman_definition": "A boundary where the atom patterns almost match but not quite — periodic 'correction lines' (dislocations) compensate for the mismatch, like two rulers with slightly different tick-mark spacing that periodically realign.",
+    "examples": [
+      "Intermediate-stage theta-prime (Al2Cu) precipitates in Al-Cu alloys with ~3% lattice mismatch",
+      "Cu-Zn precipitates in an FCC copper matrix where mismatch is 2-5%",
+      "Transition precipitates in precipitation-hardened steels before full loss of coherency",
+      "Heterophase boundaries with mismatch between approximately 1% and 25%"
+    ],
+    "related_terms": ["coherent interface", "incoherent interface", "misfit strain", "habit plane"],
+    "equations": ["gamma = excess free energy per unit area (J/m^2)"]
+  },
+  {
+    "term": "incoherent interface",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "An interphase boundary where there is no structural correspondence between the crystal lattices of the two adjacent phases — the atomic arrangement across the boundary is essentially random, resulting in high interfacial energy but negligible long-range elastic strain.",
+    "layman_definition": "A boundary where the atom patterns on each side are completely different and do not line up at all — like two brick walls with totally different brick sizes jammed together. High energy boundary, but no long-range stretching of either crystal.",
+    "examples": [
+      "Equilibrium theta (Al2Cu) precipitates that have fully lost coherency in overaged Al-Cu alloys",
+      "Large second-phase particles in cast alloys where the precipitate has a completely different crystal structure from the matrix",
+      "Grain boundaries between phases with very different lattice parameters (>25% mismatch)",
+      "Oxide inclusions in steel where the oxide crystal structure bears no relation to the iron lattice"
+    ],
+    "related_terms": ["coherent interface", "semi-coherent interface", "interfacial free energy"],
+    "equations": ["gamma = excess free energy per unit area (J/m^2)"]
+  },
+  {
+    "term": "grain boundary",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "A planar or curved defect that separates two grains of the same crystalline phase that differ only in crystallographic orientation. Classified as low-angle (misorientation < ~15 degrees, described by dislocation arrays) or high-angle (misorientation > ~15 degrees, disordered slab structure).",
+    "layman_definition": "The border between two regions of the same crystal that are tilted or rotated relative to each other — like two identical tile floors meeting at different angles. Same tiles, same spacing, just oriented differently.",
+    "examples": [
+      "Low-angle tilt boundary in a deformed single crystal, consisting of an array of edge dislocations",
+      "High-angle grain boundaries visible under optical microscopy after chemical etching of a polycrystalline metal",
+      "Twin boundaries in annealed FCC metals like copper or brass",
+      "Grain boundaries in a polycrystalline steel sample revealed by nital etching"
+    ],
+    "related_terms": ["low-angle grain boundary", "high-angle grain boundary", "grain growth", "dihedral angle", "interfacial free energy"],
+    "equations": ["gamma_GB = gamma_0 * theta * (A - ln(theta))", "cos(theta/2) = gamma_GB / (2 * gamma_SL)"]
+  },
+  {
+    "term": "entropy of fusion",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The change in molar entropy when a material transforms from solid to liquid at the equilibrium melting temperature, defined as delta_S_f = L_f / T_m = delta_H_f / T_m, quantifying the increase in configurational and vibrational disorder upon melting.",
+    "layman_definition": "A measure of how much more disordered the liquid is compared to the solid at the melting point — high entropy of fusion means the solid is very orderly and the liquid is much more chaotic; low means they are not that different.",
+    "examples": [
+      "Metals like Al and Cu have low entropy of fusion (~1 R), indicating relatively small structural difference between solid and liquid",
+      "Silicon has high entropy of fusion (~3.6 R), reflecting its highly ordered diamond cubic solid structure",
+      "Bismuth has high entropy of fusion, consistent with its faceted crystal growth morphology",
+      "Water has moderate entropy of fusion, but its value explains the volume contraction anomaly upon melting"
+    ],
+    "related_terms": ["heat of fusion", "Jackson alpha factor", "smooth interface", "rough interface", "undercooling"],
+    "equations": ["delta_S_f = L_f / T_m = delta_H_f / T_m"]
+  },
+  {
+    "term": "Jackson alpha factor",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "A dimensionless parameter alpha = xi * delta_H_f / (R * T_m) that predicts whether a solid-liquid interface is atomically rough (alpha < 2, non-faceted growth) or atomically smooth (alpha > 2, faceted growth), where xi is a crystallographic factor (~1 for close-packed planes), delta_H_f is the molar enthalpy of fusion, R is the gas constant, and T_m is the equilibrium melting temperature.",
+    "layman_definition": "A single number that tells you whether a crystal grows with smooth flat faces (like a gem) or rough rounded shapes (like a snowflake's arm). Below 2, the interface is rough and growth is rounded. Above 2, the interface is smooth and growth is faceted.",
+    "examples": [
+      "Aluminum: alpha approximately 1.38 — rough interface, non-faceted dendritic solidification",
+      "Silicon: alpha approximately 3.6 — smooth interface, faceted crystal growth",
+      "Bismuth: alpha > 2 — faceted growth producing geometric crystal shapes",
+      "Most metals (Cu, Fe, Ni): alpha < 2 — rough interfaces, rounded dendritic morphologies in castings"
+    ],
+    "related_terms": ["entropy of fusion", "smooth interface", "rough interface", "dendritic solidification"],
+    "equations": ["alpha = xi * delta_H_f / (R * T_m)"]
+  },
+  {
+    "term": "equilibrium partition coefficient",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The ratio k_0 = C_S / C_L, where C_S is the equilibrium solid composition at the solidus and C_L is the equilibrium liquid composition at the liquidus for a given temperature on the phase diagram. For systems where solute depresses the melting point, k_0 < 1, meaning the solid rejects solute into the liquid.",
+    "layman_definition": "A number that tells you how much solute the solid crystal accepts compared to the liquid it is growing from. If k_0 is 0.3, the solid only takes 30% of the solute concentration that the liquid has — the rest gets pushed into the remaining liquid.",
+    "examples": [
+      "Fe-C system: k_0 for carbon in delta-ferrite is approximately 0.17, meaning most carbon is rejected to the liquid",
+      "Al-Cu system: k_0 approximately 0.17, leading to significant copper segregation during solidification",
+      "Sn-Bi system: k_0 = 0.0066, extremely small — nearly all Bi rejected to liquid",
+      "Si-B system: k_0 approximately 0.8, relatively close to 1, meaning less segregation"
+    ],
+    "related_terms": ["liquidus", "solidus", "Scheil equation", "lever rule", "microsegregation"],
+    "equations": ["k_0 = C_S / C_L"]
+  },
+  {
+    "term": "Scheil equation",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The non-equilibrium solidification equation C_S* = k_0 * C_0 * (1 - f_S)^(k_0 - 1), which gives the composition of the solid forming at the solid-liquid interface as a function of the fraction solid f_S, under the assumptions of no diffusion in the solid and complete mixing in the liquid.",
+    "layman_definition": "An equation that predicts how the composition of newly forming solid changes as solidification progresses, assuming the solid cannot remix itself but the liquid is perfectly stirred. It shows that the last bits of liquid become extremely concentrated in solute.",
+    "examples": [
+      "Predicting coring in a cast Al-4wt%Cu alloy: the dendrite center has ~0.68 wt% Cu while the last solid to form has much higher Cu",
+      "Calculating that an Al-2wt%Cu alloy produces approximately 5.7% non-equilibrium eutectic under Scheil conditions",
+      "Determining the composition profile across a solidified grain in a Sn-Pb solder joint",
+      "Estimating the fraction of eutectic in a cast Ni-based superalloy component"
+    ],
+    "related_terms": ["equilibrium partition coefficient", "microsegregation", "coring", "non-equilibrium eutectic", "lever rule"],
+    "equations": ["C_S* = k_0 * C_0 * (1 - f_S)^(k_0 - 1)"]
+  },
+  {
+    "term": "constitutional supercooling",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "A condition in which the liquid ahead of a solidification front is below its local equilibrium liquidus temperature due to solute enrichment, even though the actual temperature increases with distance from the front. Occurs when G/v < -m_L * C_0 * (1 - k_0) / (D_L * k_0), causing instability of the planar solidification front.",
+    "layman_definition": "When the liquid right in front of the growing crystal is actually below its freezing point — not because it is cold, but because it is so loaded with rejected solute that its freezing point has dropped below the actual temperature. This makes the flat crystal front break up into bumps, cells, or tree-like branches.",
+    "examples": [
+      "Sn-0.5wt%Bi at typical casting velocities: G_crit approximately 3.64 million K/m, virtually guaranteeing instability under normal conditions",
+      "Transition from planar to cellular to dendritic front in directionally solidified Ni-based superalloys as solidification speed increases",
+      "Formation of columnar dendritic grains in steel ingots due to constitutional supercooling in the mushy zone",
+      "Controlled single-crystal growth of turbine blades requiring extremely high G/v to maintain a planar front"
+    ],
+    "related_terms": ["mushy zone", "planar front", "dendritic solidification", "steady-state solute profile", "equilibrium partition coefficient"],
+    "equations": ["G/v >= -m_L * C_0 * (1 - k_0) / (D_L * k_0)"]
+  },
+  {
+    "term": "dendritic solidification",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "A solidification morphology in which the solid-liquid interface breaks up into tree-like branching structures called dendrites, with primary arms growing along preferred crystallographic directions and secondary/tertiary branches extending laterally. Caused by strong constitutional supercooling and anisotropic interfacial energy.",
+    "layman_definition": "Crystal growth that looks like a tiny tree — a main trunk with branches, sub-branches, and so on. This happens when the liquid in front of the crystal is so unstable that any small bump on the surface grows faster than the flat regions, creating the branching pattern.",
+    "examples": [
+      "Dendritic grains visible in as-cast aluminum alloys, with secondary arm spacings of 20-100 micrometers depending on cooling rate",
+      "Columnar dendrites in continuously cast steel slabs, growing inward from the mold walls",
+      "Equiaxed dendrites in the center of a large casting, nucleated ahead of the main solidification front",
+      "Dendritic microstructure in a solidified Pb-Sn solder joint visible under optical microscopy"
+    ],
+    "related_terms": ["constitutional supercooling", "mushy zone", "cellular front", "planar front", "microsegregation"],
+    "equations": ["G/v >= -m_L * C_0 * (1 - k_0) / (D_L * k_0)"]
+  },
+  {
+    "term": "eutectic reaction",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "An invariant reaction in which a liquid of eutectic composition transforms simultaneously into two distinct solid phases upon cooling through the eutectic temperature: L -> alpha + beta. The eutectic temperature is the lowest melting point in the binary system, and the reaction occurs at a single fixed temperature (zero degrees of freedom).",
+    "layman_definition": "A special freezing reaction where a liquid of just the right composition splits into two different solid crystals at the same time, at one specific temperature — like a liquid turning into a layered cake of two alternating materials all at once.",
+    "examples": [
+      "Pb-Sn eutectic at 183 degrees C and 61.9 wt% Sn, producing alternating lamellae of lead-rich and tin-rich phases",
+      "Al-Si eutectic at 577 degrees C and 12.6 wt% Si, producing Al matrix with Si particles (irregular eutectic)",
+      "Fe-C eutectic (ledeburite) at 4.3 wt% C and 1147 degrees C in cast irons",
+      "Cu-Ag eutectic used in brazing alloys, producing fine lamellar microstructure"
+    ],
+    "related_terms": ["eutectic composition", "regular eutectic", "irregular eutectic", "non-equilibrium eutectic", "hypoeutectic", "hypereutectic"],
+    "equations": ["Scheil equation applied to predict fraction eutectic in off-eutectic alloys"]
+  },
+  {
+    "term": "microsegregation",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "Spatial variations in solute concentration on a microscopic scale — within individual grains, between dendrite arms, or across cellular structures — arising from the rejection of solute during non-equilibrium solidification as described by the Scheil equation.",
+    "layman_definition": "Tiny-scale composition differences within a single grain of solidified metal — the center of the grain is lean in alloying elements because it solidified first, while the edges are enriched because the last liquid was loaded with rejected solute.",
+    "examples": [
+      "Coring in cast Al-Cu alloys where dendrite cores contain ~0.7 wt% Cu and interdendritic regions contain ~5 wt% Cu",
+      "Microsegregation of Nb and Mo between dendrite arms in cast Inconel 718",
+      "Composition banding visible in etched cross-sections of directionally solidified single-crystal turbine blades",
+      "Sn-Pb solder joints showing Pb-rich dendrite cores and Sn-rich interdendritic regions"
+    ],
+    "related_terms": ["Scheil equation", "coring", "macrosegregation", "equilibrium partition coefficient", "non-equilibrium eutectic"],
+    "equations": ["C_S* = k_0 * C_0 * (1 - f_S)^(k_0 - 1)"]
+  },
+  {
+    "term": "Fick's First Law",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The fundamental steady-state diffusion equation J = -D * dC/dx, stating that the diffusive flux J (atoms or moles per unit area per unit time) is proportional to the negative of the concentration gradient, with proportionality constant D (diffusivity, m^2/s).",
+    "layman_definition": "Atoms flow from where there are lots of them to where there are few, and they flow faster when the concentration difference is steeper — like water flowing downhill faster on a steep slope than a gentle one.",
+    "examples": [
+      "Steady-state diffusion of carbon through a steel plate with fixed concentrations on both sides",
+      "Hydrogen permeation through a palladium membrane with constant partial pressures on each side",
+      "Steady-state transport of dopants through a thin oxide layer in semiconductor processing",
+      "Gas diffusion through a polymer membrane with constant gas pressures on both surfaces"
+    ],
+    "related_terms": ["Fick's Second Law", "diffusivity", "activation energy for diffusion", "interstitial diffusion", "substitutional diffusion"],
+    "equations": ["J = -D * dC/dx"]
+  },
+  {
+    "term": "Fick's Second Law",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The non-steady-state diffusion equation dC/dt = D * d^2C/dx^2, describing how the concentration at any point changes with time in proportion to the curvature (second spatial derivative) of the concentration profile, assuming constant diffusivity D.",
+    "layman_definition": "An equation that tells you how a concentration profile smooths out over time — where the profile is sharply curved, concentration changes fastest. It is the mathematical description of how a drop of dye spreads out in water.",
+    "examples": [
+      "Carburization of low-carbon steel: the carbon concentration profile deepens into the surface over time",
+      "Homogenization heat treatment of a cast alloy to reduce microsegregation",
+      "Diffusion of dopants (B, P, As) into silicon wafers during semiconductor fabrication",
+      "Decarburization of steel surfaces during high-temperature heat treatment in air"
+    ],
+    "related_terms": ["Fick's First Law", "diffusivity", "error function solution", "Arrhenius equation"],
+    "equations": ["dC/dt = D * d^2C/dx^2"]
+  },
+  {
+    "term": "Arrhenius equation",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The temperature dependence of diffusivity expressed as D = D_0 * exp(-Q/(R*T)), where D_0 is the pre-exponential factor (m^2/s), Q is the activation energy for diffusion (J/mol), R is the gas constant (8.314 J/(mol*K)), and T is the absolute temperature (K). Linearized as ln(D) = ln(D_0) - Q/(R*T).",
+    "layman_definition": "Diffusion speed increases exponentially with temperature — a small temperature increase can cause a large increase in how fast atoms move, because more atoms have enough energy to jump over the barrier. Always use Kelvin, not Celsius.",
+    "examples": [
+      "Carbon in gamma-iron: D_0 = 2e-5 m^2/s, Q = 142 kJ/mol — at 1000 C, D approximately 3e-11 m^2/s",
+      "Self-diffusion of Fe in BCC iron: D_0 = 2e-4 m^2/s, Q = 251 kJ/mol",
+      "Diffusion of Cu in Al: experimentally determined by plotting ln(D) vs. 1/T and measuring slope = -Q/R",
+      "Ni in gamma-Ni (self-diffusion): Q approximately 280 kJ/mol, reflecting the high melting point and strong bonding"
+    ],
+    "related_terms": ["activation energy for diffusion", "diffusivity", "Fick's First Law", "Fick's Second Law"],
+    "equations": ["D = D_0 * exp(-Q/(R*T))"]
+  },
+  {
+    "term": "activation energy for diffusion",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The energy barrier Q (in J/mol or kJ/mol) that an atom must overcome to execute a diffusive jump from one lattice site to an adjacent site. Determines the temperature sensitivity of diffusion through the Arrhenius equation. Higher Q means diffusion is slower at a given temperature and more sensitive to temperature changes.",
+    "layman_definition": "The energy 'hill' an atom has to climb to jump from one position to the next in the crystal — like the minimum push you need to get a ball over a hill. Higher barrier means fewer atoms can make the jump at a given temperature.",
+    "examples": [
+      "Carbon interstitial diffusion in iron: Q approximately 80-142 kJ/mol (lower than substitutional because no vacancy needed)",
+      "Self-diffusion of iron in BCC iron: Q approximately 251 kJ/mol (higher, requires vacancy mechanism)",
+      "Diffusion of substitutional Cu in Al: Q approximately 136 kJ/mol",
+      "Hydrogen in iron: Q approximately 10-15 kJ/mol (very low, hence very fast diffusion even at low temperatures)"
+    ],
+    "related_terms": ["Arrhenius equation", "diffusivity", "interstitial diffusion", "substitutional diffusion"],
+    "equations": ["D = D_0 * exp(-Q/(R*T))"]
+  },
+  {
+    "term": "error function solution",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The analytical solution to Fick's Second Law for a semi-infinite solid with constant surface concentration: C(x,t) = C_s - (C_s - C_0) * erf(x / (2*sqrt(D*t))), where erf is the Gaussian error function. The characteristic diffusion depth scales as 2*sqrt(D*t).",
+    "layman_definition": "A mathematical formula that tells you exactly what the concentration is at any depth and time during a process like carburization — it uses a special S-shaped function (the error function) that smoothly transitions from the surface concentration to the original interior concentration.",
+    "examples": [
+      "Carburization: predicting carbon concentration at 0.5 mm depth in steel after 2 hours at 950 C",
+      "Decarburization: predicting how deep the carbon-depleted zone extends after high-temperature exposure",
+      "Dopant drive-in during semiconductor processing: predicting boron concentration profile in silicon",
+      "Nitriding of steel: predicting nitrogen concentration profile as a function of depth and time"
+    ],
+    "related_terms": ["Fick's Second Law", "complementary error function", "diffusivity", "Arrhenius equation"],
+    "equations": ["C(x,t) = C_s - (C_s - C_0) * erf(x / (2*sqrt(D*t)))"]
+  },
+  {
+    "term": "steady-state solute profile",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The equilibrium composition distribution in the liquid ahead of a planar solidification front after initial transients have decayed, given by C_L(x) = (C_0/k_0)[1 - (1-k_0)*exp(-v*x/D_L)], where x is distance from the front, v is solidification velocity, and D_L is liquid diffusivity. The boundary layer thickness is approximately D_L/v.",
+    "layman_definition": "The stable 'pile-up' of solute in the liquid just in front of the growing crystal — highest right at the crystal face (C_0/k_0) and decaying back to the bulk liquid concentration (C_0) over a thin layer whose thickness depends on how fast the crystal grows and how fast solute diffuses.",
+    "examples": [
+      "Solute enrichment ahead of a planar front in directionally solidified Al-Cu with boundary layer thickness D_L/v approximately 0.1 mm",
+      "Bi enrichment ahead of the solidification front in Sn-Bi, with interfacial liquid composition C_0/k_0 approximately 76 wt% Bi for k_0 = 0.0066",
+      "Carbon buildup in liquid iron ahead of a planar solidification front during continuous casting",
+      "Solute profile used to derive the constitutional supercooling criterion by comparing liquidus temperature gradient to actual temperature gradient"
+    ],
+    "related_terms": ["constitutional supercooling", "equilibrium partition coefficient", "boundary layer", "planar front"],
+    "equations": ["C_L(x) = (C_0/k_0)[1 - (1-k_0)*exp(-v*x/D_L)]"]
+  },
+  {
+    "term": "mushy zone",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The semi-solid region between the solidus and liquidus isotherms during solidification where solid and liquid coexist. In alloy castings, constitutional supercooling produces a mushy zone of intertwined dendrites and interdendritic liquid, with width determined by the temperature range between liquidus and solidus and the local temperature gradient.",
+    "layman_definition": "The slushy region during solidification where the metal is part solid and part liquid — like a snow cone that is not fully frozen. The solid forms a sponge-like network of dendrites with liquid filling the gaps between the branches.",
+    "examples": [
+      "Mushy zone in a steel continuous casting strand, extending several centimeters between the fully liquid core and fully solid shell",
+      "Interdendritic feeding difficulties in the mushy zone of Al-Si castings, leading to microporosity",
+      "Hot tearing susceptibility in the mushy zone of Ni-based superalloy castings when liquid films are trapped between dendrites",
+      "Mushy zone in directional solidification experiments, visible as the transition region between clear liquid and fully opaque solid in transparent model alloys"
+    ],
+    "related_terms": ["constitutional supercooling", "dendritic solidification", "microsegregation", "planar front"],
+    "equations": ["G/v >= -m_L * C_0 * (1 - k_0) / (D_L * k_0)"]
+  },
+  {
+    "term": "undercooling",
+    "episode": 7,
+    "chapter": "Review",
+    "technical_definition": "The difference between the equilibrium melting (or liquidus) temperature and the actual temperature of the liquid, delta_T = T_m - T. Provides the thermodynamic driving force for nucleation and solidification. Larger undercooling increases the driving force for transformation but the specific undercooling achieved depends on nucleation kinetics.",
+    "layman_definition": "How far below the freezing point the liquid has cooled without actually freezing yet — like supercooled water that stays liquid below 0 degrees C until something triggers it to freeze. The bigger the undercooling, the stronger the push to solidify.",
+    "examples": [
+      "Homogeneous nucleation of pure nickel requires approximately 250 K of undercooling",
+      "Heterogeneous nucleation on mold walls requires only 1-10 K of undercooling in most casting situations",
+      "Rapid solidification processing exploits large undercooling (100+ K) to produce amorphous metals or ultrafine grains",
+      "Inoculation of Al-Si alloys with TiB2 particles reduces the undercooling needed for nucleation, refining the grain size"
+    ],
+    "related_terms": ["nucleation", "homogeneous nucleation", "heterogeneous nucleation", "constitutional supercooling"],
+    "equations": ["delta_T = T_m - T"]
+  }
+]

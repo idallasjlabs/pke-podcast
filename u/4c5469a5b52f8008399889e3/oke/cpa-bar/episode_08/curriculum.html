@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activity-Based Costing and Overhead Allocation — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_07/show_notes.html">← Ep. 7</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_09/show_notes.html">Ep. 9 →</a></nav>
+<hr />
+<p>topic: &quot;CPA BAR — Business Analysis and Reporting&quot;
+episode: 8
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites:</p>
+<ul>
+<li>&quot;Episode 5: Cost Behavior and Cost-Volume-Profit Analysis (Gleim SU 2.1)&quot;</li>
+<li>&quot;Episode 6: Job Order and Process Costing (Gleim SU 2.2)&quot;</li>
+<li>&quot;Episode 7: Standard Costing and Variance Analysis (Gleim SU 2.3)&quot;
+channel: oke
+exam: CPA
+section: BAR
+gleim_unit: &quot;2.4&quot;
+coverage_type: gap_fill
+exam_weight_pct: 100
+created: 2026-07-11</li>
+</ul>
+<hr />
+<h1>Episode 8 Curriculum: Activity-Based Costing and Overhead Allocation</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA BAR Episode 8: Activity-Based Costing and Overhead Allocation&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> BAR Managerial &amp; Cost Accounting (Series 2 of 6, Episode 8 of 8 overall — Episode 4 of 4 in this series, series finale)
+<strong>Target Audience:</strong> CPA candidate actively studying Business Analysis and Reporting (BAR) with Gleim CPA Review
+<strong>Gleim Study Unit:</strong> 2.4 — Activity-Based Costing
+<strong>Exam Section:</strong> Business Analysis and Reporting (BAR), a CPA Evolution Discipline section</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 5: Cost behavior, contribution margin, and break-even analysis (Gleim SU 2.1)</li>
+<li>Episode 6: Job order costing, process costing, and predetermined overhead rates using a single allocation base (Gleim SU 2.2)</li>
+<li>Episode 7: Standard costing and variance analysis (Gleim SU 2.3)</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<p><strong>Note:</strong> This is a <strong>gap-fill</strong> episode — it closes the loop on overhead allocation by directly addressing the limitation of the single predetermined overhead rate introduced in Episode 6.</p>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Apply activity-based costing (ABC) to allocate overhead using multiple cost drivers</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO2:</strong> Compare ABC to traditional single-rate overhead allocation and identify distortions the traditional method causes</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>LO3:</strong> Identify cost hierarchy levels (unit, batch, product, facility) in an ABC system</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>LO4:</strong> Explain when ABC provides the most decision-useful information</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Custom Order That Looked Cheap But Wasn't&quot;</p>
+<ul>
+<li>Bridge from Episode 6: we applied overhead using a single predetermined rate based on direct labor hours — but what if that one rate hides more than it reveals?</li>
+<li>Set up the core tension: a company with both a high-volume standard product and a low-volume custom product may be systematically mispricing one of them without realizing it</li>
+<li>The central question: does every product really &quot;cause&quot; overhead in proportion to its direct labor hours?</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>The Limits of a Single Overhead Rate</strong></p>
+<ul>
+<li>Recap: traditional costing (Episode 6) applies all overhead using one plant-wide (or departmental) rate based on a single allocation base, usually direct labor hours or machine hours</li>
+<li>The core assumption behind a single rate: overhead consumption is proportional to that one base — often untrue in modern manufacturing where overhead is driven by many different activities</li>
+<li>Symptom: high-volume, simple products tend to get over-costed, while low-volume, complex/custom products tend to get under-costed, because the complex products consume disproportionate amounts of batch-level and product-level overhead (setups, engineering support, special handling) that a single labor-hour rate doesn't capture</li>
+<li>Enter activity-based costing (ABC): a costing method that identifies distinct activities that consume overhead resources, assigns costs to those activities (activity cost pools), and then allocates those pooled costs to products using a cost driver specific to each activity</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>The Cost Hierarchy and a Full ABC Worked Example</strong></p>
+<ul>
+<li>The cost hierarchy — four levels: unit-level (varies with each unit produced, e.g., machining), batch-level (varies with number of batches/setups regardless of units in the batch, e.g., setup costs), product-level (supports a specific product line regardless of units or batches, e.g., engineering support), and facility-level (supports the overall production facility, e.g., plant management, property taxes — often left unallocated or allocated on an arbitrary basis since no clear driver exists)</li>
+<li>Full worked numeric example: a manufacturer producing a high-volume &quot;Standard&quot; product and a low-volume &quot;Custom&quot; product, first under traditional single-rate costing (direct labor hours), then under ABC using three activity cost pools — setups (batch-level), machining (unit-level), and engineering (product-level)</li>
+<li>Compute traditional overhead cost per unit for both products, then compute ABC overhead cost per unit for both products, and reconcile that total overhead allocated is identical under both methods — only the <em>distribution</em> between products differs</li>
+<li>The reveal: traditional costing significantly under-costs the low-volume Custom product and over-costs the high-volume Standard product, because Custom consumes disproportionate setup and engineering resources relative to its direct labor hours</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through a full CPA exam-style MCQ requiring classification of costs into the cost hierarchy and/or computing an ABC rate</li>
+<li>Wrong-answer elimination: candidates often misclassify batch-level costs (like setups) as unit-level, or apply a batch-level driver using unit-level volume</li>
+<li>Exam tip: ask &quot;does this cost change every time we make one more unit, one more batch, one more product line, or does it support the whole facility?&quot; to classify into the hierarchy</li>
+<li>Practice recognizing when ABC is worth the added complexity: high overhead as a proportion of total cost, diverse products with different consumption patterns, evidence of cost distortion under the traditional method</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together and Series Wrap-Up</strong></p>
+<ul>
+<li>ABC doesn't create or destroy overhead cost — it changes how that cost gets distributed across products, which can dramatically change perceived product profitability and pricing decisions</li>
+<li>ABC is most decision-useful when overhead is a large share of total cost, products are diverse in volume and complexity, and management suspects the traditional single rate is systematically distorting product costs</li>
+<li>This wraps up the BAR Managerial &amp; Cost Accounting series: cost behavior and CVP (Episode 5) → job order/process costing (Episode 6) → standard costing and variances (Episode 7) → activity-based costing (Episode 8) — the full toolkit for understanding, assigning, and evaluating product costs</li>
+<li>Preview: Series 3 begins with Episode 9 — Capital Budgeting: NPV, IRR, and Payback — shifting from cost accounting to long-term investment decision-making</li>
+<li>Gleim MCQ call-to-action: Study Unit 2.4 MCQs focusing on cost hierarchy classification, ABC rate computation, and identifying when ABC is the more decision-useful method versus traditional costing</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>Activity-Based Costing (ABC)</strong> — A costing method that assigns overhead to activities based on their use of resources, then assigns activity costs to products based on each product's consumption of those activities (cost drivers)</li>
+<li><strong>Activity Cost Pool</strong> — A grouping of overhead costs associated with a specific activity (e.g., all costs related to machine setups)</li>
+<li><strong>Cost Driver</strong> — A measure of activity that causes overhead costs to be incurred, used to allocate an activity cost pool to products (e.g., number of setups, machine hours, engineering hours)</li>
+<li><strong>Cost Hierarchy</strong> — A framework classifying costs into four levels based on what causes them to be incurred: unit-level, batch-level, product-level, and facility-level</li>
+<li><strong>Unit-Level Costs</strong> — Costs that vary with each individual unit produced (e.g., machining costs incurred per unit)</li>
+<li><strong>Batch-Level Costs</strong> — Costs that vary with the number of batches produced, regardless of units within each batch (e.g., machine setup costs)</li>
+<li><strong>Product-Level (Product-Sustaining) Costs</strong> — Costs that support a specific product line regardless of units or batches produced (e.g., engineering support, product design)</li>
+<li><strong>Facility-Level (Facility-Sustaining) Costs</strong> — Costs that support the overall production facility and cannot be traced to any specific unit, batch, or product (e.g., plant management salaries, property taxes)</li>
+<li><strong>Cost Distortion</strong> — The systematic over-costing or under-costing of products that occurs when a single, volume-based overhead rate doesn't reflect actual overhead consumption patterns</li>
+<li><strong>Traditional (Single-Rate) Costing</strong> — Applying all manufacturing overhead using one plant-wide or departmental rate based on a single allocation base, typically direct labor hours or machine hours (as introduced in Episode 6)</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Comfortable computing and applying a predetermined overhead rate under traditional costing (Episode 6)</li>
+<li>Understands variable, fixed, and mixed cost behavior (Episode 5)</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can allocate overhead to products using activity-based costing with multiple cost drivers</li>
+<li>Can compare ABC results to traditional costing results and explain the direction and cause of any distortion</li>
+<li>Can classify a cost into the correct cost hierarchy level (unit, batch, product, facility)</li>
+<li>Can evaluate whether ABC is worth implementing for a given company's cost structure and product mix</li>
+</ul>
+<h3>Short-Term (After Gleim SU 2.4 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on cost hierarchy classification with 75%+ accuracy</li>
+<li>Can compute ABC rates and allocate overhead to a specific product under time pressure</li>
+<li>Can articulate when ABC provides more decision-useful information than traditional costing</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>AICPA CPA Exam Blueprints — BAR Section</strong></p>
+<ul>
+<li>https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html</li>
+<li>Official content specification outlining what's tested on the BAR Discipline section</li>
+</ul>
+</li>
+<li><p><strong>IMA (Institute of Management Accountants) — CMA Body of Knowledge, Cost Management and ABC</strong></p>
+<ul>
+<li>https://www.imanet.org/cma-certification/cma-exam</li>
+<li>Cross-reference resource for activity-based costing tested similarly on the CMA exam</li>
+</ul>
+</li>
+<li><p><strong>AICPA — Management Accounting Resource Center</strong></p>
+<ul>
+<li>https://www.aicpa.org/resources/landing/management-accounting</li>
+<li>Practitioner-oriented resources on activity-based costing implementation</li>
+</ul>
+</li>
+<li><p><strong>Harvard Business Review — Activity-Based Costing Foundational Literature (Kaplan and Cooper)</strong></p>
+<ul>
+<li>https://hbr.org/topic/subject/cost-management</li>
+<li>Background on the origin and business rationale for activity-based costing</li>
+</ul>
+</li>
+<li><p><strong>Gleim CPA Review — BAR Study Unit 2</strong></p>
+<ul>
+<li>https://www.gleim.com/cpa-review/</li>
+<li>Primary MCQ bank for this episode's content — Study Unit 2.4</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you explain why a single overhead rate based on direct labor hours might distort product costs?</li>
+<li>Can you define the four cost hierarchy levels and give an example of each?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given multiple activity cost pools, cost drivers, and product consumption data, can you compute an ABC rate and allocate overhead to each product?</li>
+<li>Can you compare traditional and ABC overhead-per-unit figures and explain which product was under-costed or over-costed and why?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you classify a given cost into the correct cost hierarchy level?</li>
+<li>Can you articulate the business conditions under which ABC is worth its added implementation complexity?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 2.4</h2>
+<ol>
+<li><strong>Cost hierarchy classification</strong> — Unit, batch, product, or facility level?</li>
+<li><strong>ABC rate computation</strong> — Activity cost pool ÷ cost driver volume</li>
+<li><strong>ABC overhead allocation to a specific product</strong></li>
+<li><strong>Comparing ABC to traditional costing</strong> — Identifying and explaining cost distortion</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

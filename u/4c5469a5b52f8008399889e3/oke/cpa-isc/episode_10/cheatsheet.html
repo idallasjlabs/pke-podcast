@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Controls: Input, Processing, and Output Controls — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_09/show_notes.html">← Ep. 9</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_11/show_notes.html">Ep. 11 →</a></nav>
+<h1>Episode 10 Cheat Sheet: Application Controls — Input, Processing, and Output Controls</h1>
+<h2>The Six Named Controls — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Stage</th>
+  <th>Control</th>
+  <th>Definition</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Input</strong></td>
+  <td>Edit check</td>
+  <td>Tests data <strong>format</strong> correctness</td>
+  <td>Numeric-only field rejects letters; rejects &quot;Feb 30&quot; as invalid date</td>
+</tr>
+<tr>
+  <td><strong>Input</strong></td>
+  <td>Validity check</td>
+  <td>Tests <strong>existence</strong> in an approved master file</td>
+  <td>Vendor number must exist in the vendor master file; GL code must exist in the chart of accounts</td>
+</tr>
+<tr>
+  <td><strong>Input</strong></td>
+  <td>Completeness check</td>
+  <td>Confirms <strong>nothing missing</strong> — field-level and batch-level (sequence checks)</td>
+  <td>Blank required field rejected; missing invoice #1047 flagged by sequence check</td>
+</tr>
+<tr>
+  <td><strong>Processing</strong></td>
+  <td>Run-to-run total</td>
+  <td>Control total carried forward and compared <strong>across processing stages</strong></td>
+  <td>500 records / $2.1M total reconciled before and after the withholding calculation run</td>
+</tr>
+<tr>
+  <td><strong>Processing</strong></td>
+  <td>Reasonableness check</td>
+  <td>Result compared to an <strong>independent expectation or baseline</strong></td>
+  <td>This month's payroll vs. prior month's payroll</td>
+</tr>
+<tr>
+  <td><strong>Output</strong></td>
+  <td>Distribution control</td>
+  <td>Restricts <strong>who receives</strong> output</td>
+  <td>Payroll register limited to HR/payroll staff</td>
+</tr>
+<tr>
+  <td><strong>Output</strong></td>
+  <td>Reconciliation of output to input</td>
+  <td>Output totals compared back to <strong>original input totals</strong></td>
+  <td>Output payroll register reconciles to the original $2.1M input control total</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> Input = &quot;Does it look right, does it exist, is it all there?&quot; (Format → Existence → Completeness)
+Processing = &quot;Did it change correctly across the run, does it make sense vs. an outside number?&quot; (Run-to-run → Reasonableness)
+Output = &quot;Who gets it, does it match where it started?&quot; (Distribution → Reconciliation)</p>
+</blockquote>
+<h2>Application Controls vs. IT General Controls (ITGCs)</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Application Controls</th>
+  <th>IT General Controls (ITGCs)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Scope</strong></td>
+  <td>Embedded in one specific application/transaction cycle</td>
+  <td>Pervasive across the entire IT environment</td>
+</tr>
+<tr>
+  <td><strong>Examples</strong></td>
+  <td>Edit checks, validity checks, run-to-run totals</td>
+  <td>Access, change management, program development, computer operations (Episode 9)</td>
+</tr>
+<tr>
+  <td><strong>Dependency</strong></td>
+  <td>Only reliable if the ITGC foundation is sound</td>
+  <td>Foundation that application controls depend on</td>
+</tr>
+</tbody>
+</table>
+<h2>Edit Check vs. Validity Check vs. Completeness Check</h2>
+<table>
+<thead>
+<tr>
+  <th>Question It Answers</th>
+  <th>Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>&quot;Is this shaped/formatted correctly?&quot;</td>
+  <td>Edit check</td>
+</tr>
+<tr>
+  <td>&quot;Does this exist on our approved list?&quot;</td>
+  <td>Validity check</td>
+</tr>
+<tr>
+  <td>&quot;Is anything missing?&quot;</td>
+  <td>Completeness check</td>
+</tr>
+</tbody>
+</table>
+<h2>Run-to-Run Total vs. Reasonableness Check</h2>
+<table>
+<thead>
+<tr>
+  <th>Question It Answers</th>
+  <th>Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>&quot;Did the totals stay consistent between processing stages?&quot;</td>
+  <td>Run-to-run total</td>
+</tr>
+<tr>
+  <td>&quot;Does this final number make sense vs. an outside/prior benchmark?&quot;</td>
+  <td>Reasonableness check</td>
+</tr>
+</tbody>
+</table>
+<h2>Related Processing Concepts</h2>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Batch total</td>
+  <td>Sum of a meaningful field (e.g., dollar amount) across a batch</td>
+</tr>
+<tr>
+  <td>Hash total</td>
+  <td>Sum of a field with no inherent meaning (e.g., invoice numbers), used only as a control check</td>
+</tr>
+<tr>
+  <td>Limit/range check</td>
+  <td>Flags a value outside a reasonable range (e.g., 400 hours in a week)</td>
+</tr>
+<tr>
+  <td>Check digit verification</td>
+  <td>Extra digit calculated from a code's other digits, used to catch transposition errors</td>
+</tr>
+</tbody>
+</table>
+<h2>Why Automated Controls Reduce Manual Entry Error Risk</h2>
+<ol>
+<li><strong>Consistency</strong> — applies to every transaction, every time, no fatigue</li>
+<li><strong>Repeatable logic</strong> — identical rule execution, no variation</li>
+<li><strong>Point-of-entry validation</strong> — catches errors immediately, not downstream</li>
+</ol>
+<p><strong>But:</strong> an automated application control is only as reliable as the ITGCs (especially change management) supporting it. A weak change management process could silently disable an edit check without detection.</p>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Checks against something&quot; → automatically &quot;edit check&quot;</strong> → WRONG. If it checks existence on a master file/approved list, it's a <strong>validity check</strong></li>
+<li><strong>&quot;Compares numbers&quot; → automatically &quot;reasonableness check&quot;</strong> → WRONG. If it's comparing totals across processing stages of the same run, it's a <strong>run-to-run total</strong></li>
+<li><strong>Application controls are pervasive like ITGCs</strong> → WRONG. Application controls are specific to one application/transaction cycle</li>
+<li><strong>A well-designed application control is always reliable</strong> → WRONG. Not if the supporting ITGCs (change management) are weak</li>
+<li><strong>Distribution control = input control</strong> → WRONG. Distribution control is an <strong>output</strong> control</li>
+<li><strong>Reconciliation of output to input only checks the output looks fine</strong> → WRONG. It specifically ties output totals back to the original input control totals</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ITGC</td>
+  <td>IT General Control</td>
+</tr>
+<tr>
+  <td>GL</td>
+  <td>General Ledger</td>
+</tr>
+<tr>
+  <td>COBIT</td>
+  <td>Control Objectives for Information and Related Technologies</td>
+</tr>
+<tr>
+  <td>AU-C</td>
+  <td>Clarified Statements on Auditing Standards</td>
+</tr>
+<tr>
+  <td>AICPA</td>
+  <td>American Institute of Certified Public Accountants</td>
+</tr>
+<tr>
+  <td>PCAOB</td>
+  <td>Public Company Accounting Oversight Board</td>
+</tr>
+<tr>
+  <td>ISACA</td>
+  <td>Information Systems Audit and Control Association</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 3.2 MCQ Focus Areas</h2>
+<ol>
+<li>Classify a described control as input, processing, or output before matching it to a definition</li>
+<li>Distinguish edit check vs. validity check vs. completeness check</li>
+<li>Distinguish run-to-run total vs. reasonableness check</li>
+<li>Explain why automated controls reduce manual entry error risk, and their dependency on ITGCs from Episode 9</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

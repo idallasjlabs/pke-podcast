@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Regulations: GDPR, CCPA, and Data Subject Rights — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_15/show_notes.html">← Ep. 15</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_17/show_notes.html">Ep. 17 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — Information Systems and Controls&quot;
+episode: 16
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;ISC Episode 13: Information Security Fundamentals (Gleim SU 4.1)&quot;, &quot;ISC Episode 14: Access Controls and Identity Management (Gleim SU 4.2)&quot;, &quot;ISC Episode 15: Encryption and Data Protection (Gleim SU 4.3)&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;4.4&quot;
+coverage_type: practice_breakdown
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 16 Curriculum: Privacy Regulations — GDPR, CCPA, and Data Subject Rights</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 16: Privacy Regulations — GDPR, CCPA, and Data Subject Rights&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> ISC Security, Confidentiality &amp; Privacy (Series 4 of 6, Episode 16 of 24 overall — final episode of Series 4)
+<strong>Target Audience:</strong> CPA candidate actively studying with Gleim CPA Review
+<strong>Gleim Study Unit:</strong> 4.4 — Privacy Regulations
+<strong>Exam Section:</strong> Information Systems and Controls (ISC), a CPA Evolution Discipline section</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 13: CIA triad — confidentiality as the security foundation these regulations legally mandate</li>
+<li>Episode 14: Access controls — data subject rights often require verifying identity before granting access/erasure requests</li>
+<li>Episode 15: Encryption and data protection — the technical controls that help satisfy regulatory data-protection obligations</li>
+<li>This is a <strong>practice_breakdown</strong> episode: heavier emphasis on scenario application and MCQ practice than pure concept introduction, since Series 4 concludes here</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Identify the key requirements of the EU General Data Protection Regulation (GDPR)</li>
+<li><strong>LO2:</strong> Identify the key requirements of the California Consumer Privacy Act (CCPA) and its amendments</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO3:</strong> Explain data subject rights: access, rectification, erasure, and portability</li>
+<li><strong>LO4:</strong> Distinguish a data controller from a data processor and their respective obligations</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li>Given a scenario, determine whether GDPR, CCPA, both, or neither applies based on the entity and data subject's location/characteristics</li>
+<li>Given a data-handling scenario, correctly classify an organization as controller, processor, or both</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li>Compare GDPR's consent/legal-basis-driven model with CCPA/CPRA's opt-out/notice-driven model, and analyze why they are NOT interchangeable</li>
+<li>Analyze a scenario involving a data breach or subject request to determine which specific right or regulatory obligation is implicated</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li>Assess whether a company's described response to a data subject request satisfies GDPR or CCPA obligations</li>
+<li>Evaluate whether a described data processing arrangement properly identifies controller and processor responsibilities</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Email That Named the Wrong Regulation&quot;</p>
+<ul>
+<li>Callback: Episodes 13-15 covered the technical side of security and confidentiality; today shifts to the legal/regulatory obligations built on top of those technical foundations</li>
+<li>Cold open: a company's legal team sends a breach notification citing GDPR requirements — but the breached individuals are all California residents who have never interacted with the EU; the wrong framework was invoked</li>
+<li>Frame the question: GDPR and CCPA are both privacy laws, both frequently tested together, and both easy to conflate — how do you keep them straight, and why does it matter which one applies?</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>GDPR: The EU's General Data Protection Regulation</strong></p>
+<ul>
+<li>Scope: applies to any organization processing personal data of individuals in the European Union, regardless of where the organization itself is based (extraterritorial reach)</li>
+<li>Core principles: lawfulness/fairness/transparency, purpose limitation, data minimization, accuracy, storage limitation, integrity/confidentiality, accountability</li>
+<li>Legal basis for processing: consent is one basis among several (others include contract necessity, legal obligation, legitimate interests) — GDPR requires an affirmative legal basis before processing personal data at all</li>
+<li>Key roles: data controller (determines purposes/means of processing) and data processor (processes data on the controller's behalf, under contract)</li>
+<li>Penalties: tiered, up to the greater of a fixed amount or a percentage of global annual revenue — signaling how seriously the regulation is enforced</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>CCPA/CPRA and Data Subject Rights Compared</strong></p>
+<ul>
+<li>CCPA (California Consumer Privacy Act), as amended/expanded by CPRA (California Privacy Rights Act): applies to for-profit entities doing business in California that meet revenue/data-volume thresholds and collect personal information from California residents</li>
+<li>CCPA model: notice-and-opt-out rather than GDPR's consent-first model — businesses may process personal information by default but must disclose practices and honor opt-out requests (e.g., &quot;Do Not Sell or Share My Personal Information&quot;)</li>
+<li>CPRA additions: created a new regulator (California Privacy Protection Agency), added a &quot;sensitive personal information&quot; category with extra protections, and added a right to correct</li>
+<li>Data subject rights (a term primarily associated with GDPR, though CCPA grants an analogous but not identical consumer rights set):<ul>
+<li>Right of access — obtain confirmation that data is being processed and access to that data</li>
+<li>Right to rectification — correct inaccurate personal data</li>
+<li>Right to erasure (&quot;right to be forgotten&quot;) — request deletion of personal data under certain conditions</li>
+<li>Right to data portability — receive personal data in a structured, machine-readable format and transmit it to another controller</li>
+</ul>
+</li>
+<li>CCPA's analogous consumer rights: right to know/access, right to delete, right to correct (added by CPRA), right to opt out of sale/sharing, right to limit use of sensitive personal information, right to non-discrimination for exercising rights</li>
+<li>Critical exam distinction: GDPR rights and CCPA rights are similar in spirit but are NOT the same legal rights, don't share identical scope/conditions, and belong to different statutory schemes — never describe them as interchangeable</li>
+<li>Controller vs. processor obligations: controller bears primary responsibility for lawful processing and responding to data subject rights requests; processor acts only on documented controller instructions and must assist the controller in meeting its obligations (e.g., breach notification support, security measures)</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy — Practice Breakdown Focus</strong></p>
+<ul>
+<li>Walk through a full MCQ distinguishing GDPR applicability from CCPA applicability based on scenario facts (data subject location, entity revenue/location)</li>
+<li>Walk through a scenario MCQ requiring classification of an organization as controller vs. processor</li>
+<li>Exam tip: look for jurisdiction/subject-location clues (EU resident → GDPR; California resident + qualifying business → CCPA) — both could apply simultaneously to a multinational company</li>
+<li>Common wrong-answer trap: assuming &quot;right to erasure&quot; is a CCPA term or assuming CCPA's opt-out model requires affirmative consent like GDPR</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together — Closing Series 4</strong></p>
+<ul>
+<li>GDPR requires an affirmative legal basis before processing EU residents' personal data; CCPA/CPRA uses a notice-and-opt-out model for California residents' personal information</li>
+<li>Data subject rights (access, rectification, erasure, portability) are the GDPR framework; CCPA grants an analogous but distinct set of consumer rights</li>
+<li>Data controllers determine why/how data is processed and bear primary compliance responsibility; data processors act on the controller's instructions and support compliance</li>
+<li>This closes Series 4 (Security, Confidentiality &amp; Privacy) — candidates should now be able to move fluidly between technical security controls (Episodes 13-15) and the legal/regulatory frameworks built on top of them (Episode 16)</li>
+<li>Preview: Episode 17 opens Series 5 with SOC 1 engagements — attestation reporting on controls relevant to internal control over financial reporting (ICFR), a natural bridge from &quot;how we protect and govern data&quot; to &quot;how we get independent assurance that controls actually work&quot; (Gleim SU 5.1)</li>
+<li>Gleim MCQ call-to-action: Study Unit 4.4 MCQs focusing on GDPR vs. CCPA applicability, data subject/consumer rights identification, and controller vs. processor classification</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>General Data Protection Regulation (GDPR)</strong> — EU regulation governing the processing of personal data of individuals in the European Union, with extraterritorial reach and an affirmative legal-basis requirement for processing</li>
+<li><strong>California Consumer Privacy Act (CCPA)</strong> — California state law granting consumers rights over their personal information, using a notice-and-opt-out model, as amended and expanded by the California Privacy Rights Act (CPRA)</li>
+<li><strong>California Privacy Rights Act (CPRA)</strong> — Amendment/expansion of CCPA that created the California Privacy Protection Agency, added &quot;sensitive personal information&quot; protections, and added a right to correct</li>
+<li><strong>Data Subject</strong> — Under GDPR, an identified or identifiable individual whose personal data is processed</li>
+<li><strong>Data Controller</strong> — The entity that determines the purposes and means of processing personal data; bears primary compliance responsibility</li>
+<li><strong>Data Processor</strong> — The entity that processes personal data on behalf of, and under the instructions of, a data controller</li>
+<li><strong>Right of Access</strong> — A data subject's right to confirm whether their data is being processed and to obtain access to it</li>
+<li><strong>Right to Rectification</strong> — A data subject's right to have inaccurate personal data corrected</li>
+<li><strong>Right to Erasure (&quot;Right to Be Forgotten&quot;)</strong> — A data subject's right to request deletion of their personal data under certain conditions</li>
+<li><strong>Right to Data Portability</strong> — A data subject's right to receive their personal data in a structured, machine-readable format and transmit it to another controller</li>
+<li><strong>Right to Opt Out (CCPA)</strong> — A California consumer's right to direct a business to stop selling or sharing their personal information</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands confidentiality (Episode 13), access/identity concepts (Episode 14), and encryption/data protection (Episode 15)</li>
+<li>Has general awareness that &quot;privacy laws&quot; exist but no structured understanding of GDPR vs. CCPA</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can identify key GDPR requirements: legal basis for processing, controller/processor roles, extraterritorial scope</li>
+<li>Can identify key CCPA/CPRA requirements: notice-and-opt-out model, applicability thresholds, consumer rights</li>
+<li>Can explain data subject rights (access, rectification, erasure, portability) without conflating them with CCPA's distinct consumer rights</li>
+<li>Can classify an organization as controller, processor, or both in a given scenario</li>
+</ul>
+<h3>Short-Term (After Gleim SU 4.4 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on GDPR vs. CCPA applicability with 75%+ accuracy</li>
+<li>Can correctly match a described right to its correct source regulation</li>
+<li>Can classify controller vs. processor roles in a data-handling scenario</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>General Data Protection Regulation — Official Text and Guidance</strong></p>
+<ul>
+<li>https://gdpr.eu/tag/gdpr/</li>
+<li>Plain-language breakdown of GDPR articles, principles, and data subject rights</li>
+</ul>
+</li>
+<li><p><strong>GDPR.eu — Data Subject Rights Overview</strong></p>
+<ul>
+<li>https://gdpr.eu/tag/gdpr/</li>
+<li>Summaries of the right of access, rectification, erasure, and portability under GDPR</li>
+</ul>
+</li>
+<li><p><strong>California Attorney General — California Consumer Privacy Act (CCPA)</strong></p>
+<ul>
+<li>https://oag.ca.gov/privacy/ccpa</li>
+<li>Official California Department of Justice guidance on CCPA requirements and consumer rights</li>
+</ul>
+</li>
+<li><p><strong>California Privacy Protection Agency — CPRA Regulations</strong></p>
+<ul>
+<li>https://cppa.ca.gov/regulations/</li>
+<li>Official regulator guidance on CPRA amendments to CCPA</li>
+</ul>
+</li>
+<li><p><strong>AICPA CPA Exam Blueprints — ISC Section</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-isc-discipline</li>
+<li>Official content specification outlining what's tested on the ISC discipline section</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you list at least four GDPR data subject rights?</li>
+<li>Can you list at least four CCPA/CPRA consumer rights?</li>
+<li>What's the difference between a data controller and a data processor?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a scenario describing a French resident's data being processed by a U.S. company, does GDPR apply? Why?</li>
+<li>Given a scenario describing a vendor that processes payroll data only per a client's written instructions, is the vendor a controller or a processor?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you determine which regulation (GDPR, CCPA, both, or neither) applies to a given scenario based on jurisdictional facts?</li>
+<li>Can you avoid the trap of describing GDPR and CCPA rights as identical or interchangeable?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 4.4</h2>
+<ol>
+<li><strong>GDPR applicability and core requirements</strong> — Legal basis for processing, extraterritorial scope, controller/processor obligations</li>
+<li><strong>CCPA/CPRA applicability and core requirements</strong> — Notice-and-opt-out model, applicability thresholds, consumer rights</li>
+<li><strong>Data subject rights identification</strong> — Access, rectification, erasure, portability, correctly attributed to GDPR</li>
+<li><strong>Controller vs. processor classification</strong> — Determining which role an entity occupies in a data-handling scenario</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

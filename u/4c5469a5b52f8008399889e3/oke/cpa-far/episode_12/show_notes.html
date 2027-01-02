@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stockholders' Equity and Earnings Per Share</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_11/show_notes.html">← Ep. 11</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_13/show_notes.html">Ep. 13 →</a></nav>
+<h1>Episode 12 Show Notes: Stockholders' Equity and Earnings Per Share</h1>
+<h2>Episode Summary</h2>
+<p>Professor Matilda Reyes closes out Series 3 (Liabilities &amp; Equity) with stockholders' equity fundamentals — stock issuance, treasury stock, dividends, and preferred stock features — before building a complete diluted earnings per share (EPS) calculation combining the treasury stock method (stock options) and the if-converted method (convertible bonds). The episode includes two fully worked numeric examples and previews Series 4's launch into revenue recognition.</p>
+<p><strong>Gleim Study Unit:</strong> 3.4 — Stockholders' Equity and Earnings Per Share
+<strong>Exam Section:</strong> Financial Accounting and Reporting (FAR)
+<strong>Coverage Type:</strong> Gap-fill — targets frequently-missed EPS mechanics and preferred stock nuances</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Treasury stock is a contra-equity account recorded at cost</strong> — it reduces total stockholders' equity and is never treated as an asset</li>
+<li><strong>Cumulative preferred dividends reduce basic EPS whether declared or not; noncumulative dividends reduce EPS only if actually declared</strong></li>
+<li><strong>Treasury stock method (options/warrants):</strong> assumed exercise proceeds hypothetically repurchase shares at the average market price; only the denominator changes</li>
+<li><strong>If-converted method (convertibles):</strong> assumes conversion at period start; adjusts BOTH the numerator (after-tax interest addback or eliminated preferred dividend) and the denominator (as-if-converted shares)</li>
+<li><strong>Only dilutive securities are included in diluted EPS</strong> — a security that would increase EPS is antidilutive and must be excluded entirely</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Stockholders' Equity Building Blocks</h3>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Stock issuance</strong></td>
+  <td>Cash received split between par value account and additional paid-in capital</td>
+</tr>
+<tr>
+  <td><strong>Treasury stock</strong></td>
+  <td>Recorded at cost; contra-equity account; reduces total equity; NOT an asset</td>
+</tr>
+<tr>
+  <td><strong>Cash dividends</strong></td>
+  <td>Reduce retained earnings at declaration</td>
+</tr>
+<tr>
+  <td><strong>Stock dividends</strong></td>
+  <td>Reclassify retained earnings to common stock/APIC; total equity unchanged</td>
+</tr>
+</tbody>
+</table>
+<h3>Preferred Stock Features</h3>
+<table>
+<thead>
+<tr>
+  <th>Feature</th>
+  <th>Cumulative</th>
+  <th>Noncumulative</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Unpaid dividend</strong></td>
+  <td>Accumulates as &quot;dividends in arrears&quot;; must be paid before common dividends</td>
+  <td>Permanently forfeited</td>
+</tr>
+<tr>
+  <td><strong>Effect on basic EPS</strong></td>
+  <td>Subtracted from net income whether declared or not</td>
+  <td>Subtracted only if declared</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+  <th>Feature</th>
+  <th>Participating</th>
+  <th>Nonparticipating</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Dividend cap</strong></td>
+  <td>Can share in distributions beyond stated rate</td>
+  <td>Limited to stated dividend rate</td>
+</tr>
+</tbody>
+</table>
+<h3>Basic EPS Formula</h3>
+<p>(Net Income − Preferred Dividends) ÷ Weighted-Average Common Shares Outstanding</p>
+<h3>Diluted EPS — Two Methods Compared</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Treasury Stock Method (Options/Warrants)</th>
+  <th>If-Converted Method (Convertibles)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Numerator effect</strong></td>
+  <td>None</td>
+  <td>Add back after-tax interest (bonds) or eliminate preferred dividend (convertible preferred)</td>
+</tr>
+<tr>
+  <td><strong>Denominator effect</strong></td>
+  <td>Net incremental shares (exercised minus hypothetically repurchased)</td>
+  <td>Full as-if-converted shares</td>
+</tr>
+<tr>
+  <td><strong>Qualifying condition</strong></td>
+  <td>Exercise price below average market price</td>
+  <td>Security must be dilutive (lowers EPS)</td>
+</tr>
+</tbody>
+</table>
+<h3>Worked Example: Full Diluted EPS Calculation</h3>
+<p><strong>Facts:</strong> Net income $500,000 | Noncumulative preferred dividends declared $40,000 | Weighted-average common shares 200,000 | 20,000 options, $25 exercise price, $40 average market price | $1,000,000 6% convertible bonds convertible into 40,000 shares, 25% tax rate</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Calculation</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Basic EPS numerator</td>
+  <td>$500,000 − $40,000</td>
+  <td>$460,000</td>
+</tr>
+<tr>
+  <td>Basic EPS</td>
+  <td>$460,000 ÷ 200,000</td>
+  <td><strong>$2.30</strong></td>
+</tr>
+<tr>
+  <td>Options — assumed proceeds</td>
+  <td>20,000 × $25</td>
+  <td>$500,000</td>
+</tr>
+<tr>
+  <td>Options — shares repurchased</td>
+  <td>$500,000 ÷ $40</td>
+  <td>12,500</td>
+</tr>
+<tr>
+  <td>Options — incremental shares</td>
+  <td>20,000 − 12,500</td>
+  <td>7,500</td>
+</tr>
+<tr>
+  <td>Bonds — after-tax interest addback</td>
+  <td>$1,000,000 × 6% × (1 − 25%)</td>
+  <td>$45,000</td>
+</tr>
+<tr>
+  <td>Bonds — as-if-converted shares</td>
+  <td>Given</td>
+  <td>40,000</td>
+</tr>
+<tr>
+  <td>Diluted numerator</td>
+  <td>$460,000 + $45,000</td>
+  <td>$505,000</td>
+</tr>
+<tr>
+  <td>Diluted denominator</td>
+  <td>200,000 + 7,500 + 40,000</td>
+  <td>247,500</td>
+</tr>
+<tr>
+  <td><strong>Diluted EPS</strong></td>
+  <td>$505,000 ÷ 247,500</td>
+  <td><strong>$2.04</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Since diluted EPS ($2.04) is below basic EPS ($2.30), both securities are confirmed dilutive and correctly included.</p>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>Diluted EPS must never exceed basic EPS</strong> — if your calculation produces a higher number, you've made an error, likely by including an antidilutive security</li>
+<li><strong>Cumulative preferred dividends always reduce the numerator</strong> for the current year, declared or not — a frequently tested trap</li>
+<li><strong>Options only affect the denominator; convertibles affect both</strong> the numerator and denominator — know which method touches which side</li>
+<li><strong>Treasury stock method only applies when the exercise price is below the average market price</strong> — otherwise the options are antidilutive from the start</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 3.4)</h2>
+<ol>
+<li>Preferred stock features — cumulative vs. noncumulative, participating vs. nonparticipating</li>
+<li>Basic EPS calculation and preferred dividend treatment</li>
+<li>Treasury stock method — computing incremental shares from options/warrants</li>
+<li>If-converted method and the antidilution test for diluted EPS</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://asc.fasb.org/505/">FASB ASC 505: Equity</a></li>
+<li><a href="https://asc.fasb.org/260/">FASB ASC 260: Earnings Per Share</a></li>
+<li><a href="https://asc.fasb.org/260/">FASB ASC 260-10-45: Earnings Per Share — Other Presentation Matters</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — FAR Section</a></li>
+<li><a href="https://www.sec.gov/rules-regulations/2018/09/regulation-s-x">SEC Regulation S-X, Article 4 — Rules of General Application</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 13:</strong> Revenue Recognition: The Five-Step Model (ASC 606) — Begins Series 4; identifying performance obligations, allocating transaction price, and accounting for variable consideration (Gleim SU 4.1)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_12/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_12/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_12/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.4</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

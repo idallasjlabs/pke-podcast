@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cash, Receivables, and the CECL Model</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<h1>Episode 5 Show Notes: Cash, Receivables, and the CECL Model</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes opens Series 2 (Assets &amp; Investments) by covering cash and cash equivalents, restricted cash, and the current expected credit losses (CECL) model under Accounting Standards Codification (ASC) 326. We walk through a full numeric aging-of-receivables example to build the allowance for credit losses, and cover factoring of receivables with and without recourse under ASC 860.</p>
+<p><strong>Gleim Study Unit:</strong> 2.1 — Cash and Receivables
+<strong>Exam Section:</strong> Financial Accounting and Reporting (FAR)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Cash and cash equivalents</strong> include only short-term, highly liquid investments with original maturities of three months or less</li>
+<li><strong>Restricted cash</strong> (e.g., compensating balances) must be classified separately from unrestricted cash, as current or noncurrent based on when the restriction lapses</li>
+<li><strong>CECL (Current Expected Credit Losses)</strong> under ASC 326 requires lifetime expected credit losses to be estimated at initial recognition — a forward-looking model replacing the old incurred-loss model</li>
+<li><strong>The aging method</strong> builds the allowance for credit losses bucket by bucket — always net the computed required balance against any existing allowance balance to get bad debt expense</li>
+<li><strong>Factoring without recourse = sale</strong>; factoring with recourse requires the ASC 860 surrender-of-control test, and may still qualify as a sale with a recourse liability added to the loss</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Cash and Cash Equivalents</h3>
+<p>Cash on hand, demand deposits, and short-term, highly liquid investments with original maturities of three months or less from the date of purchase. Restricted cash (e.g., a compensating balance required by a loan agreement) is excluded and shown as a separate line item, classified current or noncurrent based on the restriction's expected release date.</p>
+<h3>CECL vs. the Incurred-Loss Model</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Incurred-Loss Model (Old)</th>
+  <th>CECL Model (ASC 326, Current)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Trigger for recognition</strong></td>
+  <td>Loss must be &quot;probable and estimable&quot;</td>
+  <td>Estimate made at initial recognition</td>
+</tr>
+<tr>
+  <td><strong>Time horizon</strong></td>
+  <td>Losses already incurred or imminent</td>
+  <td>Lifetime expected credit losses</td>
+</tr>
+<tr>
+  <td><strong>Orientation</strong></td>
+  <td>Reactive</td>
+  <td>Forward-looking / forecast-based</td>
+</tr>
+<tr>
+  <td><strong>Inputs</strong></td>
+  <td>Historical loss experience</td>
+  <td>Historical experience + current conditions + reasonable and supportable forecasts</td>
+</tr>
+</tbody>
+</table>
+<h3>Aging-of-Receivables Method — Worked Example</h3>
+<table>
+<thead>
+<tr>
+  <th>Aging Bucket</th>
+  <th>Accounts Receivable</th>
+  <th>Loss Rate</th>
+  <th>Estimated Uncollectible</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Current</td>
+  <td>$500,000</td>
+  <td>1%</td>
+  <td>$5,000</td>
+</tr>
+<tr>
+  <td>1-30 days past due</td>
+  <td>$120,000</td>
+  <td>5%</td>
+  <td>$6,000</td>
+</tr>
+<tr>
+  <td>31-60 days past due</td>
+  <td>$60,000</td>
+  <td>15%</td>
+  <td>$9,000</td>
+</tr>
+<tr>
+  <td>61-90 days past due</td>
+  <td>$30,000</td>
+  <td>40%</td>
+  <td>$12,000</td>
+</tr>
+<tr>
+  <td>Over 90 days past due</td>
+  <td>$15,000</td>
+  <td>80%</td>
+  <td>$12,000</td>
+</tr>
+<tr>
+  <td><strong>Total</strong></td>
+  <td><strong>$725,000</strong></td>
+  <td>—</td>
+  <td><strong>$44,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Net Realizable Value of Receivables = $725,000 − $44,000 = <strong>$681,000</strong></p>
+<p><strong>Journal entry mechanics:</strong> The $44,000 is the <em>required ending balance</em> in the Allowance for Credit Losses, not automatically the bad debt expense. Subtract any existing allowance credit balance to find the adjusting entry. Write-offs debit the Allowance and credit Accounts Receivable — no income statement impact at write-off, since the expense was already recognized when the allowance was established.</p>
+<h3>Factoring: With vs. Without Recourse</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Without Recourse</th>
+  <th>With Recourse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Who bears collection risk?</strong></td>
+  <td>Factor</td>
+  <td>Transferor (at least partially)</td>
+</tr>
+<tr>
+  <td><strong>Accounting treatment</strong></td>
+  <td>True sale — derecognize receivable</td>
+  <td>Analyze under ASC 860 surrender-of-control test</td>
+</tr>
+<tr>
+  <td><strong>If control is surrendered</strong></td>
+  <td>N/A (always a sale)</td>
+  <td>Still a sale — record a recourse liability at fair value, added to the loss</td>
+</tr>
+<tr>
+  <td><strong>If control is NOT surrendered</strong></td>
+  <td>N/A</td>
+  <td>Secured borrowing — receivable stays on books; cash received is a liability</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>Aging method traps:</strong> Always check for an existing allowance balance before computing bad debt expense — the aging schedule gives you the <em>ending balance</em>, not the expense directly</li>
+<li><strong>Write-offs never hit the income statement</strong> — the expense was already recognized earlier</li>
+<li><strong>Recourse does not automatically disqualify sale treatment</strong> — apply the three-part ASC 860 surrender-of-control test (legal isolation, right to pledge/exchange, no effective continuing control)</li>
+<li><strong>CECL is lifetime and forward-looking</strong> — don't describe it using old &quot;probable and estimable&quot; incurred-loss language</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 2.1)</h2>
+<ol>
+<li>Aging-of-receivables computation and the resulting adjusting entry</li>
+<li>CECL concepts — lifetime expected losses vs. incurred losses</li>
+<li>Factoring with vs. without recourse — sale vs. secured borrowing determination</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://asc.fasb.org/326/">ASC 326: Financial Instruments — Credit Losses (CECL)</a></li>
+<li><a href="https://asc.fasb.org/860/">ASC 860: Transfers and Servicing</a></li>
+<li><a href="https://asc.fasb.org/230/">ASC 230: Statement of Cash Flows — Restricted Cash</a></li>
+<li><a href="https://www.fasb.org/page/PageContent?pageId=/standards/accountingstandardsupdates.html">FASB Accounting Standards Update 2016-13 (CECL)</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — FAR</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 6:</strong> Inventory: Cost Flow Assumptions and Valuation — FIFO, LIFO, weighted-average, and lower of cost or net realizable value/market rules (Gleim SU 2.2)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_05/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_05/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/episode_05/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 2.1</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

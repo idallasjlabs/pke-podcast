@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eutectic and Off-Eutectic Solidification — Why Al-4%Cu Has Eutectic In It</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<h1>Episode 5 Show Notes</h1>
+<h2>The Transformation Files — MEMS 1063 Exam 2 Study Guide</h2>
+<p><strong>Episode:</strong> 5 of 10
+<strong>Runtime:</strong> ~35 minutes
+<strong>Chapter Coverage:</strong> Chapter 4 — Solidification
+<strong>Study List:</strong> 4.3.2 (Eutectic Solidification), 4.3.3 (Non-Equilibrium Solidification / Scheil)
+<strong>Homework:</strong> HW7 Q4</p>
+<hr />
+<h2>What This Episode Answers</h2>
+<p>A student asks: <em>&quot;I have an Al-4%Cu alloy. The eutectic is at 33 wt% Cu. So why does my as-cast microstructure show eutectic?&quot;</em></p>
+<p>The answer requires understanding the difference between equilibrium solidification (lever rule) and non-equilibrium solidification (Scheil equation). This episode builds that understanding from the ground up.</p>
+<hr />
+<h2>Learning Objectives</h2>
+<p>By the end of this episode you should be able to:</p>
+<ol>
+<li>Define the eutectic reaction (L → α + β) and apply the Gibbs Phase Rule to confirm F = 0</li>
+<li>State the three assumptions of the Scheil equation</li>
+<li>Apply the Scheil equation: C_S* = K × C_0 × (1 - f_S)^(K-1)</li>
+<li>Explain why Al-4%Cu produces eutectic microstructure under non-equilibrium solidification</li>
+<li>Distinguish lamellar from rod eutectic morphologies</li>
+<li>Describe hypoeutectic vs. hypereutectic solidification sequences</li>
+<li>Identify and explain the three zones in a solidified ingot</li>
+<li>Construct a full model answer to HW7 Q4</li>
+</ol>
+<hr />
+<h2>Core Concepts</h2>
+<h3>The Eutectic Reaction</h3>
+<ul>
+<li><strong>Reaction:</strong> L → α + β (liquid decomposes simultaneously into two solid phases)</li>
+<li><strong>Invariant:</strong> Gibbs Phase Rule gives F = C − P + 1 = 2 − 3 + 1 = <strong>0</strong></li>
+<li>Zero degrees of freedom: fixed temperature AND fixed composition</li>
+</ul>
+<table>
+<thead>
+<tr>
+  <th>System</th>
+  <th>Eutectic Temp (°C)</th>
+  <th>Eutectic Comp</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Al-Si</td>
+  <td>577</td>
+  <td>12.6 wt% Si</td>
+  <td>Most common foundry alloy basis</td>
+</tr>
+<tr>
+  <td>Al-Cu</td>
+  <td>548.2</td>
+  <td>33 wt% Cu</td>
+  <td>Central to HW7 Q4</td>
+</tr>
+<tr>
+  <td>Pb-Sn</td>
+  <td>183</td>
+  <td>61.9 wt% Sn</td>
+  <td>Classic solder</td>
+</tr>
+<tr>
+  <td>Fe-C</td>
+  <td>1148</td>
+  <td>4.3 wt% C</td>
+  <td>Ledeburite; basis of cast iron</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>The Scheil Equation</h3>
+<p><strong>Formula:</strong></p>
+<pre><code>C_S* = K × C_0 × (1 - f_S)^(K-1)
+</code></pre>
+<p><strong>Symbol definitions:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Meaning</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C_S*</td>
+  <td>Composition of solid forming right now</td>
+  <td>wt% solute</td>
+</tr>
+<tr>
+  <td>K</td>
+  <td>Partition coefficient (C_S / C_L at interface)</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>C_0</td>
+  <td>Initial bulk alloy composition</td>
+  <td>wt% solute</td>
+</tr>
+<tr>
+  <td>f_S</td>
+  <td>Fraction solid already formed</td>
+  <td>dimensionless (0 to 1)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Three assumptions (must memorize):</strong></p>
+<ol>
+<li>Perfect mixing in the liquid at all times</li>
+<li>No back-diffusion in the solid (D_S ≈ 0)</li>
+<li>Local equilibrium at the solid-liquid interface (C_S / C_L = K)</li>
+</ol>
+<hr />
+<h3>HW7 Q4 — Why Al-4%Cu Shows Eutectic</h3>
+<p><strong>System:</strong> Al-4 wt% Cu | K = 0.17 | C_eutectic = 33 wt% Cu</p>
+<p><strong>Step 1 — First solid composition:</strong></p>
+<pre><code>C_S*(f_S=0) = 0.17 × 4 × 1 = 0.68 wt% Cu
+</code></pre>
+<p><strong>Step 2 — Solid composition at 50% and 80% solidified:</strong></p>
+<pre><code>f_S = 0.50 → C_S* ≈ 1.21 wt% Cu
+f_S = 0.80 → C_S* ≈ 2.62 wt% Cu
+f_S = 0.95 → C_S* ≈ 9.2 wt% Cu
+</code></pre>
+<p><strong>Step 3 — When does liquid reach eutectic composition?</strong></p>
+<pre><code>Set C_L = 33 wt% → solve for f_S
+Result: f_S ≈ 0.921 (about 92% solidified)
+</code></pre>
+<p><strong>Step 4 — Eutectic reaction:</strong>
+When ~7.9% of liquid remains, trapped in interdendritic channels, it has reached 33 wt% Cu at 548.2°C → eutectic reaction triggers → fine α-Al + Al2Cu forms</p>
+<p><strong>Key physical reason:</strong> D_S ≈ 10⁻¹³ m²/s vs D_L ≈ 3×10⁻⁹ m²/s (difference of ~10,000×). Solid cannot back-diffuse. Copper enriches progressively in remaining liquid until eutectic composition is reached.</p>
+<hr />
+<h3>Eutectic Morphologies</h3>
+<table>
+<thead>
+<tr>
+  <th>Morphology</th>
+  <th>Condition</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Lamellar</td>
+  <td>Both phases non-faceted; similar volume fractions</td>
+  <td>Pb-Sn, In-Bi</td>
+</tr>
+<tr>
+  <td>Rod</td>
+  <td>One phase small volume fraction (&lt;25%)</td>
+  <td>Some Al-alloy eutectics</td>
+</tr>
+<tr>
+  <td>Anomalous (Chinese script)</td>
+  <td>One phase faceted (e.g., Si)</td>
+  <td>Al-Si (unmodified)</td>
+</tr>
+<tr>
+  <td>Nodular/Fibrous</td>
+  <td>Faceted phase modified by trace additions</td>
+  <td>Al-Si + Sr or Na</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Hypoeutectic vs. Hypereutectic</h3>
+<table>
+<thead>
+<tr>
+  <th>Type</th>
+  <th>Composition</th>
+  <th>First Phase to Solidify</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Hypoeutectic</td>
+  <td>Left of eutectic</td>
+  <td>Primary α</td>
+  <td>Al-4%Cu, Al-7%Si</td>
+</tr>
+<tr>
+  <td>Eutectic</td>
+  <td>At eutectic</td>
+  <td>α + β simultaneously</td>
+  <td>Al-12.6%Si</td>
+</tr>
+<tr>
+  <td>Hypereutectic</td>
+  <td>Right of eutectic</td>
+  <td>Primary β (or intermetallic)</td>
+  <td>Al-18%Si, white iron</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>Three-Zone Ingot Structure</h3>
+<table>
+<thead>
+<tr>
+  <th>Zone</th>
+  <th>Location</th>
+  <th>Grain Shape</th>
+  <th>Formation Mechanism</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Chill zone</td>
+  <td>Mold wall</td>
+  <td>Fine equiaxed</td>
+  <td>Rapid quench; many nuclei; high undercooling</td>
+</tr>
+<tr>
+  <td>Columnar zone</td>
+  <td>Between wall and center</td>
+  <td>Elongated, directional</td>
+  <td>Competitive growth; &lt;100&gt; oriented grains survive</td>
+</tr>
+<tr>
+  <td>Equiaxed zone</td>
+  <td>Center</td>
+  <td>Equiaxed</td>
+  <td>Low thermal gradient; equiaxed nucleation ahead of columnar front</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Columnar-to-Equiaxed Transition (CET):</strong> promoted by low G/V ratio, grain refiners (Al-Ti-B), electromagnetic stirring.</p>
+<hr />
+<h2>The Four-Part Model Answer (HW7 Q4)</h2>
+<blockquote>
+<p>Use this exact four-part structure on the exam.</p>
+</blockquote>
+<p><strong>Part A — Equilibrium prediction:</strong> Under lever rule with perfect back-diffusion, Al-4%Cu fully solidifies before the liquid reaches 33% Cu. No eutectic expected.</p>
+<p><strong>Part B — Why reality differs:</strong> D_S &lt;&lt; D_L by ~4-5 orders of magnitude. Solid cannot re-equilibrate by back-diffusion during casting. Each layer of solid is frozen at its formation composition.</p>
+<p><strong>Part C — Scheil equation:</strong> C_S* = K × C_0 × (1 − f_S)^(K−1). K = 0.17, C_0 = 4%. Interdendritic liquid enriches to 33% Cu at f_S ≈ 0.92.</p>
+<p><strong>Part D — Eutectic forms:</strong> Remaining ~8% liquid at 33% Cu triggers eutectic reaction at 548.2°C → interdendritic α-Al + Al2Cu eutectic. Final microstructure: cored dendrites + interdendritic eutectic.</p>
+<hr />
+<h2>Glossary Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Eutectic reaction</td>
+  <td>L → α + β; invariant, F = 0</td>
+</tr>
+<tr>
+  <td>Scheil equation</td>
+  <td>Describes solid composition under no-back-diffusion assumption</td>
+</tr>
+<tr>
+  <td>Partition coefficient K</td>
+  <td>C_S / C_L at interface; &lt;1 means solute prefers liquid</td>
+</tr>
+<tr>
+  <td>Microsegregation</td>
+  <td>Compositional variation at dendrite arm spacing scale</td>
+</tr>
+<tr>
+  <td>Coring</td>
+  <td>Cu-lean dendrite core, Cu-rich outer layers</td>
+</tr>
+<tr>
+  <td>Hypoeutectic</td>
+  <td>Composition left of eutectic; primary α first</td>
+</tr>
+<tr>
+  <td>Hypereutectic</td>
+  <td>Composition right of eutectic; primary β first</td>
+</tr>
+<tr>
+  <td>CET</td>
+  <td>Columnar-to-equiaxed transition</td>
+</tr>
+<tr>
+  <td>Ledeburite</td>
+  <td>Fe-C eutectic microstructure (austenite + Fe₃C or graphite)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Further Reading</h2>
+<ul>
+<li>Porter, Easterling &amp; Sherif — <em>Phase Transformations in Metals and Alloys</em>, 3rd ed. — Chapter 4</li>
+<li>Kurz &amp; Fisher — <em>Fundamentals of Solidification</em>, 4th ed. — Chapters 2, 4</li>
+<li>Flemings — <em>Solidification Processing</em> (1974) — Scheil derivation</li>
+<li>ASM Handbook Vol. 15 — <em>Casting</em> — Eutectic morphologies</li>
+<li>MEMS 1063 Lecture Notes — Chapter 4 slides</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

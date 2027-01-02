@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Partition Coefficient — How Solute Gets Trapped</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<h1>The Transformation Files — Episode 3</h1>
+<h2>The Partition Coefficient — How Solute Gets Trapped</h2>
+<p><strong>Series:</strong> The Transformation Files | MEMS 1063 Exam 2 Study Guide
+<strong>Chapter:</strong> 4 | <strong>HW Coverage:</strong> HW7 Q2
+<strong>Runtime:</strong> ~25 minutes</p>
+<hr />
+<h2>Episode Summary</h2>
+<p>When a metal alloy solidifies, solute atoms are not distributed equally between the solid and liquid phases. The partition coefficient K quantifies exactly how much a solute prefers the liquid over the solid (or vice versa). In this episode, Professor T builds the complete conceptual and mathematical framework for K: its definition, its derivation from phase diagram geometry, and its engineering consequences at two scales — microsegregation (dendrite-arm scale) and macrosegregation (casting scale). The episode closes with a full narrated derivation of HW7 Q2.</p>
+<hr />
+<h2>Learning Objectives</h2>
+<p>After this episode you will be able to:</p>
+<ol>
+<li>Define K = C_S / C_L and explain the local equilibrium assumption at the solid–liquid interface</li>
+<li>Derive K = m_L / m_S from a binary phase diagram with straight liquidus and solidus lines</li>
+<li>Read K directly from a phase diagram as K = C_alpha / C_l at temperature T</li>
+<li>Distinguish microsegregation (coring) from macrosegregation by length scale, mechanism, and remedy</li>
+<li>Solve HW7 Q2 in full algebraic form with physical interpretation</li>
+</ol>
+<hr />
+<h2>Key Concepts Covered</h2>
+<table>
+<thead>
+<tr>
+  <th>Concept</th>
+  <th>Definition</th>
+  <th>Significance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Partition coefficient K</td>
+  <td>C_S/C_L at interface under local equilibrium</td>
+  <td>Governs all solute redistribution during solidification</td>
+</tr>
+<tr>
+  <td>K &lt; 1</td>
+  <td>Solute prefers liquid; solid depleted</td>
+  <td>Most engineering solutes — Cu in Al, C in Fe, B in Si</td>
+</tr>
+<tr>
+  <td>K = m_L/m_S</td>
+  <td>Slope ratio for straight-line phase diagrams</td>
+  <td>Allows K calculation directly from diagram geometry</td>
+</tr>
+<tr>
+  <td>Microsegregation / Coring</td>
+  <td>Compositional gradient within a dendrite arm (μm scale)</td>
+  <td>Causes non-uniform properties; corrected by homogenization anneal</td>
+</tr>
+<tr>
+  <td>Macrosegregation</td>
+  <td>Compositional variation across a casting (cm–m scale)</td>
+  <td>Cannot be annealed out; requires process control</td>
+</tr>
+<tr>
+  <td>Local equilibrium</td>
+  <td>Interface compositions follow equilibrium phase diagram</td>
+  <td>Key assumption enabling K to be read from the phase diagram</td>
+</tr>
+<tr>
+  <td>Zone refining</td>
+  <td>Repeated molten-zone passes exploit K &lt; 1 to purify material</td>
+  <td>Silicon: 9-nines purity for semiconductors</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Key Equations</h2>
+<h3>Partition Coefficient Definition</h3>
+<pre><code>K = C_S / C_L
+</code></pre>
+<ul>
+<li>C_S = solute concentration in solid at interface [wt% or mol fraction]</li>
+<li>C_L = solute concentration in liquid at interface [wt% or mol fraction]</li>
+<li>Evaluated under local equilibrium at the solid–liquid interface</li>
+</ul>
+<h3>Geometric Reading from Phase Diagram</h3>
+<pre><code>K = C_alpha / C_l
+</code></pre>
+<ul>
+<li>C_alpha = equilibrium solid composition at temperature T (read from solidus)</li>
+<li>C_l = equilibrium liquid composition at temperature T (read from liquidus)</li>
+</ul>
+<h3>Algebraic Derivation (Straight-Line Diagram)</h3>
+<pre><code>Liquidus:  C_L = (T - T_m) / m_L
+Solidus:   C_S = (T - T_m) / m_S
+K = C_S/C_L = m_L / m_S
+</code></pre>
+<ul>
+<li>m_L = slope of liquidus [°C / wt%]</li>
+<li>m_S = slope of solidus [°C / wt%]</li>
+<li>(T - T_m) term cancels; K is temperature-independent for straight-line diagrams</li>
+</ul>
+<hr />
+<h2>Real-World K Values Referenced</h2>
+<table>
+<thead>
+<tr>
+  <th>System</th>
+  <th>Solute</th>
+  <th>K</th>
+  <th>Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Silicon</td>
+  <td>Boron (B)</td>
+  <td>~0.8</td>
+  <td>Semiconductor zone refining</td>
+</tr>
+<tr>
+  <td>Silicon</td>
+  <td>Phosphorus (P)</td>
+  <td>~0.35</td>
+  <td>Semiconductor zone refining</td>
+</tr>
+<tr>
+  <td>Al-Cu</td>
+  <td>Copper (Cu)</td>
+  <td>~0.17</td>
+  <td>Aerospace castings, 2024 Al alloy</td>
+</tr>
+<tr>
+  <td>Steel (delta-Fe)</td>
+  <td>Carbon (C)</td>
+  <td>~0.19</td>
+  <td>Continuous casting, centerline segregation</td>
+</tr>
+<tr>
+  <td>Steel</td>
+  <td>Manganese (Mn)</td>
+  <td>~0.77</td>
+  <td>Continuous casting</td>
+</tr>
+<tr>
+  <td>Ni superalloy</td>
+  <td>Rhenium (Re)</td>
+  <td>~0.6</td>
+  <td>Single-crystal turbine blades</td>
+</tr>
+<tr>
+  <td>Ni superalloy</td>
+  <td>Tungsten (W)</td>
+  <td>~0.7</td>
+  <td>Directionally solidified blades</td>
+</tr>
+<tr>
+  <td>Ni superalloy</td>
+  <td>Tantalum (Ta)</td>
+  <td>~0.88</td>
+  <td>DS blade alloy design</td>
+</tr>
+<tr>
+  <td>Cu-Sn (bronze)</td>
+  <td>Tin (Sn)</td>
+  <td>~0.19</td>
+  <td>Bronze castings, historical cannon</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>HW7 Q2 — Solution Walkthrough</h2>
+<p><strong>Given:</strong> Binary eutectic phase diagram with straight liquidus and solidus lines, both passing through T_m at C = 0. Parameters: T_m, T_e, C_e, C_s (= C_alpha at temperature T), C_l.</p>
+<p><strong>Find:</strong> K</p>
+<p><strong>Solution:</strong></p>
+<ol>
+<li><strong>Definition:</strong> K = C_S / C_L (local equilibrium at interface)</li>
+<li><strong>Read from diagram at temperature T:</strong> C_S = C_alpha (from solidus), C_L = C_l (from liquidus)</li>
+<li><strong>Direct answer:</strong> K = C_alpha / C_l</li>
+<li><strong>Algebraic form using straight-line geometry:</strong><ul>
+<li>C_L = (T - T_m) / m_L</li>
+<li>C_S = (T - T_m) / m_S</li>
+<li>K = m_L / m_S (the (T - T_m) factors cancel)</li>
+</ul>
+</li>
+</ol>
+<p><strong>Physical check:</strong> m_S more negative than m_L (steeper solidus) → |m_S| &gt; |m_L| → K = m_L/m_S &lt; 1 for typical solute-depressing systems. Confirms solute enrichment in liquid. Correct.</p>
+<hr />
+<h2>Microsegregation vs Macrosegregation</h2>
+<table>
+<thead>
+<tr>
+  <th>Property</th>
+  <th>Microsegregation</th>
+  <th>Macrosegregation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Length scale</td>
+  <td>Dendrite arm spacing (μm–hundreds of μm)</td>
+  <td>Casting dimension (cm–m)</td>
+</tr>
+<tr>
+  <td>Cause</td>
+  <td>Non-equilibrium solidification; K ≠ 1</td>
+  <td>Bulk fluid flow, shrinkage, convection</td>
+</tr>
+<tr>
+  <td>Observable</td>
+  <td>Optical microscope, electron microprobe</td>
+  <td>Chemical analysis across cross-section</td>
+</tr>
+<tr>
+  <td>Remedy</td>
+  <td>Homogenization anneal (solid-state diffusion)</td>
+  <td>Process control (stirring, soft reduction); cannot anneal</td>
+</tr>
+<tr>
+  <td>Example</td>
+  <td>Al-Cu coring; Cu-Sn bronze</td>
+  <td>Steel billet centerline; Ni superalloy freckles</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Further Reading</h2>
+<ul>
+<li>Porter, Easterling &amp; Sherif — <em>Phase Transformations in Metals and Alloys</em>, 3rd ed., Chapter 4</li>
+<li>Kurz &amp; Fisher — <em>Fundamentals of Solidification</em>, Chapter 2</li>
+<li>W.G. Pfann — &quot;Zone Melting,&quot; *Transactions AIME*, 1952</li>
+<li>ASM Handbook Vol. 15: Casting</li>
+<li>MEMS 1063 Lecture Notes, Chapter 4</li>
+<li>HW7 Problem Set, Question 2</li>
+</ul>
+<hr />
+<h2>Coming Up: Episode 4</h2>
+<p><strong>The Scheil Equation — Non-Equilibrium Solidification in Detail</strong>
+We take K from this episode and derive the Scheil equation: C_S* = K·C_0·(1-f_S)^(K-1). This describes the full composition profile as a function of fraction solidified under the assumption of no diffusion in the solid and complete mixing in the liquid. Essential for predicting the final as-cast composition distribution.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

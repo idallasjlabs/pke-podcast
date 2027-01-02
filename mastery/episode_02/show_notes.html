@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antigravity CLI (agy): one layout for two agents</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<h1>Mastery Plan, Episode 2: Antigravity CLI (agy) next to Claude Code</h1>
+<h2>Summary</h2>
+<ul>
+<li>Antigravity CLI (<code>agy</code>) is Google's terminal agent, one surface of the wider Antigravity platform, per the official docs.</li>
+<li>Per the official Gemini CLI readme, free and Google AI Pro/Ultra access moved to Antigravity CLI on June 18, 2026; Gemini CLI stays maintained for enterprise Code Assist.</li>
+<li>agy reads AGENTS.md and GEMINI.md, keeps skills in <code>.agents/skills/</code>, and supports MCP, hooks, subagents and Agent Skills.</li>
+<li>Hooks fail open for user and workspace hooks, which differs from a guard you may rely on today.</li>
+<li>The CLI sandbox setting defaults to off outside auto mode; check your mode before trusting it.</li>
+</ul>
+<h2>Exercises (your Mac, personal Google account only)</h2>
+<p>Use your own repos: pke (podcast pipeline), llm_settings (harness), agentshroud (agent security). Finish each exercise with one setup improvement you keep and commit.</p>
+<ol>
+<li>Install in a sandbox first. Download the installer to a file, read it, then run it in a scratch user, VM or container, not your main account.
+<code>curl -fsSL &lt;installer-url-from-the-official-quickstart&gt; -o /tmp/agy-install.sh &amp;&amp; less /tmp/agy-install.sh</code>
+Confirm the binary lands at <code>~/.local/bin/agy</code> and run <code>agy --version</code>. Improvement: note the version and date in your harness notes.</li>
+<li>Sign in with a personal Google account only. Run <code>agy login --status; echo $?</code> (expect 1), then <code>agy login</code>, then <code>agy login --status; echo $?</code> (expect 0). Improvement: add the status check to your tool-doctor script.</li>
+<li>Read-only trial in pke. <code>cd ~/Development/pke &amp;&amp; agy -p &quot;List the instruction files you loaded for this repo. Do not edit anything.&quot;</code> Improvement: record what it loaded.</li>
+<li>Shared skills layout in llm_settings. Create <code>.agents/skills/&lt;name&gt;/SKILL.md</code> (real copy of one skill you use daily), then link it: <code>mkdir -p .claude/skills &amp;&amp; ln -s ../../.agents/skills/&lt;name&gt; .claude/skills/&lt;name&gt;</code> (or mirror with a copy script). In agy run <code>/skills reload</code>. Confirm both tools list and trigger the skill. Improvement: commit the layout plus a one-line check script.</li>
+<li>Instruction check in pke. In each tool ask: &quot;Quote the first line of the project rules you loaded.&quot; Then test: does Claude Code load AGENTS.md, and does agy load CLAUDE.md? Record yes or no for each. Improvement: make the single source of truth explicit (AGENTS.md or CLAUDE.md) and have the other file point to it only if the test passes.</li>
+<li>Hook fail-open proof in llm_settings. Convert one real hook from <code>.claude/settings.json</code> into <code>.agents/hooks.json</code> (event <code>PreToolUse</code>, type <code>command</code>). Make it fail on purpose (non-zero exit, or a missing binary). Run the same action in agy and in Claude Code and write down whether each proceeds. Improvement: add a note or a wrapper so a failing guard is visible.</li>
+<li>Permissions and sandbox in agentshroud. Run <code>/permissions</code>, check the mode, add one deny rule for something that must never run, then confirm it fires. Check whether the sandbox is on (<code>agy --sandbox</code> or <code>agy --mode=auto</code>) and test that a command is really confined. Improvement: commit the deny rule.</li>
+<li>Measure startup context. Fresh session in the same repo in both tools; run <code>/context</code> in agy and use your usual context view in Claude Code. Write the two numbers side by side. Improvement: trim one oversized skill description or instruction block.</li>
+</ol>
+<p>Block 1 exit criterion: one skills and instructions layout that works in both Claude Code and Antigravity CLI.</p>
+<h2>Sources (all seen 2026-12-31 unless noted)</h2>
+<ul>
+<li>https://antigravity.google/docs/getting-started/ (platform, surfaces, nav)</li>
+<li>https://antigravity.google/docs/cli/install (install, auth, login commands, flags)</li>
+<li>https://antigravity.google/docs/business/authentication/ (Workspace, Team, Enterprise, Cloud project; IDE personal only)</li>
+<li>https://antigravity.google/docs/cli/gcli-migration/ (Gemini CLI migration; no date on page)</li>
+<li>https://github.com/google-gemini/gemini-cli (readme notice, June 18, 2026)</li>
+<li>https://antigravity.google/docs/customization-discovery/ (AGENTS.md, GEMINI.md, <code>.agents/</code>, precedence)</li>
+<li>https://antigravity.google/docs/skills/ (SKILL.md, Agent Skills standard)</li>
+<li>https://antigravity.google/docs/subagents/</li>
+<li>https://antigravity.google/docs/mcp/</li>
+<li>https://antigravity.google/docs/hooks/ (six events, fail open)</li>
+<li>https://antigravity.google/docs/permissions/</li>
+<li>https://antigravity.google/docs/sandbox/</li>
+<li>https://antigravity.google/docs/models/</li>
+<li>https://antigravity.google/docs/plans/</li>
+<li>https://antigravity.google/docs/changelog/ (v1.6.7 dated December 31, 2026)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>The macOS/Linux install one-liner and any Homebrew, winget or Chocolatey package names (only third-party pages showed them).</li>
+<li>Prices and numeric rate limits (the plans page gives none; the separate pricing page was not read).</li>
+<li>A real launch date (the changelog's v1.0.0 entry dated January 1, 2026 is empty and conflicts with the June 2026 handover).</li>
+<li>Whether agy reads CLAUDE.md (not documented), and whether Claude Code reads AGENTS.md or follows symlinked skills (no source gathered; test it).</li>
+<li>Second half of the changelog page, the CLI reference page and the headless-mode page were not read.</li>
+<li>Nothing here was run; all statements are per the official docs. Third-party guides were not used.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_02/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/mastery/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

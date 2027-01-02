@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eutectic and Off-Eutectic Solidification — Why Al-4%Cu Has Eutectic In It — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<hr />
+<p>channel: oke2</p>
+<p>series: "The Transformation Files"</p>
+<p>episode: 5</p>
+<p>title: "Eutectic and Off-Eutectic Solidification — Why Al-4%Cu Has Eutectic In It"</p>
+<p>chapter: "4"</p>
+<p>hw_questions:</p>
+<p>  - "HW7 Q4"</p>
+<p>study_list:</p>
+<p>  - "4.3.2"</p>
+<p>  - "4.3.3"</p>
+<p>runtime_estimate_min: 35</p>
+<p>created: "2026-03-24"</p>
+<p>type: curriculum</p>
+<p>bloom_levels: [remember, understand, apply, analyze]</p>
+<hr />
+
+<h1>Curriculum: Episode 5 — Eutectic and Off-Eutectic Solidification</h1>
+
+<h2>Learning Objectives</h2>
+
+<p>By the end of this episode, students will be able to:</p>
+
+<table>
+<thead><tr>
+<th>#</th>
+<th>Objective</th>
+<th>Bloom Level</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Define the eutectic reaction and identify the eutectic point on a binary phase diagram, applying the Gibbs Phase Rule to confirm zero degrees of freedom</td>
+<td>Remember / Understand</td>
+</tr>
+<tr>
+<td>2</td>
+<td>State the three assumptions of the Scheil equation and explain the physical meaning of each</td>
+<td>Remember / Understand</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Apply the Scheil equation to calculate the composition of solid forming at any fraction solid, and determine the composition of the last liquid to solidify</td>
+<td>Apply</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Explain why a hypoeutectic alloy (Al-4%Cu) produces eutectic microstructure under non-equilibrium solidification conditions</td>
+<td>Analyze</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Distinguish between lamellar and rod eutectic morphologies and identify what controls the selection between them</td>
+<td>Understand</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Describe hypoeutectic vs. hypereutectic solidification sequences, including which primary phase forms first</td>
+<td>Understand</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Identify and describe the three structural zones in a solidified ingot (chill, columnar, equiaxed) and explain the mechanism that forms each</td>
+<td>Understand / Apply</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Work through HW7 Q4 in full, constructing a complete written explanation of why Al-4%Cu shows eutectic constituent in as-cast microstructure</td>
+<td>Apply / Analyze</td>
+</tr>
+</tbody></table>
+
+<h2>Five-Part Arc</h2>
+
+<h3>Part 1 — The Eutectic Reaction (Foundation)</h3>
+<p>Establish the eutectic reaction as a three-phase invariant point. Apply the Gibbs Phase Rule. Define eutectic temperature, eutectic composition, eutectic microstructure. Four industrial eutectic systems examined.</p>
+
+<h3>Part 2 — The Puzzle: HW7 Q4 Setup</h3>
+<p>Present the paradox: Al-4%Cu is sub-eutectic (eutectic at 33 wt% Cu). Equilibrium solidification predicts no eutectic. But as-cast microstructure shows eutectic. Why? Establish that the resolution requires non-equilibrium solidification theory.</p>
+
+<h3>Part 3 — The Scheil Equation (The Key Tool)</h3>
+<p>Derive the Scheil equation conceptually from first principles (slow solid diffusion, fast liquid diffusion, local equilibrium at interface). Define every symbol and unit. Work through full numerical calculation for Al-4%Cu. Show that the last liquid reaches eutectic composition even when bulk composition is only 4% Cu.</p>
+
+<h3>Part 4 — Eutectic Morphologies and Solidification Sequences</h3>
+<p>Lamellar vs. rod eutectic morphology (Jackson-Hunt theory, volume fraction rule). Hypoeutectic vs. hypereutectic solidification sequences. Four examples each.</p>
+
+<h3>Part 5 — Three-Zone Ingot Structure and Exam Corner</h3>
+<p>Chill zone, columnar zone, equiaxed zone — formation mechanisms and controlling parameters. Full model answer for HW7 Q4. Study summary and further reading.</p>
+
+<h2>Skill Progression</h2>
+
+<pre><code>
+Recall eutectic definition
+    ↓
+Identify eutectic point on phase diagram
+    ↓
+Apply Gibbs Phase Rule (F = C - P + 1 = 0)
+    ↓
+Understand WHY equilibrium predicts no eutectic in Al-4%Cu
+    ↓
+Recognize that real casting = non-equilibrium solidification
+    ↓
+State Scheil assumptions (fast liquid diffusion, no solid back-diffusion, local equilibrium)
+    ↓
+Apply Scheil equation: C_S* = K × C_0 × (1 - f_S)^(K-1)
+    ↓
+Calculate C_S* at f_S = 0 (first solid), intermediate f_S, and find f_S at which C_L = C_eutectic
+    ↓
+Explain why eutectic appears in interdendritic regions
+    ↓
+Construct full written answer to HW7 Q4
+</code></pre>
+
+<h2>Key Concepts with One-Line Definitions</h2>
+
+<table>
+<thead><tr>
+<th>#</th>
+<th>Term</th>
+<th>One-Line Definition</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Eutectic reaction</td>
+<td>Invariant reaction L → α + β at fixed temperature and composition in a binary system; zero degrees of freedom</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Eutectic microstructure</td>
+<td>Fine alternating lamellae or rods of two solid phases formed by cooperative growth from a eutectic liquid</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Hypoeutectic</td>
+<td>Alloy composition to the left of the eutectic point; primary α forms first before eutectic reaction</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Hypereutectic</td>
+<td>Alloy composition to the right of the eutectic point; primary β forms first before eutectic reaction</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Off-eutectic solidification</td>
+<td>Solidification of any non-eutectic composition in a eutectic system; produces mixed primary + eutectic microstructure</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Scheil equation</td>
+<td>C_S* = K × C_0 × (1 - f_S)^(K-1); describes solid composition formed at each increment under no-back-diffusion assumption</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Partition coefficient (K)</td>
+<td>Ratio of solute concentration in solid to liquid at the interface under local equilibrium; K = C_S / C_L</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Microsegregation</td>
+<td>Compositional variation on the scale of dendrite arm spacing, produced by non-equilibrium solidification (Scheil behavior)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Coring</td>
+<td>Graded composition within a dendrite: solute-lean core, solute-rich outer regions; arises from Scheil-type solidification</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Columnar zone</td>
+<td>Region of elongated grains in an ingot growing parallel to the heat flow direction; competitive growth selects favorably-oriented grains</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Equiaxed zone</td>
+<td>Central region of an ingot; lower thermal gradient produces non-directional equiaxed dendritic grains</td>
+</tr>
+</tbody></table>
+
+<h2>References</h2>
+
+<ul>
+<li>Porter, D.A., Easterling, K.E., Sherif, M.Y. — <em>Phase Transformations in Metals and Alloys</em>, 3rd ed. — Chapter 4</li>
+<li>Kurz, W., Fisher, D.J. — <em>Fundamentals of Solidification</em>, 4th ed. — Chapters 2, 4</li>
+<li>Flemings, M.C. — <em>Solidification Processing</em>, McGraw-Hill, 1974 — Scheil equation derivation</li>
+<li>ASM Handbook Vol. 15 — <em>Casting</em> — Eutectic solidification morphologies</li>
+<li>MEMS 1063 Lecture Notes — Chapter 4 Slides, HW7 Q4</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

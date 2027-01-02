@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encryption and Data Protection</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_14/show_notes.html">← Ep. 14</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_16/show_notes.html">Ep. 16 →</a></nav>
+<h1>Episode 15 Show Notes: Encryption and Data Protection</h1>
+<h2>Episode Summary</h2>
+<p>Professor Matilda Reyes goes deeper on confidentiality — the CIA triad concept introduced in Episode 13 — by explaining how encryption actually protects data. We distinguish symmetric from asymmetric encryption and their respective use cases, explain public key infrastructure (PKI) and digital certificates, classify encryption in transit vs. at rest, and distinguish data loss prevention (DLP) and tokenization from encryption itself.</p>
+<p><strong>Gleim Study Unit:</strong> 4.3 — Encryption and Data Protection
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)
+<strong>Coverage Type:</strong> Reinforcement (builds on confidentiality concepts from Episode 13)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Symmetric encryption uses one shared key</strong> — fast, efficient, best for bulk data (e.g., AES, full-disk/database encryption)</li>
+<li><strong>Asymmetric encryption uses a public/private key pair</strong> — slower, but solves the key-distribution problem; best for key exchange and identity verification (e.g., RSA)</li>
+<li><strong>Real-world systems combine both</strong> — HTTPS/TLS uses asymmetric encryption to exchange a symmetric session key, then switches to symmetric encryption for speed</li>
+<li><strong>PKI and digital certificates, issued by certificate authorities, establish a chain of trust</strong> that verifies a public key's ownership</li>
+<li><strong>Encryption in transit and at rest are both required</strong> — protecting one stage of the data lifecycle does not protect the other</li>
+<li><strong>DLP and tokenization are complementary controls, not substitutes for encryption</strong> — DLP blocks unauthorized data movement; tokenization substitutes non-exploitable tokens for sensitive data</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Symmetric vs. Asymmetric Encryption</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Symmetric Encryption</th>
+  <th>Asymmetric Encryption</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Key(s) used</strong></td>
+  <td>One shared secret key (same for encrypt/decrypt)</td>
+  <td>Public/private key pair (mathematically linked)</td>
+</tr>
+<tr>
+  <td><strong>Speed</strong></td>
+  <td>Fast, efficient</td>
+  <td>Slower, computationally intensive</td>
+</tr>
+<tr>
+  <td><strong>Best for</strong></td>
+  <td>Bulk data (databases, disk encryption)</td>
+  <td>Key exchange, digital signatures, identity verification</td>
+</tr>
+<tr>
+  <td><strong>Key challenge</strong></td>
+  <td>Secure key distribution</td>
+  <td>N/A — public key can be shared freely</td>
+</tr>
+<tr>
+  <td><strong>Example algorithm</strong></td>
+  <td>AES (Advanced Encryption Standard)</td>
+  <td>RSA</td>
+</tr>
+</tbody>
+</table>
+<h3>PKI and Digital Certificates</h3>
+<ul>
+<li><strong>PKI (Public Key Infrastructure):</strong> framework of policies, roles, and technology managing digital certificates and public keys</li>
+<li><strong>Digital Certificate:</strong> binds a public key to a verified identity (person, organization, or server)</li>
+<li><strong>Certificate Authority (CA):</strong> trusted entity that issues and digitally signs certificates</li>
+<li><strong>Chain of trust:</strong> a browser/system trusts a certificate because it was signed by a CA it already trusts</li>
+</ul>
+<h3>Encryption in Transit vs. At Rest</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>In Transit</th>
+  <th>At Rest</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Protects data</strong></td>
+  <td>While moving across a network</td>
+  <td>While stored</td>
+</tr>
+<tr>
+  <td><strong>Examples</strong></td>
+  <td>TLS (web traffic), VPN</td>
+  <td>Full-disk encryption, database encryption, encrypted backups</td>
+</tr>
+<tr>
+  <td><strong>Common gap</strong></td>
+  <td>N/A</td>
+  <td>Backups/archives left unencrypted despite strong TLS elsewhere</td>
+</tr>
+</tbody>
+</table>
+<h3>DLP vs. Tokenization vs. Encryption</h3>
+<table>
+<thead>
+<tr>
+  <th>Technique</th>
+  <th>What It Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Encryption</strong></td>
+  <td>Transforms data into ciphertext, reversible with the correct key</td>
+</tr>
+<tr>
+  <td><strong>DLP (Data Loss Prevention)</strong></td>
+  <td>Monitors/detects/blocks unauthorized transmission or exfiltration of sensitive data</td>
+</tr>
+<tr>
+  <td><strong>Tokenization</strong></td>
+  <td>Replaces sensitive data with a non-sensitive token, resolvable only via a token vault; often not mathematically reversible without vault access</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li>If the question emphasizes speed or bulk data volume, think <strong>symmetric</strong>; if it emphasizes secure key exchange or identity verification, think <strong>asymmetric</strong></li>
+<li>HTTPS/TLS uses <strong>both</strong> — asymmetric for session key exchange, symmetric for the bulk session data</li>
+<li>A scenario with strong in-transit protection but unprotected backups/storage signals an <strong>at-rest</strong> gap</li>
+<li>Tokenization tokens have no exploitable value outside the system holding the mapping — distinguish this from encryption's key-based reversibility</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 4.3)</h2>
+<ol>
+<li>Symmetric vs. asymmetric encryption — matching type to scenario priority (speed vs. key exchange)</li>
+<li>PKI, digital certificates, and certificate authority trust mechanics</li>
+<li>Encryption in transit vs. at rest classification</li>
+<li>DLP vs. tokenization vs. encryption — distinguishing complementary controls</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/175/b/r1/final">NIST SP 800-175B: Guideline for Using Cryptographic Standards</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/32/final">NIST SP 800-32: Introduction to Public Key Technology and the Federal PKI Infrastructure</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final">NIST SP 800-57: Recommendation for Key Management</a></li>
+<li><a href="https://www.pcisecuritystandards.org/document_library/">PCI Security Standards Council — Document Library (Tokenization Guidance)</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-isc-discipline">AICPA CPA Exam Blueprints — ISC Discipline</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 16:</strong> Privacy Regulations: GDPR, CCPA, and Data Subject Rights — closing out Series 4 with EU General Data Protection Regulation (GDPR) and California Consumer Privacy Act (CCPA) requirements, data subject rights, and controller vs. processor obligations (Gleim SU 4.4)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_15/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_15/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_15/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.3</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

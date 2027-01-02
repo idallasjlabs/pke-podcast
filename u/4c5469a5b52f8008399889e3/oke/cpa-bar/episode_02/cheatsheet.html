@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liquidity and Solvency Ratios — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<h1>Episode 2 Cheat Sheet: Liquidity and Solvency Ratios</h1>
+<h2>Ratio Formula Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>Ratio</th>
+  <th>Formula</th>
+  <th>Measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Current Ratio</td>
+  <td>Current Assets ÷ Current Liabilities</td>
+  <td>Broad short-term liquidity</td>
+</tr>
+<tr>
+  <td>Quick (Acid-Test) Ratio</td>
+  <td>(Cash + Short-Term Investments + Accounts Receivable) ÷ Current Liabilities</td>
+  <td>Strict short-term liquidity</td>
+</tr>
+<tr>
+  <td>Debt-to-Equity Ratio</td>
+  <td>Total Liabilities ÷ Total Equity</td>
+  <td>Capital structure / long-term risk</td>
+</tr>
+<tr>
+  <td>Times-Interest-Earned</td>
+  <td>EBIT ÷ Interest Expense</td>
+  <td>Interest coverage cushion</td>
+</tr>
+<tr>
+  <td>Cash Conversion Cycle</td>
+  <td>Days Inventory Outstanding + Days Sales Outstanding − Days Payable Outstanding</td>
+  <td>Operating cycle efficiency</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> Quick ratio = &quot;CASH-R&quot; → <strong>CA</strong>sh, <strong>S</strong>hort-term investments, <strong>R</strong>eceivables. If you can't spend it immediately or near-immediately, it's NOT in the quick ratio.</p>
+</blockquote>
+<h2>Worked Example Reference</h2>
+<h3>Liquidity</h3>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cash</td>
+  <td>$150,000</td>
+</tr>
+<tr>
+  <td>Short-Term Investments</td>
+  <td>$100,000</td>
+</tr>
+<tr>
+  <td>Accounts Receivable</td>
+  <td>$250,000</td>
+</tr>
+<tr>
+  <td>Inventory</td>
+  <td>$320,000</td>
+</tr>
+<tr>
+  <td>Prepaid Expenses</td>
+  <td>$30,000</td>
+</tr>
+<tr>
+  <td><strong>Total Current Assets</strong></td>
+  <td><strong>$850,000</strong></td>
+</tr>
+<tr>
+  <td>Current Liabilities</td>
+  <td>$500,000</td>
+</tr>
+<tr>
+  <td><strong>Current Ratio</strong></td>
+  <td><strong>1.7</strong></td>
+</tr>
+<tr>
+  <td><strong>Quick Ratio</strong></td>
+  <td><strong>1.0</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>Solvency</h3>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Total Liabilities</td>
+  <td>$1,200,000</td>
+</tr>
+<tr>
+  <td>Total Equity</td>
+  <td>$800,000</td>
+</tr>
+<tr>
+  <td><strong>Debt-to-Equity Ratio</strong></td>
+  <td><strong>1.5</strong></td>
+</tr>
+<tr>
+  <td>EBIT</td>
+  <td>$450,000</td>
+</tr>
+<tr>
+  <td>Interest Expense</td>
+  <td>$90,000</td>
+</tr>
+<tr>
+  <td><strong>Times-Interest-Earned</strong></td>
+  <td><strong>5.0x</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>Cash Conversion Cycle</h3>
+<table>
+<thead>
+<tr>
+  <th>Component</th>
+  <th>Days</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Days Inventory Outstanding (DIO)</td>
+  <td>60</td>
+</tr>
+<tr>
+  <td>Days Sales Outstanding (DSO)</td>
+  <td>45</td>
+</tr>
+<tr>
+  <td>Days Payable Outstanding (DPO)</td>
+  <td>(40)</td>
+</tr>
+<tr>
+  <td><strong>Cash Conversion Cycle</strong></td>
+  <td><strong>65</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>Quick Reference</h2>
+<h3>What's IN vs. OUT of the Quick Ratio</h3>
+<table>
+<thead>
+<tr>
+  <th>In Quick Ratio</th>
+  <th>Excluded from Quick Ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cash</td>
+  <td>Inventory</td>
+</tr>
+<tr>
+  <td>Short-Term Investments</td>
+  <td>Prepaid Expenses</td>
+</tr>
+<tr>
+  <td>Accounts Receivable</td>
+  <td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>EBIT vs. Net Income for Times-Interest-Earned</h3>
+<table>
+<thead>
+<tr>
+  <th>Use</th>
+  <th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>EBIT</strong> (correct)</td>
+  <td>Measures earnings available before interest is deducted — the coverage question requires pre-interest earnings</td>
+</tr>
+<tr>
+  <td>Net Income (wrong)</td>
+  <td>Already net of interest — defeats the purpose of a coverage ratio</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Including inventory/prepaid expenses in the quick ratio</strong> → WRONG. Only cash, short-term investments, and receivables count</li>
+<li><strong>Using net income instead of EBIT for times-interest-earned</strong> → WRONG. Always EBIT</li>
+<li><strong>Confusing current ratio with quick ratio</strong> → Current ratio includes ALL current assets; quick ratio is stricter</li>
+<li><strong>Assuming a high debt-to-equity ratio is automatically bad</strong> → Context matters; capital-intensive industries run higher leverage</li>
+<li><strong>Forgetting to subtract DPO in the cash conversion cycle</strong> → CCC = DIO + DSO <strong>− DPO</strong>, not DIO + DSO + DPO</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>EBIT</td>
+  <td>Earnings Before Interest and Taxes</td>
+</tr>
+<tr>
+  <td>DIO</td>
+  <td>Days Inventory Outstanding</td>
+</tr>
+<tr>
+  <td>DSO</td>
+  <td>Days Sales Outstanding</td>
+</tr>
+<tr>
+  <td>DPO</td>
+  <td>Days Payable Outstanding</td>
+</tr>
+<tr>
+  <td>CCC</td>
+  <td>Cash Conversion Cycle</td>
+</tr>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 1.2 MCQ Focus Areas</h2>
+<ol>
+<li>Compute current ratio and quick ratio, correctly excluding inventory/prepaid expenses from the quick ratio</li>
+<li>Compute and interpret debt-to-equity and times-interest-earned (using EBIT)</li>
+<li>Compute the cash conversion cycle given DIO, DSO, and DPO</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

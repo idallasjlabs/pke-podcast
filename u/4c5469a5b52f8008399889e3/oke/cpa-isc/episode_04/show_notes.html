@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business Process Automation and ERP Systems</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<h1>Episode 4 Show Notes: Business Process Automation and ERP Systems</h1>
+<h2>Episode Summary</h2>
+<p>In the final episode of Series 1, Professor Matilda Reyes covers how enterprise resource planning (ERP) systems integrate a company's core business processes through a single shared database, the concentration and access risks unique to highly automated environments, and the distinction between robotic process automation (RPA) and traditional system integration. The episode closes with a recap of the full Series 1 arc and previews Series 2.</p>
+<p><strong>Gleim Study Unit:</strong> 1.4 — Business Process Automation and ERP Systems
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)
+<strong>Coverage Type:</strong> Gap-fill (ERP integration model, automation-specific risk/control detail, RPA vs. integration precision)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>ERP (enterprise resource planning) systems</strong> integrate finance, HR, procurement, inventory, manufacturing, and sales through a single shared database, enabling straight-through processing without manual re-entry</li>
+<li><strong>Concentration risk:</strong> in highly integrated environments, a single error or unauthorized change can propagate across multiple processes simultaneously</li>
+<li><strong>Access risk:</strong> broad ERP access increases segregation-of-duties exposure (e.g., one user able to both create a vendor and approve payment to that vendor) — role-based access control and automated SoD checks mitigate this</li>
+<li><strong>Automated controls apply consistently to every transaction</strong> — testing shifts toward confirming correct configuration and authorized change, since a flaw or unauthorized change affects the entire population, not just a sample</li>
+<li><strong>RPA (robotic process automation)</strong> mimics human interaction with existing system screens (presentation layer); <strong>traditional system integration</strong> connects systems directly via APIs/middleware at the data layer — know the difference</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>ERP Integration Model</h3>
+<ul>
+<li>Single shared database across modules (finance, HR, procurement, inventory, manufacturing, sales)</li>
+<li>Shared master data (customers, vendors, chart of accounts) across all modules</li>
+<li>Straight-through processing: one transaction automatically flows through every relevant module without manual re-entry</li>
+</ul>
+<h3>Risks and Controls in Automated/ERP Environments</h3>
+<table>
+<thead>
+<tr>
+  <th>Risk</th>
+  <th>Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Concentration risk (one flaw affects many processes)</td>
+  <td>Configuration change controls, exception reporting</td>
+</tr>
+<tr>
+  <td>Access risk (broad access → SoD conflicts)</td>
+  <td>Role-based access control (RBAC), automated SoD matrices</td>
+</tr>
+<tr>
+  <td>Stale/inappropriate access over time</td>
+  <td>Periodic access recertification</td>
+</tr>
+<tr>
+  <td>Automated control consistently misapplied if misconfigured</td>
+  <td>Change management + configuration testing (vs. sampling for manual controls)</td>
+</tr>
+</tbody>
+</table>
+<h3>RPA vs. Traditional System Integration</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Robotic Process Automation (RPA)</th>
+  <th>Traditional System Integration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Layer</strong></td>
+  <td>Presentation/user-interface layer</td>
+  <td>Data/system layer</td>
+</tr>
+<tr>
+  <td><strong>Mechanism</strong></td>
+  <td>Software &quot;bot&quot; mimics human screen interactions</td>
+  <td>APIs or middleware exchange data directly</td>
+</tr>
+<tr>
+  <td><strong>System Changes Required</strong></td>
+  <td>No — uses existing screens as-is</td>
+  <td>Yes — systems must be connected/configured to exchange data</td>
+</tr>
+<tr>
+  <td><strong>Typical Use Case</strong></td>
+  <td>Fast, low-cost automation of repetitive tasks</td>
+  <td>Deep, structural connection between systems</td>
+</tr>
+</tbody>
+</table>
+<h3>Audit Implications of Full ERP Integration</h3>
+<ul>
+<li>Can't evaluate one module/department in isolation — must understand cross-module interaction</li>
+<li>IT general controls (ITGCs) — access management, change management, computer operations — must be tested alongside application controls</li>
+<li>A single ERP weakness can affect multiple financial statement areas simultaneously</li>
+</ul>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>&quot;Bot logs in, clicks, types into a screen&quot;</strong> → RPA</li>
+<li><strong>&quot;Systems exchange data via API, no visible screen interaction&quot;</strong> → traditional system integration</li>
+<li>ERP does not eliminate the need for segregation of duties — access must still be properly configured and restricted</li>
+<li>Automated control testing focuses on configuration accuracy and authorized change, not sampling — because automated controls apply consistently across the entire population</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 1.4)</h2>
+<ol>
+<li>ERP integration model — shared database, straight-through processing</li>
+<li>Automation-specific risks and controls — concentration risk, role-based access, SoD conflicts</li>
+<li>RPA vs. traditional system integration — presentation layer vs. data layer</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — ISC Section</a></li>
+<li><a href="https://www.isaca.org/resources/cobit">ISACA — COBIT Framework</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final">NIST Special Publication 800-53 Rev. 5 — Access Control Family</a></li>
+<li><a href="https://www.coso.org/guidance-on-ic">COSO Internal Control–Integrated Framework</a></li>
+<li><a href="https://www.aicpa.org/resources/toolkit/emerging-technologies">AICPA — Emerging Technologies Resources (RPA and Automation)</a></li>
+</ul>
+<h2>Series 1 Recap</h2>
+<ul>
+<li><strong>Episode 1:</strong> Information Systems — Components and Architecture</li>
+<li><strong>Episode 2:</strong> Data Management — Databases, Data Warehouses, and Data Lakes</li>
+<li><strong>Episode 3:</strong> Systems Development Life Cycle (SDLC)</li>
+<li><strong>Episode 4:</strong> Business Process Automation and ERP Systems (this episode)</li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 5 (Series 2 begins):</strong> IT Infrastructure: Hardware, Software, and Cloud Computing — on-premises infrastructure, OS/middleware/application layers, and the shift to cloud-based infrastructure (Gleim SU 2.1)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_04/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_04/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_04/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 1.4</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

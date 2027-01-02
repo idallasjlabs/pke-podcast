@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XRD Exam Review — The Complete Session</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_07/show_notes.html">← Ep. 7</a></nav>
+<h1>Episode 8: XRD Exam Review — The Complete Session</h1>
+<h2>Executive Summary</h2>
+<p>This capstone episode is a comprehensive forty-five-minute exam review covering all material from Episodes 1 through 7 of X-Ray Diffraction Unlocked, corresponding to Cullity &amp; Stock Chapters 3, 4, 5, and 10. Professor T narrates all 13 core equations symbol by symbol with units and physical meaning, presents the complete selection rules for five crystal structure types, walks through four exam calculation templates step-by-step, identifies the top 10 exam traps that cost students marks every year, and works three practice problems fully from start to finish (powder pattern indexing for FCC aluminum, structure factor derivation for BCC tungsten, and thermal expansion peak shift for aluminum 220).</p>
+<h2>Key Takeaways</h2>
+<ul>
+<li>All 13 equations must be memorized cold: from Bremsstrahlung lambda_min through thermal expansion peak shift</li>
+<li>The FCC N-sequence is 3, 4, 8, 11, 12, 16 — if your ratios do not produce clean integers, multiply by 3</li>
+<li>B_t in the Scherrer equation MUST be in radians — forgetting to convert from degrees gives answers wrong by a factor of ~57</li>
+<li>N = 7 and N = 15 are impossible for cubic systems (no integer solution to h^2 + k^2 + l^2 = 7 or 15)</li>
+<li>Thermal expansion always shifts peaks to LOWER 2theta (left on the pattern) — the negative sign in the formula encodes this</li>
+<li>Structure factor = 0 means the peak is absent, NOT that the crystal planes do not exist</li>
+<li>For multi-species crystals (NaCl, GaAs, BaTiO3), each atom type has its own scattering factor — you cannot factor out a single f</li>
+<li>KCl appears simple cubic because f_K+ ≈ f_Cl- (both have 18 electrons), not because its Bravais lattice is cP</li>
+<li>Scherrer gives crystallite size (coherent domain size), which is less than or equal to grain size</li>
+<li>On the exam: write the equation first, then substitute, then simplify; show all steps for partial credit</li>
+</ul>
+<hr />
+<h2>Master Equation Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Name</th>
+  <th>Equation</th>
+  <th>Key Variables</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Bremsstrahlung min wavelength</td>
+  <td>λ_min = 1.24 / V</td>
+  <td>λ_min: shortest wavelength (nm), V: tube voltage (kV)</td>
+  <td>nm, kV</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Bragg's Law</td>
+  <td>2d_hkl sin θ = nλ</td>
+  <td>d: interplanar spacing, θ: Bragg angle, n: order, λ: wavelength</td>
+  <td>Å or nm (consistent)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>d-spacing (cubic)</td>
+  <td>d_hkl = a / √(h² + k² + l²)</td>
+  <td>a: lattice parameter, h,k,l: Miller indices</td>
+  <td>Å or nm</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>d-spacing (tetragonal)</td>
+  <td>1/d² = (h² + k²)/a² + l²/c²</td>
+  <td>a,c: lattice parameters</td>
+  <td>Å or nm</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>d-spacing (orthorhombic)</td>
+  <td>1/d² = h²/a² + k²/b² + l²/c²</td>
+  <td>a,b,c: lattice parameters</td>
+  <td>Å or nm</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Atomic scattering factor</td>
+  <td>f(sin θ/λ) — tabulated; f = Z at forward scatter</td>
+  <td>f: scattering amplitude, Z: atomic number</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Structure factor</td>
+  <td>F_hkl = Σ f_m exp(2πi(hu_m + kv_m + lw_m))</td>
+  <td>f_m: scattering factor, (u,v,w): fractional coordinates</td>
+  <td>complex</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>Intensity from F</td>
+  <td>|F|² = a² + b² where F = a + ib</td>
+  <td>a: Re(F), b: Im(F)</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>Relative intensity</td>
+  <td>I_hkl ∝ |F_hkl|² · p_hkl · LP(θ) · e^(-2M)</td>
+  <td>p: multiplicity, LP: Lorentz-polarization, e^(-2M): Debye-Waller</td>
+  <td>relative</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>LP factor</td>
+  <td>LP = (1 + cos²2θ) / (sin²θ · cos θ)</td>
+  <td>θ: Bragg angle</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td>Scherrer equation</td>
+  <td>B_t = 0.9λ / (t · cos θ)</td>
+  <td>B_t: FWHM (RADIANS!), t: crystallite size, λ: wavelength</td>
+  <td>radians, Å or nm</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td>Strain broadening</td>
+  <td>|B_ε| = 4ε tan θ</td>
+  <td>B_ε: strain broadening (rad), ε: microstrain (Δd/d)</td>
+  <td>radians, dimensionless</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td>Thermal expansion shift</td>
+  <td>Δ(2θ) = −2α_L ΔT tan θ</td>
+  <td>α_L: thermal expansion coeff (K⁻¹), ΔT: temp change (K)</td>
+  <td>radians → degrees</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Selection Rules</h2>
+<table>
+<thead>
+<tr>
+  <th>Structure</th>
+  <th>Symbol</th>
+  <th>Rule</th>
+  <th>Allowed hkl</th>
+  <th>N Sequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Simple cubic</td>
+  <td>cP</td>
+  <td>All hkl allowed</td>
+  <td>Any h,k,l</td>
+  <td>1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12...</td>
+</tr>
+<tr>
+  <td>BCC</td>
+  <td>cI</td>
+  <td>h + k + l = even</td>
+  <td>Sum must be even</td>
+  <td>2, 4, 6, 8, 10, 12, 14, 16...</td>
+</tr>
+<tr>
+  <td>FCC</td>
+  <td>cF</td>
+  <td>h,k,l unmixed</td>
+  <td>All odd OR all even</td>
+  <td>3, 4, 8, 11, 12, 16, 19, 20...</td>
+</tr>
+<tr>
+  <td>Diamond cubic</td>
+  <td>cF + motif</td>
+  <td>FCC rules + h+k+l ≠ 4n+2</td>
+  <td>Unmixed, sum ≠ 2,6,10,14...</td>
+  <td>3, 8, 11, 16, 19, 24, 27...</td>
+</tr>
+<tr>
+  <td>Zinc-blende</td>
+  <td>cF + motif</td>
+  <td>FCC rules + motif conditions</td>
+  <td>Unmixed; weak when h+k+l = 4n+2</td>
+  <td>Same as FCC but some peaks weak</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Multiplicity Table (Cubic)</h2>
+<table>
+<thead>
+<tr>
+  <th>{hkl}</th>
+  <th>p</th>
+  <th>Pattern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>{100}</td>
+  <td>6</td>
+  <td>Two zeros</td>
+</tr>
+<tr>
+  <td>{110}</td>
+  <td>12</td>
+  <td>One zero, two equal</td>
+</tr>
+<tr>
+  <td>{111}</td>
+  <td>8</td>
+  <td>All equal</td>
+</tr>
+<tr>
+  <td>{200}</td>
+  <td>6</td>
+  <td>Two zeros</td>
+</tr>
+<tr>
+  <td>{210}</td>
+  <td>24</td>
+  <td>One zero, two different</td>
+</tr>
+<tr>
+  <td>{211}</td>
+  <td>24</td>
+  <td>Two equal, one different</td>
+</tr>
+<tr>
+  <td>{220}</td>
+  <td>12</td>
+  <td>One zero, two equal</td>
+</tr>
+<tr>
+  <td>{221}</td>
+  <td>24</td>
+  <td>Two equal, one different</td>
+</tr>
+<tr>
+  <td>{310}</td>
+  <td>24</td>
+  <td>One zero, two different</td>
+</tr>
+<tr>
+  <td>{311}</td>
+  <td>24</td>
+  <td>Two equal, one different</td>
+</tr>
+<tr>
+  <td>{222}</td>
+  <td>8</td>
+  <td>All equal</td>
+</tr>
+<tr>
+  <td>{321}</td>
+  <td>48</td>
+  <td>All different, all nonzero</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quick rule:</strong> All different nonzero → 48. Two same → 24. One zero + two equal → 12. Two zeros → 6. All equal → 8.</p>
+<hr />
+<h2>Calculation Templates</h2>
+<h3>Template 1: Index a Cubic Powder Pattern</h3>
+<ol>
+<li>Divide 2θ by 2 → θ; compute sin²θ for each peak</li>
+<li>Divide all sin²θ by the smallest → ratios</li>
+<li>Identify N sequence → Bravais lattice (cP: all integers; cI: even only; cF: 3,4,8,11,12...)</li>
+<li>Assign hkl from N values</li>
+<li>a = λ√N / (2 sin θ) for each peak</li>
+<li>Average all a values</li>
+</ol>
+<h3>Template 2: Structure Factor Calculation</h3>
+<ol>
+<li>List all atom positions (u,v,w) in unit cell</li>
+<li>Write F = Σ f_m exp(2πi(hu + kv + lw))</li>
+<li>Evaluate exponentials using e^(nπi) = (−1)^n</li>
+<li>Group terms and simplify</li>
+<li>|F|² = Re(F)² + Im(F)²</li>
+<li>State conditions when |F|² = 0 (systematic absences)</li>
+</ol>
+<h3>Template 3: Thermal Expansion Peak Shift</h3>
+<ol>
+<li>d_hkl = a / √(h² + k² + l²)</li>
+<li>θ = arcsin(λ / 2d)</li>
+<li>Δ(2θ) = −2 α_L ΔT tan θ (radians)</li>
+<li>Convert to degrees: × 180/π</li>
+<li>New 2θ = old 2θ + Δ(2θ) — negative means shift LEFT</li>
+</ol>
+<h3>Template 4: Crystallite Size (Scherrer)</h3>
+<ol>
+<li>Convert FWHM to radians: B_rad = B_deg × π/180</li>
+<li>θ = (2θ)/2</li>
+<li>t = 0.9λ / (B_rad cos θ)</li>
+<li>Check units (Å in → Å out; nm in → nm out)</li>
+</ol>
+<hr />
+<h2>Top 10 Exam Traps</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Trap</th>
+  <th>What Students Do Wrong</th>
+  <th>Correct Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>2θ vs θ</td>
+  <td>Plug 2θ directly into Bragg's Law</td>
+  <td>Always divide diffractometer reading by 2 first</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Unit mismatch</td>
+  <td>Mix Å and nm in same equation</td>
+  <td>Pick one unit system; stick with it throughout</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Scherrer units</td>
+  <td>Use FWHM in degrees</td>
+  <td>Convert to radians first: B_rad = B_deg × π/180</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>N = 7 impossible</td>
+  <td>Assign N = 7 to a peak</td>
+  <td>No solution exists for h²+k²+l² = 7; gap between 6 and 8 is normal</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>{100} multiplicity</td>
+  <td>Write p = 3 or p = 12</td>
+  <td>p = 6 (include ± versions of each index)</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Thermal shift direction</td>
+  <td>Say peaks shift to higher 2θ on heating</td>
+  <td>Heating → larger d → lower 2θ; peaks shift LEFT</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>F = 0 ≠ no planes</td>
+  <td>Say &quot;planes don't exist&quot;</td>
+  <td>Planes exist; the diffraction peak is forbidden (systematic absence)</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>Factor out f</td>
+  <td>Write f × (expression) for NaCl, GaAs</td>
+  <td>Each atom type has its own f; keep f_A and f_B separate</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>KCl = simple cubic?</td>
+  <td>Conclude KCl is cP from pattern</td>
+  <td>KCl is cF (NaCl type); f_K+ ≈ f_Cl- makes odd-hkl peaks vanish</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>Crystallite ≠ grain</td>
+  <td>Equate Scherrer size with grain size</td>
+  <td>Crystallite ≤ grain; Scherrer gives coherent domain size</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Practice Problems Worked</h2>
+<h3>Problem 1: Powder Pattern Indexing (FCC Aluminum)</h3>
+<ul>
+<li><strong>Given:</strong> 6 peaks at 2θ = 38.47, 44.67, 65.13, 78.23, 82.43, 98.95° with Cu Kα (λ = 1.5406 Å)</li>
+<li><strong>Method:</strong> sin²θ ratios × 3 → N = 3, 4, 8, 11, 12, 16 → FCC</li>
+<li><strong>hkl:</strong> (111), (200), (220), (311), (222), (400)</li>
+<li><strong>Result:</strong> a = 4.050 Å (literature: 4.0494 Å for Al)</li>
+</ul>
+<h3>Problem 2: Structure Factor for BCC (Tungsten)</h3>
+<ul>
+<li><strong>Given:</strong> Atoms at (0,0,0) and (½,½,½); reflections (110), (200), (111)</li>
+<li><strong>Method:</strong> F = f[1 + exp(iπ(h+k+l))]</li>
+<li><strong>Results:</strong> (110): |F|² = 4f²; (200): |F|² = 4f²; (111): |F|² = 0 (forbidden)</li>
+<li><strong>Confirms:</strong> BCC selection rule h+k+l = even</li>
+</ul>
+<h3>Problem 3: Thermal Expansion Peak Shift (Al 220)</h3>
+<ul>
+<li><strong>Given:</strong> a = 4.0494 Å at 293 K, α_L = 23.1×10⁻⁶ K⁻¹, heated to 800 K</li>
+<li><strong>Method:</strong> d₂₂₀ = 1.4317 Å → θ = 32.56° → Δ(2θ) = −2 × α_L × ΔT × tan θ</li>
+<li><strong>Result:</strong> Δ(2θ) = −0.858° → new 2θ = 64.26° (shifted left, as expected)</li>
+</ul>
+<hr />
+<h2>Episode Coverage Map</h2>
+<p>| Episode | Topic | Key Equations |
+|---------|-------|---------------|
+| 1 | X-Ray Generation &amp; Properties | Eq 1 (λ_min) |
+| 2 | Bragg's Law &amp; Reciprocal Lattice | Eq 2 (Bragg), Eq 3 (d-spacing cubic) |
+| 3 | Crystal Systems &amp; Indexing | Eq 3 (d-spacing), Template 1 |
+| 4 | Structure Factor | Eq 6 (f), Eq 7 (F_hkl), Eq 8 (|F|²) |
+| 5 | Diffraction Intensities | Eq 9 (I_hkl), Eq 10 (LP) |
+| 6 | Peak Broadening &amp; Thermal Effects | Eq 11 (Scherrer), Eq 12 (strain), Eq 13 (thermal) |
+| 7 | Complex Structures | Eq 4 (tetragonal), Eq 5 (orthorhombic), multi-species F |
+| 8 | Full Exam Review (this episode) | All 13 equations + all templates |</p>
+<h2>References</h2>
+<ul>
+<li>Cullity, B.D. &amp; Stock, S.R. <em>Elements of X-Ray Diffraction</em> (3rd ed.). Chapters 3, 4, 5, 10</li>
+<li>DeGraef, M. &amp; McHenry, M.E. <em>Structure of Materials</em>. Chapters 11, 12</li>
+<li>UsefulEquations_XRD_2251.pdf (course equation sheet)</li>
+<li>International Tables for Crystallography, Vol. C (scattering factor tables)</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_08/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_08/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_08/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_08/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_08/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

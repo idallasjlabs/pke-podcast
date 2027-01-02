@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exam 2 Full Review — The Transformation Files: Final Session — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_06/show_notes.html">← Ep. 6</a></nav>
+<h1>Episode 7 Cheat Sheet: Exam 2 Full Review</h1>
+
+<h2>Master Equation Reference</h2>
+
+<table>
+<thead><tr>
+<th>#</th>
+<th>Name</th>
+<th>Equation</th>
+<th>Variables</th>
+<th>When to Use</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Interfacial free energy</td>
+<td>γ = excess free energy per unit area</td>
+<td>γ: interfacial energy (J/m²)</td>
+<td>Comparing interface costs; predicting precipitate shape</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Read-Shockley</td>
+<td>γ_GB = γ₀ θ (A - ln θ)</td>
+<td>γ₀: material constant (J/m²), θ: misorientation (rad), A: core energy param</td>
+<td>Low-angle grain boundary energy vs. misorientation</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Dihedral angle</td>
+<td>cos(θ/2) = γ_GB / (2γ_SL)</td>
+<td>θ: dihedral angle (°), γ_GB: grain boundary energy (J/m²), γ_SL: solid-liquid energy (J/m²)</td>
+<td>Triple junction force balance; wetting analysis</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Jackson alpha</td>
+<td>α = ξ ΔH_f / (RT_m)</td>
+<td>ξ: crystallographic factor (~1), ΔH_f: enthalpy of fusion (J/mol), R: 8.314 J/(mol·K), T_m: melting temp (K)</td>
+<td>Predicting rough (α<2) vs. smooth (α>2) interface</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Entropy of fusion</td>
+<td>ΔS_f = L_f / T_m</td>
+<td>L_f: latent heat (J/mol), T_m: melting temp (K)</td>
+<td>Characterizing solid-liquid interface disorder</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Partition coefficient</td>
+<td>k₀ = C_S / C_L</td>
+<td>C_S: solid composition, C_L: liquid composition (same units)</td>
+<td>Reading phase diagram; starting point for Scheil</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Lever rule</td>
+<td>f_S = (C_L - C₀) / (C_L - C_S)</td>
+<td>f_S: fraction solid, C₀: alloy composition, C_L, C_S: liquidus/solidus compositions</td>
+<td>Equilibrium solidification (full diffusion in both phases)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Scheil equation</td>
+<td>C_S* = k₀ C₀ (1-f_S)^(k₀-1)</td>
+<td>C_S*: solid composition at interface (wt%), f_S: fraction solid, k₀: partition coeff, C₀: initial comp</td>
+<td>Non-equilibrium solidification (no solid diffusion)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Constitutional supercooling</td>
+<td>G/v ≥ -m_L C₀(1-k₀)/(D_L k₀)</td>
+<td>G: temp gradient (K/m), v: velocity (m/s), m_L: liquidus slope (K/wt%), D_L: liquid diffusivity (m²/s)</td>
+<td>Determining if planar front is stable</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Steady-state solute profile</td>
+<td>C_L(x) = (C₀/k₀)[1-(1-k₀)exp(-vx/D_L)]</td>
+<td>x: distance from front (m), v: velocity (m/s), D_L: liquid diffusivity (m²/s)</td>
+<td>Calculating liquid composition ahead of solidification front</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Fick's First Law</td>
+<td>J = -D dC/dx</td>
+<td>J: flux (atoms/m²/s), D: diffusivity (m²/s), dC/dx: conc. gradient</td>
+<td>Steady-state diffusion problems</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Fick's Second Law</td>
+<td>∂C/∂t = D ∂²C/∂x²</td>
+<td>C: concentration, t: time (s), x: position (m), D: diffusivity (m²/s)</td>
+<td>Non-steady-state diffusion problems</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Error function solution</td>
+<td>C(x,t) = C_s - (C_s-C₀) erf(x/(2√(Dt)))</td>
+<td>C_s: surface conc., C₀: initial conc., x: depth (m), t: time (s), D: diffusivity (m²/s)</td>
+<td>Semi-infinite carburization/decarburization</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Arrhenius</td>
+<td>D = D₀ exp(-Q/(RT))</td>
+<td>D₀: pre-exponential (m²/s), Q: activation energy (J/mol), R: 8.314 J/(mol·K), T: temperature (K)</td>
+<td>Calculating diffusivity at a given temperature</td>
+</tr>
+</tbody></table>
+
+<h2>Term Flashcard Reference</h2>
+
+<table>
+<thead><tr>
+<th>Term</th>
+<th>One-Line Definition</th>
+<th>Episode</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Coherent interface</td>
+<td>Perfect lattice match across boundary; low energy, high strain</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Semi-coherent interface</td>
+<td>Partial match with periodic misfit dislocations</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Incoherent interface</td>
+<td>No structural matching; high energy, low strain</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Grain boundary</td>
+<td>Boundary between same-phase grains differing in orientation</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Low-angle GB</td>
+<td>Misorientation <15°; described by dislocation arrays</td>
+<td>1</td>
+</tr>
+<tr>
+<td>High-angle GB</td>
+<td>Misorientation >15°; disordered slab structure</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Habit plane</td>
+<td>Preferred crystallographic plane for precipitate formation</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Misfit strain</td>
+<td>Elastic strain from lattice parameter difference between precipitate and matrix</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Interfacial free energy</td>
+<td>Excess free energy per unit area of interface (J/m²)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Dihedral angle</td>
+<td>Angle at triple junction governed by interfacial energy balance</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Grain growth</td>
+<td>Average grain size increase driven by reduction of total GB area</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Undercooling</td>
+<td>T_m minus actual liquid temperature; driving force for solidification</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Homogeneous nucleation</td>
+<td>Nucleation uniformly in bulk liquid; requires large undercooling</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Heterogeneous nucleation</td>
+<td>Nucleation on existing surfaces; requires less undercooling</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Entropy of fusion</td>
+<td>ΔS_f = L_f/T_m; disorder gained upon melting</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Heat of fusion</td>
+<td>Latent heat released on solidification (J/mol)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Jackson alpha factor</td>
+<td>α = ξΔH_f/(RT_m); rough (<2) vs. smooth (>2) interface</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Smooth interface</td>
+<td>Atomically flat; faceted growth (high α)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Rough interface</td>
+<td>Atomically disordered; non-faceted dendritic growth (low α)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Partition coefficient (k₀)</td>
+<td>k₀ = C_S/C_L; solute distribution between solid and liquid</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Liquidus</td>
+<td>Phase diagram line above which material is all liquid</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Solidus</td>
+<td>Phase diagram line below which material is all solid</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Lever rule</td>
+<td>Equilibrium mass balance: f_S = (C_L-C₀)/(C_L-C_S)</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Scheil equation</td>
+<td>Non-equilibrium solidification: C_S* = k₀C₀(1-f_S)^(k₀-1)</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Microsegregation</td>
+<td>Microscale composition variation within grains or dendrites</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Macrosegregation</td>
+<td>Macroscale composition variation across a casting</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Coring</td>
+<td>Radial composition gradient within a grain (center lean, edge rich)</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Constitutional supercooling</td>
+<td>Liquid ahead of front below local liquidus due to solute enrichment</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Critical G/v ratio</td>
+<td>Threshold for planar front stability</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Mushy zone</td>
+<td>Semi-solid region where solid and liquid coexist</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Planar front</td>
+<td>Flat solidification front; stable when G/v is high enough</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Cellular front</td>
+<td>Elongated cells from mild constitutional supercooling</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Dendritic front</td>
+<td>Tree-like branching from strong constitutional supercooling</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Boundary layer</td>
+<td>Solute-enriched liquid zone ahead of front; thickness ~ D_L/v</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Eutectic composition</td>
+<td>Composition where liquid → two solid phases simultaneously</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Regular eutectic</td>
+<td>Both phases non-faceted; cooperative lamellar/rod growth</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Irregular eutectic</td>
+<td>One faceted phase; less organized microstructure</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Non-equilibrium eutectic</td>
+<td>Eutectic formed in off-eutectic alloy under Scheil conditions</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Hypoeutectic</td>
+<td>Composition left of eutectic point</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Hypereutectic</td>
+<td>Composition right of eutectic point</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Fick's First Law</td>
+<td>J = -D dC/dx; steady-state diffusive flux</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Fick's Second Law</td>
+<td>∂C/∂t = D ∂²C/∂x²; non-steady-state diffusion</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Diffusivity (D)</td>
+<td>Proportionality constant in Fick's laws (m²/s)</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Activation energy (Q)</td>
+<td>Energy barrier for a diffusive jump (J/mol)</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Arrhenius equation</td>
+<td>D = D₀ exp(-Q/(RT)); temperature dependence of diffusivity</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Error function</td>
+<td>erf(z); appears in semi-infinite diffusion solutions</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Interstitial diffusion</td>
+<td>Small atoms through lattice gaps; faster than substitutional</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Substitutional diffusion</td>
+<td>Atoms jump into vacancies; slower, vacancy-dependent</td>
+<td>6</td>
+</tr>
+</tbody></table>
+
+<h2>HW7 Question Guide</h2>
+
+<table>
+<thead><tr>
+<th>Q#</th>
+<th>Topic</th>
+<th>Key Equation(s)</th>
+<th>Common Mistake</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Q1 a,b,c</td>
+<td>Interface types, GB energy, habit plane</td>
+<td>Dihedral angle: cos(θ/2) = γ_GB/(2γ_SL)</td>
+<td>Misclassifying interface type based on mismatch percentage</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td>Partition coefficient, lever rule, Scheil</td>
+<td>Scheil: C_S* = k₀C₀(1-f_S)^(k₀-1)</td>
+<td>Confusing Scheil (no solid diffusion) with lever rule (full equilibrium)</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td>Entropy of solidification, Jackson alpha</td>
+<td>α = ξΔH_f/(RT_m)</td>
+<td>Forgetting to use Kelvin for T_m; misinterpreting α threshold</td>
+</tr>
+<tr>
+<td>Q4</td>
+<td>Non-equilibrium eutectic (Scheil)</td>
+<td>Scheil equation applied to off-eutectic</td>
+<td>Not recognizing that Scheil predicts eutectic even far from eutectic comp</td>
+</tr>
+<tr>
+<td>Q5</td>
+<td>Temperature gradient, solidification velocity</td>
+<td>G/v criterion</td>
+<td>Confusing imposed gradient G with liquidus gradient</td>
+</tr>
+<tr>
+<td>Q6</td>
+<td>Constitutional supercooling criterion</td>
+<td>G/v ≥ -m_LC₀(1-k₀)/(D_Lk₀)</td>
+<td>Sign error: m_L is negative, so -m_L is positive</td>
+</tr>
+<tr>
+<td>Q7</td>
+<td>Solute profile at planar front</td>
+<td>C_L(x) = (C₀/k₀)[1-(1-k₀)exp(-vx/D_L)]</td>
+<td>Forgetting that at x=0, C_L = C₀/k₀ (not C₀)</td>
+</tr>
+</tbody></table>
+
+<h2>Exam Day Checklist</h2>
+
+<ul>
+<li>[ ] Can write Scheil equation from memory: C_S* = k₀C₀(1-f_S)^(k₀-1)</li>
+<li>[ ] Can write constitutional supercooling criterion from memory: G/v ≥ -m_LC₀(1-k₀)/(D_Lk₀)</li>
+<li>[ ] Can draw a binary eutectic phase diagram with all labels (liquidus, solidus, solvus, eutectic T, eutectic comp, alpha, beta)</li>
+<li>[ ] Know the Jackson alpha threshold: α < 2 = rough, α > 2 = smooth</li>
+<li>[ ] Know the error function argument: x / (2√(Dt)) — factor of 2 included</li>
+<li>[ ] Arrhenius: temperature in KELVIN (add 273.15 to Celsius)</li>
+<li>[ ] k₀ < 1 means solute rejected into liquid</li>
+<li>[ ] Calculator charged / batteries fresh</li>
+<li>[ ] Pencil, eraser, ruler for diagrams</li>
+<li>[ ] Read each problem FULLY before starting</li>
+<li>[ ] Draw a diagram for every solidification problem</li>
+<li>[ ] Label ALL axes on ALL graphs</li>
+<li>[ ] Show all work: equation → substitution → simplification → answer with units</li>
+<li>[ ] Check units at every step</li>
+<li>[ ] Breathe. You are ready.</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

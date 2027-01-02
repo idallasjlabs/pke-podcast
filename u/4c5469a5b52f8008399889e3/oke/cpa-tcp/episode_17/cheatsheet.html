@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Property Transaction Planning: Character of Gain and Loss — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_16/show_notes.html">← Ep. 16</a> <a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_18/show_notes.html">Ep. 18 →</a></nav>
+<h1>Episode 17 Cheat Sheet: Character of Gain and Loss</h1>
+<h2>Section 1231 Netting — The Core Rule</h2>
+<table>
+<thead>
+<tr>
+  <th>Netting Result</th>
+  <th>Character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Net Section 1231 <strong>gain</strong></td>
+  <td>Long-term capital gain (subject to lookback recapture)</td>
+</tr>
+<tr>
+  <td>Net Section 1231 <strong>loss</strong></td>
+  <td>Ordinary loss (fully deductible)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> Section 1231 = &quot;heads I win, tails you lose&quot; — gains get capital treatment, losses get ordinary treatment. But the <strong>lookback rule</strong> keeps it honest.</p>
+</blockquote>
+<h2>The Five-Year Lookback (Nonrecaptured Section 1231 Losses)</h2>
+<p><strong>Rule:</strong> Current-year net Section 1231 gain is recharacterized as <strong>ordinary income</strong> to the extent of nonrecaptured net Section 1231 losses from the preceding 5 years.</p>
+<p><strong>Worked example:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Calculation</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Net current-year Section 1231 transactions</td>
+  <td>$45,000 gain − $18,000 loss</td>
+  <td>$27,000 net gain</td>
+</tr>
+<tr>
+  <td>2. Identify nonrecaptured prior-year loss (3 years ago, within 5-yr window)</td>
+  <td>—</td>
+  <td>$10,000</td>
+</tr>
+<tr>
+  <td>3. Recharacterize as ordinary income</td>
+  <td>Lesser of net gain or nonrecaptured loss</td>
+  <td>$10,000 ordinary income</td>
+</tr>
+<tr>
+  <td>4. Remainder as long-term capital gain</td>
+  <td>$27,000 − $10,000</td>
+  <td>$17,000 LTCG</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;Look back 5, recapture first.&quot; The oldest unused ordinary-loss benefit gets clawed back before any capital gain treatment applies.</p>
+</blockquote>
+<h2>Section 1202 QSBS Exclusion — Know the Dates Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Acquisition Date</th>
+  <th>Exclusion %</th>
+  <th>AMT Preference?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Before 2/18/2009</td>
+  <td><strong>50%</strong></td>
+  <td>Yes — 7% of excluded gain</td>
+</tr>
+<tr>
+  <td>2/18/2009 – 9/27/2010</td>
+  <td><strong>75%</strong></td>
+  <td>Yes — 7% of excluded gain</td>
+</tr>
+<tr>
+  <td>After 9/27/2010</td>
+  <td><strong>100%</strong></td>
+  <td><strong>No</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Exclusion cap (per issuer):</strong> Greater of <strong>$10 million</strong> OR <strong>10× adjusted basis</strong></p>
+<p><strong>Requirements:</strong></p>
+<ul>
+<li>Original issuance from a C corporation (not secondary market purchase)</li>
+<li>Corporation's aggregate gross assets ≤ $50 million at issuance</li>
+<li>Active qualified trade or business (excludes law/accounting/financial services, among others)</li>
+<li>Held more than <strong>5 years</strong></li>
+</ul>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;09-10-100&quot; — 2009 dates get 50/75%, stock after 9/27/<strong>2010</strong> gets <strong>100</strong>% with no AMT sting.</p>
+</blockquote>
+<h2>Capital Loss Limitation</h2>
+<table>
+<thead>
+<tr>
+  <th>Rule</th>
+  <th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Annual deduction cap (individuals)</td>
+  <td><strong>$3,000</strong> against ordinary income</td>
+</tr>
+<tr>
+  <td>Carryforward</td>
+  <td><strong>Indefinite</strong>, retains original short-term/long-term character</td>
+</tr>
+<tr>
+  <td>Offset against capital gains</td>
+  <td><strong>No limit</strong> — dollar-for-dollar</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Planning takeaway:</strong> Trigger capital gains to absorb a large loss carryforward — don't wait on the $3,000/year ordinary-income trickle.</p>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Net Section 1231 gain is always fully capital&quot;</strong> → WRONG. Check the 5-year lookback first.</li>
+<li><strong>QSBS exclusion % based on sale date</strong> → WRONG. It's based on <strong>acquisition</strong> date.</li>
+<li><strong>100%-exclusion QSBS has an AMT preference</strong> → WRONG. Only pre-9/27/2010 stock does.</li>
+<li><strong>Capital losses fully deductible against ordinary income</strong> → WRONG. Capped at $3,000/year for individuals.</li>
+<li><strong>Section 1231 property = capital asset under Section 1221</strong> → WRONG. Section 1231 is a separate category; Section 1221 excludes depreciable trade/business property.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>IRC</td>
+  <td>Internal Revenue Code</td>
+</tr>
+<tr>
+  <td>QSBS</td>
+  <td>Qualified Small Business Stock</td>
+</tr>
+<tr>
+  <td>AMT</td>
+  <td>Alternative Minimum Tax</td>
+</tr>
+<tr>
+  <td>LTCG</td>
+  <td>Long-Term Capital Gain</td>
+</tr>
+<tr>
+  <td>TCP</td>
+  <td>Tax Compliance and Planning</td>
+</tr>
+</tbody>
+</table>
+<h2>NOL vs. Excess Business Loss — Preview Table (Full Coverage in Episode 20)</h2>
+<table>
+<thead>
+<tr>
+  <th>Feature</th>
+  <th>Net Operating Loss (NOL)</th>
+  <th>Excess Business Loss (Sec. 461(l))</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Applies to</td>
+  <td>Corporations &amp; individuals w/ business losses</td>
+  <td>Noncorporate taxpayers only</td>
+</tr>
+<tr>
+  <td>Limitation</td>
+  <td>80% of taxable income (post-2017 NOLs)</td>
+  <td>Threshold-indexed annual cap</td>
+</tr>
+<tr>
+  <td>Carryforward</td>
+  <td>Indefinite</td>
+  <td>Excess becomes an NOL carryforward</td>
+</tr>
+</tbody>
+</table>
+<p><em>(Full detail in Episode 20 — this is a preview reference only.)</em></p>
+<h2>Homework: Gleim SU 5.1 MCQ Focus Areas</h2>
+<ol>
+<li>Section 1231 netting combined with the five-year nonrecaptured loss lookback</li>
+<li>Section 1202 QSBS exclusion percentage and per-issuer cap calculations</li>
+<li>Capital loss limitation ($3,000 cap) and indefinite carryforward</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

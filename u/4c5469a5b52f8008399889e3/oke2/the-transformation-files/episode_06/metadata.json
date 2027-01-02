@@ -1,0 +1,152 @@
+{
+  "episode_number": 6,
+  "title": "Diffusion — The Engine Behind Every Phase Transformation",
+  "chapter": "2",
+  "hw_questions": ["prob2.1", "prob2.2", "prob2.6"],
+  "runtime_estimate_min": 35,
+  "key_terms": [
+    "diffusion_flux",
+    "diffusivity",
+    "concentration_gradient",
+    "ficks_first_law",
+    "ficks_second_law",
+    "error_function",
+    "diffusion_length",
+    "arrhenius_equation_diffusion",
+    "activation_energy_diffusion",
+    "pre_exponential_factor",
+    "vacancy_diffusion",
+    "interstitial_diffusion",
+    "grain_boundary_diffusion"
+  ],
+  "created": "2026-03-24",
+  "channel": "oke2",
+  "feed": "the-transformation-files",
+  "series": "The Transformation Files",
+  "persona": "Professor T",
+  "learning_objectives": [
+    "State and apply Fick's First Law: J = -D × dC/dx",
+    "State and apply Fick's Second Law and its error function solution for a semi-infinite solid",
+    "Calculate diffusivity D at a given temperature using the Arrhenius equation",
+    "Find activation energy Q from two D values at two temperatures (problem 2.2 type)",
+    "Distinguish vacancy, interstitial, and grain boundary diffusion mechanisms",
+    "Work through textbook problems 2.1, 2.2, and 2.6 in full"
+  ],
+  "equations": [
+    "J = -D * dC/dx",
+    "dC/dt = D * d2C/dx2",
+    "(C(x,t) - C0) / (Cs - C0) = 1 - erf(x / (2*sqrt(Dt)))",
+    "D = D0 * exp(-Q / (R*T))",
+    "Q = -R * ln(D1/D2) / (1/T1 - 1/T2)",
+    "t_hom = (lambda/2)^2 / (pi^2 * D_S)"
+  ],
+  "worked_problems": {
+    "prob2.1": {
+      "type": "erf_solution",
+      "given": {
+        "C0_wt_pct": 0.2,
+        "Cs_wt_pct": 1.0,
+        "temperature_C": 950,
+        "time_hours": 4,
+        "depth_mm": 1.0,
+        "D0_m2s": 2.0e-5,
+        "Q_J_mol": 142000
+      },
+      "answer": {
+        "D_m2s": 1.72e-11,
+        "Dt_m2": 2.47e-7,
+        "diffusion_length_mm": 0.994,
+        "erf_argument": 1.006,
+        "erf_value": 0.847,
+        "C_wt_pct": 0.322
+      }
+    },
+    "prob2.2": {
+      "type": "arrhenius_Q",
+      "given": {
+        "D1_m2s": 5.9e-12,
+        "T1_C": 900,
+        "D2_m2s": 2.3e-11,
+        "T2_C": 1000
+      },
+      "answer": {
+        "T1_K": 1173,
+        "T2_K": 1273,
+        "ln_D1_D2": -1.360,
+        "inv_T1_minus_inv_T2_K": 6.70e-5,
+        "Q_J_mol": 168800,
+        "Q_kJ_mol": 169
+      }
+    },
+    "prob2.6": {
+      "type": "homogenization_time",
+      "given": {
+        "alloy": "Al-4wt%Cu",
+        "dendrite_arm_spacing_um": 100,
+        "temperature_C": 500,
+        "D0_m2s": 6.5e-5,
+        "Q_J_mol": 136000
+      },
+      "answer": {
+        "T_K": 773,
+        "D_S_m2s": 4.16e-14,
+        "half_spacing_m": 5e-5,
+        "t_hom_s": 6080,
+        "t_hom_min": 101,
+        "industrial_practice": "8-24 hours at 460-520 C"
+      }
+    }
+  },
+  "reference_D_values": [
+    {
+      "system": "C in gamma-Fe (austenite)",
+      "mechanism": "interstitial",
+      "D0_m2s": 2.0e-5,
+      "Q_kJ_mol": 142
+    },
+    {
+      "system": "Fe self-diffusion in gamma-Fe",
+      "mechanism": "vacancy",
+      "D0_m2s": 4.9e-5,
+      "Q_kJ_mol": 284
+    },
+    {
+      "system": "Cu in Al",
+      "mechanism": "vacancy",
+      "D0_m2s": 6.5e-5,
+      "Q_kJ_mol": 136
+    },
+    {
+      "system": "Al self-diffusion",
+      "mechanism": "vacancy",
+      "D0_m2s": 1.7e-4,
+      "Q_kJ_mol": 142
+    }
+  ],
+  "connections_to_previous_episodes": [
+    {
+      "episode": 3,
+      "topic": "Scheil Equation",
+      "connection": "Scheil assumes D_S=0; D_L/D_S ~ 10^8 at melting point quantitatively justifies this"
+    },
+    {
+      "episode": 4,
+      "topic": "Constitutional Supercooling",
+      "connection": "delta = D_L/v; liquid diffusivity directly determines boundary layer thickness"
+    },
+    {
+      "episode": 5,
+      "topic": "Eutectic Solidification",
+      "connection": "Eutectic lamellar spacing set by solid-state diffusion length during cooperative growth"
+    }
+  ],
+  "files": [
+    "curriculum.md",
+    "script.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "glossary.json",
+    "equations.md",
+    "metadata.json"
+  ]
+}

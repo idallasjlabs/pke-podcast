@@ -1,0 +1,170 @@
+{
+  "episode_01.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_01.mp3",
+    "size": 17962256,
+    "mtime": 1783805436,
+    "duration": 1122,
+    "sha256": "65a5488d3be09c438b9b2a7d91d3dd26844a6e782323bf6b87269946a674bfc2"
+  },
+  "episode_02.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_02.mp3",
+    "size": 12711436,
+    "mtime": 1783805688,
+    "duration": 794,
+    "sha256": "fec530017dc63748430d98fea9a044e6e392bcab75799cd33c1a42bebfbd047c"
+  },
+  "episode_03.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_03.mp3",
+    "size": 13679010,
+    "mtime": 1783806052,
+    "duration": 854,
+    "sha256": "9c106fd0639c697b3eacb7498af5db5552865f0dbb45d714c0549c4418a3f1c4"
+  },
+  "episode_04.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_04.mp3",
+    "size": 13572431,
+    "mtime": 1783806032,
+    "duration": 848,
+    "sha256": "572a7a50b0937a7e43f071e95b1c211084c75473a98045dda6a8721039a60787"
+  },
+  "episode_05.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_05.mp3",
+    "size": 15910912,
+    "mtime": 1783806091,
+    "duration": 994,
+    "sha256": "7399528ceb5509e2067823fc7c8ef66ac06eb0f273389bc88030f7e478d63ba0"
+  },
+  "episode_06.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_06.mp3",
+    "size": 16638162,
+    "mtime": 1783806091,
+    "duration": 1039,
+    "sha256": "2a1707534563db4d9351423d6a79d5f0998d5ada5a5016cb8c002fc29061f0c4"
+  },
+  "episode_07.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_07.mp3",
+    "size": 17500829,
+    "mtime": 1783806405,
+    "duration": 1093,
+    "sha256": "3fe2030feb728007839b8b0bfba5194fedea165ee3c158a3db180e53b7e8aede"
+  },
+  "episode_08.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_08.mp3",
+    "size": 15054514,
+    "mtime": 1783806366,
+    "duration": 940,
+    "sha256": "e77566c379f5a49b45471b7ee7cc993f78e27385003ac229361d62567dc0a8b2"
+  },
+  "episode_09.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_09.mp3",
+    "size": 17334063,
+    "mtime": 1783806398,
+    "duration": 1083,
+    "sha256": "516f8a40ca835efb9a4a9721c4996d11e6a232f933d385bf9b9d5c0a38076603"
+  },
+  "episode_10.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_10.mp3",
+    "size": 16470141,
+    "mtime": 1783806378,
+    "duration": 1029,
+    "sha256": "9a0b731408a09b7b2f11e3510ca8c97d1d9f264f08173ea74aec7047167732c3"
+  },
+  "episode_11.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_11.mp3",
+    "size": 17352035,
+    "mtime": 1783806398,
+    "duration": 1084,
+    "sha256": "89ff35cc6456602640895282580f3cae5a6e67d9d4ce95bf54669fac81e15c3b"
+  },
+  "episode_12.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_12.mp3",
+    "size": 16200140,
+    "mtime": 1783806371,
+    "duration": 1012,
+    "sha256": "40650c6a1514d4fb1a2338a2e8056342b03b5262324f900e963335c108efa4f3"
+  },
+  "episode_13.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_13.mp3",
+    "size": 18396096,
+    "mtime": 1783806751,
+    "duration": 1149,
+    "sha256": "41d8fb0ee8d393705e7c2bb8af6b91041d11cf208212b9dac2e2331c6102e247"
+  },
+  "episode_14.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_14.mp3",
+    "size": 16656969,
+    "mtime": 1783806726,
+    "duration": 1040,
+    "sha256": "509f5a8ce2cab7d71bc8eff2879c77c4d9a90091e7a98b2e12d6cb1d9f070ed7"
+  },
+  "episode_15.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_15.mp3",
+    "size": 15630044,
+    "mtime": 1783807060,
+    "duration": 976,
+    "sha256": "34ef2527e592c985c0609cf8f4a08ce938a8aeab993eb6bde220bbf6074ca001"
+  },
+  "episode_16.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_16.mp3",
+    "size": 18377289,
+    "mtime": 1783806748,
+    "duration": 1148,
+    "sha256": "aa2a3728f42cbe790921d3e88dd891a2819a8da169edc0b8f5914b4bc38eeebb"
+  },
+  "episode_17.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_17.mp3",
+    "size": 18533607,
+    "mtime": 1783806749,
+    "duration": 1158,
+    "sha256": "1aa2c2cb80b73e2ea3677929b8ccc22ad5fb60a07abeb24a316f70f3d20e17e2"
+  },
+  "episode_18.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_18.mp3",
+    "size": 16804091,
+    "mtime": 1783806726,
+    "duration": 1050,
+    "sha256": "cbcb672ecd3da3c380da544e5a719b13831bcecd4f64f92d68b77c8b76eb42ce"
+  },
+  "episode_19.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_19.mp3",
+    "size": 21116175,
+    "mtime": 1783807156,
+    "duration": 1319,
+    "sha256": "0607994c70c204b4b04aeb5670b3b51e8cda8235823e632db6d23f4928b1edea"
+  },
+  "episode_20.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_20.mp3",
+    "size": 20288198,
+    "mtime": 1783807150,
+    "duration": 1267,
+    "sha256": "56d89d4b5dac646d371cc1a59d6515cb6b9f8de2f1d2a21a2da95a2cca7528b5"
+  },
+  "episode_21.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_21.mp3",
+    "size": 17674700,
+    "mtime": 1783807096,
+    "duration": 1104,
+    "sha256": "5ba11a3e9987fcb222b0912c8d356052ee07d3894719e952a89f66dc149c012a"
+  },
+  "episode_22.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_22.mp3",
+    "size": 15878730,
+    "mtime": 1783807059,
+    "duration": 992,
+    "sha256": "f946381cd4cfa2c399170652847624226d89404e6ca6c9b66d3ddf8febdd319a"
+  },
+  "episode_23.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_23.mp3",
+    "size": 15351265,
+    "mtime": 1783807058,
+    "duration": 959,
+    "sha256": "be378653cf7d6e9c9b6ca152bc9570a229fec639e32d090b80cad2cd15f7efc8"
+  },
+  "episode_24.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-far-episode_24.mp3",
+    "size": 16241937,
+    "mtime": 1783807071,
+    "duration": 1015,
+    "sha256": "dd4142d3006c66e094f17905b67136d6b9926f8c2e60b64e5503b73fee697403"
+  }
+}

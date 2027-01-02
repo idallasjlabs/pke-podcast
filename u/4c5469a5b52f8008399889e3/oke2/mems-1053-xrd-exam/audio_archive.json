@@ -1,0 +1,58 @@
+{
+  "episode_01.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-mems-1053-xrd-exam-episode_01.mp3",
+    "size": 28853855,
+    "mtime": 1774943336,
+    "duration": 1803,
+    "sha256": "63ab3e92ee7e72693ee02f22e7d197b7394a4a06172487ec9f44bed8906d3625"
+  },
+  "episode_02.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-mems-1053-xrd-exam-episode_02.mp3",
+    "size": 35279140,
+    "mtime": 1774944163,
+    "duration": 2204,
+    "sha256": "41dffd442599cd2dfac6015e45556d6c38ae735ffd53a905b46a2bd6ac5b7956"
+  },
+  "episode_03.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-mems-1053-xrd-exam-episode_03.mp3",
+    "size": 39325403,
+    "mtime": 1774944995,
+    "duration": 2457,
+    "sha256": "559c0c01434429b22880ee947e8d5f018d04f5dea213f1e1f0ca54ecdf60dc0c"
+  },
+  "episode_04.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-mems-1053-xrd-exam-episode_04.mp3",
+    "size": 37852932,
+    "mtime": 1774945803,
+    "duration": 2365,
+    "sha256": "91547721a85275c59b8c5e43091a428dc218a1acc59e30390c93d62e745331ee"
+  },
+  "episode_05.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-mems-1053-xrd-exam-episode_05.mp3",
+    "size": 43588169,
+    "mtime": 1774946727,
+    "duration": 2724,
+    "sha256": "c6a064716635f5c6e2e2d1c1de8eb3067c5a275d926e5ebdd62cffc4eac19162"
+  },
+  "episode_06.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-mems-1053-xrd-exam-episode_06.mp3",
+    "size": 30230612,
+    "mtime": 1774947372,
+    "duration": 1889,
+    "sha256": "d7f9c2e6323fb6854e73e8e1f39f7eeaaee3dbcaea758fb84719ebfec3fba17f"
+  },
+  "episode_07.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-mems-1053-xrd-exam-episode_07.mp3",
+    "size": 50178548,
+    "mtime": 1774948492,
+    "duration": 3136,
+    "sha256": "239f7709678574ee76aafe7178a5ff927732d87a4e600c6e0df0a3d7400bae80"
+  },
+  "episode_08.mp3": {
+    "url": "https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke2/oke2-mems-1053-xrd-exam-episode_08.mp3",
+    "size": 54970032,
+    "mtime": 1774949720,
+    "duration": 3435,
+    "sha256": "7813a8b1150db9bd11baefbae432a60ada29b3ba2ba055aee92b9e95f30828a1"
+  }
+}

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encryption and Data Protection — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_14/show_notes.html">← Ep. 14</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_16/show_notes.html">Ep. 16 →</a></nav>
+<h1>Episode 15 Cheat Sheet: Encryption and Data Protection</h1>
+<h2>Symmetric vs. Asymmetric Encryption — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Symmetric</th>
+  <th>Asymmetric</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Keys</strong></td>
+  <td>One shared secret key</td>
+  <td>Public key + private key (pair)</td>
+</tr>
+<tr>
+  <td><strong>Speed</strong></td>
+  <td>Fast</td>
+  <td>Slow</td>
+</tr>
+<tr>
+  <td><strong>Best for</strong></td>
+  <td>Bulk data (databases, disks)</td>
+  <td>Key exchange, signatures, identity</td>
+</tr>
+<tr>
+  <td><strong>Weakness</strong></td>
+  <td>Key distribution problem</td>
+  <td>Computational overhead</td>
+</tr>
+<tr>
+  <td><strong>Example</strong></td>
+  <td>AES</td>
+  <td>RSA</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;SY<strong>M</strong>metric = <strong>S</strong>ame key&quot; / &quot;A<strong>SYM</strong>metric = <strong>A</strong> pair (two different keys).&quot;</p>
+</blockquote>
+<h2>HTTPS/TLS — The Classic Synthesis Point</h2>
+<ol>
+<li>Browser connects to server → <strong>asymmetric encryption</strong> used briefly to exchange a session key</li>
+<li>Session key exchanged securely → switch to <strong>symmetric encryption</strong> for the rest of the session</li>
+<li>Result: security of asymmetric key exchange + speed of symmetric bulk encryption</li>
+</ol>
+<blockquote>
+<p><strong>Exam trap:</strong> &quot;Does HTTPS use symmetric or asymmetric encryption?&quot; → BOTH, at different stages.</p>
+</blockquote>
+<h2>PKI and Digital Certificates</h2>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>PKI</strong></td>
+  <td>Framework managing digital certificates and public keys</td>
+</tr>
+<tr>
+  <td><strong>Digital Certificate</strong></td>
+  <td>Binds a public key to a verified identity</td>
+</tr>
+<tr>
+  <td><strong>Certificate Authority (CA)</strong></td>
+  <td>Trusted entity that issues/signs certificates</td>
+</tr>
+<tr>
+  <td><strong>Chain of Trust</strong></td>
+  <td>Browser/system trusts a cert because a trusted CA signed it</td>
+</tr>
+</tbody>
+</table>
+<h2>Encryption In Transit vs. At Rest</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>In Transit</th>
+  <th>At Rest</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Protects</strong></td>
+  <td>Data moving across a network</td>
+  <td>Data in storage</td>
+</tr>
+<tr>
+  <td><strong>Examples</strong></td>
+  <td>TLS, VPN</td>
+  <td>Full-disk encryption, database encryption, encrypted backups</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;Transit = Traveling. Rest = Resting (stored).&quot;
+<strong>Exam trap:</strong> Strong TLS everywhere + unencrypted backups = incomplete protection. Both stages must be covered.</p>
+</blockquote>
+<h2>DLP vs. Tokenization vs. Encryption</h2>
+<table>
+<thead>
+<tr>
+  <th>Technique</th>
+  <th>Function</th>
+  <th>Reversible?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Encryption</strong></td>
+  <td>Transforms data to ciphertext</td>
+  <td>Yes, with correct key</td>
+</tr>
+<tr>
+  <td><strong>DLP</strong></td>
+  <td>Monitors/blocks unauthorized data exfiltration</td>
+  <td>N/A — it's a control, not a transformation</td>
+</tr>
+<tr>
+  <td><strong>Tokenization</strong></td>
+  <td>Substitutes sensitive data with a non-sensitive token</td>
+  <td>Only via token vault; not mathematically reversible</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Asymmetric encryption is best for bulk data because it's more secure&quot;</strong> → WRONG. Symmetric is faster/better for bulk data; asymmetric is slower.</li>
+<li><strong>&quot;HTTPS uses only symmetric OR only asymmetric encryption&quot;</strong> → WRONG. It uses both, at different stages.</li>
+<li><strong>&quot;Encrypting data in transit is sufficient&quot;</strong> → WRONG. Data at rest (storage/backups) must also be encrypted.</li>
+<li><strong>&quot;Tokenization is just another word for encryption&quot;</strong> → WRONG. Tokenization substitutes a non-sensitive token; it isn't inherently mathematically reversible like encryption.</li>
+<li><strong>&quot;A public key must be kept secret&quot;</strong> → WRONG. The public key is meant to be shared freely; only the private key is secret.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>PKI</td>
+  <td>Public Key Infrastructure</td>
+</tr>
+<tr>
+  <td>CA</td>
+  <td>Certificate Authority</td>
+</tr>
+<tr>
+  <td>AES</td>
+  <td>Advanced Encryption Standard</td>
+</tr>
+<tr>
+  <td>RSA</td>
+  <td>Rivest–Shamir–Adleman (asymmetric algorithm)</td>
+</tr>
+<tr>
+  <td>TLS</td>
+  <td>Transport Layer Security</td>
+</tr>
+<tr>
+  <td>HTTPS</td>
+  <td>Hypertext Transfer Protocol Secure</td>
+</tr>
+<tr>
+  <td>VPN</td>
+  <td>Virtual Private Network</td>
+</tr>
+<tr>
+  <td>DLP</td>
+  <td>Data Loss Prevention</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 4.3 MCQ Focus Areas</h2>
+<ol>
+<li>Match symmetric vs. asymmetric encryption to the scenario's stated priority (speed vs. key exchange/identity)</li>
+<li>Explain PKI, digital certificates, and the certificate authority chain of trust</li>
+<li>Classify controls as protecting data in transit vs. at rest</li>
+<li>Distinguish DLP, tokenization, and encryption as complementary but distinct controls</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

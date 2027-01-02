@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Budgetary Accounting and Encumbrances — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-far/episode_19/show_notes.html">← Ep. 19</a> <a href="https://idallasj.github.io/pke/oke/cpa-far/episode_21/show_notes.html">Ep. 21 →</a></nav>
+<h1>Episode 20 Cheat Sheet: Budgetary Accounting and Encumbrances</h1>
+<h2>The Budget Entry — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Account</th>
+  <th>Debit</th>
+  <th>Credit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Estimated Revenues Control</td>
+  <td>✓ (budgeted revenue)</td>
+  <td></td>
+</tr>
+<tr>
+  <td>Appropriations Control</td>
+  <td></td>
+  <td>✓ (authorized spending)</td>
+</tr>
+<tr>
+  <td>Budgetary Fund Balance</td>
+  <td>if Appropriations &gt; Est. Revenues (deficit)</td>
+  <td>if Est. Revenues &gt; Appropriations (surplus)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Example:</strong> Est. Revenues $1,000,000 (Dr) / Appropriations $950,000 (Cr) / Budgetary Fund Balance $50,000 (Cr) → budgeted surplus</p>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;ERA&quot; — Estimated Revenues (debit), Appropriations (credit), and the plug is Budgetary Fund Balance. Reversed/closed at year-end — memorandum accounts only, never in GAAP-basis statements.</p>
+</blockquote>
+<h2>The Encumbrance Cycle — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Stage</th>
+  <th>Debit</th>
+  <th>Credit</th>
+  <th>Amount Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. PO issued</td>
+  <td>Encumbrances Control</td>
+  <td>Budgetary Fund Balance Reserved for Encumbrances</td>
+  <td><strong>Estimated</strong></td>
+</tr>
+<tr>
+  <td>2. Goods received — reverse encumbrance</td>
+  <td>Budgetary Fund Balance Reserved for Encumbrances</td>
+  <td>Encumbrances Control</td>
+  <td><strong>Estimated</strong> (same as step 1)</td>
+</tr>
+<tr>
+  <td>3. Goods received — record expenditure</td>
+  <td>Expenditures</td>
+  <td>Vouchers Payable / Cash</td>
+  <td><strong>Actual</strong> (invoice amount)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Golden Rule:</strong> Reverse the encumbrance at the ESTIMATED amount. Record the expenditure at the ACTUAL amount. These can differ.</p>
+</blockquote>
+<h2>Worked Example</h2>
+<pre><code>PO issued for supplies, estimated $10,000:
+  Dr. Encumbrances Control ................... 10,000
+      Cr. Budgetary Fund Balance
+          Reserved for Encumbrances ..............  10,000
+
+Goods received, actual invoice $10,200:
+  Dr. Budgetary Fund Balance
+      Reserved for Encumbrances ............. 10,000
+      Cr. Encumbrances Control ..................  10,000
+
+  Dr. Expenditures ............................ 10,200
+      Cr. Vouchers Payable .......................  10,200
+</code></pre>
+<h2>Budget-to-Actual Reporting</h2>
+<table>
+<thead>
+<tr>
+  <th>Requirement</th>
+  <th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Who must present it</strong></td>
+  <td>General Fund + each major Special Revenue Fund with a legally adopted annual budget</td>
+</tr>
+<tr>
+  <td><strong>What's compared</strong></td>
+  <td>Original budget, final amended budget, actual (budgetary basis)</td>
+</tr>
+<tr>
+  <td><strong>Presentation options</strong></td>
+  <td>Required Supplementary Information (RSI) OR basic governmental fund statement</td>
+</tr>
+<tr>
+  <td><strong>Variance columns</strong></td>
+  <td>Encouraged; specific requirements depend on RSI vs. basic statement presentation</td>
+</tr>
+</tbody>
+</table>
+<h2>GAAP-Basis vs. Budgetary-Basis Differences — &quot;B-TEP&quot;</h2>
+<table>
+<thead>
+<tr>
+  <th>Letter</th>
+  <th>Difference</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>B</strong></td>
+  <td>Basis</td>
+  <td>Budget on cash/near-cash basis vs. GAAP modified accrual</td>
+</tr>
+<tr>
+  <td><strong>T</strong></td>
+  <td>Timing</td>
+  <td>Encumbrance counted as budgetary use at PO issuance vs. GAAP expenditure at receipt</td>
+</tr>
+<tr>
+  <td><strong>E</strong></td>
+  <td>Entity</td>
+  <td>Budget excludes funds that GAAP requires to be reported</td>
+</tr>
+<tr>
+  <td><strong>P</strong></td>
+  <td>Perspective</td>
+  <td>Budget organized by department/program vs. GAAP fund structure</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;An encumbrance is a liability&quot;</strong> → WRONG. It's a budgetary control device — a reservation of authority, not an obligation</li>
+<li><strong>&quot;An encumbrance is a GAAP expenditure&quot;</strong> → WRONG. The GAAP expenditure is recorded only when goods/services are received</li>
+<li><strong>&quot;The encumbrance reversal and the actual expenditure use the same dollar amount&quot;</strong> → WRONG. Reversal = estimated amount; expenditure = actual invoiced amount — they can differ</li>
+<li><strong>&quot;Budgetary Fund Balance is credited when appropriations exceed estimated revenues&quot;</strong> → WRONG. That's a deficit — it's debited. Credited means a surplus (revenues exceed appropriations)</li>
+<li><strong>&quot;Budgetary accounts appear in the GAAP-basis external financial statements&quot;</strong> → WRONG. They're memorandum accounts, reversed at year-end</li>
+<li><strong>&quot;Budget-to-actual comparison is optional&quot;</strong> → WRONG. GASB requires it (as RSI or a basic statement) for the General Fund and major Special Revenue Funds with legally adopted budgets</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>GASB</td>
+  <td>Governmental Accounting Standards Board</td>
+</tr>
+<tr>
+  <td>FASB</td>
+  <td>Financial Accounting Standards Board</td>
+</tr>
+<tr>
+  <td>GAAP</td>
+  <td>Generally Accepted Accounting Principles</td>
+</tr>
+<tr>
+  <td>RSI</td>
+  <td>Required Supplementary Information</td>
+</tr>
+<tr>
+  <td>PO</td>
+  <td>Purchase Order</td>
+</tr>
+<tr>
+  <td>CPA</td>
+  <td>Certified Public Accountant</td>
+</tr>
+<tr>
+  <td>ASC</td>
+  <td>Accounting Standards Codification</td>
+</tr>
+<tr>
+  <td>NFP</td>
+  <td>Not-for-Profit</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 5.4 MCQ Focus Areas</h2>
+<ol>
+<li>Budgetary journal entry mechanics and the Budgetary Fund Balance plug direction</li>
+<li>Full encumbrance cycle — PO issuance, reversal, and actual expenditure recognition</li>
+<li>GAAP-basis vs. budgetary-basis differences (B-TEP: basis, timing, entity, perspective)</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

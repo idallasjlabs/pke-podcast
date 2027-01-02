@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stock Compensation Under ASC 718</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_13/show_notes.html">← Ep. 13</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_15/show_notes.html">Ep. 15 →</a></nav>
+<h1>Episode 14 Show Notes: Stock Compensation Under ASC 718 — Grant-Date Fair Value, Graded Vesting, and Classification</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes walks through stock compensation accounting under Accounting Standards Codification (ASC) Topic 718, Compensation — Stock Compensation. We cover how grant-date fair value is calculated and why it's fixed for equity-classified awards, the two acceptable methods for attributing expense on graded-vesting awards (straight-line vs. accelerated), the critical distinction between equity-classified and liability-classified awards, the forfeiture policy election under Accounting Standards Update (ASU) 2016-09, and how modifications are accounted for using the incremental fair value approach. A full worked numeric example builds a three-year graded-vesting expense schedule under both attribution methods, and we close with a CPA (Certified Public Accountant) exam-style multiple-choice question (MCQ) on stock appreciation right (SAR) classification.</p>
+<p><strong>Gleim Study Unit:</strong> 4.2 — Share-Based Payment Arrangements (Stock Compensation)
+<strong>Exam Section:</strong> Business Analysis and Reporting (BAR)
+<strong>Series:</strong> BAR Advanced Technical Accounting (Series 4 of 6) — follows Episode 13 (Revenue Recognition Advanced Topics, ASC 606, Gleim SU 4.1)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Grant-date fair value is fixed for equity-classified awards</strong> — Total compensation cost = fair value per option/share x number of awards expected/actually to vest; never remeasured after grant date</li>
+<li><strong>Graded vesting has two acceptable attribution methods</strong> — Straight-line (even over total service period) or accelerated (each tranche as its own award, front-loading expense) — both methods must reconcile to the same total fair value</li>
+<li><strong>Classification determines remeasurement</strong> — Equity-classified awards (settled in shares) are fixed at grant date; liability-classified awards (settled in cash, e.g., cash-settled SARs) are remeasured to fair value every reporting period through settlement</li>
+<li><strong>Forfeitures are a policy election under ASU 2016-09</strong> — Estimate expected forfeitures upfront, or recognize forfeitures as they occur</li>
+<li><strong>Modifications use the incremental fair value approach</strong> — Compare fair value immediately before vs. immediately after modification; a value-reducing modification never reduces cost below the original grant-date fair value (a floor)</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Grant-Date Fair Value and Total Compensation Cost</h3>
+<p>For equity-classified awards, fair value is measured once, at grant date, typically using an option pricing model such as Black-Scholes-Merton (inputs: stock price, exercise price, expected term, expected volatility, risk-free rate, expected dividend yield — candidates need the inputs conceptually, not the computation). Total compensation cost = grant-date fair value per award x number of awards expected/actually to vest. This fair value is never adjusted for subsequent stock price movement.</p>
+<h3>Worked Example: Graded Vesting Expense Schedule</h3>
+<p>Grant: 300 options, $10 grant-date fair value/option = $3,000 total fair value. Graded vesting: 1/3 vests end of Year 1, 1/3 end of Year 2, 1/3 end of Year 3.</p>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>Year 1</th>
+  <th>Year 2</th>
+  <th>Year 3</th>
+  <th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Straight-line</strong></td>
+  <td>$1,000.00</td>
+  <td>$1,000.00</td>
+  <td>$1,000.00</td>
+  <td>$3,000.00</td>
+</tr>
+<tr>
+  <td><strong>Accelerated (graded)</strong></td>
+  <td>$1,833.33</td>
+  <td>$833.33</td>
+  <td>$333.34</td>
+  <td>$3,000.00</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Accelerated method tranche detail:</strong></p>
+<ul>
+<li>Tranche 1 (100 options, $1,000 fair value, 1-yr service period): $1,000 in Year 1 only</li>
+<li>Tranche 2 (100 options, $1,000 fair value, 2-yr service period): $500/year in Years 1-2</li>
+<li>Tranche 3 (100 options, $1,000 fair value, 3-yr service period): $333.33/year in Years 1-2, $333.34 in Year 3 (rounded to reconcile exactly)</li>
+</ul>
+<p>Both methods recognize exactly $3,000 total over the life of the grant — only the timing differs. Accelerated front-loads expense because each tranche's full cost is spread only over its own (shorter) service period.</p>
+<h3>Equity-Classified vs. Liability-Classified Awards</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Equity-Classified</th>
+  <th>Liability-Classified</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Examples</strong></td>
+  <td>Stock options, RSUs (restricted stock units) settled in shares</td>
+  <td>Cash-settled SARs (stock appreciation rights); awards with put/repurchase features requiring cash settlement</td>
+</tr>
+<tr>
+  <td><strong>Settlement</strong></td>
+  <td>Company's own shares</td>
+  <td>Cash</td>
+</tr>
+<tr>
+  <td><strong>Fair value measurement</strong></td>
+  <td>Fixed at grant date</td>
+  <td>Remeasured at fair value every reporting period through settlement</td>
+</tr>
+<tr>
+  <td><strong>Expense volatility</strong></td>
+  <td>None from stock price movement after grant</td>
+  <td>Expense fluctuates with fair value changes each period</td>
+</tr>
+</tbody>
+</table>
+<h3>Forfeitures (ASU 2016-09)</h3>
+<p>Policy election: (1) estimate expected forfeitures at grant date, reducing expense recognized over the service period, or (2) account for forfeitures as they occur, recognizing the full grant and reversing expense only when actual forfeitures happen. Must be applied consistently to similar award classes.</p>
+<h3>Modifications — Incremental Fair Value Approach</h3>
+<p>Compare fair value of the award immediately before vs. immediately after modification. Incremental fair value (excess of after over before) is recognized as additional compensation cost — immediately if vested, prospectively over remaining service if not. A modification that reduces fair value does NOT reduce previously recognized or to-be-recognized cost — the original grant-date fair value cost is a floor.</p>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>Cash settlement = liability = remeasure every period.</strong> Share settlement with no cash-settlement feature = equity = fixed at grant date.</li>
+<li><strong>&quot;Graded vesting&quot; + &quot;attribution method&quot;</strong> — know how to build both the straight-line and accelerated schedules from the same fact pattern</li>
+<li><strong>Modifications are additive, not a full recompute</strong> — take the original grant-date fair value cost as the baseline, then layer incremental fair value (if any) on top</li>
+<li><strong>The modification floor never breaks</strong> — a value-reducing modification cannot reduce cost below the original grant-date fair value</li>
+<li><strong>Forfeiture policy election</strong> must be identified from the fact pattern — &quot;estimate upfront&quot; vs. &quot;as incurred&quot; changes how you build the expense schedule</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 4.2)</h2>
+<ol>
+<li>Grant-date fair value fixed vs. remeasurement (equity vs. liability classification)</li>
+<li>Straight-line vs. accelerated attribution method computation</li>
+<li>Equity vs. liability classification from settlement features in a fact pattern</li>
+<li>Forfeiture policy election (ASU 2016-09) application</li>
+<li>Modification accounting — incremental fair value approach and the floor concept</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://asc.fasb.org/718/">FASB Accounting Standards Codification Topic 718: Compensation — Stock Compensation</a></li>
+<li><a href="https://www.fasb.org/page/document?pdf=ASU%202016-09.pdf">ASU 2016-09: Improvements to Employee Share-Based Payment Accounting</a></li>
+<li><a href="https://www.sec.gov/interps/account/sabcodet14.htm">SEC Staff Accounting Bulletin Topic 14: Share-Based Payment</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — BAR Section</a></li>
+<li><a href="https://www.fasb.org/inFocus">FASB In Focus: Share-Based Payment Accounting Improvements</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 15:</strong> Derivatives and Hedge Accounting Under ASC 815 — Fair value hedges, cash flow hedges, and hedge documentation requirements (Gleim SU 4.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_14/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_14/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_14/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

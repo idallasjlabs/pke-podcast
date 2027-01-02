@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Building Your Own Agentic Stack — Architecture Patterns — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/episode_07/show_notes.html">← Ep. 7</a></nav>
+<h1>Episode 8 Curriculum: "Building Your Own Agentic Stack — Architecture Patterns"</h1>
+
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Episodes 1-7: Complete understanding of the agentic stack from LLM fundamentals through agent runtime</li>
+<li>Experience with all seven stack layers: LLMs, prompts, tools, RAG, coding agents, autonomous agents, and runtime components</li>
+<li>Understanding of memory management, planning strategies, and evaluation frameworks</li>
+<li>Familiarity with production system design: APIs, databases, monitoring, security, and deployment</li>
+<li>Experience with build-vs-buy decisions in software architecture</li>
+<li>Basic knowledge of enterprise requirements: compliance, audit logging, and permission models</li>
+</ul>
+
+<h2>Learning Objectives</h2>
+
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>Define</strong> the four canonical agentic architecture patterns: RAG-powered Q&A, tool-using assistant, autonomous coding agent, and multi-agent pipeline</li>
+<li><strong>List</strong> the seven decision criteria for technology selection: model capabilities, cost structure, latency requirements, data residency, integration complexity, vendor lock-in, and operational overhead</li>
+<li><strong>Identify</strong> the five production hardening requirements: rate limiting, cost controls, fallback models, circuit breakers, and comprehensive monitoring</li>
+<li><strong>Recall</strong> the build-vs-buy decision matrix for each stack component: LLM, vector database, orchestration, tools/MCP, evaluation, and observability</li>
+</ul>
+
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>Explain</strong> how the seven stack layers integrate into coherent production architectures using concrete data flow examples</li>
+<li><strong>Describe</strong> why different patterns emerge for different use cases using the complexity-vs-control spectrum</li>
+<li><strong>Summarize</strong> the enterprise requirements that drive architectural decisions: security, compliance, scalability, and maintainability</li>
+</ul>
+
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>Implement</strong> a technology selection framework by evaluating specific tools against defined criteria</li>
+<li><strong>Configure</strong> production hardening patterns including rate limiting, circuit breakers, and cost controls</li>
+<li><strong>Execute</strong> a build-vs-buy analysis for a given use case using the provided decision matrix</li>
+</ul>
+
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>Compare</strong> the four architecture patterns across dimensions of complexity, cost, latency, and maintenance overhead</li>
+<li><strong>Evaluate</strong> trade-offs between managed services and self-hosted solutions for different organizational contexts</li>
+<li><strong>Examine</strong> how emerging trends (multi-modal, computer use, on-device) will impact current architectural decisions</li>
+</ul>
+
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>Assess</strong> the production readiness of an agentic system using the hardening checklist</li>
+<li><strong>Justify</strong> technology choices based on specific business requirements and constraints</li>
+<li><strong>Critique</strong> existing agentic implementations against best practices and architectural patterns</li>
+</ul>
+
+<h3>Create (Synthesis)</h3>
+<ul>
+<li><strong>Design</strong> a complete agentic stack architecture for a specific use case, including all seven layers</li>
+<li><strong>Construct</strong> a migration plan from prototype to production including hardening and monitoring</li>
+<li><strong>Develop</strong> a technology evaluation framework customized for organizational needs and constraints</li>
+</ul>
+
+<h2>Episode Arc (20-25 minutes)</h2>
+
+<h3>Part 1: Hook — The Full Stack Revealed (4 minutes)</h3>
+<p><strong>Opening</strong>: "You've built the layers. Now let's build the system."</p>
+
+<p>Synthesize the complete agentic stack using a visual architecture diagram that shows all seven layers from the series:</p>
+<ol>
+<li><strong>LLM Layer</strong> (Episode 1): The reasoning engine</li>
+<li><strong>Prompt Layer</strong> (Episode 2): The instruction interface  </li>
+<li><strong>Tool Layer</strong> (Episode 3): The action interface</li>
+<li><strong>RAG Layer</strong> (Episode 4): The knowledge interface</li>
+<li><strong>Coding Layer</strong> (Episode 5): The development interface</li>
+<li><strong>Agent Layer</strong> (Episode 6): The autonomy interface</li>
+<li><strong>Runtime Layer</strong> (Episode 7): The execution interface</li>
+</ol>
+
+<p>Connect each layer to concrete technology choices and show data flow between them.</p>
+
+<h3>Part 2: Foundation — Architecture Patterns (6 minutes)</h3>
+<p><strong>Core Concept</strong>: Different use cases require different architectural patterns.</p>
+
+<h4>Pattern 1: RAG-Powered Q&A Bot</h4>
+<pre><code>
+User Query → Embedding Model → Vector Search → 
+Context Assembly → LLM Generation → Response
+</code></pre>
+<p><strong>When to use</strong>: Documentation search, support bots, knowledge bases</p>
+<p><strong>Example</strong>: Internal company wiki search with Pinecone + OpenAI</p>
+
+<h4>Pattern 2: Tool-Using Assistant  </h4>
+<pre><code>
+User Request → LLM Planning → Tool Selection → 
+Tool Execution → Result Integration → Response
+</code></pre>
+<p><strong>When to use</strong>: Task automation, API integration, data lookup</p>
+<p><strong>Example</strong>: Calendar scheduling agent with Google Calendar API</p>
+
+<h4>Pattern 3: Autonomous Coding Agent</h4>
+<pre><code>
+Task Description → Codebase Exploration → Change Planning → 
+File Editing → Test Execution → Verification Loop
+</code></pre>
+<p><strong>When to use</strong>: Code generation, refactoring, automated fixes</p>
+<p><strong>Example</strong>: GitHub issue resolution with repository access</p>
+
+<h4>Pattern 4: Multi-Agent Pipeline</h4>
+<pre><code>
+Input → Research Agent → Analysis Agent → 
+Review Agent → Synthesis Agent → Output
+</code></pre>
+<p><strong>When to use</strong>: Complex workflows, content generation, analysis</p>
+<p><strong>Example</strong>: Market research report generation with specialized agents</p>
+
+<h3>Part 3: Deep Dive — Build vs Buy Decisions (8 minutes)</h3>
+<p><strong>Core Framework</strong>: The Build-vs-Buy Decision Matrix</p>
+
+<table>
+<thead><tr>
+<th>Component</th>
+<th>Build If...</th>
+<th>Buy If...</th>
+<th>Popular Options</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>LLM</strong></td>
+<td>On-premises required, full control needed</td>
+<td>Most use cases</td>
+<td>OpenAI API, Anthropic, Llama via Ollama</td>
+</tr>
+<tr>
+<td><strong>Vector DB</strong></td>
+<td><100K documents, simple needs</td>
+<td>Scale required, managed ops preferred</td>
+<td>Pinecone, Weaviate, pgvector</td>
+</tr>
+<tr>
+<td><strong>Orchestration</strong></td>
+<td>Custom workflows, few agents</td>
+<td>Rapid prototyping, standard patterns</td>
+<td>LangGraph, CrewAI, custom Python</td>
+</tr>
+<tr>
+<td><strong>Tools/MCP</strong></td>
+<td>Domain-specific tools</td>
+<td>Standard integrations</td>
+<td>MCP servers, API wrappers</td>
+</tr>
+<tr>
+<td><strong>Evaluation</strong></td>
+<td>Always build custom metrics</td>
+<td>Baseline frameworks sufficient</td>
+<td>Braintrust, Promptfoo, custom scripts</td>
+</tr>
+<tr>
+<td><strong>Observability</strong></td>
+<td>Simple logging sufficient</td>
+<td>Production scale, team collaboration</td>
+<td>LangSmith, Helicone, custom dashboards</td>
+</tr>
+</tbody></table>
+
+<p><strong>Technology Selection Criteria</strong>:</p>
+<ol>
+<li><strong>Model Capabilities</strong>: Task complexity, reasoning requirements, multimodal needs</li>
+<li><strong>Cost Structure</strong>: Token pricing, request volume, budget constraints  </li>
+<li><strong>Latency Requirements</strong>: Real-time vs batch, user experience expectations</li>
+<li><strong>Data Residency</strong>: On-premises, regional compliance, data sovereignty</li>
+<li><strong>Integration Complexity</strong>: Existing tech stack, team expertise, maintenance overhead</li>
+<li><strong>Vendor Lock-in</strong>: Migration difficulty, API compatibility, long-term flexibility</li>
+<li><strong>Operational Overhead</strong>: Monitoring, scaling, security, compliance requirements</li>
+</ol>
+
+<h3>Part 4: Application — Production Hardening (5 minutes)</h3>
+<p><strong>Core Concept</strong>: Moving from prototype to production requires systematic hardening.</p>
+
+<h4>Essential Hardening Patterns:</h4>
+<pre><code class="language-python">
+# Rate limiting and cost controls
+@rate_limit(requests_per_minute=100)
+@cost_limit(max_tokens_per_hour=10000)
+async def agent_endpoint(request):
+    try:
+        # Primary model with fallback
+        response = await primary_llm.generate(request)
+    except Exception:
+        # Circuit breaker pattern
+        response = await fallback_llm.generate(simplified_request)
+    
+    # Comprehensive logging
+    logger.info({
+        "request_id": request.id,
+        "tokens_used": response.usage.total_tokens,
+        "cost": calculate_cost(response.usage),
+        "latency_ms": response.latency,
+        "model": response.model
+    })
+    
+    return response
+</code></pre>
+
+<h4>Security and Compliance Checklist:</h4>
+<ul>
+<li><strong>Data Residency</strong>: Where is data processed and stored?</li>
+<li><strong>PII Handling</strong>: Detection, masking, and audit trails</li>
+<li><strong>Permission Models</strong>: Role-based access, API key management</li>
+<li><strong>Audit Logging</strong>: Request tracking, decision trails, compliance reports</li>
+<li><strong>Input Validation</strong>: Prompt injection prevention, content filtering</li>
+</ul>
+
+<h4>Monitoring and Alerting:</h4>
+<ul>
+<li><strong>Cost Monitoring</strong>: Token usage, API spend, budget alerts</li>
+<li><strong>Performance Metrics</strong>: Latency, error rates, success rates</li>
+<li><strong>Quality Metrics</strong>: User satisfaction, task completion, escalation rates</li>
+<li><strong>Security Alerts</strong>: Unusual patterns, failed authentications, policy violations</li>
+</ul>
+
+<h3>Part 5: Synthesis — The Future Stack (2-3 minutes)</h3>
+<p><strong>Looking Forward</strong>: How emerging trends will reshape the agentic stack.</p>
+
+<h4>Emerging Patterns:</h4>
+<ol>
+<li><strong>Multi-Modal Agents</strong>: Vision, audio, and text integration</li>
+<li><strong>Computer Use</strong>: Direct UI interaction and automation</li>
+<li><strong>Real-Time Voice</strong>: Streaming audio processing and response</li>
+<li><strong>Smaller + Faster Models</strong>: Edge deployment and reduced latency</li>
+<li><strong>On-Device Agents</strong>: Privacy-first, offline-capable systems</li>
+</ol>
+
+<h4>Evolution of the Stack:</h4>
+<ul>
+<li><strong>LLM Layer</strong>: Specialized models for specific tasks vs general-purpose</li>
+<li><strong>Tool Layer</strong>: Standardization around MCP, richer tool ecosystems</li>
+<li><strong>Agent Layer</strong>: More sophisticated planning, better error recovery</li>
+<li><strong>Runtime Layer</strong>: Edge deployment, federated learning, privacy preservation</li>
+</ul>
+
+<p><strong>Final Synthesis</strong>: The agentic stack is not just about technology—it's about building systems that augment human capability while maintaining control, transparency, and trust.</p>
+
+<h2>Key Concepts</h2>
+
+<ol>
+<li><strong>Architecture Pattern</strong>: A reusable solution template for common agentic system designs</li>
+<li><strong>Technology Selection Framework</strong>: Systematic criteria for evaluating tools and services in the agentic stack</li>
+<li><strong>Build-vs-Buy Matrix</strong>: Decision framework comparing custom development against existing solutions</li>
+<li><strong>Production Hardening</strong>: The process of making prototype systems robust, secure, and scalable</li>
+<li><strong>Circuit Breaker Pattern</strong>: Fault tolerance mechanism that prevents cascade failures in distributed systems</li>
+<li><strong>Cost Controls</strong>: Mechanisms to prevent runaway expenses in token-based pricing models</li>
+<li><strong>Data Residency</strong>: Requirements for where data is processed and stored for compliance purposes</li>
+<li><strong>Agent Tax</strong>: The additional latency and cost overhead introduced by agentic architectures</li>
+</ol>
+
+<h2>Free Reference Resources</h2>
+
+<ol>
+<li><strong><a href="https://platform.openai.com/docs/guides/function-calling">OpenAI Function Calling Guide</a></strong> - Official documentation for implementing tool use patterns</li>
+<li><strong><a href="https://langchain-ai.github.io/langgraph/">LangGraph Documentation</a></strong> - Open-source framework for building stateful, multi-agent applications</li>
+<li><strong><a href="https://modelcontextprotocol.io/introduction">Model Context Protocol Specification</a></strong> - Anthropic's open standard for tool connectivity</li>
+<li><strong><a href="https://docs.pinecone.io/">Pinecone Vector Database Docs</a></strong> - Comprehensive guide to vector database implementation</li>
+<li><strong><a href="https://github.com/pgvector/pgvector">pgvector Documentation</a></strong> - Open-source vector extension for PostgreSQL</li>
+<li><strong><a href="https://ollama.ai/">Ollama Documentation</a></strong> - Local LLM deployment and management</li>
+<li><strong><a href="https://prometheus.io/docs/introduction/overview/">Prometheus Monitoring Guide</a></strong> - Open-source monitoring and alerting for production systems</li>
+</ol>
+
+<h2>Skill Progression Outcomes</h2>
+
+<p>After completing this episode, listeners will be able to:</p>
+
+<ol>
+<li><strong>Architect</strong> complete agentic systems by selecting appropriate patterns and technologies for specific use cases</li>
+<li><strong>Evaluate</strong> build-vs-buy decisions using systematic criteria and organizational constraints  </li>
+<li><strong>Implement</strong> production hardening including rate limiting, cost controls, monitoring, and security measures</li>
+<li><strong>Design</strong> technology selection frameworks customized for their organizational needs and compliance requirements</li>
+<li><strong>Plan</strong> migration paths from prototype to production including all necessary hardening steps</li>
+<li><strong>Assess</strong> the production readiness of existing agentic systems using comprehensive checklists</li>
+<li><strong>Anticipate</strong> how emerging trends will impact their architectural decisions and technology choices</li>
+</ol>
+
+<p>This capstone episode synthesizes the entire series into actionable architectural knowledge, enabling listeners to build production-ready agentic systems with confidence and best practices.</p>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/pke/the-agentic-stack/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

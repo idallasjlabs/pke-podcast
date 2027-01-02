@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Constitutional Supercooling and the Instability of Flat Fronts</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<h1>The Transformation Files — Episode 4</h1>
+<h2>Constitutional Supercooling and the Instability of Flat Fronts</h2>
+<p><strong>Chapter 4 | HW7 Q6, Q7 | ~40 minutes</strong></p>
+<hr />
+<h2>Executive Summary</h2>
+<p>This episode derives constitutional supercooling from first principles and connects it directly to the morphological instability of solidification fronts. The central argument is that solute rejection at the advancing front creates an enriched boundary layer that depresses the local liquidus temperature, and if the actual temperature gradient G is not steep enough relative to the front velocity v, the liquid ahead of the front becomes constitutionally supercooled — triggering the planar-to-cellular-to-dendritic morphological sequence seen in virtually every engineering casting. The two HW7 problems are worked completely: Q6 applies the CS criterion quantitatively and Q7 derives the steady-state solute profile C_L(x) = (C_0/K)[K + (1−K)exp(−vx/D_L)] from the moving-frame diffusion equation with full algebraic detail.</p>
+<hr />
+<h2>Key Takeaways</h2>
+<ol>
+<li><p><strong>Constitutional supercooling is not thermal supercooling.</strong> CS arises from solute enrichment depressing the LOCAL liquidus temperature below the actual temperature. Thermal supercooling requires only that the actual temperature falls below the BULK liquidus. CS requires a composition gradient — it cannot occur in a pure metal.</p>
+</li>
+<li><p><strong>The CS criterion depends on G/v, not G or v alone.</strong> The relevant control variable is the ratio of temperature gradient to front velocity. Increasing G or decreasing v both push the system toward a stable planar front. This is why slow-pull Czochralski growth and zone refining avoid CS while fast casting does not.</p>
+</li>
+<li><p><strong>The interface composition at steady state is always C_0/K.</strong> This result, derived from the mass balance boundary condition, is universal for all planar-front solidification at steady state. For K = 0.14 (Cu in Al), the interface concentration is over seven times the bulk concentration — massive enrichment that drives strong liquidus depression.</p>
+</li>
+<li><p><strong>The boundary layer thickness is D_L/v.</strong> The enriched zone is confined to a region of thickness delta = D_L/v. Fast growth → thin layer but steep gradient. Slow growth → thick layer over wide zone. Both directions have implications for CS severity.</p>
+</li>
+<li><p><strong>Morphological transitions are a sequence, not a binary switch.</strong> Increasing CS severity drives: planar → cellular → columnar dendritic → equiaxed dendritic. Each transition is controlled by the magnitude of (G/v) relative to the CS threshold and by the availability of heterogeneous nuclei ahead of the front.</p>
+</li>
+</ol>
+<hr />
+<h2>Concepts Explained</h2>
+<h3>Constitutional Supercooling (CS)</h3>
+<p>The condition where the liquid ahead of a solidification front is supercooled relative to its LOCAL liquidus temperature, due to solute enrichment depressing that liquidus. Occurs because solute with partition coefficient K &lt; 1 is rejected into the liquid during solidification, creating a concentration gradient ahead of the front, which creates a liquidus temperature gradient that opposes the actual temperature gradient. When the actual gradient is insufficient, CS zone develops.</p>
+<p><strong>Key distinction from thermal supercooling:</strong> Thermal supercooling requires only T &lt; T_liq(C_0). Constitutional supercooling requires T &lt; T_liq(C_L(x)) where C_L(x) &gt; C_0 due to solute enrichment.</p>
+<p><strong>Examples:</strong> Al-Cu casting (dendritic microstructure), Czochralski Si (CS prevented by design), steel continuous casting mushy zone, sea ice brine channel networks</p>
+<h3>Constitutional Supercooling Criterion</h3>
+<p>CS occurs when:</p>
+<pre><code>G/v &lt; -m_L × C_0 × (1 - K) / (D_L × K)
+</code></pre>
+<p>To maintain a PLANAR (stable) front:</p>
+<pre><code>G/v &gt; -m_L × C_0 × (1 - K) / (D_L × K)
+</code></pre>
+<p><strong>Physical origin:</strong> Derived by comparing the actual temperature gradient G at the interface to the liquidus temperature gradient at the interface (which equals m_L × dC_L/dx|₀ = m_L × (−v/D_L) × (C_0/K)(1−K)). CS onset occurs when G falls below the liquidus gradient magnitude.</p>
+<h3>Diffusion Boundary Layer</h3>
+<p>The solute-enriched zone ahead of the solidification front. Thickness:</p>
+<pre><code>delta = D_L / v
+</code></pre>
+<p>The concentration decays from C_L(0) = C_0/K at the interface to C_0 in the bulk over a characteristic length delta. Physically: at distance ~3–4 × delta from the interface, the composition is essentially bulk.</p>
+<h3>Morphological Regimes</h3>
+<table>
+<thead>
+<tr>
+  <th>Regime</th>
+  <th>CS Severity</th>
+  <th>G/v Relative to Threshold</th>
+  <th>Key Feature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Planar</td>
+  <td>None</td>
+  <td>Above threshold</td>
+  <td>Stable flat front; self-stabilizing against perturbations</td>
+</tr>
+<tr>
+  <td>Cellular</td>
+  <td>Mild</td>
+  <td>Slightly below threshold</td>
+  <td>Regular scallop-shaped cells; solute in intercell grooves; no side branches</td>
+</tr>
+<tr>
+  <td>Columnar dendritic</td>
+  <td>Moderate to severe</td>
+  <td>Well below threshold</td>
+  <td>Primary arms + secondary branches; solute in interdendritic channels; preferred growth direction</td>
+</tr>
+<tr>
+  <td>Equiaxed dendritic</td>
+  <td>Severe or grain-refined</td>
+  <td>Far below threshold</td>
+  <td>Random-orientation dendrites nucleating ahead of front; equiaxed grain structure</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>CS Criterion Derivation (Qualitative Steps)</h2>
+<ol>
+<li><strong>Steady-state interface enrichment:</strong> C_L(0) = C_0/K (derived from mass balance; see Q7)</li>
+<li><strong>Liquidus temperature at any point x:</strong> T_liq(x) = T_melt + m_L × C_L(x); since m_L &lt; 0, T_liq decreases as C_L increases</li>
+<li><strong>Liquidus temperature gradient at interface:</strong> dT_liq/dx|₀ = m_L × dC_L/dx|₀ = m_L × (−v/D_L) × (C_0/K)(1−K); this is positive (liquidus rises away from interface into bulk)</li>
+<li><strong>CS condition:</strong> Actual temperature gradient G &lt; liquidus temperature gradient magnitude → G &lt; −m_L × (v/D_L) × (C_0/K)(1−K)</li>
+<li><strong>Rearrange:</strong> G/v &lt; −m_L × C_0 × (1−K) / (D_L × K)</li>
+</ol>
+<hr />
+<h2>HW7 Q7 Derivation — Full Solute Profile</h2>
+<h3>Assumptions (must state all)</h3>
+<ol>
+<li>Steady state in the moving reference frame</li>
+<li>Planar interface (1D problem)</li>
+<li>No convection in liquid</li>
+<li>No back-diffusion in solid (D_S ≈ 0)</li>
+<li>Constant D_L</li>
+<li>Local equilibrium at interface: C_S(0) = K × C_L(0)</li>
+</ol>
+<h3>Step-by-Step Derivation</h3>
+<p><strong>Step 1 — ODE in moving frame:</strong></p>
+<pre><code>D_L × d²C/dx² + v × dC/dx = 0
+</code></pre>
+<p>The v×dC/dx term arises from the frame transformation: in the moving frame, liquid appears to flow toward the interface at speed v (convective term).</p>
+<p><strong>Step 2 — General solution:</strong></p>
+<pre><code>C_L(x) = A₁ + A₂ × exp(−vx/D_L)
+</code></pre>
+<p>Derived by substituting C' = u → first-order separable ODE → integrating twice.</p>
+<p><strong>Step 3 — BC1 (far field, x → ∞):</strong></p>
+<pre><code>C_L(∞) = C_0  →  A₁ = C_0
+</code></pre>
+<p><strong>Step 4 — BC2 (mass balance at interface, x = 0):</strong></p>
+<pre><code>v × [C_L(0) − C_S(0)] = −D_L × dC_L/dx|₀
+v × C_L(0)(1 − K) = v × A₂
+→  A₂ = C_L(0)(1 − K)
+</code></pre>
+<p><strong>Step 5 — Solve for C_L(0):</strong></p>
+<pre><code>C_L(0) = C_0 + A₂ = C_0 + C_L(0)(1 − K)
+C_L(0) × K = C_0
+C_L(0) = C_0/K
+</code></pre>
+<p><strong>Step 6 — Find A₂ and write final result:</strong></p>
+<pre><code>A₂ = (C_0/K)(1 − K)
+
+C_L(x) = C_0 + (C_0/K)(1 − K) × exp(−vx/D_L)
+
+C_L(x) = (C_0/K) × [K + (1 − K) × exp(−vx/D_L)]
+</code></pre>
+<h3>Physical Interpretation</h3>
+<table>
+<thead>
+<tr>
+  <th>Location</th>
+  <th>C_L</th>
+  <th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>x = 0 (interface)</td>
+  <td>C_0/K</td>
+  <td>Maximum enrichment; always &gt; C_0 for K &lt; 1</td>
+</tr>
+<tr>
+  <td>x = D_L/v (= delta)</td>
+  <td>C_0 + (C_0/K − C_0)/e ≈ C_0 + 0.37×(C_0/K − C_0)</td>
+  <td>Decayed to 37% of maximum enrichment above C_0</td>
+</tr>
+<tr>
+  <td>x → ∞ (bulk)</td>
+  <td>C_0</td>
+  <td>Bulk composition recovered</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Boundary Layer Thickness — Numerical Examples</h2>
+<table>
+<thead>
+<tr>
+  <th>System</th>
+  <th>D_L (m²/s)</th>
+  <th>v (m/s)</th>
+  <th>delta = D_L/v (m)</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cu in liquid Al, fast casting</td>
+  <td>3×10⁻⁹</td>
+  <td>10⁻³</td>
+  <td>3 μm</td>
+  <td>Thin layer; fast growth</td>
+</tr>
+<tr>
+  <td>Cu in liquid Al, slow casting</td>
+  <td>3×10⁻⁹</td>
+  <td>10⁻⁵</td>
+  <td>300 μm</td>
+  <td>Thick layer; more CS zone</td>
+</tr>
+<tr>
+  <td>Dopant in liquid Si (Czochralski)</td>
+  <td>10⁻⁸</td>
+  <td>10⁻⁴</td>
+  <td>100 μm</td>
+  <td>Operating point for Czochralski</td>
+</tr>
+<tr>
+  <td>C in liquid Fe (continuous casting)</td>
+  <td>2×10⁻⁸</td>
+  <td>0.02</td>
+  <td>1 μm</td>
+  <td>Extremely thin; drives wide mushy zone</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Engineering Examples by Concept</h2>
+<h3>Constitutional Supercooling Examples</h3>
+<table>
+<thead>
+<tr>
+  <th>Example</th>
+  <th>Mechanism</th>
+  <th>Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Al-Cu casting</td>
+  <td>Cu rejection → enriched layer → depressed liquidus → cellular/dendritic</td>
+  <td>Standard dendritic as-cast microstructure</td>
+</tr>
+<tr>
+  <td>Si Czochralski growth</td>
+  <td>Dopant rejection → CS prevented by high G/v</td>
+  <td>Planar interface → single-crystal wafer</td>
+</tr>
+<tr>
+  <td>Steel continuous casting</td>
+  <td>C rejection → wide CS zone → large mushy zone</td>
+  <td>Centerline segregation and porosity</td>
+</tr>
+<tr>
+  <td>Sea ice</td>
+  <td>Salt rejection → brine channels → hexagonal brine pocket arrays</td>
+  <td>Ecosystem habitat; visible from satellite</td>
+</tr>
+</tbody>
+</table>
+<h3>Morphological Transition Examples</h3>
+<table>
+<thead>
+<tr>
+  <th>Morphology</th>
+  <th>Example System</th>
+  <th>Control Variable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Planar</td>
+  <td>Zone-refined high-purity Si at v ~10⁻⁵ m/s</td>
+  <td>Very low v, steep G</td>
+</tr>
+<tr>
+  <td>Cellular</td>
+  <td>Fe-0.5wt%C at moderate G/v</td>
+  <td>Just below CS threshold</td>
+</tr>
+<tr>
+  <td>Columnar dendritic</td>
+  <td>Al-4wt%Cu permanent mold casting</td>
+  <td>Standard casting G/v</td>
+</tr>
+<tr>
+  <td>Equiaxed dendritic</td>
+  <td>Al alloy center with TiB₂ grain refiner</td>
+  <td>Severe CS + heterogeneous nuclei</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Further Reading</h2>
+<table>
+<thead>
+<tr>
+  <th>Resource</th>
+  <th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Porter, Easterling &amp; Sherif, <em>Phase Transformations in Metals and Alloys</em>, Chapter 4</td>
+  <td>Primary reference; full derivation of CS criterion and solute profiles</td>
+</tr>
+<tr>
+  <td>Kurz &amp; Fisher, <em>Fundamentals of Solidification</em>, Chapters 3–4</td>
+  <td>Advanced treatment of solute redistribution and morphological stability</td>
+</tr>
+<tr>
+  <td>DoITPoMS Cambridge — Solidification module</td>
+  <td>Interactive animations of CS and dendritic growth (verify URL before use)</td>
+</tr>
+<tr>
+  <td>ASM Handbook Vol. 15 — Casting</td>
+  <td>Practical microstructure reference for solidification morphologies</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_04/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

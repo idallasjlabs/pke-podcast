@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complex Structures — Perovskites, Ordered Alloys, and Superlattices — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_06/show_notes.html">← Ep. 6</a> <a href="https://idallasj.github.io/pke/episode_08/show_notes.html">Ep. 8 →</a></nav>
+<hr />
+<h2>channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+episode: 7
+title: &quot;Equations Reference — Complex Structures&quot;
+format: equations
+created: &quot;2026-03-26&quot;</h2>
+<h1>Episode 7 Equations Reference</h1>
+<h2>Complex Structures — Chapters 5, 10 | MEMS 1053 XRD Exam</h2>
+<hr />
+<h2>Equation 1 — BaTiO3 Cubic Structure Factor</h2>
+<h3>LaTeX</h3>
+<p>$$F_{hkl} = f_{Ba} + f_{Ti},e^{i\pi(h+k+l)} + f_O!\left[e^{i\pi(h+k)} + e^{i\pi(h+l)} + e^{i\pi(k+l)}\right]$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;F sub h k l equals f sub Ba, plus f sub Ti times e to the power of i pi times the quantity h plus k plus l, plus f sub O times the bracket: e to the power of i pi times h plus k, plus e to the power of i pi times h plus l, plus e to the power of i pi times k plus l, end bracket.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>F_hkl</td>
+  <td>Structure factor</td>
+  <td>electron units</td>
+  <td>Complex amplitude of scattered wave from one unit cell</td>
+</tr>
+<tr>
+  <td>f_Ba</td>
+  <td>Barium scattering factor</td>
+  <td>electrons</td>
+  <td>Scattering amplitude of Ba at given sin(θ)/λ</td>
+</tr>
+<tr>
+  <td>f_Ti</td>
+  <td>Titanium scattering factor</td>
+  <td>electrons</td>
+  <td>Scattering amplitude of Ti at given sin(θ)/λ</td>
+</tr>
+<tr>
+  <td>f_O</td>
+  <td>Oxygen scattering factor</td>
+  <td>electrons</td>
+  <td>Scattering amplitude of O at given sin(θ)/λ</td>
+</tr>
+<tr>
+  <td>h, k, l</td>
+  <td>Miller indices</td>
+  <td>dimensionless</td>
+  <td>Identify the diffracting plane family</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p>Cubic perovskite BaTiO3 above 125°C. Space group Pm-3m. Atom positions: Ba(0,0,0), Ti(½,½,½), O(½,½,0), O(½,0,½), O(0,½,½). Same expression applies to tetragonal phase (same fractional coordinates).</p>
+<h3>Derivation Note</h3>
+<p>Five-term structure factor from general formula F = Σ f_m exp(2πi(hu_m + kv_m + lw_m)). Each exponential simplifies because all fractional coordinates are 0 or ½, giving exp(inπ) = (−1)^n.</p>
+<hr />
+<h2>Equation 2 — Tetragonal d-Spacing</h2>
+<h3>LaTeX</h3>
+<p>$$\frac{1}{d^2} = \frac{h^2 + k^2}{a^2} + \frac{l^2}{c^2}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;One divided by d squared equals h squared plus k squared, all divided by a squared, plus l squared divided by c squared.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>d</td>
+  <td>Interplanar spacing</td>
+  <td>Å or nm</td>
+  <td>Distance between adjacent (hkl) planes</td>
+</tr>
+<tr>
+  <td>a</td>
+  <td>Lattice parameter (a = b)</td>
+  <td>Å or nm</td>
+  <td>In-plane lattice parameter</td>
+</tr>
+<tr>
+  <td>c</td>
+  <td>Lattice parameter</td>
+  <td>Å or nm</td>
+  <td>Out-of-plane lattice parameter</td>
+</tr>
+<tr>
+  <td>h, k, l</td>
+  <td>Miller indices</td>
+  <td>dimensionless</td>
+  <td>Plane family identifier</td>
+</tr>
+</tbody>
+</table>
+<h3>Applicability</h3>
+<p>Tetragonal crystals (a = b ≠ c). Reduces to cubic formula when a = c.</p>
+<h3>Key Application</h3>
+<p>Tetragonal BaTiO3: a = 3.992 Å, c = 4.036 Å.</p>
+<ul>
+<li>d₀₀₁ = c = 4.036 Å → 2θ = 22.0° (Cu Kα)</li>
+<li>d₁₀₀ = a = 3.992 Å → 2θ = 22.3° (Cu Kα)</li>
+</ul>
+<hr />
+<h2>Equation 3 — FePt L1₀ Structure Factor</h2>
+<h3>LaTeX</h3>
+<p>$$F_{hkl} = f_{Fe}!\left[1 + e^{i\pi(h+k)}\right] + f_{Pt}!\left[e^{i\pi(k+l)} + e^{i\pi(h+l)}\right]$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;F sub h k l equals f sub Fe times the quantity one plus e to the i pi times h plus k, end quantity, plus f sub Pt times the quantity e to the i pi times k plus l, plus e to the i pi times h plus l, end quantity.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>f_Fe</td>
+  <td>Iron scattering factor</td>
+  <td>electrons</td>
+  <td>Scattering from Fe atoms</td>
+</tr>
+<tr>
+  <td>f_Pt</td>
+  <td>Platinum scattering factor</td>
+  <td>electrons</td>
+  <td>Scattering from Pt atoms</td>
+</tr>
+</tbody>
+</table>
+<h3>Evaluation Summary</h3>
+<table>
+<thead>
+<tr>
+  <th>h+k parity</th>
+  <th>h+k+l parity</th>
+  <th>Iron bracket</th>
+  <th>Pt bracket</th>
+  <th>F</th>
+  <th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Odd</td>
+  <td>Any</td>
+  <td>0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>Extinct</td>
+</tr>
+<tr>
+  <td>Even</td>
+  <td>Even</td>
+  <td>2</td>
+  <td>+2</td>
+  <td>2(f_Fe + f_Pt)</td>
+  <td>Fundamental</td>
+</tr>
+<tr>
+  <td>Even</td>
+  <td>Odd</td>
+  <td>2</td>
+  <td>−2</td>
+  <td>2(f_Fe − f_Pt)</td>
+  <td>Superstructure</td>
+</tr>
+</tbody>
+</table>
+<h3>Derivation Note</h3>
+<p>Four-atom unit cell: Fe at (0,0,0) and (½,½,0); Pt at (0,½,½) and (½,0,½). Each exponential term evaluated using exp(inπ) = (−1)^n.</p>
+<hr />
+<h2>Equation 4 — Relative Intensity Formula</h2>
+<h3>LaTeX</h3>
+<p>$$\frac{I_1}{I_2} = \frac{|F_1|^2 \cdot p_1 \cdot LP_1}{|F_2|^2 \cdot p_2 \cdot LP_2}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;I sub one divided by I sub two equals the absolute value of F sub one squared times p sub one times LP sub one, all divided by the absolute value of F sub two squared times p sub two times LP sub two.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>I</td>
+  <td>Integrated intensity</td>
+  <td>arbitrary (ratio is dimensionless)</td>
+</tr>
+<tr>
+  <td>|F|²</td>
+  <td>Structure factor squared</td>
+  <td>electron²</td>
+</tr>
+<tr>
+  <td>p</td>
+  <td>Multiplicity</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>LP</td>
+  <td>Lorentz-polarization factor</td>
+  <td>dimensionless</td>
+</tr>
+</tbody>
+</table>
+<h3>Application to BaTiO3 Tetragonal</h3>
+<table>
+<thead>
+<tr>
+  <th>Peak</th>
+  <th>hkl</th>
+  <th>|F|²</th>
+  <th>p</th>
+  <th>LP</th>
+  <th>I (relative)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1st</td>
+  <td>001</td>
+  <td>625</td>
+  <td>2</td>
+  <td>52.0</td>
+  <td>65,000</td>
+</tr>
+<tr>
+  <td>2nd</td>
+  <td>100</td>
+  <td>625</td>
+  <td>4</td>
+  <td>50.8</td>
+  <td>127,000</td>
+</tr>
+</tbody>
+</table>
+<p>Ratio: I(001)/I(100) = 65,000/127,000 ≈ <strong>0.51</strong></p>
+<hr />
+<h2>Equation 5 — Goldschmidt Tolerance Factor</h2>
+<h3>LaTeX</h3>
+<p>$$t = \frac{R_A + R_X}{\sqrt{2},(R_B + R_X)}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;t equals the quantity R sub A plus R sub X, all divided by the square root of two times the quantity R sub B plus R sub X.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>t</td>
+  <td>Tolerance factor</td>
+  <td>Deviation from ideal cubic perovskite (t = 1 is ideal)</td>
+</tr>
+<tr>
+  <td>R_A</td>
+  <td>A-site cation radius</td>
+  <td>Large cation at corners (Ba²⁺: 0.136 nm)</td>
+</tr>
+<tr>
+  <td>R_B</td>
+  <td>B-site cation radius</td>
+  <td>Small cation at body center (Ti⁴⁺: 0.0605 nm)</td>
+</tr>
+<tr>
+  <td>R_X</td>
+  <td>Anion radius</td>
+  <td>Oxygen at face centers (O²⁻: 0.140 nm)</td>
+</tr>
+</tbody>
+</table>
+<h3>Related: Lattice Parameter Estimate</h3>
+<p>$$a = \sqrt{2},(R_A + R_X)$$</p>
+<p>For BaTiO3: a = √2 × (0.136 + 0.140) = √2 × 0.276 = 0.390 nm = 3.90 Å. Experimental: 4.00 Å.</p>
+<hr />
+<h2>Equation 6 — Interstitial Site Radius Ratios (FCC)</h2>
+<h3>Tetrahedral Site</h3>
+<p>$$r_{tet} = 0.225 \times R_{sphere}$$</p>
+<h3>Octahedral Site</h3>
+<p>$$r_{oct} = 0.414 \times R_{sphere}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;The maximum radius that fits in a tetrahedral interstitial site equals 0.225 times the radius of the host sphere. The maximum radius for an octahedral site equals 0.414 times the host sphere radius.&quot;</p>
+<h3>Variable Definitions</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>r_tet</td>
+  <td>Maximum guest radius for tetrahedral site</td>
+  <td>same as R</td>
+</tr>
+<tr>
+  <td>r_oct</td>
+  <td>Maximum guest radius for octahedral site</td>
+  <td>same as R</td>
+</tr>
+<tr>
+  <td>R_sphere</td>
+  <td>Host sphere radius</td>
+  <td>nm or Å</td>
+</tr>
+</tbody>
+</table>
+<h3>Application (HW6 Q3)</h3>
+<p>R_sphere = 0.354 nm. r_tet = 0.080 nm. r_oct = 0.147 nm. Nanoparticle r = 0.25 nm → too large for either site.</p>
+<hr />
+<h2>Equation 7 — Superstructure-to-Fundamental Intensity Ratio</h2>
+<h3>LaTeX</h3>
+<p>$$\frac{I_{super}}{I_{fund}} \propto \left(\frac{f_A - f_B}{f_A + f_B}\right)^2$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;The ratio of superstructure intensity to fundamental intensity is proportional to the quantity f sub A minus f sub B, divided by f sub A plus f sub B, all squared.&quot;</p>
+<h3>Application</h3>
+<p>FePt at forward scattering: f_Fe ≈ 26, f_Pt ≈ 78. Ratio = (−52/104)² = 0.25. Superstructure peaks are about 25% of fundamental intensity.</p>
+<h3>Physical Meaning</h3>
+<p>When f_A = f_B, the ratio is zero — superstructure peaks vanish and ordered structure looks like disordered FCC. Maximum contrast occurs when f_A and f_B differ most (large ΔZ).</p>
+<hr />
+<h2>Equation 8 — Lorentz-Polarization Factor</h2>
+<h3>LaTeX</h3>
+<p>$$LP = \frac{1 + \cos^2(2\theta)}{\sin^2(\theta)\cos(\theta)}$$</p>
+<h3>Spoken Form</h3>
+<p>&quot;LP equals one plus cosine squared of two theta, all divided by sine squared of theta times cosine of theta.&quot;</p>
+<h3>Numerical Values Used in This Episode</h3>
+<table>
+<thead>
+<tr>
+  <th>2θ (°)</th>
+  <th>LP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>22.0</td>
+  <td>52.0</td>
+</tr>
+<tr>
+  <td>22.3</td>
+  <td>50.8</td>
+</tr>
+</tbody>
+</table>
+<p>Note: LP varies slowly at low angles — the 0.3° peak separation in BaTiO3 produces less than 3% LP difference.</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

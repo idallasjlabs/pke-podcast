@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trust and Fiduciary Income Taxation (Form 1041) — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_22/show_notes.html">← Ep. 22</a> <a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_24/show_notes.html">Ep. 24 →</a></nav>
+<h1>Episode 23 Cheat Sheet: Trust and Fiduciary Income Taxation (Form 1041)</h1>
+<h2>The Core Framework — Know Cold</h2>
+<h3>Simple Trust vs. Complex Trust</h3>
+<table>
+<thead>
+<tr>
+  <th>Test</th>
+  <th>Simple Trust</th>
+  <th>Complex Trust</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Distributes ALL income currently?</td>
+  <td>Required</td>
+  <td>Not required (may accumulate)</td>
+</tr>
+<tr>
+  <td>Distributes principal/corpus?</td>
+  <td>Never</td>
+  <td>May</td>
+</tr>
+<tr>
+  <td>Makes charitable distributions?</td>
+  <td>Never</td>
+  <td>May</td>
+</tr>
+<tr>
+  <td>Personal exemption (Form 1041)</td>
+  <td><strong>$300</strong></td>
+  <td><strong>$100</strong></td>
+</tr>
+<tr>
+  <td>(Estate, for comparison)</td>
+  <td>—</td>
+  <td><strong>$600</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;3-1-6&quot; — Simple = $300, Complex = $100 (one digit smaller family), Estate = $600 (the big one). Fail ANY simple-trust condition → automatically complex.</p>
+</blockquote>
+<h2>The DNI Formula — Worked Example (Hartley Family Trust)</h2>
+<p><strong>Facts:</strong> Simple trust, sole beneficiary Grace. $40,000 taxable interest, $10,000 tax-exempt interest, $20,000 LTCG allocated to corpus, $5,000 trustee fees (allocated to taxable interest).</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Formula</th>
+  <th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Accounting income</td>
+  <td>Taxable interest + tax-exempt interest − fees</td>
+  <td><strong>$45,000</strong></td>
+</tr>
+<tr>
+  <td>2. Taxable income before DD &amp; exemption</td>
+  <td>(Taxable interest + LTCG) − fees</td>
+  <td><strong>$55,000</strong></td>
+</tr>
+<tr>
+  <td>3. DNI</td>
+  <td>Taxable income before DD − corpus LTCG + tax-exempt add-back</td>
+  <td><strong>$45,000</strong></td>
+</tr>
+<tr>
+  <td>4. Distribution deduction</td>
+  <td>Lesser of (distributed, DNI) − tax-exempt component</td>
+  <td><strong>$35,000</strong></td>
+</tr>
+<tr>
+  <td>5. Trust's taxable income</td>
+  <td>Taxable income before DD − DD − exemption</td>
+  <td><strong>$19,700</strong></td>
+</tr>
+<tr>
+  <td>6. Beneficiary K-1</td>
+  <td>$35,000 taxable interest + $10,000 tax-exempt interest</td>
+  <td><strong>$45,000 total</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reconciliation:</strong> $19,700 trust income ≈ $20,000 LTCG − $300 exemption (the capital gain is the only item that never entered DNI/accounting income, so it stays taxed at the trust level).</p>
+<blockquote>
+<p><strong>Exam nuance:</strong> This shortcut works cleanly because the FULL accounting income ($45,000) was distributed and equals DNI exactly. If distributions were less than DNI, the tax-exempt portion must be netted proportionately against what was actually distributed, not subtracted in full.</p>
+</blockquote>
+<h2>Quick Reference</h2>
+<h3>DNI's Two Jobs</h3>
+<ol>
+<li><strong>Ceiling on the trust's distribution deduction</strong> — trust can't deduct more than DNI</li>
+<li><strong>Ceiling on the beneficiary's income inclusion</strong> — beneficiary never taxed on more than their DNI share, even if actual cash received is larger (excess = tax-free return of corpus)</li>
+</ol>
+<h3>What's IN vs. OUT of DNI</h3>
+<table>
+<thead>
+<tr>
+  <th>Included in DNI</th>
+  <th>Excluded from DNI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Taxable interest, dividends, rents (net of allocable expenses)</td>
+  <td>Capital gains allocated to corpus (default rule)</td>
+</tr>
+<tr>
+  <td>Tax-exempt interest (added back, net of allocable expenses)</td>
+  <td>Trust's personal exemption (never subtracted in DNI calc)</td>
+</tr>
+</tbody>
+</table>
+<h3>Character Pass-Through on Schedule K-1</h3>
+<ul>
+<li>Taxable interest retains its character → beneficiary reports as taxable interest</li>
+<li>Tax-exempt interest retains its character → beneficiary reports as tax-exempt (not taxed)</li>
+<li>Character is NOT converted or &quot;laundered&quot; by passing through the trust</li>
+</ul>
+<h3>Form 1041 Filing Triggers</h3>
+<table>
+<thead>
+<tr>
+  <th>Trigger</th>
+  <th>Filing Required?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Any taxable income</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td>Gross income ≥ $600 (regardless of taxable income)</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td>Any beneficiary who is a nonresident alien</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td>Due date (calendar-year trust)</td>
+  <td>15th day of 4th month (April 15)</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Beneficiary is taxed on the full cash distribution&quot;</strong> → WRONG. Capped at their share of DNI; excess is tax-free return of corpus</li>
+<li><strong>&quot;Capital gains always pass through to beneficiaries&quot;</strong> → WRONG. Default rule: gains allocated to corpus stay taxed at the trust level, excluded from DNI</li>
+<li><strong>&quot;Simple and complex trusts get the same exemption&quot;</strong> → WRONG. $300 simple vs. $100 complex vs. $600 estate</li>
+<li><strong>&quot;Tax-exempt interest becomes taxable once distributed through a trust&quot;</strong> → WRONG. Character passes through unchanged</li>
+<li><strong>&quot;Trusts and individuals hit the top tax bracket at similar income levels&quot;</strong> → WRONG. Trust/estate brackets are heavily compressed</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>DNI</td>
+  <td>Distributable Net Income</td>
+</tr>
+<tr>
+  <td>DD</td>
+  <td>Distribution Deduction</td>
+</tr>
+<tr>
+  <td>NIIT</td>
+  <td>Net Investment Income Tax</td>
+</tr>
+<tr>
+  <td>LTCG</td>
+  <td>Long-Term Capital Gain</td>
+</tr>
+<tr>
+  <td>IRC</td>
+  <td>Internal Revenue Code</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 6.3 MCQ Focus Areas</h2>
+<ol>
+<li>Classify trusts as simple vs. complex from fact patterns</li>
+<li>Compute DNI step by step from raw income/expense/gain items</li>
+<li>Apply the DNI ceiling to cap beneficiary income inclusion</li>
+<li>Identify Form 1041 filing triggers and due dates</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

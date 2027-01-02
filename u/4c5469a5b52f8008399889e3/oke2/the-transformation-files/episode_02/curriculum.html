@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solidification Fundamentals — From Liquid to Solid — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<hr />
+<p>episode: 2</p>
+<p>title: "Solidification Fundamentals — From Liquid to Solid"</p>
+<p>series: "The Transformation Files: MEMS 1063 Exam 2 Study Guide"</p>
+<p>channel: oke2</p>
+<p>feed: the-transformation-files</p>
+<p>chapter: "4"</p>
+<p>hw_questions:</p>
+<p>  - "HW7 Q3"</p>
+<p>  - "HW7 Q5"</p>
+<p>runtime_estimate_min: 30</p>
+<p>created: "2026-03-24"</p>
+<p>atlas_version: "1.0"</p>
+<hr />
+
+<h1>Curriculum: Episode 2 — Solidification Fundamentals</h1>
+
+<h2>Episode Purpose</h2>
+
+<p>Bridge the student's understanding from thermodynamic driving forces (Ch. 1–3) into the kinetics and morphology of solidification. By the end, students can solve entropy-of-fusion problems, predict solid-liquid interface character, and calculate temperature gradients at a moving solidification front — all tested on Exam 2.</p>
+
+<hr />
+
+<h2>Bloom's Taxonomy Objectives</h2>
+
+<table>
+<thead><tr>
+<th>Level</th>
+<th>Objective</th>
+</tr></thead>
+<tbody>
+<tr>
+<td><strong>Remember</strong></td>
+<td>Recall the formula ΔS_f = L_f / T_m and the value of the gas constant R = 8.314 J/mol·K</td>
+</tr>
+<tr>
+<td><strong>Remember</strong></td>
+<td>State Richard's Rule: ΔS_f ≈ R for simple metals</td>
+</tr>
+<tr>
+<td><strong>Understand</strong></td>
+<td>Explain why high entropy of fusion leads to faceted (smooth) interfaces</td>
+</tr>
+<tr>
+<td><strong>Understand</strong></td>
+<td>Interpret the Jackson alpha factor as a dimensionless ratio of interface disorder cost vs. gain</td>
+</tr>
+<tr>
+<td><strong>Apply</strong></td>
+<td>Calculate ΔS_f and α for any material given L_f and T_m</td>
+</tr>
+<tr>
+<td><strong>Apply</strong></td>
+<td>Apply the heat balance equation to compute temperature gradient at a solidification front</td>
+</tr>
+<tr>
+<td><strong>Analyze</strong></td>
+<td>Compare Al, Si, Bi, Ga by their α values and predict resulting microstructure morphology</td>
+</tr>
+<tr>
+<td><strong>Analyze</strong></td>
+<td>Diagnose how process parameters (casting vs. laser AM vs. directional solidification) map onto G values</td>
+</tr>
+<tr>
+<td><strong>Evaluate</strong></td>
+<td>Justify why semiconductor crystal growth requires faceted interface control</td>
+</tr>
+<tr>
+<td><strong>Create</strong></td>
+<td>Reconstruct full HW7 Q3 and Q5 solutions with dimensional analysis from first principles</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>Five-Part Episode Arc</h2>
+
+<h3>Part 1 — Cold Open & Motivation (0:00–2:00)</h3>
+<p><strong>Hook:</strong> The aluminum dendrite vs. silicon facet contrast. Both are pure metals solidifying from their own liquid. Why do they look so different? One number — the Jackson alpha factor — answers this question.</p>
+
+<p><strong>Activating prior knowledge:</strong></p>
+<ul>
+<li>Entropy was introduced in Ch. 2 (thermodynamics of mixing)</li>
+<li>Students know ΔG = ΔH - TΔS; now apply it to a phase transformation at the interface</li>
+</ul>
+
+<p><strong>Cognitive entry point:</strong> Visual intuition first (dendritic snowflake vs. flat crystal face), then formalize.</p>
+
+<hr />
+
+<h3>Part 2 — Entropy of Fusion and Richard's Rule (2:00–10:00)</h3>
+<p><strong>Core concept delivery:</strong></p>
+
+<ol>
+<li>Define latent heat of fusion L_f [J/mol] — energy released when one mole of liquid becomes solid</li>
+<li>Define melting temperature T_m [K]</li>
+<li>Derive ΔS_f = L_f / T_m from the condition ΔG = 0 at equilibrium melting (ΔG = ΔH - T_m·ΔS = 0 → ΔS = ΔH/T_m)</li>
+<li>Richard's Rule: for simple metals (FCC, BCC, HCP), ΔS_f ≈ R = 8.314 J/mol·K because melting destroys only translational order</li>
+</ol>
+
+<p><strong>Worked examples:</strong></p>
+<ul>
+<li>Al: ΔS_f = 10670/933 = 11.4 J/mol·K</li>
+<li>Si: ΔS_f = 46440/1687 = 27.5 J/mol·K</li>
+<li>Bi: ΔS_f = 11300/544 = 20.8 J/mol·K</li>
+<li>Ga: ΔS_f = 5590/303 = 18.4 J/mol·K</li>
+</ul>
+
+<p><strong>Signpost:</strong> "Now that we have ΔS_f, we can ask: what does this number tell us about the character of the solid-liquid interface?"</p>
+
+<hr />
+
+<h3>Part 3 — Jackson Alpha Factor and Interface Morphology (10:00–20:00)</h3>
+<p><strong>Core concept delivery:</strong></p>
+
+<ol>
+<li>Jackson's model: interface atoms can be either on the crystal (solid) or off it (liquid). Energy cost vs. entropy gain sets the equilibrium roughness.</li>
+<li>α = ΔS_f / R — dimensionless. Measures how strongly the lattice "prefers" ordered interfaces.</li>
+<li>Threshold: α < ~2 → rough (disordered) interface; α > ~2 → smooth (faceted) interface</li>
+<li>Rough interface: atoms can land anywhere → growth is isotropic → dendrites, equiaxed grains</li>
+<li>Faceted interface: atoms must find steps and kinks to attach → growth is anisotropic → crystal faces, hopper growth</li>
+</ol>
+
+<p><strong>Alpha values from worked calculations:</strong></p>
+<ul>
+<li>Al: α = 1.37 → ROUGH → dendritic</li>
+<li>Si: α = 3.31 → FACETED → flat faces</li>
+<li>Bi: α = 2.5 → borderline faceted → hopper crystals</li>
+<li>Ga: α = 2.2 → borderline → unusual faceted droplets</li>
+</ul>
+
+<p><strong>Four real-world examples:</strong></p>
+<ol>
+<li>Al castings (α=1.37): dendrites in every automotive engine block, every aerospace forging</li>
+<li>Si Czochralski growth (α=3.31): flat {111} and {100} faces on ingots grown for semiconductor wafers</li>
+<li>Bi hopper crystals (α=2.5): stepped cubic forms, thermometer alloys, pharmaceuticals</li>
+<li>Ga (α=2.2): low-melting (29.8°C) metal with unusual faceted droplet morphology in Ga-based liquid metal electronics</li>
+</ol>
+
+<hr />
+
+<h3>Part 4 — Heat Balance at the Solidification Front (20:00–28:00)</h3>
+<p><strong>Core concept delivery:</strong></p>
+
+<ol>
+<li>Physics: latent heat is released at the moving interface. It must be conducted away through the solid or liquid.</li>
+<li>Steady-state heat balance: heat conducted away = heat generated by moving front</li>
+</ol>
+<p>   - K_S · (dT/dx) = ρ · L_f · v</p>
+<ol>
+<li>Rearranged: dT/dx = (ρ · L_f · v) / K_S</li>
+</ol>
+
+<p><strong>Symbol-by-symbol reading:</strong></p>
+<ul>
+<li>K_S: thermal conductivity of solid [W/m·K] — how fast heat moves through the solid</li>
+<li>dT/dx: temperature gradient [K/m] — slope of temperature profile in the solid at the interface</li>
+<li>ρ: density [kg/m³] — mass per unit volume</li>
+<li>L_f: latent heat [J/kg] — energy released per kilogram (NOT per mol in this equation)</li>
+<li>v: solidification velocity [m/s] — how fast the interface advances</li>
+</ul>
+
+<p><strong>HW7 Q5 full solution:</strong></p>
+<p>Given: K_S = 225 W/m·K, ρ = 2700 kg/m³, L_f = 398,000 J/kg, v = 0.001 m/s</p>
+<p>dT/dx = (2700 × 398,000 × 0.001) / 225 = 1,074,600 / 225 = 4,776 K/m ≈ 4.78 K/mm</p>
+
+<p><strong>Physical meaning:</strong> Every millimeter into the solid from the interface, temperature must rise ~4.78°C. This gradient drives the latent heat away fast enough to sustain the interface velocity.</p>
+
+<p><strong>Four real-world examples:</strong></p>
+<ol>
+<li>Sand casting: G ~ 0.1–1 K/mm → slow cooling → coarse dendrite arm spacing → rough surface finish</li>
+<li>Directional solidification of Ni superalloy turbine blades: G ~ 5–10 K/mm imposed by heated baffle → single-crystal or columnar grain structure</li>
+<li>Laser powder bed fusion (additive manufacturing): G ~ 10^4–10^6 K/mm at melt pool edge → extremely fine microstructure, epitaxial grain growth</li>
+<li>Continuous casting of steel: G ~ 1–5 K/mm in the mold → controls solidified shell thickness and surface crack susceptibility</li>
+</ol>
+
+<hr />
+
+<h3>Part 5 — Exam Corner, Summary, Outro (28:00–30:00)</h3>
+<p><strong>HW7 Q3 summary table:</strong></p>
+
+<table>
+<thead><tr>
+<th>Material</th>
+<th>L_f (J/mol)</th>
+<th>T_m (K)</th>
+<th>ΔS_f (J/mol·K)</th>
+<th>α</th>
+<th>Interface</th>
+<th>Morphology</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Al</td>
+<td>10,670</td>
+<td>933</td>
+<td>11.4</td>
+<td>1.37</td>
+<td>Rough</td>
+<td>Dendritic</td>
+</tr>
+<tr>
+<td>Si</td>
+<td>46,440</td>
+<td>1,687</td>
+<td>27.5</td>
+<td>3.31</td>
+<td>Faceted</td>
+<td>Flat faces</td>
+</tr>
+<tr>
+<td>Bi</td>
+<td>11,300</td>
+<td>544</td>
+<td>20.8</td>
+<td>2.50</td>
+<td>Borderline</td>
+<td>Hopper</td>
+</tr>
+<tr>
+<td>Ga</td>
+<td>5,590</td>
+<td>303</td>
+<td>18.4</td>
+<td>2.21</td>
+<td>Borderline</td>
+<td>Unusual facets</td>
+</tr>
+</tbody></table>
+
+<p><strong>Three exam traps:</strong></p>
+<ol>
+<li>Unit mismatch: L_f in J/mol for ΔS_f, but L_f in J/kg for heat balance — do not mix</li>
+<li>Richard's Rule threshold: α ≈ 1 for metals is NORMAL; panic only if α > 2</li>
+<li>Temperature gradient sign convention: gradient in the solid must be positive (temperature increases away from interface) to drive heat conduction away from the interface</li>
+</ol>
+
+<hr />
+
+<h2>Skill Progression Map</h2>
+
+<pre><code>
+Prerequisite knowledge:
+  ΔG = ΔH - TΔS (Ch. 1-2)
+  Phase diagram equilibrium (Ch. 3)
+        ↓
+Episode 2 delivers:
+  ΔS_f = L_f / T_m
+  Richard's Rule (ΔS_f ≈ R for metals)
+  Jackson α = ΔS_f / R
+  Rough vs. faceted interface prediction
+  Heat balance: K_S·G = ρ·L_f·v
+        ↓
+Feeds into (upcoming episodes):
+  Nucleation kinetics (undercooling, ΔG*)
+  Growth morphology: dendrite arm spacing
+  Constitutional supercooling (Ch. 5)
+  Microsegregation and Scheil equation
+</code></pre>
+
+<hr />
+
+<h2>Key Concepts Index</h2>
+
+<table>
+<thead><tr>
+<th>Concept</th>
+<th>Symbol</th>
+<th>Units</th>
+<th>Section</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Entropy of fusion</td>
+<td>ΔS_f</td>
+<td>J/mol·K</td>
+<td>Part 2</td>
+</tr>
+<tr>
+<td>Latent heat of fusion (molar)</td>
+<td>L_f</td>
+<td>J/mol</td>
+<td>Part 2</td>
+</tr>
+<tr>
+<td>Melting temperature</td>
+<td>T_m</td>
+<td>K</td>
+<td>Part 2</td>
+</tr>
+<tr>
+<td>Gas constant (Richard's reference)</td>
+<td>R</td>
+<td>J/mol·K</td>
+<td>Part 2</td>
+</tr>
+<tr>
+<td>Jackson alpha factor</td>
+<td>α</td>
+<td>dimensionless</td>
+<td>Part 3</td>
+</tr>
+<tr>
+<td>Thermal conductivity of solid</td>
+<td>K_S</td>
+<td>W/m·K</td>
+<td>Part 4</td>
+</tr>
+<tr>
+<td>Temperature gradient</td>
+<td>G = dT/dx</td>
+<td>K/m</td>
+<td>Part 4</td>
+</tr>
+<tr>
+<td>Density</td>
+<td>ρ</td>
+<td>kg/m³</td>
+<td>Part 4</td>
+</tr>
+<tr>
+<td>Latent heat (gravimetric)</td>
+<td>L_f</td>
+<td>J/kg</td>
+<td>Part 4</td>
+</tr>
+<tr>
+<td>Solidification velocity</td>
+<td>v</td>
+<td>m/s</td>
+<td>Part 4</td>
+</tr>
+</tbody></table>
+
+<hr />
+
+<h2>References</h2>
+
+<ul>
+<li>Porter, D.A., Easterling, K.E., Sheratt, M.Y. <em>Phase Transformations in Metals and Alloys</em>, 3rd Ed. Ch. 4.</li>
+<li>Kurz, W. & Fisher, D.J. <em>Fundamentals of Solidification</em>, 4th Ed. Chapters 1–2.</li>
+<li>ASM Handbook Vol. 15: Casting.</li>
+<li>Jackson, K.A. (1958). Interface structure. In <em>Liquid Metals and Solidification</em>, ASM.</li>
+<li>DoITPoMS Solidification TLP: https://www.doitpoms.ac.uk/tlplib/solidification/index.php [UNVERIFIED — confirm URL before sharing]</li>
+<li>NPTEL Phase Transformations lecture series (search YouTube: "NPTEL phase transformations solidification")</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

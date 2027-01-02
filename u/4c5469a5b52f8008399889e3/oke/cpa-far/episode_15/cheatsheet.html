@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pension Accounting Under ASC 715 — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-far/episode_14/show_notes.html">← Ep. 14</a> <a href="https://idallasj.github.io/pke/oke/cpa-far/episode_16/show_notes.html">Ep. 16 →</a></nav>
+<h1>Episode 15 Cheat Sheet: Pension Accounting Under ASC 715</h1>
+<h2>Defined Contribution vs. Defined Benefit</h2>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Defined Contribution</th>
+  <th>Defined Benefit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Promise</td>
+  <td>Defined contribution</td>
+  <td>Defined future benefit</td>
+</tr>
+<tr>
+  <td>Investment risk</td>
+  <td>Employee</td>
+  <td>Employer</td>
+</tr>
+<tr>
+  <td>Expense =</td>
+  <td>Required contribution</td>
+  <td>Actuarially computed net periodic pension cost</td>
+</tr>
+</tbody>
+</table>
+<h2>The Five Components of Net Periodic Pension Cost — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Component</th>
+  <th>Formula</th>
+  <th>Sign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Service cost</td>
+  <td>Actuarial PV of benefits earned this period</td>
+  <td><strong>+ Increase</strong></td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Interest cost</td>
+  <td>Discount rate × <strong>beginning</strong> PBO</td>
+  <td><strong>+ Increase</strong></td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Expected return on plan assets</td>
+  <td>Expected rate × <strong>beginning</strong> fair value of plan assets</td>
+  <td><strong>− Decrease</strong></td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Amortization of prior service cost</td>
+  <td>Retroactive cost ÷ remaining service period</td>
+  <td>Usually <strong>+ Increase</strong></td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Amortization of net actuarial gain/loss</td>
+  <td>Excess over 10% corridor ÷ avg. remaining service period</td>
+  <td><strong>+ (loss) / − (gain)</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;<strong>S</strong>ome <strong>I</strong>nvestors <strong>E</strong>xpect <strong>P</strong>ension <strong>A</strong>mortization&quot; — Service, Interest, Expected return, Prior service, Actuarial gain/loss.</p>
+</blockquote>
+<h2>The Two Rollforwards — Same Skeleton, Different Inputs</h2>
+<h3>PBO Rollforward</h3>
+<pre><code>Beginning PBO
++ Service cost
++ Interest cost
++/− Actuarial (gain)/loss on obligation
+− Benefits paid
+= Ending PBO
+</code></pre>
+<h3>Plan Assets Rollforward</h3>
+<pre><code>Beginning fair value of plan assets
++ ACTUAL return on assets (not expected!)
++ Employer contributions
+− Benefits paid
+= Ending fair value of plan assets
+</code></pre>
+<p><strong>Funded Status = Ending Plan Assets − Ending PBO</strong></p>
+<ul>
+<li>Positive → Net pension <strong>asset</strong> (overfunded)</li>
+<li>Negative → Net pension <strong>liability</strong> (underfunded)</li>
+</ul>
+<h2>Worked Numeric Example — Full Computation</h2>
+<p><strong>Facts:</strong> Service cost $90,000 | Discount rate 6% | Beginning PBO $800,000 | Expected return rate 7% | Beginning plan assets $750,000 | Prior service cost amortization $8,000 | Actuarial loss amortization $5,000 | Actuarial loss on PBO $15,000 | Benefits paid $40,000 | Actual return $60,000 | Employer contribution $70,000</p>
+<table>
+<thead>
+<tr>
+  <th>Net Periodic Pension Cost</th>
+  <th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Service cost</td>
+  <td>$90,000</td>
+</tr>
+<tr>
+  <td>Interest cost (6% × $800,000)</td>
+  <td>$48,000</td>
+</tr>
+<tr>
+  <td>Expected return (7% × $750,000)</td>
+  <td>($52,500)</td>
+</tr>
+<tr>
+  <td>Prior service cost amortization</td>
+  <td>$8,000</td>
+</tr>
+<tr>
+  <td>Actuarial loss amortization</td>
+  <td>$5,000</td>
+</tr>
+<tr>
+  <td><strong>Total net periodic pension cost</strong></td>
+  <td><strong>$98,500</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+  <th>PBO Rollforward</th>
+  <th>Amount</th>
+  <th>Plan Assets Rollforward</th>
+  <th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Beginning PBO</td>
+  <td>$800,000</td>
+  <td>Beginning fair value</td>
+  <td>$750,000</td>
+</tr>
+<tr>
+  <td>+ Service cost</td>
+  <td>$90,000</td>
+  <td>+ Actual return</td>
+  <td>$60,000</td>
+</tr>
+<tr>
+  <td>+ Interest cost</td>
+  <td>$48,000</td>
+  <td>+ Employer contribution</td>
+  <td>$70,000</td>
+</tr>
+<tr>
+  <td>+ Actuarial loss</td>
+  <td>$15,000</td>
+  <td>− Benefits paid</td>
+  <td>($40,000)</td>
+</tr>
+<tr>
+  <td>− Benefits paid</td>
+  <td>($40,000)</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td><strong>Ending PBO</strong></td>
+  <td><strong>$913,000</strong></td>
+  <td><strong>Ending plan assets</strong></td>
+  <td><strong>$840,000</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Funded status:</strong> $840,000 − $913,000 = <strong>($73,000)</strong> — net pension liability</p>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Using ending PBO for interest cost</strong> → WRONG. Always the <strong>beginning</strong> PBO</li>
+<li><strong>Using actual return in net periodic pension cost</strong> → WRONG. Use <strong>expected</strong> return; actual return only appears in the plan assets rollforward</li>
+<li><strong>Treating defined contribution plans like defined benefit plans</strong> → WRONG. DC plan expense = required contribution, no actuarial computation</li>
+<li><strong>Confusing net periodic pension cost (income statement) with funded status (balance sheet)</strong> → Related but computed differently</li>
+<li><strong>Amortizing all actuarial gains/losses immediately</strong> → WRONG. Only the excess beyond the 10% corridor is amortized</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ASC</td>
+  <td>Accounting Standards Codification</td>
+</tr>
+<tr>
+  <td>PBO</td>
+  <td>Projected Benefit Obligation</td>
+</tr>
+<tr>
+  <td>OCI</td>
+  <td>Other Comprehensive Income</td>
+</tr>
+<tr>
+  <td>ERISA</td>
+  <td>Employee Retirement Income Security Act</td>
+</tr>
+<tr>
+  <td>PBGC</td>
+  <td>Pension Benefit Guaranty Corporation</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 4.3 MCQ Focus Areas</h2>
+<ol>
+<li>Compute net periodic pension cost with all five components correctly signed</li>
+<li>Perform the PBO rollforward (beginning + service cost + interest cost +/− actuarial gain/loss − benefits paid)</li>
+<li>Distinguish expected vs. actual return on plan assets across the two different calculations</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

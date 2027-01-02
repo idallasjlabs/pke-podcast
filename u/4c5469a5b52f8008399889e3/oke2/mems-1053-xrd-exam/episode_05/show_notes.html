@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diffraction Intensities — Multiplicity, LP Factor, and Ideal Powder Patterns</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<h1>Episode 5 Show Notes</h1>
+<h2>Diffraction Intensities — Multiplicity, LP Factor, and Ideal Powder Patterns</h2>
+<p><strong>Series:</strong> X-Ray Diffraction Unlocked — MEMS 1053 XRD Exam Study Guide
+<strong>Chapters:</strong> 4-5 (Cullity) | <strong>Runtime:</strong> ~35 min | <strong>Date:</strong> 2026-03-26</p>
+<hr />
+<h2>Episode Summary</h2>
+<p>The structure factor (Episode 4) determines whether a peak exists. This episode determines how strong it is. The complete relative intensity formula for a powder diffractometer — I proportional to |F|^2 * p * LP * e^(-2M) — is dissected factor by factor: the multiplicity p (equivalent planes contributing to one powder peak), the Lorentz-polarization factor LP (angular dependence that boosts low-angle peaks), and the Debye-Waller temperature factor (thermal vibration attenuation at high angles). The ideal powder pattern construction procedure is presented step by step, and HW6 Q1 is worked in full — a seven-peak BCC indexing problem yielding a = 4.243 Angstroms.</p>
+<hr />
+<h2>Core Equations</h2>
+<h3>Equation 1 — Complete Relative Intensity Formula</h3>
+<p>$$I_{hkl} \propto |F_{hkl}|^2 \cdot p_{hkl} \cdot \text{LP}(\theta) \cdot A \cdot e^{-2M}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>I_hkl</td>
+  <td>Integrated intensity of peak hkl</td>
+  <td>arb. units</td>
+</tr>
+<tr>
+  <td>|F_hkl|^2</td>
+  <td>Structure factor squared</td>
+  <td>electrons^2</td>
+</tr>
+<tr>
+  <td>p_hkl</td>
+  <td>Multiplicity factor</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>LP(theta)</td>
+  <td>Lorentz-polarization factor</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>A</td>
+  <td>Absorption factor (constant for flat plate)</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>e^(-2M)</td>
+  <td>Debye-Waller temperature factor</td>
+  <td>dimensionless</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When to use:</strong> Calculating or comparing relative peak intensities in any powder diffraction pattern.</p>
+<hr />
+<h3>Equation 2 — Lorentz-Polarization Factor</h3>
+<p>$$\text{LP} = \frac{1 + \cos^2(2\theta)}{\sin^2(\theta) \cdot \cos(\theta)}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1 + cos^2(2theta)</td>
+  <td>Polarization factor — partial polarization of scattered X-rays</td>
+</tr>
+<tr>
+  <td>sin^2(theta) * cos(theta)</td>
+  <td>Lorentz factor — geometric fraction of crystallites diffracting</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key behavior:</strong> LP peaks strongly at low angles (LP ~ 263 at theta = 5 deg) and falls to small values at high angles (LP ~ 3.3 at theta = 40 deg). This explains why strong peaks cluster at low 2theta.</p>
+<hr />
+<h3>Equation 3 — Debye-Waller (Temperature) Factor</h3>
+<p>$$e^{-2M}, \quad M = \frac{8\pi^2 \langle u^2 \rangle \sin^2(\theta)}{\lambda^2}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Definition</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>&lt;u^2&gt;</td>
+  <td>Mean square atomic displacement (thermal vibration)</td>
+  <td>Angstroms^2</td>
+</tr>
+<tr>
+  <td>theta</td>
+  <td>Bragg angle</td>
+  <td>degrees</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>Angstroms</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key behavior:</strong> Reduces intensity most at high angles and high temperatures. At room temperature, effect is ~10-20% for high-angle peaks.</p>
+<hr />
+<h2>Multiplicity Quick Reference (Cubic)</h2>
+<table>
+<thead>
+<tr>
+  <th>Family {hkl}</th>
+  <th>p</th>
+  <th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>{100}</td>
+  <td>6</td>
+  <td>3 axes x 2 signs</td>
+</tr>
+<tr>
+  <td>{110}</td>
+  <td>12</td>
+  <td>3 axis-pairs x 4 sign combos</td>
+</tr>
+<tr>
+  <td>{111}</td>
+  <td>8</td>
+  <td>2^3 sign permutations</td>
+</tr>
+<tr>
+  <td>{200}</td>
+  <td>6</td>
+  <td>Same form as {100}</td>
+</tr>
+<tr>
+  <td>{210}</td>
+  <td>24</td>
+  <td>3! permutations x 2^2 signs (one index = 0)</td>
+</tr>
+<tr>
+  <td>{211}</td>
+  <td>24</td>
+  <td>3 permutations of which index is repeated x 2^3 signs</td>
+</tr>
+<tr>
+  <td>{220}</td>
+  <td>12</td>
+  <td>Same form as {110}</td>
+</tr>
+<tr>
+  <td>{310}</td>
+  <td>24</td>
+  <td>Same form as {210}</td>
+</tr>
+<tr>
+  <td>{222}</td>
+  <td>8</td>
+  <td>Same form as {111}</td>
+</tr>
+<tr>
+  <td>{321} (general)</td>
+  <td>48</td>
+  <td>3! x 2^3 = full cubic point group</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>HW6 Q1 — Complete Worked Solution Summary</h2>
+<p><strong>Given:</strong> 7 peaks at theta = 14.89, 21.31, 26.43, 30.93, 35.08, 39.01, 42.84 deg; lambda = 1.542 Angstroms</p>
+<table>
+<thead>
+<tr>
+  <th>Peak</th>
+  <th>theta (deg)</th>
+  <th>d (Angstroms)</th>
+  <th>sin^2(theta)</th>
+  <th>Ratio</th>
+  <th>N</th>
+  <th>hkl</th>
+  <th>a (Angstroms)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>14.89</td>
+  <td>3.001</td>
+  <td>0.06600</td>
+  <td>1.00</td>
+  <td>2</td>
+  <td>110</td>
+  <td>4.244</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>21.31</td>
+  <td>2.121</td>
+  <td>0.13213</td>
+  <td>2.00</td>
+  <td>4</td>
+  <td>200</td>
+  <td>4.242</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>26.43</td>
+  <td>1.732</td>
+  <td>0.19811</td>
+  <td>3.00</td>
+  <td>6</td>
+  <td>211</td>
+  <td>4.243</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>30.93</td>
+  <td>1.500</td>
+  <td>0.26420</td>
+  <td>4.00</td>
+  <td>8</td>
+  <td>220</td>
+  <td>4.243</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>35.08</td>
+  <td>1.341</td>
+  <td>0.33028</td>
+  <td>5.00</td>
+  <td>10</td>
+  <td>310</td>
+  <td>4.241</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>39.01</td>
+  <td>1.225</td>
+  <td>0.39614</td>
+  <td>6.00</td>
+  <td>12</td>
+  <td>222</td>
+  <td>4.244</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>42.84</td>
+  <td>1.134</td>
+  <td>0.46225</td>
+  <td>7.00</td>
+  <td>14</td>
+  <td>321</td>
+  <td>4.243</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Result:</strong> Bravais lattice = cI (BCC). Average a = <strong>4.243 Angstroms</strong>.
+<strong>Key reasoning:</strong> Ratios 1:2:3:4:5:6:7 with N=7 impossible forces multiply by 2 → N = 2,4,6,8,10,12,14 (all even) → h+k+l always even → BCC.</p>
+<hr />
+<h2>Study Problems Covered</h2>
+<ul>
+<li><strong>Study Problem 6:</strong> Write the relative intensity formula for a powder XRD diffractometer → I ∝ |F|^2 * p * LP * e^(-2M)</li>
+<li><strong>Study Problem 7:</strong> Multiplicity of {100}, {110}, {111}, {120}, {321} in orthorhombic, tetragonal, and cubic systems (full table provided in episode)</li>
+</ul>
+<hr />
+<h2>Connections to Other Episodes</h2>
+<p>| Episode | Connection |
+|---------|-----------|
+| Ep 2 — Bragg's Law | Every 2theta calculation uses 2d sin(theta) = lambda |
+| Ep 3 — Indexing | HW6 Q1 uses the same indexing procedure; this episode adds the intensity dimension |
+| Ep 4 — Structure Factor | |F|^2 is one factor among five; multiplicity and LP modify the observed pattern |
+| Ep 6 — Applications | Phase ID, Scherrer equation, and thermal effects all build on the intensity foundation |</p>
+<hr />
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Five factors</strong> determine peak intensity: |F|^2, multiplicity p, LP factor, absorption A, Debye-Waller e^(-2M)</li>
+<li><strong>Multiplicity</strong> depends on crystal symmetry — cubic has the highest values; triclinic the lowest</li>
+<li><strong>LP factor</strong> peaks at low angles — explains clustering of strong peaks at small 2theta</li>
+<li><strong>Debye-Waller</strong> attenuates high-angle peaks more, especially at elevated temperature</li>
+<li><strong>Ideal pattern construction:</strong> list allowed hkl → calculate 2theta → compute |F|^2 * p * LP → normalize to 100%</li>
+<li><strong>BCC signature:</strong> N values are all even (h+k+l always even); sequence 2,4,6,8,10,12,14...</li>
+</ol>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_05/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_05/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_05/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_05/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_05/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

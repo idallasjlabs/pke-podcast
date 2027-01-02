@@ -1,0 +1,110 @@
+[
+  {
+    "term": "multiplicity_factor",
+    "display": "Multiplicity Factor (p)",
+    "technical_def": "The number of symmetrically equivalent planes in the family {hkl} that contribute to the same powder diffraction peak. In a random polycrystalline powder, all planes with the same d-spacing and related by the point group symmetry of the crystal system diffract at the same 2theta angle. The multiplicity p multiplies the structure factor squared in the relative intensity formula: I ∝ |F|² × p × LP × e^(-2M). For cubic symmetry, the maximum multiplicity is 48 (general {hkl} with all indices different and nonzero).",
+    "layman_def": "How many 'copies' of the same type of crystal plane contribute to a single peak. Imagine a cube — the top face, bottom face, front face, back face, left face, and right face are all equivalent {100} planes. In a powder with random orientations, all six contribute to the same peak, so p = 6. More copies = stronger peak.",
+    "examples": [
+      "Cubic {100}: p = 6 — three axes, positive and negative each → 6 planes (100, 010, 001, bar-100, 0bar-10, 00bar-1)",
+      "Cubic {110}: p = 12 — face diagonal planes, 12 sign/permutation combinations",
+      "Cubic {111}: p = 8 — body diagonal planes, 8 sign combinations (same in ALL crystal systems because only sign flips apply)",
+      "Cubic {321}: p = 48 — general form, maximum cubic multiplicity, 3! permutations × 2³ signs"
+    ]
+  },
+  {
+    "term": "lorentz_factor",
+    "display": "Lorentz Factor",
+    "technical_def": "A geometric correction factor in powder diffraction that accounts for two effects: (1) the fraction of randomly oriented crystallites whose planes happen to satisfy the Bragg condition at a given angle, and (2) the rate at which a reciprocal lattice point passes through the Ewald sphere. The Lorentz factor for a powder diffractometer is proportional to 1/(sin²θ × cosθ). It is largest at low Bragg angles and decreases at high angles.",
+    "layman_def": "A geometry tax on your peak intensity. At low angles, more crystallites happen to be in the right orientation to diffract, so you get a boost. At high angles, fewer are aligned correctly, so the peak is penalized. Think of it as the 'sweet spot' being wider at low angles.",
+    "examples": [
+      "At theta = 5°: Lorentz factor is very large (~130) because many crystallites satisfy the broad Bragg condition at grazing incidence",
+      "At theta = 45°: Lorentz factor is modest (~1.4) — the geometric advantage has largely disappeared",
+      "Combined with the polarization factor as LP = (1 + cos²2θ)/(sin²θ × cosθ) in standard powder diffraction calculations",
+      "In single-crystal diffraction, the Lorentz factor takes a different form because the crystal is rotated, not random"
+    ]
+  },
+  {
+    "term": "polarization_factor",
+    "display": "Polarization Factor",
+    "technical_def": "A correction for the partial polarization of X-rays upon Thomson scattering from electrons. Unpolarized incident X-rays become partially polarized after scattering, with the degree of polarization depending on the scattering angle 2θ. The polarization factor is (1 + cos²2θ)/2 for an unpolarized source. At 2θ = 0°, no polarization loss occurs; at 2θ = 90°, the loss is maximum (factor of 1/2).",
+    "layman_def": "X-rays are waves that vibrate in all directions. When they bounce off electrons, the vibrations that are in the plane of scattering get partially blocked at certain angles. It is like light going through a pair of sunglasses — you lose some intensity depending on the angle.",
+    "examples": [
+      "At 2θ = 0°: polarization factor = (1+1)/2 = 1.0 — no loss",
+      "At 2θ = 90°: polarization factor = (1+0)/2 = 0.5 — maximum 50% loss",
+      "When a crystal monochromator is used, an additional cos²(2θ_M) correction appears for the second polarization",
+      "Synchrotron X-rays are already polarized (in the plane of the ring), so the polarization correction is different from lab sources"
+    ]
+  },
+  {
+    "term": "debye_waller_factor",
+    "display": "Debye-Waller Factor (Temperature Factor)",
+    "technical_def": "An exponential attenuation factor e^(-2M) applied to diffraction peak intensities to account for thermal vibrations of atoms about their equilibrium lattice positions. M = 8π²⟨u²⟩sin²θ/λ², where ⟨u²⟩ is the mean square atomic displacement. The factor reduces coherent scattered intensity, particularly at high angles and high temperatures, by redistributing intensity into diffuse thermal scattering.",
+    "layman_def": "Atoms are not sitting still — they jiggle due to heat. The hotter they are, the more they jiggle. This jiggling blurs the crystal lattice and weakens the diffraction peaks, especially the high-angle ones that are sensitive to exact atomic positions. Like trying to photograph someone dancing — faster dancing means blurrier photo.",
+    "examples": [
+      "Cu at 293 K: ⟨u²⟩ = 0.019 Å² — modest vibration, temperature factor close to 1 for most peaks",
+      "Al at 293 K: ⟨u²⟩ = 0.026 Å² — lighter atom, vibrates more, slightly larger correction",
+      "W at 293 K: ⟨u²⟩ = 0.003 Å² — very heavy and stiff, minimal thermal attenuation even at high angles",
+      "In-situ XRD at 1000°C: all peaks weakened, high-angle peaks may lose 30-50% of room-temperature intensity"
+    ]
+  },
+  {
+    "term": "thermal_vibration",
+    "display": "Thermal Vibration (Mean Square Displacement ⟨u²⟩)",
+    "technical_def": "The time-averaged squared displacement of an atom from its equilibrium lattice site due to thermal energy. Quantified as ⟨u²⟩ with units of Å² or nm². Increases with temperature (proportional to T in the classical limit) and decreases with atomic mass and bond stiffness. Related to the Debye temperature Θ_D of the material: lighter, softer materials have larger ⟨u²⟩ at a given temperature.",
+    "layman_def": "How much an atom wiggles around its home position due to heat. Lighter atoms wiggle more. Hotter temperatures mean more wiggling. This wiggling is what makes the Debye-Waller factor reduce high-angle peak intensities.",
+    "examples": [
+      "Cu at 293 K: ⟨u²⟩ ≈ 0.019 Å², corresponding to root-mean-square displacement of 0.14 Å — about 5% of the nearest-neighbor distance",
+      "Diamond (C) at 293 K: ⟨u²⟩ ≈ 0.003 Å² — very stiff bonds lock carbon atoms in place",
+      "Lead at 293 K: ⟨u²⟩ ≈ 0.027 Å² — heavy but soft, relatively large vibrations",
+      "At T = 0 K, ⟨u²⟩ is not zero due to quantum zero-point motion, but it is at its minimum value"
+    ]
+  },
+  {
+    "term": "icdd",
+    "display": "ICDD (International Centre for Diffraction Data)",
+    "technical_def": "A nonprofit organization that maintains the Powder Diffraction File (PDF), the world's largest database of powder diffraction reference patterns. The PDF contains over 384,000 entries with measured and calculated 2θ positions, d-spacings, relative intensities, and crystal structure data. Used as the primary reference for phase identification by search/match comparison of an unknown pattern against the database.",
+    "layman_def": "The encyclopedia of X-ray diffraction patterns. Every known material has its fingerprint stored here — peak positions and strengths. When you get an unknown pattern, you look it up in the ICDD database like looking up a word in the dictionary.",
+    "examples": [
+      "PDF card 04-0836: copper, cF, a = 3.6149 Å, strongest peak at d = 2.088 Å (111), I/I₀ = 100",
+      "Search/match software compares your measured pattern against all 384,000+ entries and ranks the best matches",
+      "Quantitative phase analysis: use ICDD reference intensities to determine weight fractions of multiple phases in a mixture",
+      "Quality control in cement, pharmaceutical, and semiconductor manufacturing relies on ICDD-based phase identification"
+    ]
+  },
+  {
+    "term": "powder_diffraction_file",
+    "display": "Powder Diffraction File (PDF)",
+    "technical_def": "The database maintained by the ICDD containing reference diffraction patterns for crystalline materials. Each PDF card (entry) includes: material identification (name, formula, space group), lattice parameters, a list of d-spacings with relative intensities (I/I₀, normalized so the strongest peak = 100%), and Miller indices. Cards are generated from experimental measurements or calculated from crystal structure data using the intensity formula I ∝ |F|² × p × LP.",
+    "layman_def": "A reference card for each material that tells you exactly where and how strong each peak should be. Like a fingerprint card at the police station — every material has a unique pattern of peaks.",
+    "examples": [
+      "A PDF card for BCC iron lists peaks at 2θ = 44.67° (110, I/I₀ = 100), 65.02° (200, I/I₀ = 20), 82.33° (211, I/I₀ = 30) for Cu Kα",
+      "The 'ideal' pattern on a PDF card is constructed using the five-step procedure: list allowed hkl, calculate 2θ, compute |F|² × p × LP, normalize",
+      "PDF-4+ (current version) includes full crystal structure data enabling Rietveld refinement starting models",
+      "Historical: originally published as 3×5 inch index cards by ASTM; now a digital database"
+    ]
+  },
+  {
+    "term": "ideal_powder_pattern",
+    "display": "Ideal Powder Pattern",
+    "technical_def": "The theoretically calculated diffraction pattern for a perfect, randomly oriented, strain-free polycrystalline powder of infinite grain count and infinite sample thickness. Constructed by: (1) listing all allowed reflections from structure factor selection rules, (2) calculating 2θ positions from Bragg's Law, (3) computing |F_hkl|² for each reflection, (4) multiplying by p × LP(θ) × e^(-2M), and (5) normalizing the strongest peak to 100%. The ideal pattern serves as the reference against which experimental patterns are compared.",
+    "layman_def": "The perfect textbook pattern — what you would see if your powder were absolutely perfect with random grain orientations and no strain. Real patterns deviate from this due to texture, strain, small crystallite size, and instrument effects. The deviations are where the useful information hides.",
+    "examples": [
+      "ICDD PDF cards represent the ideal powder pattern for each material",
+      "Comparing experimental to ideal: enhanced (00l) peaks suggest (00l) texture (preferred orientation perpendicular to sample surface)",
+      "Rietveld refinement starts from the ideal pattern model and refines parameters until calculated matches observed",
+      "Deviations from ideal peak widths → Scherrer analysis for crystallite size or Williamson-Hall for strain"
+    ]
+  },
+  {
+    "term": "rietveld_refinement",
+    "display": "Rietveld Refinement",
+    "technical_def": "A whole-pattern fitting method for powder diffraction data developed by Hugo Rietveld in 1969. Rather than analyzing individual peaks, the entire observed diffraction pattern is fit simultaneously to a calculated pattern derived from a structural model. Refined parameters include: lattice constants, atomic positions, thermal displacement parameters (Debye-Waller), site occupancies, peak shape parameters, and background. The method minimizes the weighted sum of squared differences between observed and calculated intensities at each 2θ step. Requires a good starting model (approximate crystal structure).",
+    "layman_def": "Instead of measuring one peak at a time, you feed the entire pattern into a computer along with a guess of the crystal structure. The computer tweaks every adjustable parameter — atom positions, vibration amplitudes, lattice constants — until the calculated pattern matches the measured one as closely as possible. It is the gold standard for extracting maximum information from powder data.",
+    "examples": [
+      "Determining the exact oxygen positions in a high-temperature superconductor from neutron powder diffraction",
+      "Quantitative phase analysis of a three-phase steel (ferrite + austenite + cementite) from a single XRD scan",
+      "Refining thermal displacement parameters to study bonding character in intermetallic compounds",
+      "Quality metrics: R_wp (weighted profile R-factor) and chi² quantify how well the model fits the data"
+    ]
+  }
+]

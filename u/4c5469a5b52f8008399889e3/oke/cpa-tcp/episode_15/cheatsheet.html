@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S Corporation Tax Planning: Reasonable Compensation and Distributions — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_14/show_notes.html">← Ep. 14</a> <a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_16/show_notes.html">Ep. 16 →</a></nav>
+<h1>Episode 15 Cheat Sheet: Reasonable Compensation and Distributions</h1>
+<h2>Reasonable Compensation Factors — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Factor</th>
+  <th>What It Measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Training and experience</td>
+  <td>Owner's qualifications for the role</td>
+</tr>
+<tr>
+  <td>Duties and responsibilities</td>
+  <td>Scope of actual job function</td>
+</tr>
+<tr>
+  <td>Time and effort devoted</td>
+  <td>Hours/involvement in operations</td>
+</tr>
+<tr>
+  <td>Comparable industry compensation</td>
+  <td>What an unrelated employee would cost</td>
+</tr>
+<tr>
+  <td>Prior-year compensation</td>
+  <td>Consistency over time</td>
+</tr>
+<tr>
+  <td>Salary-to-distribution ratio</td>
+  <td>Red flag if salary is token and distributions are large</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic — &quot;TDT-CPS&quot;:</strong> <strong>T</strong>raining, <strong>D</strong>uties, <strong>T</strong>ime, <strong>C</strong>omparable pay, <strong>P</strong>rior pay, <strong>S</strong>alary ratio.</p>
+</blockquote>
+<h2>Worked Example: Wages vs. Distributions Tax Savings</h2>
+<p><strong>Facts:</strong> $150,000 S corp net income before comp. Reasonable wage = $70,000. Distribution = $80,000.</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Formula</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>FICA on wages</td>
+  <td>$70,000 × 15.3%</td>
+  <td><strong>$10,710.00</strong></td>
+</tr>
+<tr>
+  <td>SE tax base (if all income were self-employment income)</td>
+  <td>$150,000 × 92.35%</td>
+  <td>$138,525.00</td>
+</tr>
+<tr>
+  <td>SE tax on full amount</td>
+  <td>$138,525.00 × 15.3%</td>
+  <td><strong>$21,194.33</strong></td>
+</tr>
+<tr>
+  <td><strong>Payroll tax savings</strong></td>
+  <td>$21,194.33 − $10,710.00</td>
+  <td><strong>$10,484.33</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Key point:</strong> The savings are real ONLY if the wage is defensible as reasonable compensation. The 92.35% adjustment applies to self-employment tax (sole prop/general partner), reflecting the employer-equivalent portion of SE tax.</p>
+</blockquote>
+<h2>AAA Distribution Ordering — The Stack</h2>
+<table>
+<thead>
+<tr>
+  <th>Layer</th>
+  <th>Order</th>
+  <th>Tax Treatment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Return of basis up to AAA balance</td>
+  <td>Generally tax-free</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Excess over AAA, up to accumulated E&amp;P (only if formerly a C corp)</td>
+  <td>Taxable dividend</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Excess over AAA and E&amp;P</td>
+  <td>Return of remaining basis, then capital gain</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic — &quot;ABC&quot;:</strong> <strong>A</strong>AA first (tax-free), <strong>B</strong>ack to E&amp;P if any (taxable dividend), <strong>C</strong>apital gain if it exceeds everything.</p>
+</blockquote>
+<h2>Entity-Choice Comparison Table (Carried Forward)</h2>
+<table>
+<thead>
+<tr>
+  <th>Entity</th>
+  <th>SE/FICA Tax Base</th>
+  <th>Reasonable Comp Requirement?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Sole Proprietorship</td>
+  <td>100% of net earnings (SE tax)</td>
+  <td>N/A — all earnings taxed as SE income</td>
+</tr>
+<tr>
+  <td>Partnership (general partner)</td>
+  <td>Distributive share (SE tax)</td>
+  <td>N/A — no wage/distribution split available</td>
+</tr>
+<tr>
+  <td><strong>S Corporation</strong></td>
+  <td><strong>Wages only (FICA)</strong></td>
+  <td><strong>Yes — reasonable compensation required before distributions</strong></td>
+</tr>
+<tr>
+  <td>C Corporation</td>
+  <td>N/A (no self-employment income)</td>
+  <td>N/A</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;S corp distributions are never subject to FICA regardless of amount&quot;</strong> → WRONG. Reasonable compensation must be paid first.</li>
+<li><strong>&quot;Excess distributions terminate the S election&quot;</strong> → WRONG. S election termination has separate eligibility rules unrelated to compensation levels.</li>
+<li><strong>&quot;Reasonable compensation is a fixed percentage of profit&quot;</strong> → WRONG. It's a facts-and-circumstances standard based on the services actually performed.</li>
+<li><strong>&quot;All AAA distributions are automatically taxable&quot;</strong> → WRONG. Distributions up to the AAA balance are generally tax-free returns of basis.</li>
+<li><strong>&quot;E&amp;P layer applies to every S corporation&quot;</strong> → WRONG. Only relevant if the corporation was previously a C corporation with accumulated E&amp;P.</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>FICA</td>
+  <td>Federal Insurance Contributions Act</td>
+</tr>
+<tr>
+  <td>SE Tax</td>
+  <td>Self-Employment Tax</td>
+</tr>
+<tr>
+  <td>AAA</td>
+  <td>Accumulated Adjustments Account</td>
+</tr>
+<tr>
+  <td>E&amp;P</td>
+  <td>Earnings and Profits</td>
+</tr>
+<tr>
+  <td>IRS</td>
+  <td>Internal Revenue Service</td>
+</tr>
+<tr>
+  <td>QBI</td>
+  <td>Qualified Business Income</td>
+</tr>
+<tr>
+  <td>UBIA</td>
+  <td>Unadjusted Basis Immediately After Acquisition</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 4.3 MCQ Focus Areas</h2>
+<ol>
+<li>Reasonable compensation factors and IRS recharacterization risk</li>
+<li>Calculating FICA/SE tax savings from a wages-vs-distributions structure</li>
+<li>AAA distribution ordering — tax-free return of basis vs. taxable dividend</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

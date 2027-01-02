@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOC 3 Reports and Other Attestation Engagements</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_18/show_notes.html">← Ep. 18</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_20/show_notes.html">Ep. 20 →</a></nav>
+<h1>Episode 19 Show Notes: SOC 3 Reports and Other Attestation Engagements</h1>
+<h2>Episode Summary</h2>
+<p>In this gap-fill episode, Professor Matilda Reyes closes the gap on commonly under-studied SOC topics: how a SOC 3 report differs from SOC 2 (in disclosure, not rigor), when general-use SOC 3 reports are appropriate, and how SOC for Cybersecurity and SOC for Supply Chain step outside the traditional SOC 1/2/3 family. We also map every SOC engagement type to its governing AT-C section — including the exam-critical fact that AT-C 320 applies ONLY to SOC 1.</p>
+<p><strong>Gleim Study Unit:</strong> 5.3 — SOC 3 Reports and Other Attestation Engagements
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>SOC 3 is built on the same underlying examination as SOC 2</strong> — the difference is disclosure (short-form, no sensitive system detail), not rigor</li>
+<li><strong>SOC 3 = general-use; SOC 1 and SOC 2 = restricted-use</strong> — this single rule resolves many exam questions</li>
+<li><strong>SOC for Cybersecurity examines an entity's ENTIRE cybersecurity risk management program</strong> — not one system, unlike SOC 2 — and is general-use</li>
+<li><strong>SOC for Supply Chain steps outside IT service organizations entirely</strong> — it examines production, manufacturing, and distribution system controls for supply chain partner assurance</li>
+<li><strong>AT-C 320 applies ONLY to SOC 1</strong> — SOC 2, SOC 3, SOC for Cybersecurity, and SOC for Supply Chain are all performed under the general attestation standards (AT-C 105 and AT-C 205), applying different suitable criteria</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>SOC 3 vs. SOC 2</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>SOC 2</th>
+  <th>SOC 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Underlying examination rigor</strong></td>
+  <td>Full Trust Services Criteria examination</td>
+  <td>Identical — same underlying work</td>
+</tr>
+<tr>
+  <td><strong>Content disclosed</strong></td>
+  <td>Detailed system description + tests performed + results</td>
+  <td>Short-form summary only</td>
+</tr>
+<tr>
+  <td><strong>Distribution</strong></td>
+  <td>Restricted-use (specified parties)</td>
+  <td>General-use (public)</td>
+</tr>
+<tr>
+  <td><strong>Typical use case</strong></td>
+  <td>Vendor due diligence, informed risk/security teams</td>
+  <td>Public marketing, trust pages, prospect questionnaires</td>
+</tr>
+</tbody>
+</table>
+<h3>The Extended SOC Family</h3>
+<table>
+<thead>
+<tr>
+  <th>Engagement</th>
+  <th>Scope</th>
+  <th>Distribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>SOC 1</strong></td>
+  <td>ICFR-relevant controls at a service organization</td>
+  <td>Restricted-use</td>
+</tr>
+<tr>
+  <td><strong>SOC 2</strong></td>
+  <td>Trust Services Criteria for a specific system/service</td>
+  <td>Restricted-use</td>
+</tr>
+<tr>
+  <td><strong>SOC 3</strong></td>
+  <td>Trust Services Criteria, summarized</td>
+  <td>General-use</td>
+</tr>
+<tr>
+  <td><strong>SOC for Cybersecurity</strong></td>
+  <td>Entity-wide cybersecurity risk management program</td>
+  <td>General-use</td>
+</tr>
+<tr>
+  <td><strong>SOC for Supply Chain</strong></td>
+  <td>Production, manufacturing, distribution system controls</td>
+  <td>General-use (to supply chain partners)</td>
+</tr>
+</tbody>
+</table>
+<h3>Governing AT-C Sections</h3>
+<table>
+<thead>
+<tr>
+  <th>Engagement</th>
+  <th>Governing Standard</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>SOC 1</td>
+  <td>AT-C 320 (specific to SOC 1)</td>
+</tr>
+<tr>
+  <td>SOC 2 / SOC 3</td>
+  <td>AT-C 105 + AT-C 205, applying the Trust Services Criteria</td>
+</tr>
+<tr>
+  <td>SOC for Cybersecurity</td>
+  <td>AT-C 105 + AT-C 205, applying the AICPA cybersecurity risk management framework</td>
+</tr>
+<tr>
+  <td>SOC for Supply Chain</td>
+  <td>AT-C 105 + AT-C 205, applying supply-chain-specific criteria</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>Never describe SOC 3 as &quot;less rigorous&quot; than SOC 2</strong> — the underlying testing is identical; only the published detail differs</li>
+<li><strong>&quot;General use,&quot; &quot;marketing,&quot; &quot;public website,&quot; &quot;prospective customer&quot;</strong> → SOC 3</li>
+<li><strong>&quot;Entity-wide,&quot; &quot;cybersecurity risk management program&quot; (not one system)</strong> → SOC for Cybersecurity</li>
+<li><strong>&quot;Supply chain,&quot; &quot;manufacturing,&quot; &quot;production and distribution&quot;</strong> → SOC for Supply Chain</li>
+<li><strong>AT-C 320 is SOC 1 ONLY</strong> — a wrong answer choice citing AT-C 320 for SOC 2/3 is a classic trap</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 5.3)</h2>
+<ol>
+<li>SOC 3 vs. SOC 2 — content and distribution differences, not rigor differences</li>
+<li>SOC for Cybersecurity's entity-wide scope vs. SOC 2's system-specific scope</li>
+<li>Recognizing SOC for Supply Chain scenarios outside the traditional IT-service-organization world</li>
+<li>Mapping each SOC report type to its correct governing AT-C section</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-3">AICPA — SOC 3 Report Overview</a></li>
+<li><a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-for-cybersecurity">AICPA — SOC for Cybersecurity</a></li>
+<li><a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-for-supply-chain">AICPA — SOC for Supply Chain</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/at-c-105-concepts-common-to-all-attestation-engagements">AT-C Section 105: Concepts Common to All Attestation Engagements</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/at-c-205-examination-engagements">AT-C Section 205: Examination Engagements</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/isc-cpa-exam-blueprint">AICPA CPA Exam Blueprints — ISC</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 20:</strong> SOC Engagement Planning and Reporting — Scoping the system description, subservice organizations (carve-out vs. inclusive method), management's written assertion, and SOC opinion types (Gleim SU 5.4)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_19/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_19/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_19/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 5.3</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "episode_number": 1,
+  "title": "X-Ray Generation and Properties",
+  "series": "X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide",
+  "channel": "oke2",
+  "format": "solo",
+  "voice": {
+    "name": "Professor T",
+    "voice_id": "JBFqnCBsd6RMkjVDRZzb"
+  },
+  "duration_estimate": "30 min",
+  "chapters": ["Ch. 3 (Cullity & Stock)"],
+  "homework_covered": ["HW5 Q1"],
+  "key_equations": [
+    "lambda_min = hc/eV = 1.24/V(kV) nm",
+    "Moseley's Law: sqrt(nu) proportional to (Z - sigma)",
+    "K-alpha weighted average: lambda_Ka = (2*lambda_Ka1 + lambda_Ka2)/3"
+  ],
+  "tags": ["xrd", "x-ray-generation", "bremsstrahlung", "characteristic-radiation", "moseley", "mems1053", "professor-t"],
+  "created": "2026-03-26"
+}

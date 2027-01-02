@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory: Cost Flow Assumptions and Valuation — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-far/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/oke/cpa-far/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA FAR — Financial Accounting and Reporting&quot;
+episode: 6
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;CPA FAR Episode 5: Cash, Receivables, and the CECL Model&quot;]
+channel: oke
+exam: CPA
+section: FAR
+gleim_unit: &quot;2.2&quot;
+coverage_type: overview
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 6 Curriculum: Inventory — Cost Flow Assumptions and Valuation</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA FAR Episode 6: Inventory — Cost Flow Assumptions and Valuation&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> CPA FAR Exam Prep — Assets &amp; Investments (Series 2 of 6, Episode 6 of 8)
+<strong>Target Audience:</strong> CPA candidate actively studying with Gleim CPA Review
+<strong>Gleim Study Unit:</strong> 2.2 — Inventory
+<strong>Exam Section:</strong> Financial Accounting and Reporting (FAR)</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Completion of Episode 5 (Cash, Receivables, and the CECL Model)</li>
+<li>Understanding of the balance sheet and current asset classification</li>
+<li>Basic familiarity with the income statement (cost of goods sold, gross profit)</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Identify the three cost flow assumptions permitted under U.S. Generally Accepted Accounting Principles (GAAP): first-in first-out (FIFO), last-in first-out (LIFO), and weighted-average</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO2:</strong> Explain why the lower of cost or market rule applies to LIFO and the retail inventory method, while the lower of cost or net realizable value rule applies to all other cost flow methods</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li><strong>LO3:</strong> Apply FIFO, LIFO, and weighted-average cost flow assumptions to compute cost of goods sold and ending inventory from the same set of transactions</li>
+<li><strong>LO4:</strong> Apply the lower of cost or net realizable value (LCNRV) rule to a non-LIFO inventory valuation scenario</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li><strong>LO5:</strong> Compare the effects of FIFO vs. LIFO on cost of goods sold, ending inventory, and net income during periods of rising and falling prices</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li><strong>LO6:</strong> Explain the dollar-value LIFO method and evaluate why a company might select it over unit LIFO — a common CPA exam MCQ pattern</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;Same Warehouse, Three Different Answers&quot;</p>
+<ul>
+<li>Quick callback to Episode 5's aging method and factoring content</li>
+<li>The core tension: the exact same purchases and sales can produce three different costs of goods sold and three different ending inventory balances, depending only on which cost flow assumption is chosen</li>
+<li>Set up the promise: by the end of this episode, listeners will compute all three methods from one shared data set</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>The Three Cost Flow Assumptions</strong></p>
+<ul>
+<li>FIFO (first-in, first-out): the oldest costs are assigned to cost of goods sold first; ending inventory reflects the most recent costs</li>
+<li>LIFO (last-in, first-out): the most recent costs are assigned to cost of goods sold first; ending inventory reflects the oldest costs (only permitted under U.S. GAAP, not International Financial Reporting Standards (IFRS))</li>
+<li>Weighted-average: a single average cost per unit is computed across all goods available for sale, and applied to both cost of goods sold and ending inventory</li>
+<li>Key point: these are cost flow <em>assumptions</em> — they do not have to match the physical flow of goods</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>Full Numeric Walkthrough — All Three Methods, One Data Set</strong></p>
+<ul>
+<li>Set up: beginning inventory of 100 units at $10.00, Purchase 1 of 200 units at $12.00, Purchase 2 of 150 units at $14.00 — total 450 units available for sale at total cost of $5,500; 300 units sold, 150 units remain</li>
+<li>FIFO: use the 100 beginning units ($1,000) + 200 units from Purchase 1 ($2,400) = COGS of $3,400; ending inventory = 150 units from Purchase 2 = $2,100</li>
+<li>LIFO: use 150 units from Purchase 2 ($2,100) + 150 units from Purchase 1 ($1,800) = COGS of $3,900; ending inventory = 100 beginning units + 50 units from Purchase 1 = $1,600</li>
+<li>Weighted-average: total cost $5,500 ÷ 450 units = $12.2222/unit; COGS = 300 × $12.2222 = $3,666.67; ending inventory = 150 × $12.2222 = $1,833.33</li>
+<li>Analysis: in a period of rising prices, FIFO produces the lowest COGS and highest ending inventory and net income; LIFO produces the highest COGS and lowest ending inventory and net income (and the tax advantage that makes LIFO attractive domestically); weighted-average falls in between</li>
+<li>LIFO conformity rule: if a company uses LIFO for tax purposes, it must also use LIFO for financial reporting</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>Lower of Cost or Net Realizable Value vs. Lower of Cost or Market, and Dollar-Value LIFO</strong></p>
+<ul>
+<li>LCNRV (applies to FIFO, weighted-average, and any non-LIFO method): compare inventory's cost to its net realizable value (estimated selling price less reasonable costs to complete and sell); write down to NRV if lower, recognized as a loss</li>
+<li>Lower of cost or market (applies to LIFO and retail inventory method only): compares cost to replacement cost (market), bounded by a ceiling (NRV) and floor (NRV less normal profit margin)</li>
+<li>Dollar-value LIFO: measures inventory layers in terms of base-year dollars adjusted by a price index, rather than tracking physical units — this allows a company to treat a pool of similar inventory items as a single unit of measure, reducing LIFO liquidation risk when inventory mix shifts</li>
+<li>MCQ walkthrough with full FIFO vs. LIFO COGS calculation and wrong-answer elimination</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together</strong></p>
+<ul>
+<li>FIFO, LIFO, and weighted-average all start from the same goods-available-for-sale pool but allocate costs differently between COGS and ending inventory</li>
+<li>In rising prices: FIFO = higher income, LIFO = lower income (and lower taxes) — memorize this relationship</li>
+<li>LCNRV applies broadly; lower of cost or market is reserved for LIFO and retail inventory method</li>
+<li>Dollar-value LIFO protects against LIFO liquidation by measuring pools in base-year dollars</li>
+<li>Preview: Episode 7 covers property, plant, and equipment (PP&amp;E) — depreciation methods, disposals, and impairment (Gleim SU 2.3)</li>
+<li>Gleim MCQ call-to-action: Study Unit 2.2 MCQs focusing on FIFO/LIFO/weighted-average computations, LCNRV vs. lower of cost or market, and dollar-value LIFO concepts</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>FIFO (First-In, First-Out)</strong> — A cost flow assumption where the oldest inventory costs are the first assigned to cost of goods sold</li>
+<li><strong>LIFO (Last-In, First-Out)</strong> — A cost flow assumption where the most recently incurred inventory costs are the first assigned to cost of goods sold; permitted under U.S. GAAP but not IFRS</li>
+<li><strong>Weighted-Average Cost</strong> — A cost flow assumption that computes a single average cost per unit across all goods available for sale</li>
+<li><strong>Goods Available for Sale</strong> — Beginning inventory plus all purchases during the period, before subtracting units sold</li>
+<li><strong>Lower of Cost or Net Realizable Value (LCNRV)</strong> — The inventory valuation rule requiring FIFO, weighted-average, and other non-LIFO inventory to be reported at the lower of its cost or net realizable value</li>
+<li><strong>Net Realizable Value (NRV)</strong> — Estimated selling price in the ordinary course of business, less reasonably predictable costs of completion and disposal</li>
+<li><strong>Lower of Cost or Market (LCM)</strong> — The inventory valuation rule for LIFO and retail inventory method, comparing cost to replacement cost (market), bounded by a NRV ceiling and NRV-less-normal-profit floor</li>
+<li><strong>LIFO Conformity Rule</strong> — An Internal Revenue Service (IRS) requirement that a company using LIFO for tax purposes must also use LIFO for external financial reporting</li>
+<li><strong>Dollar-Value LIFO</strong> — A LIFO application that measures inventory pools in base-year dollars adjusted by a price index, rather than tracking individual physical units, to reduce LIFO liquidation risk</li>
+<li><strong>LIFO Liquidation</strong> — Occurs when inventory quantities decline, causing older, lower-cost layers to be included in cost of goods sold, which can distort net income upward</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands current asset classification and the income statement structure</li>
+<li>Completed Episode 5's coverage of cash and receivables</li>
+<li>Can perform basic weighted-average and unit-cost arithmetic</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can compute cost of goods sold and ending inventory under FIFO, LIFO, and weighted-average from the same data set</li>
+<li>Can explain the income and tax effects of each method during rising and falling price periods</li>
+<li>Can apply LCNRV to a non-LIFO inventory scenario</li>
+<li>Can distinguish when lower of cost or market applies (LIFO / retail method) vs. LCNRV (everything else)</li>
+<li>Can explain the purpose and mechanics of dollar-value LIFO</li>
+</ul>
+<h3>Short-Term (After Gleim SU 2.2 MCQs)</h3>
+<ul>
+<li>Can answer MCQs computing COGS and ending inventory under all three cost flow methods with 75%+ accuracy</li>
+<li>Can correctly apply LCNRV vs. lower of cost or market based on the method in use</li>
+<li>Can explain dollar-value LIFO's advantage over unit LIFO in preventing LIFO liquidation distortions</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>ASC 330: Inventory</strong></p>
+<ul>
+<li>https://asc.fasb.org/330/</li>
+<li>The core Accounting Standards Codification topic governing inventory costing and valuation</li>
+</ul>
+</li>
+<li><p><strong>ASC 330-10-35: Subsequent Measurement (LCNRV and LCM)</strong></p>
+<ul>
+<li>https://asc.fasb.org/330/</li>
+<li>Details the lower of cost or net realizable value and lower of cost or market rules</li>
+</ul>
+</li>
+<li><p><strong>IRS Publication 538 — Accounting Periods and Methods (LIFO Conformity)</strong></p>
+<ul>
+<li>https://www.irs.gov/publications/p538</li>
+<li>Background on the LIFO conformity requirement referenced in this episode</li>
+</ul>
+</li>
+<li><p><strong>AICPA CPA Exam Blueprints — FAR Section</strong></p>
+<ul>
+<li>https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html</li>
+<li>Official content specification outlining what's tested on the FAR section</li>
+</ul>
+</li>
+<li><p><strong>FASB Codification — Dollar-Value LIFO Pools</strong></p>
+<ul>
+<li>https://asc.fasb.org/330/</li>
+<li>Reference for dollar-value LIFO pooling and price-index computations</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>Can you name the three GAAP-permitted cost flow assumptions?</li>
+<li>Why does LIFO use lower of cost or market instead of LCNRV?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given beginning inventory and two purchase layers, can you compute COGS and ending inventory under FIFO, LIFO, and weighted-average?</li>
+<li>In a period of rising prices, which method produces the highest net income? The lowest tax liability?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you identify why a company might adopt dollar-value LIFO instead of unit LIFO?</li>
+<li>Can you eliminate wrong answers that misapply the wrong valuation rule (LCNRV vs. LCM) to a given cost flow method?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 2.2</h2>
+<ol>
+<li><strong>FIFO/LIFO/weighted-average computation</strong> — Computing COGS and ending inventory from the same transaction data</li>
+<li><strong>LCNRV vs. lower of cost or market</strong> — Knowing which rule applies to which cost flow method</li>
+<li><strong>Dollar-value LIFO concepts</strong> — Purpose, mechanics, and advantages over unit LIFO</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-far/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

@@ -1,0 +1,146 @@
+[
+  {
+    "term": "partition coefficient",
+    "symbol": "K",
+    "also_known_as": "segregation coefficient",
+    "formula": "K = C_S / C_L",
+    "technical_def": "Dimensionless ratio of the solute concentration in the solid phase to the solute concentration in the liquid phase at the solid–liquid interface, evaluated under the assumption of local thermodynamic equilibrium at the interface. For a binary phase diagram with straight liquidus and solidus lines passing through T_m at C=0, K = m_L / m_S where m_L and m_S are the slopes of the liquidus and solidus respectively.",
+    "layman_def": "A number that tells you exactly how much purer (or impurer) the solid is compared to the liquid it forms from. If K is 0.17, the solid has only 17% as much impurity as the liquid — the rest stays in the melt.",
+    "examples": [
+      "K for copper in aluminum is approximately 0.17 — the first solid in Al-4%Cu has only 0.68% Cu while the melt had 4%.",
+      "K for boron in silicon is approximately 0.8, enabling zone refining to achieve 99.9999999% pure silicon for semiconductors.",
+      "K for carbon in delta-iron is approximately 0.19, causing severe centerline carbon segregation in continuously cast steel billets.",
+      "K for rhenium in nickel superalloys is approximately 0.6, driving compositional gradients across dendrite arms in turbine blade castings that engineers must control through alloy design."
+    ],
+    "units": "dimensionless",
+    "chapter": "4"
+  },
+  {
+    "term": "local equilibrium",
+    "symbol": null,
+    "also_known_as": null,
+    "formula": null,
+    "technical_def": "The assumption that thermodynamic equilibrium is maintained at the solid–liquid interface during solidification, even though the bulk material may be far from equilibrium. Under this assumption, the compositions of the solid and liquid phases immediately adjacent to the interface follow the equilibrium phase diagram (i.e., lie on the solidus and liquidus respectively at the current interface temperature). This assumption is the physical justification for using K derived from the equilibrium phase diagram to describe non-equilibrium solidification kinetics.",
+    "layman_def": "Even when a casting is freezing too fast for the bulk to keep up with equilibrium, the actual boundary between solid and liquid is still in equilibrium — the two phases right at that boundary always obey the phase diagram rules.",
+    "examples": [
+      "In Al-Cu solidification at typical casting rates, the solid–liquid interface temperature and compositions lie on the equilibrium phase diagram even though the bulk solid shows coring.",
+      "Zone refining calculations use K derived from equilibrium phase diagrams because local equilibrium holds at the narrow molten zone boundary even at slow zone velocities.",
+      "In steel continuous casting, local equilibrium at the solidification front allows engineers to use equilibrium K values (C in delta-Fe ≈ 0.19) to predict centerline segregation.",
+      "Local equilibrium breaks down at very rapid solidification rates (e.g., laser surface melting at >10^6 °C/s), where the interface moves so fast that diffusion cannot maintain compositional equilibrium — leading to solute trapping and K approaching 1."
+    ],
+    "units": null,
+    "chapter": "4"
+  },
+  {
+    "term": "microsegregation",
+    "symbol": null,
+    "also_known_as": "coring",
+    "formula": null,
+    "technical_def": "Compositional non-uniformity within a solidified microstructure at the length scale of the dendrite arm spacing, typically ranging from tens to hundreds of micrometers. Arises because K ≠ 1 causes the first solid to have a different composition than the last solid, creating a continuous composition gradient from the dendrite core (first to solidify, composition ≈ K·C_0 for K<1) to the interdendritic region (last to solidify, approaching eutectic composition). Also called coring when referring to the radially graded composition within individual dendrite arms.",
+    "layman_def": "Like an onion — each layer of a growing crystal has a slightly different composition than the layer inside it. The center crystallized first and has less impurity; the outer shells crystallized later and are richer in impurity. You can see this as banding when you look at a polished alloy slice under a microscope.",
+    "examples": [
+      "Al-4%Cu: dendrite cores contain ~0.68% Cu while interdendritic regions approach 33% Cu (eutectic composition), a ~50-fold variation visible under optical microscopy.",
+      "Cu-Sn bronze (K_Sn ≈ 0.19): heavy coring creates tin-poor ductile cores and tin-rich brittle interdendritic regions; corrected by homogenization at 700–800°C for many hours.",
+      "Nickel superalloy castings: rhenium and tungsten segregate across 100–500 μm dendrite arm spacings, creating local compositional gradients that affect gamma-prime strengthening phase distribution.",
+      "Steel welds: carbon and sulfur (both with K < 0.2) segregate to interdendritic regions in the weld fusion zone, creating locally brittle carbide-rich zones along grain boundaries associated with hydrogen-induced cracking."
+    ],
+    "units": "length scale: μm to ~500 μm",
+    "chapter": "4"
+  },
+  {
+    "term": "macrosegregation",
+    "symbol": null,
+    "also_known_as": null,
+    "formula": null,
+    "technical_def": "Compositional non-uniformity at the scale of the casting (centimeters to meters), caused by large-scale fluid flow during solidification rather than the local partitioning effect described by K alone. Driving forces include thermosolutal convection (buoyancy from compositional and thermal gradients), shrinkage-driven flow of solute-enriched interdendritic liquid toward solidifying regions, and mechanical deformation of the mushy zone. Unlike microsegregation, macrosegregation cannot be eliminated by solid-state homogenization annealing due to the excessive diffusion distances required.",
+    "layman_def": "When you cut a large casting in half and test the chemistry across its cross-section, you find it's not uniform — one side or the center is richer or poorer in certain elements than the edges. This happened because liquid metal physically flowed around during freezing, carrying dissolved elements with it to certain regions.",
+    "examples": [
+      "Steel continuous casting: carbon and sulfur concentrate at the billet centerline due to shrinkage-driven flow of solute-enriched liquid toward the last-to-solidify center; centerline carbon can be 1.5–2× the nominal steel composition.",
+      "Aluminum direct chill casting: inverse segregation enriches the billet surface in solute because shrinkage draws solute-rich liquid from the interior outward toward the solidified outer shell.",
+      "Nickel superalloy freckles: solute-rich low-density channels form by convective instability in the mushy zone during directional solidification, creating vertical solute-rich streaks through the casting that are a reject criterion for turbine blades.",
+      "Historical bronze cannons: tin macrosegregated toward the casting center via shrinkage flow, creating composition gradients that historical founders unknowingly managed through empirical process control."
+    ],
+    "units": "length scale: cm to m",
+    "chapter": "4"
+  },
+  {
+    "term": "coring",
+    "symbol": null,
+    "also_known_as": "microsegregation",
+    "formula": null,
+    "technical_def": "The specific form of microsegregation in which the composition within individual dendrite arms varies radially from the dendrite core (first to solidify, richest in the lower-K element for the phase stabilized by that element) to the outer surface of the dendrite arm (last to solidify, enriched in the partitioned solute for K<1). The name is derived from the analogy to an apple core — the interior is compositionally distinct from the outer region. For K<1, the core is solute-depleted and the outer interdendritic regions are solute-enriched.",
+    "layman_def": "The center of a crystal grain has a different composition than the outside — like an apple core compared to the apple flesh. For most engineering alloys, the center has less impurity and the outside has more.",
+    "examples": [
+      "Al-4%Cu: dendrite cores at ~0.68% Cu (K × C_0 = 0.17 × 4%) surrounded by progressively copper-richer solid, visible as concentric etching bands in polished cross-sections.",
+      "Bronze (Cu-10%Sn): tin-poor cores at K·C_0 ≈ 0.19 × 10% = 1.9% Sn surrounded by interdendritic regions at or above eutectic Sn content, giving non-uniform ductility.",
+      "Austenitic stainless steel welds: chromium (K slightly above 1 in some systems) can core inversely — dendrite cores enriched in Cr with interdendritic regions depleted, affecting local corrosion resistance.",
+      "Iron meteorites: kamacite (low-Ni BCC) and taenite (high-Ni FCC) banding known as Widmanstätten structure is partially a macroscale expression of coring from primordial solidification of the parent asteroid."
+    ],
+    "units": null,
+    "chapter": "4"
+  },
+  {
+    "term": "liquidus",
+    "symbol": null,
+    "also_known_as": "liquidus line",
+    "formula": "T = T_m + m_L × C (for straight-line approximation)",
+    "technical_def": "The locus of temperatures in a binary phase diagram above which only liquid is thermodynamically stable. Below the liquidus, the alloy enters a two-phase (solid + liquid) region. The liquidus temperature depends on alloy composition. For most binary eutectic systems with solute B dissolved in solvent A, adding B depresses the liquidus (m_L is negative). The slope m_L of the liquidus (dT/dC)_liquidus is used in computing the partition coefficient K = m_L/m_S.",
+    "layman_def": "The line on a phase diagram above which everything is liquid. If your alloy's temperature is above this line, it's completely melted. Cross below it and solid starts to form.",
+    "examples": [
+      "In Al-Cu, the liquidus at 4 wt% Cu is approximately 648°C — below the melting point of pure Al (660°C), showing that copper depresses the liquidus.",
+      "In the Si-B system, the liquidus slope m_L determines K = m_L/m_S ≈ 0.8 for boron, enabling calculation of silicon purity after zone refining passes.",
+      "In steel (Fe-C), the liquidus in the hypo-peritectic region has slope m_L ≈ −70°C/wt%, which combined with the solidus slope gives K(C in delta-Fe) ≈ 0.19.",
+      "In Pb-Sn solder, the liquidus separates the all-liquid region from the two-phase solid-plus-liquid mushy zone; the liquidus temperature at 63Sn/37Pb reaches the eutectic minimum at 183°C."
+    ],
+    "units": "°C or K (temperature axis of phase diagram)",
+    "chapter": "4"
+  },
+  {
+    "term": "solidus",
+    "symbol": null,
+    "also_known_as": "solidus line",
+    "formula": "T = T_m + m_S × C (for straight-line approximation)",
+    "technical_def": "The locus of temperatures in a binary phase diagram below which only solid (alpha phase) is thermodynamically stable for a given composition. Above the solidus but below the liquidus, the alloy is in the two-phase solid + liquid region. The solidus composition at temperature T gives the equilibrium concentration C_S (= C_alpha) used to compute K = C_S/C_L. For straight-line phase diagrams, the solidus slope m_S is more negative than the liquidus slope m_L, resulting in K = m_L/m_S < 1.",
+    "layman_def": "The line on a phase diagram below which everything is solid. Above it (but below the liquidus), you have a mixture of liquid and solid. The solidus tells you the composition of the solid part of that mixture.",
+    "examples": [
+      "In Al-Cu at 4 wt% Cu, the solidus is at approximately 548°C (just above the eutectic at 548.2°C); the two-phase region spans from ~648°C to ~548°C.",
+      "In Fe-C, the solidus of the delta-ferrite phase is used with the liquidus to compute K(C in delta-Fe) ≈ 0.19, quantifying carbon partitioning in continuous casting.",
+      "In Ni superalloys, the solidus temperature (typically 1280–1340°C) sets the upper temperature for solution heat treatment that partially homogenizes microsegregation.",
+      "In zone refining, the solidus composition at each pass of the molten zone determines how much impurity is rejected back into the zone; K derived from the solidus and liquidus slopes governs the achievable purity."
+    ],
+    "units": "°C or K (temperature axis of phase diagram)",
+    "chapter": "4"
+  },
+  {
+    "term": "zone refining",
+    "symbol": null,
+    "also_known_as": "zone melting",
+    "formula": "C_S = K × C_L (at each pass)",
+    "technical_def": "A purification technique developed by W.G. Pfann (Bell Labs, 1952) that exploits the partition coefficient K < 1 to progressively sweep impurities toward one end of a solid rod. A narrow molten zone is passed slowly from one end of the rod to the other. Because K < 1, each solidification event at the trailing edge of the zone produces solid that is purer than the liquid (C_S = K·C_L < C_L). Impurities accumulate in the zone and travel with it to the end of the rod. After many passes, the impurity-rich end is cut off. Achieves extraordinary purity: silicon can reach 99.9999999% (nine-nines) purity.",
+    "layman_def": "A way to purify a solid by slowly moving a tiny melted spot from one end to the other, over and over. Each time the melt refreezes, it leaves impurities behind in the melt — so they travel along with the moving melt spot and pile up at the end. Cut off the dirty end and you're left with ultra-pure material.",
+    "examples": [
+      "Silicon for semiconductors: K(metallic impurities in Si) << 1 — zone refining achieves 9-nines (99.9999999%) purity, enabling modern integrated circuits.",
+      "Germanium: K(Cu in Ge) ≈ 1.5×10^−5 — extraordinarily effective zone refining reduces Cu impurities to parts per trillion, critical for early transistor development.",
+      "Organic compounds: zone refining of naphthalene and anthracene is used in organic semiconductor research to achieve ultra-pure starting materials for OLED devices.",
+      "Gallium: K values for common impurities in Ga are very small, making zone refining the preferred purification method for gallium used in III-V semiconductor epitaxy (GaAs, GaN)."
+    ],
+    "units": null,
+    "chapter": "4"
+  },
+  {
+    "term": "homogenization anneal",
+    "symbol": null,
+    "also_known_as": "homogenization heat treatment; solutionizing (for some alloys)",
+    "formula": "Diffusion distance ~ sqrt(2Dt) where D = diffusivity, t = time",
+    "technical_def": "A high-temperature, long-duration heat treatment applied to a cast alloy below the solidus temperature (to avoid remelting) to eliminate or reduce microsegregation by solid-state diffusion. The temperature is chosen to maximize the diffusivity of the segregating solute while remaining below the eutectic temperature to prevent incipient melting of solute-enriched interdendritic regions. The required time scales with the square of the dendrite arm spacing divided by the diffusivity. Homogenization cannot remove macrosegregation because diffusion distances are orders of magnitude too small over practical timescales.",
+    "layman_def": "You put the casting in a furnace at high temperature for many hours. The composition gradients drive atoms to diffuse from rich regions to poor regions, evening out the chemistry. It's like letting ink diffuse through water — given enough time (and high enough temperature to speed up diffusion), the composition becomes uniform.",
+    "examples": [
+      "Al-4%Cu (2024 alloy): homogenized at ~515°C (just below the eutectic at 548°C) for 8–24 hours to dissolve the interdendritic CuAl2 eutectic phase and homogenize copper distribution.",
+      "Cu-10%Sn bronze: homogenized at 700–800°C for extended times (sometimes days) due to low Sn diffusivity in Cu; historically this was a difficult and expensive step in quality bronze production.",
+      "Nickel superalloy billets: solution heat treatment at 1200–1250°C (close to but below the solidus) for several hours to reduce Re, W, and Ta microsegregation before forging.",
+      "Steel slabs before hot rolling: soaked at 1200–1250°C for 1–4 hours to reduce Mn and S microsegregation; insufficient for removing centerline macrosegregation but effective for dendrite-scale coring."
+    ],
+    "units": "temperature: °C or K; time: hours",
+    "chapter": "4"
+  }
+]

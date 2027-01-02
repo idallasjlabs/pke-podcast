@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XRD Exam Review — The Complete Session — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_07/show_notes.html">← Ep. 7</a></nav>
+<h1>Full Equation Reference — X-Ray Diffraction Unlocked (Episodes 1-8)</h1>
+<hr />
+<h2>1. Bremsstrahlung Minimum Wavelength</h2>
+<p><strong>Plain text:</strong> lambda_min [nm] = 1.24 / V [kV]</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>λ_min: shortest X-ray wavelength producible at voltage V (nm)</li>
+<li>V: accelerating voltage across the X-ray tube (kV)</li>
+<li>1.24: the constant hc/e expressed in keV·nm</li>
+</ul>
+<p><strong>Physical meaning:</strong> The maximum-energy X-ray photon is produced when an electron converts all its kinetic energy into a single photon. This sets the short-wavelength cutoff of the Bremsstrahlung spectrum.</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 3</p>
+<p><strong>Episode:</strong> Episode 1 — X-Ray Generation and Properties</p>
+<hr />
+<h2>2. Bragg's Law</h2>
+<p><strong>Plain text:</strong> 2 d_hkl sin(theta) = n lambda</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>d_hkl: interplanar spacing for planes (hkl) (Å or nm)</li>
+<li>θ (theta): Bragg angle — angle between incident beam and crystal planes (degrees or radians)</li>
+<li>n: order of diffraction (positive integer, usually 1)</li>
+<li>λ (lambda): X-ray wavelength (same units as d)</li>
+</ul>
+<p><strong>Physical meaning:</strong> Constructive interference occurs when the path difference between X-rays scattered from adjacent lattice planes equals an integer number of wavelengths. This is the fundamental condition for diffraction.</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 3</p>
+<p><strong>Episode:</strong> Episode 2 — Bragg's Law and the Reciprocal Lattice</p>
+<hr />
+<h2>3. d-Spacing for Cubic Crystals</h2>
+<p><strong>Plain text:</strong> d_hkl = a / sqrt(h^2 + k^2 + l^2)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>d_hkl: interplanar spacing (Å or nm)</li>
+<li>a: cubic lattice parameter (Å or nm)</li>
+<li>h, k, l: Miller indices (dimensionless integers)</li>
+<li>N = h² + k² + l²</li>
+</ul>
+<p><strong>Physical meaning:</strong> In a cubic crystal, a single lattice parameter a determines all interplanar spacings. Combined with Bragg's Law, this predicts every peak position in a cubic powder pattern.</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 3</p>
+<p><strong>Episode:</strong> Episode 2 — Bragg's Law and the Reciprocal Lattice</p>
+<hr />
+<h2>4. d-Spacing for Tetragonal Crystals</h2>
+<p><strong>Plain text:</strong> 1/d^2 = (h^2 + k^2)/a^2 + l^2/c^2</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>d: interplanar spacing (Å or nm)</li>
+<li>a: lattice parameter in the basal plane (Å or nm)</li>
+<li>c: lattice parameter along the unique axis (Å or nm)</li>
+<li>h, k, l: Miller indices</li>
+</ul>
+<p><strong>Physical meaning:</strong> Tetragonal crystals have a = b but c ≠ a. The h and k indices share one parameter while l uses a different one, reflecting the reduced symmetry compared to cubic.</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 10; DeGraef &amp; McHenry, Chapter 12</p>
+<p><strong>Episode:</strong> Episode 7 — Complex Structures (BaTiO3 tetragonal phase)</p>
+<hr />
+<h2>5. d-Spacing for Orthorhombic Crystals</h2>
+<p><strong>Plain text:</strong> 1/d^2 = h^2/a^2 + k^2/b^2 + l^2/c^2</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>d: interplanar spacing (Å or nm)</li>
+<li>a, b, c: three independent lattice parameters (Å or nm)</li>
+<li>h, k, l: Miller indices</li>
+</ul>
+<p><strong>Physical meaning:</strong> The most general orthogonal case. Each Miller index is scaled by its own lattice parameter. Cubic (a = b = c) and tetragonal (a = b ≠ c) are special cases.</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 10</p>
+<p><strong>Episode:</strong> Episode 8 — XRD Exam Review</p>
+<hr />
+<h2>6. Atomic Scattering Factor</h2>
+<p><strong>Plain text:</strong> f = f(sin(theta)/lambda); f → Z at sin(theta)/lambda = 0</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>f: atomic scattering factor (dimensionless)</li>
+<li>θ (theta): Bragg angle</li>
+<li>λ (lambda): X-ray wavelength</li>
+<li>Z: atomic number (number of electrons for neutral atom)</li>
+</ul>
+<p><strong>Physical meaning:</strong> Measures how strongly an atom scatters X-rays at a given angle relative to a single free electron. At zero angle, all electrons scatter in phase and f = Z. At higher angles, destructive interference among electron positions reduces f.</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 4; International Tables Vol. C</p>
+<p><strong>Episode:</strong> Episode 4 — The Structure Factor</p>
+<hr />
+<h2>7. Structure Factor</h2>
+<p><strong>Plain text:</strong> F_hkl = sum over m of [f_m * exp(2<em>pi</em>i<em>(h</em>u_m + k<em>v_m + l</em>w_m))]</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>F_hkl: structure factor for reflection (hkl) (complex number)</li>
+<li>f_m: atomic scattering factor for atom m (dimensionless)</li>
+<li>u_m, v_m, w_m: fractional coordinates of atom m in the unit cell (0 to 1)</li>
+<li>h, k, l: Miller indices</li>
+<li>i: imaginary unit</li>
+</ul>
+<p><strong>Physical meaning:</strong> The structure factor sums the scattered wave contributions from every atom in the unit cell, accounting for both amplitude (f_m) and phase (determined by atom position). When contributions destructively interfere, F = 0 and the reflection is systematically absent.</p>
+<p><strong>Key identity:</strong> exp(nπi) = (−1)^n for integer n</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 4</p>
+<p><strong>Episode:</strong> Episode 4 — The Structure Factor</p>
+<hr />
+<h2>8. Intensity from Structure Factor</h2>
+<p><strong>Plain text:</strong> |F|^2 = a^2 + b^2 where F = a + ib</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>|F|²: squared modulus of the structure factor (dimensionless)</li>
+<li>a: real part of F (= Re(F))</li>
+<li>b: imaginary part of F (= Im(F))</li>
+</ul>
+<p><strong>Physical meaning:</strong> Observed diffraction intensity is proportional to |F|², not F itself. The phase information is lost in the measurement — this is the crystallographic &quot;phase problem.&quot;</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 4</p>
+<p><strong>Episode:</strong> Episode 4 — The Structure Factor</p>
+<hr />
+<h2>9. Complete Relative Intensity Formula</h2>
+<p><strong>Plain text:</strong> I_hkl proportional to |F_hkl|^2 * p_hkl * LP(theta) * exp(-2M)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>I_hkl: relative integrated intensity of reflection (hkl)</li>
+<li>|F_hkl|²: structure factor squared</li>
+<li>p_hkl: multiplicity factor (number of symmetry-equivalent planes)</li>
+<li>LP(θ): Lorentz-polarization factor</li>
+<li>exp(−2M): Debye-Waller temperature factor; M = 8π² ⟨u²⟩ sin²θ/λ²</li>
+</ul>
+<p><strong>Physical meaning:</strong> Four factors determine observed peak intensity: (1) what atoms are where (F), (2) how many equivalent planes contribute (p), (3) geometric and polarization corrections (LP), and (4) thermal vibration effects (Debye-Waller).</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 4-5</p>
+<p><strong>Episode:</strong> Episode 5 — Diffraction Intensities</p>
+<hr />
+<h2>10. Lorentz-Polarization Factor</h2>
+<p><strong>Plain text:</strong> LP = (1 + cos^2(2*theta)) / (sin^2(theta) * cos(theta))</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>LP: combined Lorentz-polarization factor (dimensionless)</li>
+<li>θ (theta): Bragg angle</li>
+</ul>
+<p><strong>Physical meaning:</strong> Numerator (1 + cos²2θ) is the polarization correction — scattered X-rays are partially polarized. Denominator (sin²θ · cosθ) is the Lorentz factor — accounts for the fraction of crystallites in diffracting orientation and the angular width of the diffraction peak. LP is large at low angles, explaining why low-angle peaks tend to be strong.</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 4</p>
+<p><strong>Episode:</strong> Episode 5 — Diffraction Intensities</p>
+<hr />
+<h2>11. Scherrer Equation</h2>
+<p><strong>Plain text:</strong> B_t = 0.9 * lambda / (t * cos(theta))</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>B_t: FWHM of diffraction peak due to size broadening (<strong>RADIANS</strong>, not degrees)</li>
+<li>0.9: Scherrer constant (shape-dependent, near unity)</li>
+<li>λ (lambda): X-ray wavelength (Å or nm)</li>
+<li>t: crystallite size — coherent scattering domain dimension (same units as λ)</li>
+<li>θ (theta): Bragg angle</li>
+</ul>
+<p><strong>Physical meaning:</strong> Finite crystallite size causes peak broadening. Smaller crystallites produce broader peaks. Rearranged to find crystallite size: t = 0.9λ/(B_t cosθ). Valid for t ≈ 5–200 nm. Note: t is crystallite size, NOT grain size.</p>
+<p><strong>Conversion:</strong> B_rad = B_degrees × π/180</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 10</p>
+<p><strong>Episode:</strong> Episode 6 — Powder XRD Applications</p>
+<hr />
+<h2>12. Strain Broadening</h2>
+<p><strong>Plain text:</strong> |B_epsilon| = 4 * epsilon * tan(theta)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>B_ε: peak broadening due to microstrain (radians)</li>
+<li>ε (epsilon): microstrain = Δd/d (dimensionless)</li>
+<li>θ (theta): Bragg angle</li>
+</ul>
+<p><strong>Physical meaning:</strong> Non-uniform strain from dislocations, vacancies, and stacking faults causes d-spacing variations that broaden peaks. Strain broadening grows with tanθ (high-angle sensitivity), unlike size broadening which grows with 1/cosθ. This angular dependence allows separation via Williamson-Hall analysis.</p>
+<p><strong>Williamson-Hall:</strong> B cosθ = 0.9λ/t + 4ε sinθ (plot B cosθ vs sinθ; intercept = size, slope = strain)</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 10</p>
+<p><strong>Episode:</strong> Episode 6 — Powder XRD Applications</p>
+<hr />
+<h2>13. Thermal Expansion Peak Shift</h2>
+<p><strong>Plain text:</strong> delta(2*theta) = -2 * alpha_L * delta_T * tan(theta)</p>
+<p><strong>Variables:</strong></p>
+<ul>
+<li>Δ(2θ): shift in peak position (radians; convert to degrees by ×180/π)</li>
+<li>α_L: linear coefficient of thermal expansion (K⁻¹)</li>
+<li>ΔT: temperature change (K)</li>
+<li>θ (theta): Bragg angle at the starting temperature</li>
+</ul>
+<p><strong>Physical meaning:</strong> Heating expands the lattice → d increases → 2θ decreases (peaks shift LEFT). The negative sign encodes this: positive ΔT gives negative Δ(2θ). The shift is proportional to tanθ, so high-angle peaks shift more than low-angle peaks.</p>
+<p><strong>Source:</strong> Cullity &amp; Stock, Chapter 10</p>
+<p><strong>Episode:</strong> Episode 6 — Powder XRD Applications</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

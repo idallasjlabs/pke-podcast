@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crystal Systems, Miller Indices, and Indexing Powder Patterns</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<h1>X-Ray Diffraction Unlocked — Episode 3</h1>
+<h2>Crystal Systems, Miller Indices, and Indexing Powder Patterns</h2>
+<p><strong>Chapters 3-4, 10 | HW6 Q1, Study Problems ii &amp; iii | ~48 minutes</strong></p>
+<hr />
+<h2>Executive Summary</h2>
+<p>This episode teaches the complete practical procedure for indexing a cubic powder diffraction pattern — the single most important calculation skill for the XRD exam. Starting from the seven crystal systems and fourteen Bravais lattices, we build through Miller index notation to the full seven-step indexing procedure. The core insight is that sin-squared-theta is proportional to N = h-squared + k-squared + l-squared for cubic crystals, and the sequence of allowed N values uniquely identifies the Bravais lattice type: cP (all N), cI (even N only), or cF (unmixed indices only). HW6 Q1 is worked completely with all seven peaks indexed as cI (BCC), yielding a = 4.238 Angstroms.</p>
+<hr />
+<h2>Key Takeaways</h2>
+<ol>
+<li><p><strong>N = 7 is impossible</strong>: No combination of three integers squared sums to 7. If your indexing produces N = 7, you have made an error. Same for N = 15.</p>
+</li>
+<li><p><strong>The N-value sequence is the fingerprint of the Bravais lattice</strong>: cP gives 1, 2, 3, 4, 5, 6, 8...; cI gives 2, 4, 6, 8, 10, 12, 14...; cF gives 3, 4, 8, 11, 12, 16, 19, 20... Learn these sequences cold.</p>
+</li>
+<li><p><strong>BCC ratios look deceptively simple</strong>: When you divide cI N-values by the smallest (2), you get 1, 2, 3, 4, 5, 6, 7 — which looks like cP with N = 1, 2, 3, 4, 5, 6, 7. The trick is recognizing that N = 7 is impossible, so the actual N values must be 2, 4, 6, 8, 10, 12, 14.</p>
+</li>
+<li><p><strong>Each peak independently gives a lattice parameter</strong>: a = lambda * sqrt(N) / (2 sin theta). All values should agree closely. Scatter indicates either incorrect indexing or non-cubic crystal.</p>
+</li>
+<li><p><strong>Nelson-Riley extrapolation eliminates systematic errors</strong>: Plot a vs. cos-squared-theta / sin-theta + cos-squared-theta / theta. Extrapolate to theta = 90 degrees. High-angle peaks are always more reliable.</p>
+</li>
+<li><p><strong>Mo K-alpha accesses far more reflections than Cu K-alpha</strong>: Shorter wavelength means larger maximum N, more peaks, better lattice parameter determination. Cu is standard, but Mo gives more data.</p>
+</li>
+</ol>
+<hr />
+<h2>Homework Problems Covered</h2>
+<h3>HW6 Q1 — Full Indexing (Exam Corner)</h3>
+<ul>
+<li><strong>Given</strong>: 7 peaks at theta = 14.89, 21.31, 26.43, 30.93, 35.08, 39.01, 42.84 degrees; Cu K-alpha</li>
+<li><strong>Result</strong>: cI (BCC), N = 2, 4, 6, 8, 10, 12, 14; hkl = (110), (200), (211), (220), (310), (222), (321); a = 4.238 Angstroms</li>
+<li><strong>Key trick</strong>: Ratios 1:2:3:4:5:6:7 with &quot;N = 7&quot; appearing means multiply all by 2 to get true N values</li>
+</ul>
+<h3>Study Problem ii — Verify Cubic</h3>
+<ul>
+<li><strong>Given</strong>: 2-theta values for (100), (220), (310)</li>
+<li><strong>Method</strong>: Calculate a from each peak; if all agree, crystal is cubic</li>
+<li><strong>Result</strong>: a = 2.997-2.998 Angstroms from all three peaks — confirmed cubic</li>
+</ul>
+<h3>Study Problem iii — Maximum Accessible N</h3>
+<ul>
+<li><strong>Given</strong>: a = 0.408 nm; find highest hkl with Cu K-alpha and Mo K-alpha</li>
+<li><strong>Result</strong>: Cu gives N_max = 27, hkl = (511) or (333); Mo gives N_max = 131, hkl = (11,3,1)</li>
+</ul>
+<hr />
+<h2>Crystal Systems Quick Reference</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>System</th>
+  <th>Constraints</th>
+  <th>Bravais Lattices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Triclinic</td>
+  <td>a != b != c; alpha != beta != gamma != 90</td>
+  <td>P</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Monoclinic</td>
+  <td>a != b != c; alpha = gamma = 90; beta != 90</td>
+  <td>P, C</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Orthorhombic</td>
+  <td>a != b != c; alpha = beta = gamma = 90</td>
+  <td>P, C, I, F</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Tetragonal</td>
+  <td>a = b != c; alpha = beta = gamma = 90</td>
+  <td>P, I</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Trigonal</td>
+  <td>a = b = c; alpha = beta = gamma != 90</td>
+  <td>R</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Hexagonal</td>
+  <td>a = b != c; alpha = beta = 90; gamma = 120</td>
+  <td>P</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Cubic</td>
+  <td>a = b = c; alpha = beta = gamma = 90</td>
+  <td>P, I, F</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Miller Index Notation</h2>
+<table>
+<thead>
+<tr>
+  <th>Notation</th>
+  <th>Meaning</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>(hkl)</td>
+  <td>Specific plane</td>
+  <td>(110) — one plane</td>
+</tr>
+<tr>
+  <td>{hkl}</td>
+  <td>Family of equivalent planes</td>
+  <td>{110} — 12 planes in cubic</td>
+</tr>
+<tr>
+  <td>[uvw]</td>
+  <td>Specific direction</td>
+  <td>[111] — body diagonal</td>
+</tr>
+<tr>
+  <td><uvw></td>
+  <td>Family of equivalent directions</td>
+  <td>&lt;110&gt; — 12 directions in cubic</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Equations Used This Episode</h2>
+<table>
+<thead>
+<tr>
+  <th>Equation</th>
+  <th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>sin^2(theta) = lambda^2 * N / (4a^2)</td>
+  <td>Relates peak position to N value</td>
+</tr>
+<tr>
+  <td>a = lambda * sqrt(N) / (2 sin theta)</td>
+  <td>Lattice parameter from single peak</td>
+</tr>
+<tr>
+  <td>d_hkl = a / sqrt(N)</td>
+  <td>d-spacing for cubic</td>
+</tr>
+<tr>
+  <td>N = h^2 + k^2 + l^2</td>
+  <td>Definition of N</td>
+</tr>
+<tr>
+  <td>Nelson-Riley: f(theta) = cos^2(theta)/sin(theta) + cos^2(theta)/theta</td>
+  <td>Extrapolation function</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Next Episode Preview</h2>
+<p><strong>Episode 4: The Structure Factor — What Controls Whether a Peak Exists</strong></p>
+<ul>
+<li>Why BCC is missing h+k+l = odd peaks (structure factor derivation)</li>
+<li>Why FCC is missing mixed-index peaks</li>
+<li>Atomic scattering factor f and its angle dependence</li>
+<li>HW6 Q2: Structure factors for Al, Ta, GaAs, CaF2</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_03/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_03/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_03/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_03/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/episode_03/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/mems-1053-xrd-exam/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

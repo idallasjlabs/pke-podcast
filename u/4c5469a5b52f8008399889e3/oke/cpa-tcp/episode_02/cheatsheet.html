@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passive Activity Losses and At-Risk Rules — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasj.github.io/pke/oke/cpa-tcp/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<h1>Episode 2 Cheat Sheet: Passive Activity Losses and At-Risk Rules</h1>
+<h2>The Three Income/Loss Baskets</h2>
+<table>
+<thead>
+<tr>
+  <th>Basket</th>
+  <th>Includes</th>
+  <th>Can Be Offset By</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Active</td>
+  <td>Wages, material-participation business income</td>
+  <td>Active losses</td>
+</tr>
+<tr>
+  <td>Portfolio</td>
+  <td>Interest, dividends, royalties, capital gains</td>
+  <td>Portfolio losses</td>
+</tr>
+<tr>
+  <td>Passive</td>
+  <td>Non-material-participation business income; rental (generally)</td>
+  <td>Passive losses ONLY</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;Passive stays in its lane.&quot; Passive losses never cross over to shelter active or portfolio income.</p>
+</blockquote>
+<h2>The Seven Material Participation Tests (Treas. Reg. §1.469-5T)</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Test</th>
+  <th>Quick Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>500-hour test</td>
+  <td>Participates more than 500 hours during the year</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Substantially all test</td>
+  <td>Participation constitutes substantially all participation by anyone in the activity</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>100-hour + most-of-anyone test</td>
+  <td>Participates more than 100 hours, and no one else participates more</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Significant participation activities (SPA) test</td>
+  <td>Participates 100+ hours in several activities that together exceed 500 hours</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Five-of-ten-years test</td>
+  <td>Materially participated in the activity for any 5 of the preceding 10 years</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Personal service activity test</td>
+  <td>Materially participated in a personal service activity (e.g., health, law, consulting) for any 3 prior years</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Facts and circumstances test</td>
+  <td>Participates on a regular, continuous, and substantial basis based on all facts and circumstances (100+ hour minimum)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> &quot;500 is your anchor&quot; — if in doubt on an MCQ, check whether the fact pattern clears 500 hours first.</p>
+</blockquote>
+<h2>Rental Real Estate — Passive Per Se, Unless...</h2>
+<table>
+<thead>
+<tr>
+  <th>Exception</th>
+  <th>Standard Required</th>
+  <th>Benefit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>$25,000 Real Estate Rental Loss Allowance</td>
+  <td><strong>Active participation</strong> (low bar)</td>
+  <td>Deduct up to $25,000 of rental losses against nonpassive income</td>
+</tr>
+<tr>
+  <td>Real Estate Professional Exception</td>
+  <td><strong>Material participation</strong> + &gt;750 hrs + &gt;50% of personal service hours in real property trades</td>
+  <td>Rental activity no longer passive per se</td>
+</tr>
+</tbody>
+</table>
+<h3>$25,000 Allowance Phase-Out</h3>
+<table>
+<thead>
+<tr>
+  <th>MAGI (Modified Adjusted Gross Income)</th>
+  <th>Allowance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>≤ $100,000</td>
+  <td>Full $25,000</td>
+</tr>
+<tr>
+  <td>$100,000–$150,000</td>
+  <td>$25,000 − 50% × (MAGI − $100,000)</td>
+</tr>
+<tr>
+  <td>≥ $150,000</td>
+  <td>$0 (fully phased out)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Formula:</strong> Allowance = $25,000 − [0.50 × (MAGI − $100,000)], floored at $0</p>
+<h2>The Loss Limitation Waterfall — Apply IN ORDER</h2>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Limitation</th>
+  <th>Governs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Basis limitation</td>
+  <td>Can't deduct more than adjusted basis in the activity</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>At-risk limitation (IRC §465)</td>
+  <td>Can't deduct more than amount economically at risk</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Passive activity limitation (IRC §469)</td>
+  <td>Passive losses offset only passive income; excess suspends</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Mnemonic:</strong> &quot;BAP&quot; — Basis, At-risk, Passive. Always in that order.</p>
+</blockquote>
+<h2>At-Risk Amount — What Counts</h2>
+<table>
+<thead>
+<tr>
+  <th>Counts Toward At-Risk</th>
+  <th>Does NOT Count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cash contributed</td>
+  <td>Nonrecourse debt (general)</td>
+</tr>
+<tr>
+  <td>Adjusted basis of property contributed</td>
+  <td>Amounts protected against loss (guarantees, stop-loss agreements)</td>
+</tr>
+<tr>
+  <td>Recourse debt (personally liable)</td>
+  <td></td>
+</tr>
+<tr>
+  <td>Qualified nonrecourse financing (real estate only)</td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<h2>Worked Example Recap (Maria)</h2>
+<ul>
+<li>Loss: $28,000 | At-risk: $12,000 cash + $4,000 property + $6,000 recourse debt = $22,000</li>
+<li>Suspended at-risk: $28,000 − $22,000 = <strong>$6,000</strong></li>
+<li>MAGI $130,000 → phase-out = 0.50 × ($130,000 − $100,000) = $15,000 → allowance = $25,000 − $15,000 = <strong>$10,000</strong></li>
+<li>Currently deductible: <strong>$10,000</strong> | Suspended under PAL: $22,000 − $10,000 = <strong>$12,000</strong></li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>&quot;Passive losses offset wages&quot;</strong> → WRONG. Only passive income offsets passive losses</li>
+<li><strong>Applying passive activity rules before at-risk rules</strong> → WRONG. At-risk always comes first</li>
+<li><strong>Confusing active participation with material participation</strong> → WRONG. Active = low bar ($25,000 allowance); material = high bar (real estate professional)</li>
+<li><strong>&quot;MAGI over $150,000 still gets a partial allowance&quot;</strong> → WRONG. Fully phased out at $150,000</li>
+<li><strong>Treating the suspended-at-risk amount as the final deductible amount</strong> → WRONG. That number still has to clear the passive activity test</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>IRC</td>
+  <td>Internal Revenue Code</td>
+</tr>
+<tr>
+  <td>PAL</td>
+  <td>Passive Activity Loss</td>
+</tr>
+<tr>
+  <td>MAGI</td>
+  <td>Modified Adjusted Gross Income</td>
+</tr>
+<tr>
+  <td>SPA</td>
+  <td>Significant Participation Activity</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 1.2 MCQ Focus Areas</h2>
+<ol>
+<li>Identify which of the seven material participation tests applies in a given fact pattern</li>
+<li>Sequence at-risk and passive activity loss limitations correctly (basis → at-risk → passive)</li>
+<li>Compute the $25,000 rental allowance phase-out at various MAGI levels</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

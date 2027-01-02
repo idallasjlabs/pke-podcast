@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exam 2 Full Review — The Transformation Files: Final Session</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_06/show_notes.html">← Ep. 6</a></nav>
+<h1>Episode 7: Exam 2 Full Review — The Transformation Files</h1>
+<h2>Executive Summary</h2>
+<p>This bonus episode is a comprehensive fifty-minute review covering all material from Episodes 1 through 6 of The Transformation Files, corresponding to Chapters 2, 3, and 4 of Porter, Easterling, and Sherif's <em>Phase Transformations in Metals and Alloys</em> (4th ed., 2022). Professor T walks through a master glossary of 40+ key terms, narrates all 14 core equations symbol by symbol with units, provides targeted exam strategy and common-mistake analysis, and works five practice problems step-by-step covering interfaces, partition coefficient/Scheil, Jackson alpha, constitutional supercooling, and diffusion. The episode closes with a curated further reading list and a confidence-building send-off.</p>
+<h2>Key Takeaways</h2>
+<ul>
+<li>The Scheil equation and constitutional supercooling criterion are the two highest-yield equations for Exam 2 — memorize them cold</li>
+<li>k₀ &lt; 1 means solute is rejected into the liquid; the last liquid to solidify is always solute-rich</li>
+<li>The lever rule (equilibrium) and Scheil equation (no solid diffusion) give fundamentally different predictions — read the problem statement to know which to apply</li>
+<li>Jackson alpha &lt; 2 means rough interface and non-faceted dendritic growth; alpha &gt; 2 means smooth faceted growth</li>
+<li>The constitutional supercooling criterion has a sign subtlety: m_L is negative, so -m_L is positive, making the right-hand side positive</li>
+<li>Always convert temperature to Kelvin before using the Arrhenius equation</li>
+<li>The error function argument is x / (2√(Dt)) — the factor of 2 is critical</li>
+<li>Draw the phase diagram for every solidification problem, even if the problem does not provide one</li>
+<li>Label all axes on all diagrams — unlabeled axes lose points</li>
+<li>Show all work step-by-step for partial credit; write the equation first, then substitute values</li>
+<li>Semi-coherent interfaces accommodate mismatch with periodic misfit dislocations (typically 1-25% mismatch range)</li>
+<li>The characteristic diffusion length 2√(Dt) tells you how far a concentration profile has penetrated at time t</li>
+</ul>
+<h2>Concept Summaries</h2>
+<h3>Interfaces (Episode 1 Review)</h3>
+<p>Crystal interfaces are classified by their degree of lattice matching: coherent (full match, low energy, high strain), semi-coherent (partial match with misfit dislocations), and incoherent (no matching, high energy, low strain). Grain boundaries separate grains of the same phase with different orientations — low-angle boundaries (&lt; ~15 degrees) are arrays of dislocations described by the Read-Shockley model, while high-angle boundaries have a disordered slab structure. Interfacial free energy gamma (J/m²) drives microstructural evolution: precipitate shape, grain growth, and wetting behavior. The dihedral angle at triple junctions is governed by the balance of interfacial energies.</p>
+<h3>Solidification Fundamentals (Episode 2 Review)</h3>
+<p>Solidification begins with nucleation — the formation of tiny solid particles in the undercooled liquid. Homogeneous nucleation requires large undercooling; heterogeneous nucleation on existing surfaces requires much less. The entropy of fusion ΔS_f = L_f / T_m determines the character of the solid-liquid interface. The Jackson alpha factor α = ξ ΔH_f / (RT_m) predicts whether the interface is atomically rough (α &lt; 2, non-faceted dendritic growth, typical of metals) or smooth (α &gt; 2, faceted growth, typical of semiconductors).</p>
+<h3>Partition Coefficient (Episode 3 Review)</h3>
+<p>The equilibrium partition coefficient k₀ = C_S / C_L describes how solute partitions between solid and liquid at equilibrium. For k₀ &lt; 1, the solid rejects solute. The lever rule gives phase fractions under full equilibrium (complete diffusion in both phases). The Scheil equation C_S* = k₀ C₀ (1 - f_S)^(k₀-1) describes non-equilibrium solidification with no solid diffusion and complete liquid mixing, predicting microsegregation and coring. As f_S approaches 1, the last liquid reaches the eutectic composition.</p>
+<h3>Constitutional Supercooling (Episode 4 Review)</h3>
+<p>Solute rejected at the solidification front creates a composition profile in the liquid that depresses the local liquidus temperature. If the actual temperature gradient G is not steep enough, the liquid ahead of the front is below its liquidus — constitutionally supercooled. The criterion for stability: G/v ≥ -m_L C₀ (1-k₀) / (D_L k₀). Below this critical G/v, the planar front breaks down into cellular, then dendritic morphology. The steady-state solute profile C_L(x) = (C₀/k₀)[1 - (1-k₀)exp(-vx/D_L)] describes solute distribution ahead of the front.</p>
+<h3>Eutectic Solidification (Episode 5 Review)</h3>
+<p>The eutectic reaction transforms liquid directly into two solid phases at an invariant temperature. Regular eutectics (both phases non-faceted) produce cooperative lamellar or rod microstructures. Irregular eutectics (one faceted phase) produce less organized structures. Off-eutectic alloys solidify as primary phase plus eutectic. Under non-equilibrium (Scheil) conditions, even alloys far from the eutectic composition produce some eutectic in the last liquid to solidify, because solute rejection continuously enriches the remaining liquid toward the eutectic composition.</p>
+<h3>Diffusion (Episode 6 Review)</h3>
+<p>Fick's First Law J = -D dC/dx describes steady-state diffusive flux down the concentration gradient. Fick's Second Law ∂C/∂t = D ∂²C/∂x² describes how concentration profiles evolve with time. The error function solution C(x,t) = C_s - (C_s - C₀)erf(x/(2√(Dt))) solves the semi-infinite diffusion problem. Diffusivity follows Arrhenius behavior: D = D₀ exp(-Q/(RT)), with D₀ the pre-exponential factor and Q the activation energy. Interstitial diffusion (C, N, H in metals) is faster than substitutional diffusion (which requires vacancies).</p>
+<h2>All Equations (Quick Reference)</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Name</th>
+  <th>Equation</th>
+  <th>Key Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Interfacial free energy</td>
+  <td>γ = excess free energy per unit area</td>
+  <td>J/m²</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Read-Shockley model</td>
+  <td>γ_GB = γ₀ θ (A - ln θ)</td>
+  <td>J/m², θ in radians</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Dihedral angle</td>
+  <td>cos(θ/2) = γ_GB / (2γ_SL)</td>
+  <td>γ in J/m², θ in degrees</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Jackson alpha factor</td>
+  <td>α = ξ ΔH_f / (RT_m)</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Entropy of fusion</td>
+  <td>ΔS_f = L_f / T_m</td>
+  <td>J/(mol·K)</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Partition coefficient</td>
+  <td>k₀ = C_S / C_L</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Lever rule</td>
+  <td>f_S = (C_L - C₀) / (C_L - C_S)</td>
+  <td>dimensionless</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>Scheil equation</td>
+  <td>C_S* = k₀ C₀ (1-f_S)^(k₀-1)</td>
+  <td>wt%</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>Constitutional supercooling</td>
+  <td>G/v ≥ -m_L C₀(1-k₀) / (D_L k₀)</td>
+  <td>K·s/m²</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>Steady-state solute profile</td>
+  <td>C_L(x) = (C₀/k₀)[1-(1-k₀)exp(-vx/D_L)]</td>
+  <td>wt%</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td>Fick's First Law</td>
+  <td>J = -D dC/dx</td>
+  <td>atoms/(m²·s)</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td>Fick's Second Law</td>
+  <td>∂C/∂t = D ∂²C/∂x²</td>
+  <td>—</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td>Error function solution</td>
+  <td>C(x,t) = C_s - (C_s-C₀)erf(x/(2√(Dt)))</td>
+  <td>wt% or at%</td>
+</tr>
+<tr>
+  <td>14</td>
+  <td>Arrhenius equation</td>
+  <td>D = D₀ exp(-Q/(RT))</td>
+  <td>m²/s</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Strategy</h2>
+<ul>
+<li><strong>Topic weighting (approximate):</strong> Interfaces ~20%, Partition coefficient/Scheil ~15%, Entropy/Jackson alpha ~15%, Non-equilibrium eutectic ~15%, Constitutional supercooling ~20%, Diffusion ~15%</li>
+<li><strong>Memorize cold:</strong> Scheil equation and constitutional supercooling criterion</li>
+<li><strong>Common mistakes to avoid:</strong><ul>
+<li>Forgetting k₀ &lt; 1 means solute rejected into liquid</li>
+<li>Confusing Scheil (no solid diffusion) vs. lever rule (full equilibrium)</li>
+<li>Getting the sign wrong on constitutional supercooling (m_L is negative)</li>
+<li>Forgetting to convert °C to K for Arrhenius</li>
+<li>Using wrong erf argument (must be x/(2√(Dt)))</li>
+</ul>
+</li>
+<li><strong>Draw the phase diagram</strong> for every solidification problem</li>
+<li><strong>Label all axes</strong> on all diagrams</li>
+<li><strong>Show all work</strong> — equation first, then substitution, then simplification</li>
+<li><strong>Work in consistent units</strong> from the start</li>
+</ul>
+<h2>Practice Problems Summary</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Topic</th>
+  <th>Problem</th>
+  <th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Interfaces</td>
+  <td>3% mismatch Cu-Zn precipitate; dihedral angle = 60°</td>
+  <td>Semi-coherent; γ_GB/γ_SL = 1.732</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Scheil</td>
+  <td>C₀ = 2 wt%, k₀ = 0.3, find C_S* at f_S = 0.9</td>
+  <td>C_S* ≈ 3.01 wt%</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Jackson alpha</td>
+  <td>Al: ΔH_f = 10.7 kJ/mol, T_m = 933 K</td>
+  <td>α ≈ 1.38 → rough interface</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Constitutional supercooling</td>
+  <td>Sn-0.5wt%Bi, k₀=0.0066, m_L=-2.9, D_L=3×10⁻⁹, v=5×10⁻⁵</td>
+  <td>G_crit ≈ 3.64×10⁶ K/m</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Diffusion</td>
+  <td>C in Fe at 1000°C, find D and depth for C=0.6 wt% at t=1hr</td>
+  <td>D ≈ 2.94×10⁻¹¹ m²/s; x ≈ 0.387 mm</td>
+</tr>
+</tbody>
+</table>
+<h2>Further Reading</h2>
+<ul>
+<li>Porter, D.A., Easterling, K.E., and Sherif, M.Y. <em>Phase Transformations in Metals and Alloys</em> (4th ed.). CRC Press, 2022. Chapters 2, 3, 4.</li>
+<li>ASM International. <em>ASM Handbook Volume 9: Metallography and Microstructures</em>.</li>
+<li>ASM International. <em>ASM Handbook Volume 15: Casting</em>.</li>
+<li>Kurz, W. and Fisher, D.J. <em>Fundamentals of Solidification</em>. Trans Tech Publications.</li>
+<li>Philibert, J. <em>Atom Movements: Diffusion and Mass Transport in Solids</em>. EDP Sciences.</li>
+<li>Glicksman, M.E. <em>Principles of Solidification</em>. Springer.</li>
+</ul>
+<h2>Episode Metadata</h2>
+<ul>
+<li>Episode: 7 of 7</li>
+<li>Series: The Transformation Files — MEMS 1063 Exam 2 Study Guide</li>
+<li>Format: Solo (Professor T)</li>
+<li>Runtime: ~50 min</li>
+<li>Chapters: 2, 3, 4 (All)</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/curriculum.html">Curriculum</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/transcript.html">Transcript</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/episode_07/equations.html">Equations Reference</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

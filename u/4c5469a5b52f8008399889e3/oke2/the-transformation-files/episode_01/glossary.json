@@ -1,0 +1,90 @@
+[
+  {
+    "term": "Coherent interface",
+    "technical_def": "A boundary between two crystalline phases where perfect lattice registry is maintained across the interface; every atom on one side of the boundary corresponds to an atom on the other side; crystal planes are continuous; the only contribution to interfacial energy is the chemical term (~10–200 mJ/m²); coherency requires elastic strain distributed through the adjacent lattice to accommodate any lattice parameter mismatch.",
+    "layman_def": "A boundary so perfectly matched that you cannot see where one crystal ends and the other begins — like two stacks of oranges the same size lined up perfectly side by side, every orange across from another orange, no gaps, no extra rows.",
+    "examples": [
+      "GP zones in Al-Cu: flat copper-rich discs lying on {100} planes of the aluminum matrix, formed in early-stage aging; the copper atoms simply substitute onto aluminum lattice sites with continuous crystal planes.",
+      "Gamma-prime precipitates in nickel superalloys: the L1-2 ordered phase has the same FCC lattice as the gamma matrix with lattice mismatch engineered below 0.3%, enabling coherent interfaces to large precipitate sizes.",
+      "Thin Al2O3 films on aluminum metal in the very early stage of oxidation: the native oxide is thin enough to be elastically strained into registry with the aluminum substrate before the film thickens and loses coherency.",
+      "Martensite lath boundaries in the early stage of martensite formation: the martensite inherits the austenite lattice by diffusionless shear and the habit plane boundary maintains lattice correspondence."
+    ]
+  },
+  {
+    "term": "Semi-coherent interface",
+    "technical_def": "A boundary between two crystalline phases where partial lattice registry is maintained through a periodic network of misfit dislocations spaced D = b/delta apart; regions between dislocations are locally coherent; dislocation cores break the registry; interfacial energy has both chemical (gamma_chem) and structural (gamma_struct ∝ delta/b) contributions; typical energy 200–500 mJ/m².",
+    "layman_def": "A boundary that tries to stay in registry but needs a stitch here and there to take up the slack — like two stacks of oranges where the bottom stack's oranges are slightly bigger, so every ten rows you need to insert an extra orange on one side to keep the rows lined up. Between insertions, everything is in order; at the insertions, there is a disruption.",
+    "examples": [
+      "Theta-prime precipitates in Al-Cu beyond approximately 10 nm radius: as GP zones and theta-double-prime grow past the critical radius, the accumulated coherency strain energy exceeds the cost of introducing misfit dislocations and the interface transitions to semi-coherent.",
+      "Gamma-prime in nickel superalloys after extended high-temperature aging: even low-mismatch gamma-prime eventually develops misfit dislocation networks at large sizes during overaging.",
+      "Carbide precipitates in tempered martensite: during tempering of quenched steel, carbides precipitate with partial registry maintained through misfit dislocations at intermediate tempering stages.",
+      "Pearlite colony boundaries: the ferrite-cementite interface in pearlite follows the Pitsch-Petch orientation relationship and has semi-coherent character with structural contributions from misfit dislocation content."
+    ]
+  },
+  {
+    "term": "Incoherent interface",
+    "technical_def": "A boundary between two crystalline phases with no crystallographic registry; no systematic lattice relationship exists across the boundary; the interface is a disordered transition zone; interfacial energy has both chemical and high structural contributions; typical energy 500–1000 mJ/m²; isotropic (energy independent of interface plane orientation).",
+    "layman_def": "A boundary where there is no pattern — like where a brick wall meets a pile of rubble. The bricks are ordered, the rubble is ordered internally, but where they meet there is no correspondence, no matching, just atoms packed as best they can in the gap.",
+    "examples": [
+      "Equilibrium theta phase (Al2Cu) in aged Al-Cu alloy: the body-centered tetragonal theta phase has a completely different crystal structure from the FCC aluminum matrix; the interface is fully incoherent and drives rapid Ostwald ripening due to high interfacial energy.",
+      "Slag inclusions in steel: non-metallic oxide or sulfide particles formed during solidification have completely different crystal structures from the iron matrix; incoherent boundaries are exploited in free-machining steels to facilitate chip breakup.",
+      "High-angle grain boundaries in polycrystalline aluminum: grain boundaries with misorientation greater than ~15 degrees have no ordered dislocation structure and are fully incoherent; high energy and fast diffusion pathways.",
+      "Graphite flakes in gray cast iron: the hexagonal graphite phase interfaces with BCC or FCC iron with no crystallographic registry; the sharp incoherent flake tips act as stress concentrators in tension and are responsible for the brittleness of gray cast iron."
+    ]
+  },
+  {
+    "term": "Misfit parameter",
+    "technical_def": "delta = (d_beta - d_alpha) / d_alpha; a dimensionless measure of the fractional difference in interplanar spacing between the precipitate phase (d_beta) and the matrix phase (d_alpha) in the plane of the interface; positive delta indicates the precipitate lattice spacing exceeds the matrix; controls the dislocation spacing D = b/delta at a semi-coherent interface and the rate of coherency strain energy accumulation.",
+    "layman_def": "A number that tells you how badly the two crystals want to have different spacings — like a shoe size difference. If your left shoe (matrix) is size 10 and your right shoe (precipitate) is size 10.5, the misfit parameter is 0.5/10 = 0.05 = 5%. The bigger the mismatch, the more the lattice has to strain or the more dislocations it needs to accommodate the difference.",
+    "examples": [
+      "GP zones in Al-Cu: the misfit arises from copper atoms (atomic radius ~128 pm) substituting on aluminum sites (atomic radius ~143 pm); the disc shape on {100} minimizes the elastic strain energy by constraining mismatch to the disc normal direction.",
+      "Gamma-prime in nickel superalloys: alloy compositions are engineered to keep delta below 0.3%, which keeps the misfit dislocation spacing very large (D = b/delta is large) and allows coherency to be maintained to large precipitate sizes.",
+      "Theta-prime in Al-Cu: larger mismatch than GP zones along the plate normal direction; accommodated by misfit dislocations once the precipitate exceeds ~10 nm, giving a semi-coherent interface.",
+      "Hafnium carbide in tungsten matrix: large lattice parameter mismatch leads to a small dislocation spacing D, high dislocation density at the interface, and high structural contribution to the interfacial energy."
+    ]
+  },
+  {
+    "term": "Misfit dislocation",
+    "technical_def": "An edge dislocation introduced at a semi-coherent interface to accommodate the lattice parameter mismatch that can no longer be sustained elastically; the dislocations are periodically spaced at intervals D = b/delta, where b is the Burgers vector magnitude and delta is the misfit parameter; they relieve coherency strain by absorbing the accumulated misregistry at discrete cores rather than distributing it through the adjacent volume.",
+    "layman_def": "An extra row of atoms inserted at the boundary to take up the size difference — like a tailor's dart in a garment: rather than stretching the fabric everywhere, you put one discrete fold in one place to take up the extra material. The boundary is mostly in registry; the dart is where the adjustment happens.",
+    "examples": [
+      "Theta-prime in Al-Cu: as the precipitate radius exceeds ~10 nm, edge dislocations nucleate at the broad face of the theta-prime plate to accommodate the c-axis mismatch between the tetragonal precipitate and the FCC matrix.",
+      "Gamma-prime in overaged nickel superalloys: dislocation networks visible in TEM after extended aging at high temperature; the dislocations are Shockley partial dislocations at the coherent {100} habit planes.",
+      "SiC precipitates in aluminum matrix composites: the large lattice mismatch between SiC and Al produces a high density of misfit dislocations at the interface, with spacing D = b/delta in the nanometer range.",
+      "Epitaxial thin films in semiconductor heterostructures: a classic model system for studying misfit dislocations; GaAs on Si develops a misfit dislocation array because the 4% lattice mismatch cannot be sustained elastically beyond a critical film thickness."
+    ]
+  },
+  {
+    "term": "Interfacial energy",
+    "technical_def": "The excess Gibbs free energy per unit area of an interface relative to the bulk phases on either side, denoted gamma; units J/m² or mJ/m²; arises from the chemical contribution (unlike-neighbor bonds at the boundary) and, for semi-coherent and incoherent interfaces, a structural contribution (dislocation strain fields, disordered boundary region); appears cubed in the nucleation barrier expression delta-G* = (16pi/3) * gamma³ / (delta-Gv)².",
+    "layman_def": "The cost of creating a new surface between two different crystals — like the surface tension of a soap bubble, but for a crystal boundary. The higher the energy, the harder it is to form that boundary, the larger the nucleation barrier, and the later that phase appears in the precipitation sequence.",
+    "examples": [
+      "Coherent GP zones in Al-Cu have gamma ~10–30 mJ/m²; this low value is the key reason GP zones nucleate profusely (millions per cubic centimeter) during early-stage aging.",
+      "Semi-coherent theta-prime has gamma ~200–400 mJ/m²; the higher energy means fewer, more widely spaced nuclei than GP zones, consistent with TEM observations showing fewer but larger theta-prime precipitates.",
+      "Incoherent theta has gamma ~500–1000 mJ/m²; the high energy drives Ostwald ripening — large particles grow at the expense of small ones — producing the coarsened microstructure seen in over-aged Al-Cu alloys.",
+      "Grain boundaries in aluminum have gamma ~500–600 mJ/m²; this drives grain growth during annealing as the system minimizes total grain boundary area."
+    ]
+  },
+  {
+    "term": "Ostwald's Rule of Stages",
+    "technical_def": "An empirical rule stating that in a phase transformation, the first phase to nucleate is not the most thermodynamically stable phase but the least stable phase whose free energy is closest to that of the parent matrix; quantitative justification: the nucleation barrier delta-G* = (16pi/3) * gamma³ / (delta-Gv)² is dominated by the gamma³ term; the metastable phase has lower gamma (coherent interface with matrix) which more than compensates for its lower driving force delta-Gv.",
+    "layman_def": "In a transformation sequence, nature takes the easiest first step, not the final destination. Like a hiker descending a mountain: you do not jump from the peak to the valley in one step, you go to the first ledge, then the next, then the next. Each ledge is a metastable stopping point — not the lowest energy, but the easiest step to take from where you are.",
+    "examples": [
+      "Al-Cu precipitation sequence: supersaturated alpha → GP zones → theta-double-prime → theta-prime → theta; each phase is more stable than the previous and has a higher interfacial energy; the sequence progresses from coherent to incoherent.",
+      "Fe-C decomposition below the eutectoid: at low temperatures, epsilon-carbide (metastable) forms before the equilibrium cementite (Fe3C) during tempering of martensite; epsilon-carbide has a hexagonal structure closer to the martensite lattice.",
+      "Beta-titanium alloy precipitation: metastable omega phase forms before the equilibrium alpha phase; omega has a simple hexagonal structure achievable by a small displacement from the BCC beta matrix, giving a lower nucleation barrier.",
+      "Calcium carbonate crystallization from solution: amorphous calcium carbonate and vaterite (less stable polymorphs) form before the equilibrium calcite; the metastable phases have lower interfacial energies with the aqueous environment."
+    ]
+  },
+  {
+    "term": "Coherency strain energy",
+    "technical_def": "The elastic strain energy stored in the crystal lattice surrounding a coherent precipitate, arising from the constrained misfit between the precipitate and matrix lattice parameters; for a spherical precipitate of radius r and misfit delta in a matrix with shear modulus G, the coherency strain energy scales as G * delta² * (4pi/3) * r³ — proportional to precipitate volume; this volumetric scaling (r³) is why coherency is eventually lost as precipitates grow, because it grows faster than the linear (r) cost of introducing a misfit dislocation.",
+    "layman_def": "The bottled-up pressure stored in the material around a coherent precipitate — like the spring tension when you compress a spring into a box. The spring (the strained matrix) stores energy because it is forced to conform to the precipitate's size. The bigger the precipitate, the more spring you are compressing, and the more total stored energy. Eventually the box breaks — that is when a dislocation nucleates and coherency is lost.",
+    "examples": [
+      "GP zones in Al-Cu: the thin disc geometry minimizes coherency strain by concentrating mismatch along the disc normal (out-of-plane direction) and minimizing the in-plane mismatch; this clever geometry reduces the total coherency strain energy compared to a spherical precipitate.",
+      "Gamma-prime in nickel superalloys: low misfit delta < 0.3% is achieved by alloy design to keep coherency strain energy low, allowing large precipitate sizes before coherency loss and maximizing high-temperature strength.",
+      "Tetragonal martensite: the carbon atoms in octahedral interstitial sites expand the iron lattice preferentially along one direction, producing coherency strains around each martensite plate that contribute to the overall hardness of as-quenched martensite.",
+      "Epitaxial InGaAs films on GaAs substrates in semiconductor devices: the biaxial coherency strain shifts the band gap and creates piezoelectric effects; the strain magnitude depends on the In content (which controls delta) and the film thickness relative to the critical thickness for dislocation nucleation."
+    ]
+  }
+]

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passive Activity Losses and At-Risk Rules</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_01/show_notes.html">← Ep. 1</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_03/show_notes.html">Ep. 3 →</a></nav>
+<h1>Episode 2 Show Notes: Passive Activity Losses and At-Risk Rules</h1>
+<h2>Episode Summary</h2>
+<p>Professor Matilda Reyes walks candidates through one of the most heavily tested topics in TCP (Tax Compliance and Planning): the passive activity loss rules under Internal Revenue Code (IRC) Section 469 and the at-risk rules under IRC Section 465. We cover the three income/loss baskets (active, portfolio, passive), the seven material participation tests, the rental real estate per-se-passive rule and its two exceptions, and — critically — the correct sequencing of loss limitations. Two full worked numeric examples walk through the complete basis-at-risk-passive waterfall.</p>
+<p><strong>Gleim Study Unit:</strong> 1.2 — Passive Activity Losses and At-Risk Rules
+<strong>Exam Section:</strong> Tax Compliance and Planning (TCP)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Three baskets: active, portfolio, passive</strong> — Passive losses can only offset passive income; excess losses are suspended and carry forward indefinitely</li>
+<li><strong>Material participation has seven tests</strong> — The more-than-500-hours test is the most commonly tested, but all seven can establish material participation</li>
+<li><strong>Rental real estate is passive per se</strong> — Unless the $25,000 active participation allowance or the real estate professional exception applies</li>
+<li><strong>The $25,000 allowance phases out between $100,000 and $150,000 of MAGI</strong> (Modified Adjusted Gross Income) — reduced $0.50 for every $1 of MAGI over $100,000</li>
+<li><strong>At-risk limitations (IRC §465) apply before passive activity limitations (IRC §469)</strong> — a loss must clear basis, then at-risk, then passive activity rules, in that sequence, to be currently deductible</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>The Three Income/Loss Baskets</h3>
+<table>
+<thead>
+<tr>
+  <th>Basket</th>
+  <th>Examples</th>
+  <th>Key Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Active</strong></td>
+  <td>Wages, material-participation trade/business income</td>
+  <td>Can be offset by active losses</td>
+</tr>
+<tr>
+  <td><strong>Portfolio</strong></td>
+  <td>Interest, dividends, royalties, capital gains</td>
+  <td>Cannot be offset by passive losses</td>
+</tr>
+<tr>
+  <td><strong>Passive</strong></td>
+  <td>Non-material-participation business income; rental activity (generally)</td>
+  <td>Can only be offset by passive losses</td>
+</tr>
+</tbody>
+</table>
+<h3>Active Participation vs. Material Participation</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Active Participation</th>
+  <th>Material Participation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Used for</strong></td>
+  <td>$25,000 real estate rental loss allowance</td>
+  <td>Real estate professional exception; general passive/active classification</td>
+</tr>
+<tr>
+  <td><strong>Bar to clear</strong></td>
+  <td>Low — meaningful involvement in management decisions (e.g., approving tenants, setting terms)</td>
+  <td>High — regular, continuous, substantial involvement; measured via seven specific tests</td>
+</tr>
+<tr>
+  <td><strong>Hours requirement</strong></td>
+  <td>None specified</td>
+  <td>500+ hours (most common test) for general activities; 750+ hours and &gt;50% of personal services in real property trades for real estate professional status</td>
+</tr>
+</tbody>
+</table>
+<h3>Loss Limitation Ordering (The Waterfall)</h3>
+<ol>
+<li><strong>Basis limitation</strong> — Cannot deduct more than adjusted basis in the activity</li>
+<li><strong>At-risk limitation (IRC §465)</strong> — Cannot deduct more than the amount economically at risk (cash + property basis + recourse debt + qualified nonrecourse real estate financing)</li>
+<li><strong>Passive activity loss limitation (IRC §469)</strong> — Passive losses that survive basis and at-risk can only offset passive income; excess suspends and carries forward</li>
+</ol>
+<h2>Exam Tips</h2>
+<ul>
+<li>Always apply the loss-limitation waterfall <strong>in order</strong>: basis, then at-risk, then passive activity — never passive activity first</li>
+<li>The <strong>500-hour material participation test</strong> is your anchor, but remember six other tests exist for lower-hour scenarios</li>
+<li>Watch for the <strong>MAGI phase-out range ($100,000–$150,000)</strong> on the $25,000 rental allowance — fully phased out at $150,000</li>
+<li>Don't confuse <strong>active participation</strong> (low bar, for the $25,000 allowance) with <strong>material participation</strong> (high bar, for the real estate professional exception)</li>
+<li>Suspended losses (at-risk or passive) are never permanently lost — they carry forward until absorbed or until the activity is disposed of in a fully taxable transaction</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 1.2)</h2>
+<ol>
+<li>Identifying which of the seven material participation tests is satisfied in a fact pattern</li>
+<li>Sequencing at-risk and passive activity loss limitations to compute a final deductible loss</li>
+<li>Computing the $25,000 rental real estate loss allowance phase-out at various MAGI levels</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.irs.gov/publications/p925">IRS Publication 925 — Passive Activity and At-Risk Rules</a></li>
+<li><a href="https://www.law.cornell.edu/uscode/text/26/469">IRC Section 469 — Passive Activity Losses and Credits Limited (Cornell LII)</a></li>
+<li><a href="https://www.law.cornell.edu/uscode/text/26/465">IRC Section 465 — Deductions Limited to Amount at Risk (Cornell LII)</a></li>
+<li><a href="https://www.law.cornell.edu/cfr/text/26/1.469-5T">Treasury Regulation Section 1.469-5T — Material Participation (Cornell LII)</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — TCP</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 3:</strong> Alternative Minimum Tax (AMT) for Individuals — Building AMTI from regular taxable income, preference and adjustment items, exemption phase-out, and the minimum tax credit (Gleim SU 1.3)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_02/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_02/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_02/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 1.2</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

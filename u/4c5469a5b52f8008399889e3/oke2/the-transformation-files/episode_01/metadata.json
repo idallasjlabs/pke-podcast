@@ -1,0 +1,80 @@
+{
+  "episode_number": 1,
+  "title": "Interfaces — The Boundaries That Define Materials",
+  "chapter": "3",
+  "hw_questions": ["Q1a", "Q1b", "Q1c"],
+  "runtime_estimate_min": 35,
+  "key_terms": [
+    "coherent interface",
+    "semi-coherent interface",
+    "incoherent interface",
+    "misfit parameter",
+    "misfit dislocation",
+    "interfacial energy",
+    "coherency strain energy",
+    "Ostwald's Rule of Stages",
+    "metastable phase",
+    "critical radius for coherency loss",
+    "nucleation barrier",
+    "dislocation spacing"
+  ],
+  "created": "2026-03-24",
+  "channel": "oke2",
+  "feed": "the-transformation-files",
+  "series": "The Transformation Files",
+  "host_persona": "PROFESSOR_T",
+  "format": "solo",
+  "bloom_levels": ["Remember", "Understand", "Apply", "Analyze"],
+  "prerequisites": [
+    "Thermodynamics of phase transformations (free energy, driving force)",
+    "Basic crystallography (lattice parameters, Bravais lattices, Miller indices)",
+    "Nucleation theory (classical nucleation, critical radius, activation energy)",
+    "Dislocation mechanics (edge dislocation, Burgers vector)",
+    "Binary phase diagrams (two-phase regions, solvus lines, supersaturation)"
+  ],
+  "cold_open_hook": "Why GP zones in Al-Cu are stronger per unit volume than equilibrium Al2Cu (theta) — the answer is the interface type",
+  "exam_connection": {
+    "course": "MEMS 1063",
+    "exam": "Exam 2",
+    "hw_assignment": "HW7",
+    "total_points": 12,
+    "question_breakdown": {
+      "Q1a": {"points": 6, "topic": "Ostwald's Rule of Stages — why metastable phase nucleates first"},
+      "Q1b": {"points": 3, "topic": "Coherency loss — why coherent interfaces transition to semi-coherent as precipitates grow"},
+      "Q1c": {"points": 3, "topic": "Compare-and-contrast coherent vs semi-coherent: structure and energy contributions"}
+    }
+  },
+  "further_reading": [
+    {
+      "title": "Phase Transformations in Metals and Alloys",
+      "authors": "Porter, Easterling & Sherif",
+      "chapter": "3",
+      "verified": true
+    },
+    {
+      "title": "DoITPoMS Cambridge — Precipitation Strengthening",
+      "url": "https://www.doitpoms.ac.uk/tlplib/precipitation_strenghtening/index.php",
+      "verified": false,
+      "note": "URL unverified — confirm before use"
+    },
+    {
+      "title": "MIT OpenCourseWare 3.40J",
+      "url": "https://ocw.mit.edu",
+      "verified": false,
+      "note": "URL unverified — search for current course number equivalent to 3.40J"
+    },
+    {
+      "title": "ASM Handbook Vol. 9 — Metallography and Microstructures",
+      "verified": true
+    }
+  ],
+  "files": [
+    "curriculum.md",
+    "script.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "glossary.json",
+    "equations.md",
+    "metadata.json"
+  ]
+}

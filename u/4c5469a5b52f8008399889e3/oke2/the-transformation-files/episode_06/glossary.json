@@ -1,0 +1,158 @@
+[
+  {
+    "term": "diffusion_flux",
+    "display": "Diffusion Flux (J)",
+    "technical_def": "The rate of atom or mass transport per unit cross-sectional area per unit time, defined as J = -D × dC/dx. Units: mol/m²·s or kg/m²·s. Represents the net flow of diffusing species through a plane perpendicular to the diffusion direction.",
+    "layman_def": "How many atoms squeeze through a one-square-meter doorway every second. More atoms per second = higher flux. Atoms always flow from crowded rooms to empty ones.",
+    "examples": [
+      "Carbon atoms flowing from the surface of a carburizing gear tooth into its interior: J ≈ 10⁻⁶ mol/m²·s at 950°C",
+      "Hydrogen permeating through a palladium membrane in a H₂ purification unit: among the highest fluxes known because D_H in Pd is extremely large",
+      "Copper atoms drifting along grain boundaries in a microelectronics interconnect due to electromigration",
+      "Oxygen ions diffusing through the Al₂O₃ scale on a turbine blade surface — a very low flux that self-limits oxidation"
+    ]
+  },
+  {
+    "term": "diffusivity",
+    "display": "Diffusivity / Diffusion Coefficient (D)",
+    "technical_def": "The proportionality constant in Fick's First Law relating diffusion flux to concentration gradient: J = -D × dC/dx. Units: m²/s. D is a material property that depends strongly on temperature (Arrhenius) and on the diffusing species/host crystal combination.",
+    "layman_def": "How slippery the highway is for diffusing atoms. A high D means atoms zip through easily. A low D means they barely budge. Temperature is the on/off switch — crank it up and D skyrockets.",
+    "examples": [
+      "C in γ-Fe at 950°C: D ≈ 1.7 × 10⁻¹¹ m²/s — fast enough for practical carburizing in hours",
+      "Fe self-diffusion in Fe at 25°C: D ≈ 10⁻³⁶ m²/s — effectively zero; steel at room temperature is immovable",
+      "Cu in Al at 150°C (aging temperature): D ≈ 10⁻²⁰ m²/s — slow but enough to grow GP zones over days",
+      "H in Pd at 25°C: D ≈ 10⁻⁹ m²/s — enormous; hydrogen moves through palladium nearly as fast as in a liquid"
+    ]
+  },
+  {
+    "term": "concentration_gradient",
+    "display": "Concentration Gradient (dC/dx)",
+    "technical_def": "The spatial rate of change of composition in the direction of diffusion. Units: mol/m⁴ (= [mol/m³] per meter). Mathematically the first derivative of the concentration profile C(x). The magnitude and sign of the gradient determine the magnitude and direction of diffusion flux via Fick's First Law.",
+    "layman_def": "How steeply the 'pile' of atoms drops off as you move away from the source. Like the steepness of a hill — steeper hill means faster rolling. Shallower gradient means slower diffusion.",
+    "examples": [
+      "Carbon concentration dropping from 1.0 wt% at the surface to 0.2 wt% at depth during carburizing: dC/dx ≈ −8000 wt%/m at the start",
+      "Copper concentration increasing from dendrite core to boundary in a cored Al-Cu casting: driving force for homogenization anneal",
+      "Boron dopant gradient in a silicon wafer after ion implantation and partial anneal: controls pn junction depth in transistors",
+      "Hydrogen concentration gradient through a Pd membrane between high-pressure feed and low-pressure permeate sides"
+    ]
+  },
+  {
+    "term": "ficks_first_law",
+    "display": "Fick's First Law",
+    "technical_def": "J = -D × dC/dx. States that at steady state, the diffusion flux J is proportional to the concentration gradient dC/dx through the diffusivity D. The negative sign ensures flux flows down the gradient (from high to low concentration). Applicable only when the composition profile is constant in time (steady-state conditions).",
+    "layman_def": "Atoms flow downhill. The steeper the hill (gradient), the faster they flow. The slipperiness of the surface (D) multiplies the steepness. And the minus sign just says they always go DOWN, never up.",
+    "examples": [
+      "Steady-state carbon flux through a thin carburized case in a gear tooth held at constant surface and interior boundary conditions",
+      "Hydrogen flux through a palladium membrane under constant pressure difference — the design equation for membrane reactor sizing",
+      "Oxygen flux through the Al₂O₃ scale on a turbine blade after the scale has reached a quasi-steady thickness",
+      "Copper flux through an Au-Cu interconnect segment under maintained composition boundary conditions in a reliability test structure"
+    ]
+  },
+  {
+    "term": "ficks_second_law",
+    "display": "Fick's Second Law",
+    "technical_def": "∂C/∂t = D × ∂²C/∂x². States that the local time rate of change of concentration is proportional to the second spatial derivative (curvature) of the concentration profile. Applies to non-steady-state (transient) diffusion where the composition profile is evolving in time. Assumes D is constant (concentration-independent).",
+    "layman_def": "If the pile of atoms has a peaked shape, the peak will flatten over time. If there is a valley, it will fill. The second law describes how bumpy concentration profiles smooth themselves out. Higher D means faster smoothing.",
+    "examples": [
+      "Carbon profile development during the early stages of carburizing — the profile grows from a step function toward the error function shape",
+      "Boron concentration profile in a silicon wafer smoothing out during a post-implantation drive-in anneal",
+      "Copper redistribution from dendrite boundaries into dendrite cores during homogenization anneal of an Al-Cu casting",
+      "Composition profile evolution in a Ni-Cu diffusion couple annealed at 1000°C — the step junction spreads symmetrically outward"
+    ]
+  },
+  {
+    "term": "error_function",
+    "display": "Error Function (erf)",
+    "technical_def": "erf(z) = (2/√π) × ∫₀ᶻ exp(-u²)du. A tabulated mathematical function with erf(0)=0 and erf(∞)=1. Appears as the exact solution to Fick's Second Law for a semi-infinite solid with constant surface concentration. The argument z = x/(2√(Dt)) is dimensionless. Key exam values: erf(0.5)≈0.520, erf(1.0)≈0.843, erf(1.5)≈0.966.",
+    "layman_def": "A special S-shaped curve that describes how a diffusion front spreads. At z=0 (the surface), erf is 0, meaning the composition is fully at Cₛ. At z=∞ (deep in the material), erf approaches 1, meaning the composition is unchanged at C₀. In between, it tells you exactly how far the diffusion front has reached.",
+    "examples": [
+      "Carbon profile in a carburized steel: C(x,t) = C₀ + (Cₛ-C₀)×[1-erf(x/2√(Dt))] — the erf determines the shape at every depth",
+      "Boron junction depth in silicon: the depth where erf(z) = some target value gives the required 2√(Dt) and hence the anneal time",
+      "Ni-Cu diffusion couple: both Ni-in-Cu and Cu-in-Ni profiles are error function shapes; measuring them gives D(T)",
+      "Homogenization check: when 2√(Dt) ≈ λ/2, erf(1.0) ≈ 0.84, meaning ~84% of the composition difference has been eliminated"
+    ]
+  },
+  {
+    "term": "diffusion_length",
+    "display": "Diffusion Length (2√(Dt))",
+    "technical_def": "The characteristic distance that a diffusion front penetrates in time t with diffusivity D. Defined as 2√(Dt). Appears directly in the argument of the error function: z = x/[2√(Dt)]. Larger D or longer time produces greater diffusion length. Dimension: meters.",
+    "layman_def": "The 'reach' of diffusion. After time t, atoms have meaningfully spread across a distance roughly equal to 2√(Dt). Double the time, get √2 more reach. Double the temperature (raising D exponentially), get far more reach.",
+    "examples": [
+      "Carburizing at 950°C for 4 h: 2√(Dt) ≈ 1 mm — significant carbon penetration at 1 mm depth",
+      "Boron in silicon at 1000°C for 30 min: 2√(Dt) ≈ 15 nm — nanometer-scale junction depth for transistor fabrication",
+      "Al-Cu homogenization at 500°C: must achieve 2√(Dt) ≥ λ/2 = 50 μm — requires hours because D_S is tiny",
+      "Dendrite arm spacing comparison: if 2√(Dt) << λ/2, homogenization is incomplete — you need more time or higher temperature"
+    ]
+  },
+  {
+    "term": "arrhenius_equation_diffusion",
+    "display": "Arrhenius Equation for Diffusivity",
+    "technical_def": "D = D₀ × exp(-Q/RT). Describes the exponential temperature dependence of diffusivity. D₀ is the pre-exponential factor [m²/s], Q is the activation energy [J/mol], R = 8.314 J/mol·K, and T is absolute temperature in Kelvin. Linearizes to ln(D) = ln(D₀) - Q/R × (1/T), enabling Q and D₀ to be extracted from the slope and intercept of an Arrhenius plot.",
+    "layman_def": "Temperature is the accelerator pedal for diffusion. The Arrhenius equation tells you exactly how hard to press: every 10–50°C increase can double or quadruple D, depending on Q. High Q means diffusion is very temperature-sensitive — small temperature changes have huge effects.",
+    "examples": [
+      "C in γ-Fe: D₁(900°C) ≈ 5.9 × 10⁻¹² vs D₂(1000°C) ≈ 2.3 × 10⁻¹¹ m²/s — factor of ~4 for 100°C increase",
+      "Cu in Al: negligible D at 25°C (alloy stays supersaturated); D becomes significant above 100°C (natural aging begins)",
+      "Al self-diffusion: controls creep rate in Al alloys — explains why Al creeps at temperatures above ~150°C in service",
+      "Fe self-diffusion: at 1200°C, D is large enough for powder metallurgy sintering to bond iron particles in hours"
+    ]
+  },
+  {
+    "term": "activation_energy_diffusion",
+    "display": "Activation Energy for Diffusion (Q)",
+    "technical_def": "The energy barrier [J/mol or kJ/mol] that a diffusing atom must overcome to jump from its current lattice site to an adjacent one. For vacancy diffusion, Q = Q_vacancy_formation + Q_atom_migration. For interstitial diffusion, Q = Q_atom_squeezing_through_aperture. Extracted from the slope (-Q/R) of a ln(D) vs. 1/T Arrhenius plot. Always positive.",
+    "layman_def": "The cover charge at the door of each new atomic site. High cover charge (high Q) means only the most energetic atoms get in — diffusion is slow and very temperature-sensitive. Low cover charge (low Q) means most atoms can afford it — diffusion is faster.",
+    "examples": [
+      "C in γ-Fe: Q = 142 kJ/mol — interstitial mechanism, moderate barrier, practical carburizing achievable at 900–1000°C",
+      "Fe self-diffusion: Q = 284 kJ/mol — vacancy mechanism, high barrier, only significant above ~1100°C",
+      "H in Pd: Q ≈ 23 kJ/mol — extremely low barrier, hydrogen passes through Pd even at room temperature",
+      "Problem 2.2 extraction: Q = 169 kJ/mol from two D measurements at 900°C and 1000°C — in the range of substitutional diffusion in iron"
+    ]
+  },
+  {
+    "term": "pre_exponential_factor",
+    "display": "Pre-Exponential Factor (D₀)",
+    "technical_def": "The temperature-independent prefactor in the Arrhenius equation D = D₀ × exp(-Q/RT). Units: m²/s. Physically encodes the attempt frequency of atomic jumps (related to Debye frequency ~10¹³ Hz), the geometry of jump paths, and the vibrational entropy. Extracted from the intercept ln(D₀) on an Arrhenius plot of ln(D) vs. 1/T.",
+    "layman_def": "How frequently atoms try to jump, ignoring whether they have enough energy to succeed. A high D₀ means atoms are vibrating fast and attempting jumps constantly. The actual diffusivity is D₀ multiplied down by the exponential penalty for not having enough energy.",
+    "examples": [
+      "C in γ-Fe: D₀ = 2.0 × 10⁻⁵ m²/s — typical for interstitial diffusion in FCC iron",
+      "Fe self-diffusion: D₀ = 4.9 × 10⁻⁵ m²/s — higher D₀ but also much higher Q, net result is slower diffusion",
+      "Cu in Al: D₀ = 6.5 × 10⁻⁵ m²/s — extracted from Arrhenius measurements across multiple temperatures",
+      "Al self-diffusion: D₀ = 1.7 × 10⁻⁴ m²/s — slightly higher D₀ consistent with the lower melting point and more open FCC lattice of Al"
+    ]
+  },
+  {
+    "term": "vacancy_diffusion",
+    "display": "Vacancy Diffusion",
+    "technical_def": "A diffusion mechanism in which a substitutional lattice atom jumps into an adjacent vacant site (vacancy). Requires both the existence of a vacancy next to the diffusing atom and sufficient thermal energy to squeeze past neighbors into the vacancy. Activation energy Q includes a contribution from vacancy formation energy plus migration energy. Dominant mechanism for metal-in-metal (substitutional solute) diffusion. Q typically 100–300 kJ/mol.",
+    "layman_def": "The musical chairs mechanism. An atom can only move if the seat next to it is empty. Vacancies are rare, so you have to wait. And even when a vacancy shows up, the atom needs to squeeze past its neighbors to get in — that takes energy.",
+    "examples": [
+      "Cu diffusing in Al: Cu substitutes for Al on the FCC lattice, swaps with vacancies; D is negligible at room temperature, significant above 100°C",
+      "Fe self-diffusion: Fe atoms in FCC iron swap with vacancies at 1200°C during sintering of iron powder compacts",
+      "Ni diffusing in Fe: controls homogenization rate in Ni-alloyed steel castings; requires hours at 1200°C due to high Q",
+      "Zn diffusing out of Cu in dezincification of brass: vacancy mechanism allows Zn to slowly migrate out, leaving porous Cu skeleton"
+    ]
+  },
+  {
+    "term": "interstitial_diffusion",
+    "display": "Interstitial Diffusion",
+    "technical_def": "A diffusion mechanism in which a small atom (C, N, H, B) occupies and hops between interstitial sites (gaps between host lattice atoms). Does not require vacancies. Q is lower than vacancy diffusion because only the aperture-squeezing energy must be overcome, not vacancy formation energy. Dominant for C, N, H in metals. Typically faster than vacancy diffusion by several orders of magnitude at the same temperature.",
+    "layman_def": "The mouse-in-the-walls mechanism. Small atoms slip through the gaps in the crystal without waiting for big atoms to move. No empty chair needed — they use the spaces between the chairs. That is why carburizing works fast: carbon is small enough to slip through iron.",
+    "examples": [
+      "Carbon in γ-Fe (austenite): C in octahedral holes of FCC Fe; D ≈ 1.7 × 10⁻¹¹ m²/s at 950°C — fast enough for practical case hardening in hours",
+      "Nitrogen in Fe during nitriding at 500°C: N is smaller than C, even faster interstitial diffusion, lower process temperature possible",
+      "Hydrogen in steel: H is the smallest atom; even at room temperature, H diffuses measurably in Fe — basis of hydrogen embrittlement",
+      "Hydrogen in Pd membrane: H occupies interstitial sites in Pd FCC lattice; Q ≈ 23 kJ/mol, D enormous even at low temperature"
+    ]
+  },
+  {
+    "term": "grain_boundary_diffusion",
+    "display": "Grain Boundary Diffusion",
+    "technical_def": "Enhanced atomic transport along the disordered, open structure of grain boundaries in polycrystalline materials. D_gb >> D_bulk because the lower packing density reduces the energy barrier to atomic motion. The activation energy for grain boundary diffusion Q_gb ≈ 0.4–0.6 × Q_bulk. Dominant at low temperatures where bulk diffusion is too slow. Characterized by deep diffusion 'tails' in tracer experiments (Fisher model).",
+    "layman_def": "The service corridor between rooms. The grain boundary is a disordered zone between perfect crystals — atoms can slip through it much more easily than through the crystal itself. At low temperatures, this is the only game in town for diffusion.",
+    "examples": [
+      "Nanocrystalline metals with 10 nm grain size: fraction of atoms at boundaries is 30–50%; grain boundary diffusion dominates even at 300°C",
+      "Copper interconnects in semiconductor chips: grain boundary diffusion drives electromigration failure at 100–150°C operating temperature",
+      "Oxidation of polycrystalline Al₂O₃ scale: oxygen diffuses faster along grain boundaries in the scale, contributing to parabolic oxidation kinetics",
+      "Radioactive tracer measurements: deep tails in diffusion profiles after annealing are the fingerprint of grain boundary diffusion used to measure D_gb experimentally"
+    ]
+  }
+]

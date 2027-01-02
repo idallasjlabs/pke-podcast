@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Net Investment Income Tax and Additional Medicare Tax</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<h1>Episode 4 Show Notes: Net Investment Income Tax and Additional Medicare Tax</h1>
+<h2>Episode Summary</h2>
+<p>This gap-fill episode closes Series 1 of the TCP (Tax Compliance and Planning) podcast by covering the two individual surtaxes enacted under the Affordable Care Act (ACA): the 3.8% Net Investment Income Tax (NIIT) under Internal Revenue Code (IRC) Section 1411, and the 0.9% Additional Medicare Tax under IRC Sections 3101(b)(2) and 1401(b)(2). Professor Matilda Reyes clarifies the critical distinction between the two — NIIT taxes investment income, Additional Medicare Tax taxes earned income, and they never apply to the same dollar — and walks through full worked examples and MCQ walkthroughs for both computations, including employer withholding true-up mechanics for Additional Medicare Tax.</p>
+<p><strong>Gleim Study Unit:</strong> 1.4 — Net Investment Income Tax and Additional Medicare Tax
+<strong>Exam Section:</strong> Tax Compliance and Planning (TCP)
+<strong>Coverage Type:</strong> Gap-fill (assumes working knowledge of MAGI, wages, and self-employment income from REG)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>NIIT and Additional Medicare Tax are mutually exclusive by income type</strong> — NIIT applies to investment income; Additional Medicare Tax applies to earned income (wages/self-employment); no dollar is taxed by both</li>
+<li><strong>NIIT = 3.8% of the LESSER of net investment income (NII) or MAGI minus the threshold</strong> — never simply 3.8% of total MAGI or of total NII without the comparison</li>
+<li><strong>Additional Medicare Tax = 0.9% of wages/self-employment income above the threshold</strong> — a straightforward computation, but with tricky withholding mechanics</li>
+<li><strong>MAGI thresholds are $200,000 (single/HoH), $250,000 (MFJ), $125,000 (MFS) for BOTH surtaxes</strong> — these specific figures are NOT inflation-indexed and have been stable since enactment in 2013, so they may be treated as fixed, memorizable facts</li>
+<li><strong>Employer withholding for Additional Medicare Tax uses the $200,000 threshold per employer, regardless of filing status</strong> — this creates common true-up scenarios reconciled on Form 8959, especially for married filing jointly (MFJ) couples and multi-employer taxpayers</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>NIIT vs. Additional Medicare Tax — Side by Side</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Net Investment Income Tax (NIIT)</th>
+  <th>Additional Medicare Tax</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Rate</strong></td>
+  <td>3.8%</td>
+  <td>0.9%</td>
+</tr>
+<tr>
+  <td><strong>IRC Authority</strong></td>
+  <td>Section 1411</td>
+  <td>Sections 3101(b)(2) and 1401(b)(2)</td>
+</tr>
+<tr>
+  <td><strong>Applies to</strong></td>
+  <td>Net investment income (interest, dividends, capital gains, passive/rental income)</td>
+  <td>Wages and self-employment income</td>
+</tr>
+<tr>
+  <td><strong>Computation</strong></td>
+  <td>3.8% × lesser of (NII, MAGI − threshold)</td>
+  <td>0.9% × (wages or SE income − threshold)</td>
+</tr>
+<tr>
+  <td><strong>Withholding</strong></td>
+  <td>None — no withholding mechanism</td>
+  <td>Employers withhold 0.9% on wages over $200,000 per employer</td>
+</tr>
+<tr>
+  <td><strong>Self-employed</strong></td>
+  <td>Reported directly on Form 8960</td>
+  <td>Self-computed; no employer withholding available</td>
+</tr>
+<tr>
+  <td><strong>MAGI Thresholds</strong></td>
+  <td>$200,000 single/HoH, $250,000 MFJ, $125,000 MFS</td>
+  <td>Same thresholds</td>
+</tr>
+</tbody>
+</table>
+<h3>What Counts as Net Investment Income (NII)</h3>
+<p><strong>Included:</strong> Interest, dividends, capital gains, royalties, rental income (unless from an active, non-passive trade or business), passive activity income, gains from trading financial instruments
+<strong>Excluded:</strong> Wages, self-employment income, active trade or business income (material participation), qualified retirement plan distributions</p>
+<h3>Employer Withholding Mismatch for Additional Medicare Tax</h3>
+<p>Employers withhold the additional 0.9% only when an individual employee's wages from that employer exceed $200,000 — regardless of the employee's actual filing status. This creates two common mismatch scenarios:</p>
+<ul>
+<li><strong>Two-earner MFJ households under $200,000 each but over $250,000 combined:</strong> Neither employer withholds, but the couple owes Additional Medicare Tax on the combined excess</li>
+<li><strong>Single high earner with one employer at $200,000+ threshold:</strong> Withholding generally matches actual liability exactly, since both thresholds are $200,000</li>
+</ul>
+<h2>Exam Tips</h2>
+<ul>
+<li>Memorize the <strong>&quot;lesser of&quot; mechanic</strong> for NIIT — it is the most heavily tested computational nuance in this unit</li>
+<li>These MAGI thresholds are <strong>stable, non-inflation-indexed figures</strong> — safe to memorize exactly, unlike the AMT figures from Episode 3</li>
+<li>Watch for MFJ fact patterns where <strong>neither spouse individually crosses $200,000</strong> but combined wages exceed $250,000 — this is a classic Additional Medicare Tax trap</li>
+<li>Remember: <strong>investment income → NIIT only; earned income → Additional Medicare Tax only</strong> — never both on the same dollar</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 1.4)</h2>
+<ol>
+<li>NIIT &quot;lesser of&quot; computation (NII vs. MAGI excess over threshold)</li>
+<li>Additional Medicare Tax withholding mechanics vs. actual filing-status liability</li>
+<li>Correctly applying MAGI thresholds by filing status to each surtax</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.irs.gov/individuals/net-investment-income-tax">IRS Topic No. 559 — Net Investment Income Tax</a></li>
+<li><a href="https://www.irs.gov/instructions/i8960">IRS Instructions for Form 8960 — Net Investment Income Tax</a></li>
+<li><a href="https://www.irs.gov/businesses/small-businesses-self-employed/questions-and-answers-for-the-additional-medicare-tax">IRS Topic No. 560 / Additional Medicare Tax Q&amp;A</a></li>
+<li><a href="https://www.law.cornell.edu/uscode/text/26/1411">IRC Section 1411 — Imposition of Tax (Cornell LII)</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — TCP</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 5 (Series 2, Episode 1):</strong> Tax Planning Strategies: Timing and Character of Income — Building on Series 1's compliance foundation to actively plan the timing and character of income and deductions across tax years</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_04/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_04/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/episode_04/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 1.4</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-tcp/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

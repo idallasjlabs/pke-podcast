@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XRD Exam Review — The Complete Session — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_07/show_notes.html">← Ep. 7</a></nav>
+<h1>XRD Exam Cheat Sheet — MEMS 1053 (Episodes 1-8)</h1>
+<hr />
+<h2>13 Master Equations</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Name</th>
+  <th>Equation</th>
+  <th>Key Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Bremsstrahlung λ_min</td>
+  <td>λ_min [nm] = 1.24 / V [kV]</td>
+  <td>hc/e = 1.24 keV·nm</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Bragg's Law</td>
+  <td>2d_hkl sin θ = nλ</td>
+  <td>n usually = 1; d and λ same units</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>d-spacing (cubic)</td>
+  <td>d = a / √(h²+k²+l²)</td>
+  <td>N = h²+k²+l²; d = a/√N</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>d-spacing (tetragonal)</td>
+  <td>1/d² = (h²+k²)/a² + l²/c²</td>
+  <td>a = b ≠ c</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>d-spacing (orthorhombic)</td>
+  <td>1/d² = h²/a² + k²/b² + l²/c²</td>
+  <td>a ≠ b ≠ c</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Atomic scattering factor</td>
+  <td>f(sin θ/λ); f → Z at θ = 0</td>
+  <td>Tabulated; decreases with angle</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Structure factor</td>
+  <td>F_hkl = Σ f_m exp[2πi(hu_m+kv_m+lw_m)]</td>
+  <td>Complex number; sum over all atoms</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>Intensity from F</td>
+  <td>|F|² = (Re)² + (Im)²</td>
+  <td>F·F* = a² + b²</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>Relative intensity</td>
+  <td>I ∝ |F|² · p · LP · e^(−2M)</td>
+  <td>p = multiplicity; LP = Lorentz-pol.</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>LP factor</td>
+  <td>(1+cos²2θ) / (sin²θ · cosθ)</td>
+  <td>Large at low angles</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td>Scherrer</td>
+  <td>B_t = 0.9λ / (t·cosθ)</td>
+  <td><strong>B_t in RADIANS!</strong> t = crystallite size</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td>Strain broadening</td>
+  <td>|B_ε| = 4ε tanθ</td>
+  <td>ε = Δd/d (microstrain)</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td>Thermal shift</td>
+  <td>Δ(2θ) = −2α_L ΔT tanθ</td>
+  <td>Negative = peaks shift LEFT on heating</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Williamson-Hall:</strong> B cosθ = 0.9λ/t + 4ε sinθ (intercept → size, slope → strain)</p>
+<hr />
+<h2>Selection Rules</h2>
+<table>
+<thead>
+<tr>
+  <th>Structure</th>
+  <th>Rule</th>
+  <th>N Sequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>cP (simple cubic)</td>
+  <td>All hkl</td>
+  <td>1,2,3,4,5,6,8,9,10,11,12...</td>
+</tr>
+<tr>
+  <td>cI (BCC)</td>
+  <td>h+k+l = even</td>
+  <td>2,4,6,8,10,12,14,16...</td>
+</tr>
+<tr>
+  <td>cF (FCC)</td>
+  <td>hkl unmixed (all odd OR all even)</td>
+  <td>3,4,8,11,12,16,19,20...</td>
+</tr>
+<tr>
+  <td>Diamond cubic</td>
+  <td>FCC + h+k+l ≠ 4n+2</td>
+  <td>3,8,11,16,19,24,27...</td>
+</tr>
+<tr>
+  <td>Zinc-blende</td>
+  <td>FCC + motif (f_A ≠ f_B)</td>
+  <td>FCC set; some peaks weak</td>
+</tr>
+</tbody>
+</table>
+<p><strong>N = 7 and N = 15 are IMPOSSIBLE</strong> (no integer h²+k²+l² solutions)</p>
+<hr />
+<h2>Multiplicity (Cubic)</h2>
+<table>
+<thead>
+<tr>
+  <th>{hkl}</th>
+  <th>p</th>
+  <th>{hkl}</th>
+  <th>p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>{100}</td>
+  <td>6</td>
+  <td>{221}</td>
+  <td>24</td>
+</tr>
+<tr>
+  <td>{110}</td>
+  <td>12</td>
+  <td>{310}</td>
+  <td>24</td>
+</tr>
+<tr>
+  <td>{111}</td>
+  <td>8</td>
+  <td>{311}</td>
+  <td>24</td>
+</tr>
+<tr>
+  <td>{200}</td>
+  <td>6</td>
+  <td>{222}</td>
+  <td>8</td>
+</tr>
+<tr>
+  <td>{210}</td>
+  <td>24</td>
+  <td>{321}</td>
+  <td>48</td>
+</tr>
+<tr>
+  <td>{211}</td>
+  <td>24</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>{220}</td>
+  <td>12</td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Quick rule:</strong> all-different nonzero → 48; two-same → 24; zero+two-equal → 12; two-zeros → 6; all-equal → 8</p>
+<hr />
+<h2>4 Calculation Templates</h2>
+<h3>T1: Index Cubic Powder Pattern</h3>
+<ol>
+<li>2θ → θ → sin²θ for each peak</li>
+<li>Divide all sin²θ by smallest → ratios</li>
+<li>Match N sequence → lattice type (cP/cI/cF)</li>
+<li>Assign hkl from N</li>
+<li>a = λ√N / (2 sinθ) per peak → average</li>
+</ol>
+<h3>T2: Structure Factor</h3>
+<ol>
+<li>List all (u,v,w) positions in unit cell</li>
+<li>F = Σ f_m exp[2πi(hu+kv+lw)]</li>
+<li>Use e^(nπi) = (−1)^n</li>
+<li>Simplify → |F|² = Re² + Im²</li>
+<li>Find conditions for |F|² = 0 (absences)</li>
+</ol>
+<h3>T3: Thermal Expansion Peak Shift</h3>
+<ol>
+<li>d = a/√(h²+k²+l²)</li>
+<li>θ = arcsin(λ/2d)</li>
+<li>Δ(2θ) = −2α_L ΔT tanθ [radians]</li>
+<li>Convert: degrees = radians × 180/π</li>
+<li>New 2θ = old 2θ + Δ(2θ)</li>
+</ol>
+<h3>T4: Scherrer Crystallite Size</h3>
+<ol>
+<li><strong>Convert FWHM to radians:</strong> B_rad = B_deg × π/180</li>
+<li>θ = (2θ)/2</li>
+<li>t = 0.9λ / (B_rad · cosθ)</li>
+<li>Sanity: 5 nm &lt; t &lt; 200 nm typical</li>
+</ol>
+<hr />
+<h2>Top 10 Exam Traps</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Trap</th>
+  <th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Using 2θ in Bragg's Law</td>
+  <td>Divide by 2 first!</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Mixing Å and nm</td>
+  <td>Pick one; stay consistent</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>FWHM in degrees for Scherrer</td>
+  <td>Convert to radians (×π/180)</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Assigning N = 7</td>
+  <td>Impossible; gap 6→8 is normal</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>{100} p = 3 or 12</td>
+  <td>p = 6 (include ± indices)</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Thermal shift direction wrong</td>
+  <td>Heating → peaks shift LEFT (lower 2θ)</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>&quot;Planes don't exist&quot;</td>
+  <td>Planes exist; peak is forbidden</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>Factoring out f for NaCl/GaAs</td>
+  <td>Keep f_A, f_B separate</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>KCl = simple cubic</td>
+  <td>It is cF; f_K+ ≈ f_Cl- hides odd-hkl peaks</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>Crystallite = grain</td>
+  <td>Crystallite ≤ grain; Scherrer = coherent domain</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Common Constants</h2>
+<ul>
+<li>Cu Kα: λ = 1.5406 Å = 0.15406 nm</li>
+<li>Mo Kα: λ = 0.7107 Å = 0.07107 nm</li>
+<li>Co Kα: λ = 0.1789 nm</li>
+<li>hc/e = 1.24 keV·nm</li>
+<li>π/180 = 0.01745 (degree → radian conversion factor)</li>
+<li>1 nm = 10 Å</li>
+</ul>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

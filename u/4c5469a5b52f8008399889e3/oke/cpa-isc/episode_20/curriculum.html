@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOC Engagement Planning and Reporting — Curriculum</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_19/show_notes.html">← Ep. 19</a> <a href="https://idallasj.github.io/pke/oke/cpa-isc/episode_21/show_notes.html">Ep. 21 →</a></nav>
+<hr />
+<h2>topic: &quot;CPA ISC — Information Systems and Controls&quot;
+episode: 20
+bloom_levels: [remember, understand, apply, analyze, evaluate]
+prerequisites: [&quot;Episode 17: SOC 1 Engagements: ICFR-Relevant Controls&quot;, &quot;Episode 18: SOC 2 Engagements: Trust Services Criteria&quot;, &quot;Episode 19: SOC 3 Reports and Other Attestation Engagements&quot;]
+channel: oke
+exam: CPA
+section: ISC
+gleim_unit: &quot;5.4&quot;
+coverage_type: reinforcement
+exam_weight_pct: 100
+created: 2026-07-11</h2>
+<h1>Episode 20 Curriculum: SOC Engagement Planning and Reporting</h1>
+<h2>Episode Overview</h2>
+<p><strong>Title:</strong> &quot;CPA ISC Episode 20: SOC Engagement Planning and Reporting&quot;
+<strong>Duration:</strong> 20-25 minutes
+<strong>Series:</strong> ISC SOC Engagements (Series 5 of 6, Episode 20 of 20 — Episode 4 of 4, series finale)
+<strong>Target Audience:</strong> CPA candidate actively studying with Gleim CPA Review for the Information Systems and Controls (ISC) Discipline section
+<strong>Gleim Study Unit:</strong> 5.4 — SOC Engagement Planning and Reporting
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)
+<strong>Coverage Type:</strong> Reinforcement — this episode consolidates and applies the SOC 1/2/3 framework from Episodes 17-19 through the lens of practitioner responsibilities, planning, and reporting outcomes</p>
+<h2>Prerequisites</h2>
+<ul>
+<li>Episode 17 (Gleim SU 5.1): SOC 1, AT-C 320, Type 1/Type 2, CUECs</li>
+<li>Episode 18 (Gleim SU 5.2): SOC 2, Trust Services Criteria, restricted-use</li>
+<li>Episode 19 (Gleim SU 5.3): SOC 3, SOC for Cybersecurity, SOC for Supply Chain, AT-C 105/205</li>
+</ul>
+<h2>Learning Objectives (Bloom's Taxonomy)</h2>
+<h3>Remember (Knowledge)</h3>
+<ul>
+<li><strong>LO1:</strong> Identify the practitioner's responsibilities in planning a SOC engagement, including scoping the system description</li>
+<li><strong>LO2:</strong> Identify the components of management's written assertion in a SOC report</li>
+</ul>
+<h3>Understand (Comprehension)</h3>
+<ul>
+<li><strong>LO3:</strong> Explain the concept of subservice organizations and the carve-out vs. inclusive method of reporting</li>
+<li><strong>LO4:</strong> Explain qualified, unqualified, and adverse opinions on a SOC engagement</li>
+</ul>
+<h3>Apply (Application)</h3>
+<ul>
+<li>Determine, given a scenario describing a service organization's use of a data center subservice organization, whether the carve-out or inclusive method is being applied and what that means for the user auditor</li>
+<li>Identify what should be included in management's written assertion for a given SOC engagement scenario</li>
+</ul>
+<h3>Analyze (Analysis)</h3>
+<ul>
+<li>Compare the practitioner's planning responsibilities across SOC 1 and SOC 2 engagements (system description scoping, risk assessment, materiality considerations)</li>
+<li>Analyze a scenario involving control exceptions to determine whether a qualified opinion is warranted, and if so, on what basis</li>
+</ul>
+<h3>Evaluate (Evaluation)</h3>
+<ul>
+<li>Assess, given a described set of test exceptions across multiple control objectives, whether the appropriate SOC report opinion is unqualified, qualified, or adverse — the capstone scenario-analysis pattern for this series</li>
+</ul>
+<h2>Episode Arc Structure</h2>
+<h3>1. Hook (3-4 minutes)</h3>
+<p><strong>Opening Scenario:</strong> &quot;The Practitioner's Side of the Desk&quot;</p>
+<ul>
+<li>Quick callback: Episodes 17-19 covered SOC 1, SOC 2, SOC 3, and the extended attestation family from the perspective of what each report IS and who reads it</li>
+<li>Reframe: today we sit on the OTHER side of the desk — the practitioner (service auditor) actually planning and performing the engagement, and the service organization's management actually preparing for it</li>
+<li>Set up the tension: before a single control is tested, someone has to decide exactly what's IN the system description and what's NOT — and that scoping decision drives everything downstream</li>
+</ul>
+<h3>2. Foundation (5-6 minutes)</h3>
+<p><strong>Planning a SOC Engagement: Scoping the System Description</strong></p>
+<ul>
+<li>Explain the practitioner's planning responsibilities: understanding the service organization's system, identifying the boundaries of the system to be described, assessing risks of material misstatement in the description, and determining the control objectives (SOC 1) or Trust Services Criteria (SOC 2) that are relevant</li>
+<li>Explain &quot;scoping the system description&quot; — deciding which components (infrastructure, software, people, procedures, data) are included in the description, and over what period (for a Type 2 engagement)</li>
+<li>Reinforce that this scoping decision directly determines what a user auditor or other report reader can and cannot rely on — an improperly scoped description creates gaps in reliance</li>
+<li>Introduce management's responsibilities in this planning phase: management prepares the system description and provides the practitioner with a written assertion (discussed further below)</li>
+</ul>
+<h3>3. Deep Dive (8-9 minutes)</h3>
+<p><strong>Subservice Organizations, Management's Assertion, and Opinion Types</strong></p>
+<ul>
+<li>Define subservice organizations: third parties the service organization itself uses to perform functions relevant to the system being reported on (e.g., a payroll processor that uses a separate cloud data center provider)</li>
+<li>Explain the two methods for handling subservice organizations in the system description: the <strong>carve-out method</strong> (subservice organization's controls are excluded from the description and from the practitioner's testing; the description identifies the control objectives expected to be met by the subservice organization, essentially treating them like a CUEC owed by a third party rather than the user entity) and the <strong>inclusive method</strong> (subservice organization's controls ARE included in the description and are tested by the practitioner, typically requiring the practitioner to either test those controls directly or rely on the subservice organization's own SOC report)</li>
+<li>Explain management's written assertion: a required component of every SOC engagement in which management asserts that the system description is fairly presented, the controls were suitably designed, and (for Type 2) the controls operated effectively — this assertion is what the practitioner is actually opining on</li>
+<li>Walk through the three possible opinion types: <strong>unqualified (unmodified)</strong> — no material exceptions, the description is fairly presented and controls are suitably designed/operating effectively; <strong>qualified</strong> — one or more material exceptions exist, but they are not pervasive enough to invalidate the whole report, so the opinion is modified to describe the specific exception; <strong>adverse</strong> — exceptions are so pervasive or significant that the controls are NOT fairly presented or did NOT operate effectively as a whole</li>
+<li>Tie back to prior episodes: this same opinion framework (unqualified/qualified/adverse) applies whether the underlying report is SOC 1, SOC 2, or the broader attestation family from Episode 19</li>
+</ul>
+<h3>4. Application (4-5 minutes)</h3>
+<p><strong>MCQ Walkthrough and Exam Strategy</strong></p>
+<ul>
+<li>Walk through a full CPA exam-style MCQ requiring the candidate to determine whether a described set of exceptions warrants a qualified vs. adverse opinion, with wrong-answer elimination</li>
+<li>Exam tip: isolated, non-pervasive exceptions in one control objective → qualified opinion; pervasive exceptions across most or all control objectives → adverse opinion</li>
+<li>Exam tip: carve-out method means subservice organization controls are excluded from testing — the user auditor must separately obtain assurance over those (often via the subservice organization's own SOC report); inclusive method means they're already tested and included</li>
+</ul>
+<h3>5. Synthesis (2-3 minutes)</h3>
+<p><strong>Bringing It All Together — Series 5 Wrap-Up</strong></p>
+<ul>
+<li>The practitioner's planning work — scoping the system description — determines the boundaries of everything a report reader can rely on</li>
+<li>Subservice organizations are handled via carve-out (excluded, separately assured) or inclusive (tested and included) methods</li>
+<li>Management's written assertion is what the practitioner actually opines on — fair presentation, suitable design, and (Type 2) operating effectiveness</li>
+<li>Opinions run unqualified → qualified → adverse, based on the materiality and pervasiveness of exceptions</li>
+<li>Series wrap-up: across Episodes 17-20, we built the full SOC framework — SOC 1's ICFR focus, SOC 2's Trust Services Criteria, SOC 3/Cybersecurity/Supply Chain's general-use extensions, and now the planning/reporting mechanics that tie it all together</li>
+<li>Preview: Series 6 begins with Episode 21, &quot;Data Governance Frameworks and Data Quality,&quot; shifting focus from third-party assurance engagements to how organizations govern and manage the quality of their own data (Gleim SU 6.1)</li>
+<li>Gleim MCQ call-to-action: Study Unit 5.4 MCQs focusing on subservice organization treatment (carve-out vs. inclusive), components of management's assertion, and determining the correct opinion type from a fact pattern</li>
+</ul>
+<h2>Key Concepts</h2>
+<ol>
+<li><strong>System Description</strong> — Management's description of the service organization's system, including infrastructure, software, people, procedures, and data, that forms the subject matter of a SOC report</li>
+<li><strong>Scoping</strong> — The practitioner's determination of what is included within the boundaries of the system description and the relevant period (for Type 2 engagements)</li>
+<li><strong>Subservice Organization</strong> — A third party used by the service organization to perform functions that are part of the system being reported on</li>
+<li><strong>Carve-Out Method</strong> — Excludes the subservice organization's controls from the system description and the practitioner's testing; the description identifies the control objectives expected of the subservice organization</li>
+<li><strong>Inclusive Method</strong> — Includes the subservice organization's controls within the system description, requiring the practitioner to test them (directly or through reliance on the subservice organization's own report)</li>
+<li><strong>Management's Written Assertion</strong> — Management's required written statement that the system description is fairly presented, controls are suitably designed, and (Type 2) operated effectively; the subject of the practitioner's opinion</li>
+<li><strong>Unqualified (Unmodified) Opinion</strong> — No material exceptions; description fairly presented, controls suitably designed and (Type 2) operating effectively</li>
+<li><strong>Qualified Opinion</strong> — Material but non-pervasive exceptions exist; the opinion is modified to describe them</li>
+<li><strong>Adverse Opinion</strong> — Exceptions are so pervasive or significant that the description/controls are not fairly presented or did not operate effectively as a whole</li>
+</ol>
+<h2>Skill Progression Pathway</h2>
+<h3>Entry Level (Prerequisites)</h3>
+<ul>
+<li>Understands SOC 1, SOC 2, and SOC 3/extended family reports as report TYPES (Episodes 17-19)</li>
+</ul>
+<h3>Exit Level (After This Episode)</h3>
+<ul>
+<li>Can describe the practitioner's SOC engagement planning responsibilities, including scoping the system description</li>
+<li>Can distinguish carve-out from inclusive method for subservice organizations</li>
+<li>Can identify the components of management's written assertion</li>
+<li>Can determine the appropriate opinion type (unqualified, qualified, adverse) from a fact pattern involving exceptions</li>
+<li>Has a consolidated view of the entire SOC framework across Series 5</li>
+</ul>
+<h3>Short-Term (After Gleim SU 5.4 MCQs)</h3>
+<ul>
+<li>Can answer MCQs on carve-out vs. inclusive method with 75%+ accuracy</li>
+<li>Can correctly classify opinion type given a described set of exceptions</li>
+<li>Is ready to transition into Series 6 (Data Governance) with a complete SOC foundation</li>
+</ul>
+<h2>Free Reference Resources</h2>
+<ol>
+<li><p><strong>AICPA — SOC 1 Guide: Reporting on Controls at a Service Organization</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/soc-1-guide</li>
+<li>Detailed guidance on planning, scoping, and subservice organization treatment</li>
+</ul>
+</li>
+<li><p><strong>AT-C Section 320: Reporting on an Examination of Controls at a Service Organization</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/at-c-320-reporting-on-an-examination-of-controls-at-a-service-organization</li>
+<li>Includes requirements for management's assertion and opinion types</li>
+</ul>
+</li>
+<li><p><strong>AT-C Section 205: Examination Engagements</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/at-c-205-examination-engagements</li>
+<li>Governs opinion formation for examination-level attestation engagements generally</li>
+</ul>
+</li>
+<li><p><strong>AICPA — Subservice Organizations: Carve-Out vs. Inclusive Method Guidance</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-1</li>
+<li>Practical guidance on the two subservice organization reporting methods</li>
+</ul>
+</li>
+<li><p><strong>AICPA CPA Exam Blueprints — ISC Section</strong></p>
+<ul>
+<li>https://www.aicpa-cima.com/resources/download/isc-cpa-exam-blueprint</li>
+<li>Official content specification outlining what's tested on the ISC section</li>
+</ul>
+</li>
+</ol>
+<h2>Assessment Checkpoints</h2>
+<h3>Knowledge Check (Remember/Understand)</h3>
+<ul>
+<li>What does it mean to &quot;scope&quot; a system description?</li>
+<li>What's the difference between the carve-out and inclusive methods for subservice organizations?</li>
+<li>What are the three SOC opinion types?</li>
+</ul>
+<h3>Application Check (Apply/Analyze)</h3>
+<ul>
+<li>Given a scenario where a service organization's system description excludes a data center provider's controls but lists expected control objectives for that provider, which method is being used?</li>
+<li>Given a fact pattern with isolated exceptions in one control area, is the appropriate opinion qualified or adverse?</li>
+</ul>
+<h3>Exam Readiness Check (Evaluate)</h3>
+<ul>
+<li>Can you distinguish a qualified opinion (limited, non-pervasive exceptions) from an adverse opinion (pervasive exceptions)?</li>
+<li>Can you identify what management's written assertion must include, and explain why the practitioner's opinion is written in reference to it?</li>
+</ul>
+<h2>CPA Exam MCQ Themes for Gleim SU 5.4</h2>
+<ol>
+<li><strong>Practitioner planning responsibilities</strong> — scoping the system description</li>
+<li><strong>Carve-out vs. inclusive method</strong> for subservice organizations</li>
+<li><strong>Components of management's written assertion</strong></li>
+<li><strong>Determining opinion type</strong> (unqualified, qualified, adverse) from a fact pattern</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

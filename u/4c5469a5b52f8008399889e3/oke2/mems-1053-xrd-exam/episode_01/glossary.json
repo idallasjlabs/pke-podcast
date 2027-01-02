@@ -1,0 +1,77 @@
+[
+  {
+    "term": "X-ray",
+    "definition": "Electromagnetic radiation with wavelengths in the range 0.01 to 10 nm (0.1 to 100 Angstroms). Used in diffraction because their wavelength is comparable to interatomic spacings in crystals.",
+    "episode": 1
+  },
+  {
+    "term": "Bremsstrahlung",
+    "definition": "German for 'braking radiation'. The continuous spectrum of X-ray wavelengths produced when fast electrons are decelerated by interactions with atomic nuclei in the target material. Also called white radiation or continuous radiation.",
+    "episode": 1
+  },
+  {
+    "term": "characteristic radiation",
+    "definition": "Discrete spectral lines of X-ray emission produced when an inner-shell electron vacancy in a target atom is filled by an outer-shell electron. The photon energy equals the difference between the two electron shell energies.",
+    "episode": 1
+  },
+  {
+    "term": "K-alpha",
+    "definition": "The characteristic X-ray emission line produced by an L-shell to K-shell electron transition. It is actually a closely spaced doublet (K-alpha-1 and K-alpha-2). The most intense characteristic line and the primary radiation used in X-ray diffraction.",
+    "episode": 1
+  },
+  {
+    "term": "K-beta",
+    "definition": "The characteristic X-ray emission line produced by an M-shell to K-shell electron transition. Higher energy (shorter wavelength) but less intense than K-alpha. Usually removed by a beta-filter.",
+    "episode": 1
+  },
+  {
+    "term": "Moseley's Law",
+    "definition": "The empirical relationship sqrt(nu) = C(Z - sigma), where nu is the characteristic X-ray frequency, Z is the atomic number, sigma is a screening constant (~1 for K-alpha), and C is a proportionality constant. Shows that characteristic X-ray frequency increases smoothly with atomic number.",
+    "episode": 1
+  },
+  {
+    "term": "Thomson scattering",
+    "definition": "Coherent (elastic) scattering of X-rays by electrons. The scattered photon has the same wavelength as the incident photon and maintains a definite phase relationship. This is the scattering mechanism responsible for X-ray diffraction.",
+    "episode": 1
+  },
+  {
+    "term": "Compton scattering",
+    "definition": "Incoherent (inelastic) scattering of X-rays by loosely bound electrons. The scattered photon loses energy and has a longer wavelength than the incident photon. Contributes to diffuse background in diffraction patterns, not to diffraction peaks.",
+    "episode": 1
+  },
+  {
+    "term": "fluorescence",
+    "definition": "Secondary X-ray emission that occurs when an atom absorbs an X-ray photon (ejecting a core electron) and then emits its own characteristic X-ray as a higher-shell electron fills the vacancy. Raises background intensity in diffraction patterns.",
+    "episode": 1
+  },
+  {
+    "term": "beta-filter",
+    "definition": "A thin metal foil placed in the X-ray beam to selectively absorb the K-beta line while transmitting K-alpha. The filter element is chosen so its K-absorption edge falls between K-alpha and K-beta of the source. Example: Ni filter for Cu radiation.",
+    "episode": 1
+  },
+  {
+    "term": "white radiation",
+    "definition": "The continuous Bremsstrahlung spectrum emitted by an X-ray tube. Named by analogy with white light (which contains all visible wavelengths). Extends from the short-wavelength limit (lambda_min) to very long wavelengths.",
+    "episode": 1
+  },
+  {
+    "term": "accelerating voltage",
+    "definition": "The potential difference (in volts or kilovolts) applied between cathode and anode in an X-ray tube. Determines the kinetic energy of electrons striking the target and thus the minimum wavelength (lambda_min = 1.24/V(kV) nm) and whether characteristic lines are excited.",
+    "episode": 1
+  },
+  {
+    "term": "short-wavelength limit",
+    "definition": "The minimum wavelength (lambda_min) in the X-ray emission spectrum, corresponding to the maximum photon energy. Occurs when an electron converts all its kinetic energy (eV) into a single photon. lambda_min = hc/eV = 1.24/V(kV) nm. Independent of target material.",
+    "episode": 1
+  },
+  {
+    "term": "K-absorption edge",
+    "definition": "The X-ray wavelength (or energy) threshold below which (above which in energy) an element's K-shell electrons can be ejected by photoelectric absorption. Critical for understanding fluorescence: if the incident X-ray energy exceeds the K-edge of an element in the sample, that element will fluoresce.",
+    "episode": 1
+  },
+  {
+    "term": "spin-orbit coupling",
+    "definition": "The interaction between an electron's orbital angular momentum and its spin angular momentum, which splits energy levels into sub-levels. Responsible for the K-alpha doublet: the L-shell splits into 2p(1/2) and 2p(3/2) sub-levels with slightly different energies.",
+    "episode": 1
+  }
+]

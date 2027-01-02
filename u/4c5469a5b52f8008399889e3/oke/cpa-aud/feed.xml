@@ -1,0 +1,1767 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CPA AUD Exam Prep — Auditing and Attestation</title>
+    <description>CPA exam prep companion for the Auditing and Attestation (AUD) section. Pairs with Gleim CPA Review.</description>
+    <link>https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/feed.xml</link>
+    <language>en-us</language>
+    <atom:link href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Isaiah Jefferson</itunes:author>
+    <itunes:owner>
+      <itunes:name>Isaiah Jefferson</itunes:name>
+      <itunes:email>idallasj@gmail.com</itunes:email>
+    </itunes:owner>
+
+    <itunes:category text="Education">
+      <itunes:category text="How To" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+
+    <item>
+      <title>Ep. 1/24: [Gleim 1.1] The Foundations of Auditing — GAAS and Engagement Responsibilities</title>
+      <description>Master the ten Generally Accepted Auditing Standards (GAAS), the three-party audit relationship, reasonable vs. absolute assurance, and engagement responsibilities. Covers Gleim Study Unit 1.1.</description>
+      <itunes:summary>Master the ten Generally Accepted Auditing Standards (GAAS), the three-party audit relationship, reasonable vs. absolute assurance, and engagement responsibilities. Covers Gleim Study Unit 1.1.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 1 Show Notes: The Foundations of Auditing — GAAS and Engagement Responsibilities</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor David Martinez breaks down the foundational concepts every CPA candidate needs to master before diving deeper into the AUD section. We cover the ten Generally Accepted Auditing Standards (GAAS), the three-party audit relationship, the critical distinction between reasonable and absolute assurance, and walk through CPA exam-style MCQs to build test-taking confidence.</p>
+<p><strong>Gleim Study Unit:</strong> 1.1 — Engagement Responsibilities
+<strong>Exam Section:</strong> Auditing and Attestation (AUD)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>GAAS has ten standards in three categories:</strong> General (3), Fieldwork (3), Reporting (4) — know which standard belongs where</li>
+<li><strong>Reasonable assurance ≠ guarantee</strong> — The auditor provides a high level of assurance, but inherent limitations exist</li>
+<li><strong>Management is primarily responsible for financial statements</strong> — The auditor is responsible for the opinion</li>
+<li><strong>Professional skepticism</strong> = questioning mind, not assuming dishonesty or blind trust</li>
+<li><strong>Engagement letter (AU-C 210)</strong> must be agreed upon before the audit begins</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Generally Accepted Auditing Standards (GAAS)</h3>
+<p>The ten standards set by the AICPA's Auditing Standards Board (ASB) that govern audit quality. Three categories:</p>
+<ul>
+<li><strong>General Standards</strong> — Training, independence, due professional care</li>
+<li><strong>Standards of Fieldwork</strong> — Planning/supervision, internal control understanding, sufficient evidence</li>
+<li><strong>Standards of Reporting</strong> — GAAP conformity, consistency, disclosure adequacy, opinion expression</li>
+</ul>
+<h3>Reasonable vs. Absolute Assurance</h3>
+<p>The auditor obtains <em>reasonable assurance</em> (high but not absolute) that financial statements are free from material misstatement. Limitations include: sampling, management collusion, inherent judgment, and the nature of audit evidence.</p>
+<h3>The Audit Relationship</h3>
+<ul>
+<li><strong>Management:</strong> Prepares financial statements, maintains internal controls, provides access</li>
+<li><strong>Those Charged with Governance:</strong> Oversees financial reporting (audit committee, board)</li>
+<li><strong>Auditor:</strong> Plans/performs audit, obtains reasonable assurance, expresses opinion</li>
+</ul>
+<h3>GAAS vs. PCAOB Standards</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>GAAS (ASB)</th>
+  <th>PCAOB Standards</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Applies to</strong></td>
+  <td>Nonissuers (private companies)</td>
+  <td>Issuers (public companies)</td>
+</tr>
+<tr>
+  <td><strong>Issued by</strong></td>
+  <td>Auditing Standards Board (AICPA)</td>
+  <td>PCAOB</td>
+</tr>
+<tr>
+  <td><strong>Format</strong></td>
+  <td>AU-C Sections</td>
+  <td>AS (Auditing Standards)</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>&quot;Primary responsibility&quot; + &quot;financial statements&quot; = Management</strong> — Every time</li>
+<li>Wrong answers often say the auditor &quot;guarantees&quot; or is &quot;primarily responsible&quot; for the statements</li>
+<li>Know the GAAS categories — the exam tests classification, not just definition</li>
+<li>AU-C 240 (fraud responsibility) is heavily tested — the auditor is not negligent simply because fraud was undetected</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 1.1)</h2>
+<ol>
+<li>Which GAAS standard belongs to which category?</li>
+<li>Auditor vs. management responsibilities</li>
+<li>Reasonable assurance vs. absolute assurance</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 200: Overall Objectives of the Independent Auditor</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 210: Terms of Engagement</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 240: Consideration of Fraud</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Auditing Standards</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — AUD</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 2:</strong> Risk Assessment and Audit Planning — How auditors assess risk and design audit procedures (Gleim SU 1.2)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_01/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_01/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_01/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 1.1</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_01/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:01:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_01.mp3#v3-1772937539</guid>
+      <itunes:duration>15:02</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_01.mp3" length="14447770" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 2/24: [Gleim 1.2] Risk Assessment and Audit Planning — The Audit Risk Model</title>
+      <description>Master the Audit Risk Model (AR = IR × CR × DR), materiality vs. performance materiality, risk assessment procedures under AU-C 315, the COSO framework, and nature/timing/extent of audit procedures. Covers Gleim Study Unit 1.2.</description>
+      <itunes:summary>Master the Audit Risk Model (AR = IR × CR × DR), materiality vs. performance materiality, risk assessment procedures under AU-C 315, the COSO framework, and nature/timing/extent of audit procedures. Covers Gleim Study Unit 1.2.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 2 Show Notes: Risk Assessment and Audit Planning — The Audit Risk Model</h1>
+<h2>Episode Summary</h2>
+<p>Professor David Martinez walks through the Audit Risk Model — the framework that drives every planning decision in a financial statement audit. We cover the formula (AR = IR × CR × DR), the inverse relationship between RMM and detection risk, materiality vs. performance materiality, risk assessment procedures under AU-C 315, the COSO internal control framework, and how to design the nature, timing, and extent of audit procedures. Two MCQ walkthroughs demonstrate common exam patterns.</p>
+<p><strong>Gleim Study Unit:</strong> 1.2 — Risk Assessment and Audit Planning
+<strong>Exam Section:</strong> AUD Area II — Assessing Risk and Developing a Planned Response (20-30%)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>AR = IR × CR × DR</strong> — Memorize this formula; you will use it on the exam</li>
+<li><strong>Detection Risk is the only component the auditor controls</strong> — IR and CR are assessed, not controlled</li>
+<li><strong>Inverse relationship:</strong> Higher RMM → lower acceptable DR → more extensive testing</li>
+<li><strong>Performance materiality &lt; overall materiality</strong> — Performance materiality drives detailed testing scope</li>
+<li><strong>Risk assessment is continuous</strong> — Not a one-time event; reassess as new information emerges</li>
+<li><strong>Revenue recognition is almost always a significant risk</strong> — Presumption of fraud risk under AU-C 240</li>
+</ol>
+<h2>The Audit Risk Model</h2>
+<pre><code>Audit Risk (AR) = Inherent Risk (IR) × Control Risk (CR) × Detection Risk (DR)
+
+Risk of Material Misstatement (RMM) = IR × CR  ← entity-side risk (assessed)
+Detection Risk (DR)                             ← auditor-side risk (controlled)
+</code></pre>
+<p><strong>The Inverse Relationship:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>RMM Level</th>
+  <th>Acceptable DR</th>
+  <th>Testing Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>High</td>
+  <td>Low</td>
+  <td>More extensive</td>
+</tr>
+<tr>
+  <td>Moderate</td>
+  <td>Moderate</td>
+  <td>Standard</td>
+</tr>
+<tr>
+  <td>Low</td>
+  <td>High</td>
+  <td>Less extensive</td>
+</tr>
+</tbody>
+</table>
+<h2>Risk Assessment Procedures (AU-C 315)</h2>
+<ol>
+<li><strong>Inquiries</strong> — Ask management and others about business risks and controls</li>
+<li><strong>Analytical procedures</strong> — Compare current vs. prior year, vs. industry, vs. budget</li>
+<li><strong>Observation and inspection</strong> — Walk through processes, examine documents</li>
+</ol>
+<h2>COSO Internal Control Framework — Five Components</h2>
+<ol>
+<li><strong>Control Environment</strong> — Tone at the top, ethics, governance</li>
+<li><strong>Risk Assessment</strong> — Entity's process for identifying business risks</li>
+<li><strong>Control Activities</strong> — Approvals, reconciliations, segregation of duties</li>
+<li><strong>Information &amp; Communication</strong> — Systems for financial reporting data</li>
+<li><strong>Monitoring</strong> — Ongoing assessment of control quality</li>
+</ol>
+<h2>Nature, Timing, and Extent (NTE)</h2>
+<ul>
+<li><strong>Nature:</strong> What procedure? (test of controls vs. substantive: test of details or analytical procedure)</li>
+<li><strong>Timing:</strong> When? (interim vs. year-end)</li>
+<li><strong>Extent:</strong> How much? (sample size)</li>
+<li>Higher risk → more persuasive nature, closer to year-end, larger samples</li>
+</ul>
+<h2>Exam Tips</h2>
+<ul>
+<li><strong>&quot;Directly controls&quot;</strong> in a question → answer is Detection Risk</li>
+<li><strong>&quot;Assessed by the auditor&quot;</strong> → Inherent Risk or Control Risk</li>
+<li>Don't confuse the inverse relationship — high RMM = LOW detection risk (more work, not less)</li>
+<li>Performance materiality is always LESS than overall materiality</li>
+<li>Revenue recognition = significant risk (almost always)</li>
+</ul>
+<h2>References</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 315: Understanding the Entity and Assessing Risks</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 320: Materiality in Planning and Performing an Audit</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AU-C Section 330: Performing Procedures in Response to Assessed Risks</a></li>
+<li><a href="https://www.coso.org/guidance-on-ic">COSO Internal Control — Integrated Framework</a></li>
+<li><a href="https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html">AICPA CPA Exam Blueprints — AUD Area II</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 3:</strong> Audit Evidence and Procedures — What makes evidence sufficient and appropriate, confirmations, analytical procedures, and evidence reliability (Gleim SU 2.1)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_02/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_02/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_02/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 1.2</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_02/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:02:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_02.mp3#v3-1772937539</guid>
+      <itunes:duration>17:29</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_02.mp3" length="16790431" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 3/24: [Gleim 1.3] GAAS, PCAOB, and AICPA Standards: What Each One Is</title>
+      <description>Differentiate between GAAS and PCAOB standards; Identify when each set of standards applies; List the 10 Generally Accepted Auditing Standards. Covers Gleim Study Unit 1.3.</description>
+      <itunes:summary>Differentiate between GAAS and PCAOB standards; Identify when each set of standards applies; List the 10 Generally Accepted Auditing Standards. Covers Gleim Study Unit 1.3.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 3: GAAS, PCAOB, and AICPA Standards — What Each One Is</h1>
+<h2>Episode Overview</h2>
+<p>In this episode of CPA AUD Mastery, we delve into the complex world of auditing standards, focusing on the roles of GAAS, PCAOB, and AICPA. Our expert guest helps demystify these standards, explaining their historical context, hierarchical relationships, and practical applications in audit engagements. This episode is crucial for CPA candidates who need to understand which standards apply in different scenarios, particularly for public versus private company audits.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>GAAS (Generally Accepted Auditing Standards):</strong> The foundational framework for all audits, outlining general, fieldwork, and reporting standards.</li>
+<li><strong>PCAOB (Public Company Accounting Oversight Board):</strong> Established by the Sarbanes-Oxley Act of 2002, it sets standards for public company audits, emphasizing prescriptive rules.</li>
+<li><strong>AICPA (American Institute of CPAs):</strong> Sets standards for private company audits, offering more flexibility and principle-based guidance.</li>
+<li><strong>Impact of Sarbanes-Oxley Act:</strong> The creation of PCAOB and the shift in audit regulation post-Enron and WorldCom scandals.</li>
+<li><strong>Practical Differences:</strong> How PCAOB and AICPA standards differ in areas like audit committee communications and independence requirements.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>The key takeaway is understanding the dual-track system where PCAOB standards apply to public companies and AICPA standards to private companies, each building on the GAAS foundation.</p>
+<h2>Practical Applications</h2>
+<ul>
+<li><strong>Decision-Making:</strong> Learn to identify which standards apply to specific audit scenarios.</li>
+<li><strong>Exam Preparation:</strong> Focus on understanding the logic behind the standards to tackle CPA exam questions effectively.</li>
+</ul>
+<h2>Resources for Further Learning</h2>
+<ul>
+<li><a href="https://pcaobus.org/Standards">PCAOB Standards</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/asb.html">AICPA Auditing Standards Board</a></li>
+<li><a href="https://www.sec.gov/spotlight/sarbanes-oxley.htm">SEC Sarbanes-Oxley Act Resources</a></li>
+<li><a href="https://www.aicpa.org/research/standards.html">AICPA Professional Standards</a></li>
+</ul>
+<h2>Next Episode Preview</h2>
+<p>Join us next time as we explore internal controls and testing procedures, focusing on the differences between PCAOB and AICPA approaches.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_03/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_03/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_03/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 1.3</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_03/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:03:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_03.mp3#v3-1772937539</guid>
+      <itunes:duration>13:25</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_03.mp3" length="12890321" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 4/24: [Gleim 1.4] Independence Rules, Threats, and Safeguards</title>
+      <description>Define independence in fact vs independence in appearance; Identify the five threat categories to independence; Apply safeguards to common independence scenarios. Covers Gleim Study Unit 1.4.</description>
+      <itunes:summary>Define independence in fact vs independence in appearance; Identify the five threat categories to independence; Apply safeguards to common independence scenarios. Covers Gleim Study Unit 1.4.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 4: Independence Rules, Threats, and Safeguards</h1>
+<h2>Episode Summary</h2>
+<p>In this episode of CPA AUD Exam Prep, we delve into the critical topic of independence in auditing. The discussion highlights the importance of maintaining both independence in fact and in appearance, and the severe consequences of violations, as illustrated by recent high-profile cases like Ernst &amp; Young. Our expert guest explains the conceptual framework for evaluating independence, including identifying threats, assessing their significance, and applying safeguards. We explore the five categories of threats: self-interest, self-review, advocacy, familiarity, and intimidation, and discuss the differences in rules for public versus private companies. The episode concludes with practical scenarios to apply these concepts and a preview of the next episode on audit evidence and documentation standards.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Independence in Auditing</strong>: Importance and real-world implications</li>
+<li><strong>Conceptual Framework Approach</strong>: Identify threats, evaluate significance, apply safeguards</li>
+<li><strong>Five Threat Categories</strong>: Self-interest, self-review, advocacy, familiarity, intimidation</li>
+<li><strong>Public vs. Private Company Rules</strong>: Stricter requirements for public companies</li>
+<li><strong>Prohibited Non-Audit Services</strong>: Specific services banned for public company clients</li>
+<li><strong>Practical Scenarios</strong>: Application of independence rules in real-world situations</li>
+</ul>
+<h2>Practical Scenarios Discussed</h2>
+<ol>
+<li><strong>Audit Partner's Spouse Owning Client Stock</strong>: Self-interest threat and required actions.</li>
+<li><strong>Bookkeeping Services for Private Audit Client</strong>: Permissible with safeguards.</li>
+<li><strong>Former Audit Manager Joining Client as CFO</strong>: Familiarity and self-review threats.</li>
+</ol>
+<h2>What to Remember</h2>
+<p>Independence is the foundation of auditing, requiring auditors to be impartial and objective, with strict rules and severe consequences for violations.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/resources/download/code-of-professional-conduct-pdf">AICPA Code of Professional Conduct - Independence Rules</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Auditing Standards - Independence Requirements</a></li>
+<li><a href="https://www.sec.gov/rules/final/33-7919.htm">SEC Independence Rules for Auditors</a></li>
+<li><a href="https://www.aicpa.org/interestareas/professionalethics/resources/tools/downloadabledocuments/independence-decision-tree.pdf">AICPA Independence Decision Tree Tool</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p>Join us for Episode 5, where we will cover audit evidence and documentation standards, focusing on types of evidence, evaluating reliability, and documentation requirements for the CPA exam.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_04/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_04/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_04/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 1.4</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_04/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:04:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_04.mp3#v3-1772937539</guid>
+      <itunes:duration>15:33</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_04.mp3" length="14939156" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 5/24: [Gleim 2.1] The Audit Risk Model: IR, CR, and DR Explained</title>
+      <description>Define audit risk and its components; Calculate detection risk given inherent and control risk; Explain the inverse relationship between risk components. Covers Gleim Study Unit 2.1.</description>
+      <itunes:summary>Define audit risk and its components; Calculate detection risk given inherent and control risk; Explain the inverse relationship between risk components. Covers Gleim Study Unit 2.1.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 5: The Audit Risk Model — IR, CR, and DR Explained</h1>
+<h2>Episode Overview</h2>
+<p>In this episode of CPA AUD Mastery, we delve into the audit risk model, a crucial framework for auditors to assess and manage risks during an audit. We explore the components of the model: Inherent Risk (IR), Control Risk (CR), and Detection Risk (DR), and how they interact to influence audit strategy and procedures.</p>
+<h2>Key Topics Covered</h2>
+<h3>Introduction to Audit Risk</h3>
+<ul>
+<li><strong>Audit Risk (AR):</strong> The risk of expressing an inappropriate opinion on materially misstated financial statements.</li>
+<li><strong>Formula:</strong> AR = IR × CR × DR.</li>
+<li><strong>Acceptable Levels:</strong> Typically set at 5% or lower to minimize the chance of audit failure.</li>
+</ul>
+<h3>Components of the Audit Risk Model</h3>
+<ol>
+<li><p><strong>Inherent Risk (IR):</strong></p>
+<ul>
+<li>Definition: The likelihood of material misstatement without considering controls.</li>
+<li>Influencing Factors: Complexity, judgment, industry specifics (e.g., high risk in tech startups and cryptocurrency exchanges).</li>
+</ul>
+</li>
+<li><p><strong>Control Risk (CR):</strong></p>
+<ul>
+<li>Definition: The risk that misstatements will not be prevented or detected by the entity's controls.</li>
+<li>Auditor's Role: Assess but cannot improve controls; decide on reliance or substantive testing.</li>
+</ul>
+</li>
+<li><p><strong>Detection Risk (DR):</strong></p>
+<ul>
+<li>Definition: The risk that audit procedures will fail to detect material misstatements.</li>
+<li>Control: Adjusted by auditors through the nature, timing, and extent of procedures.</li>
+</ul>
+</li>
+</ol>
+<h3>Practical Application</h3>
+<ul>
+<li><strong>Risk Assessment Scenarios:</strong><ul>
+<li>High IR and low CR require extensive substantive procedures.</li>
+<li>Low IR and high CR may allow for reduced testing if controls are effective.</li>
+<li>Maximum CR assumption leads to more substantive testing.</li>
+</ul>
+</li>
+</ul>
+<h3>Key Insights</h3>
+<ul>
+<li><strong>Inverse Relationship:</strong> As the risk of material misstatement (IR × CR) increases, detection risk must decrease to maintain low audit risk.</li>
+<li><strong>Conservative Approach:</strong> Better to overestimate risks and perform more work than to miss material misstatements.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>The audit risk model is essential for planning and executing audits, ensuring that auditors can appropriately respond to assessed risks to minimize audit failures.</p>
+<h2>Resources</h2>
+<ol>
+<li><strong>AICPA Auditing Standards (AU-C Section 315):</strong> <a href="https://www.aicpa.org/research/standards/auditattest/asb.html">AICPA Standards</a></li>
+<li><strong>PCAOB Auditing Standard 2110:</strong> <a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Standards</a></li>
+<li><strong>GAO Government Auditing Standards (Yellow Book):</strong> <a href="https://www.gao.gov/yellowbook">GAO Yellow Book</a></li>
+</ol>
+<h2>Next Episode</h2>
+<p>Join us next time as we explore specific audit procedures and how risk assessments translate into actual audit work.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_05/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_05/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_05/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 2.1</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_05/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:05:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_05.mp3#v3-1772937539</guid>
+      <itunes:duration>14:57</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_05.mp3" length="14358611" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 6/24: [Gleim 2.2] Understanding the Entity and Its Environment</title>
+      <description>List procedures for understanding the entity; Identify risk factors in different industries; Explain how business risks affect audit procedures. Covers Gleim Study Unit 2.2.</description>
+      <itunes:summary>List procedures for understanding the entity; Identify risk factors in different industries; Explain how business risks affect audit procedures. Covers Gleim Study Unit 2.2.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 6: Understanding the Entity and Its Environment</h1>
+<h2>Episode Summary</h2>
+<p>In this episode of CPA AUD Exam Prep, we explore the critical importance of understanding an entity and its environment as part of the audit process. Our expert guest explains how this understanding is akin to detective work, essential for identifying audit risks and ensuring effective auditing. The discussion focuses on AU-C 315, which outlines the five key areas auditors must understand about their clients to assess risks of material misstatement.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>AU-C 315 Overview</strong>: Understanding the Entity and Its Environment and Assessing the Risks of Material Misstatement.</li>
+<li><strong>Real-World Example</strong>: The Enron scandal highlighted the dangers of not understanding a client's complex business model.</li>
+<li><strong>Five Key Areas</strong>:<ol>
+<li>Industry, regulatory, and external factors.</li>
+<li>Nature of the entity (operations, ownership, governance).</li>
+<li>Selection and application of accounting policies.</li>
+<li>Objectives, strategies, and related business risks.</li>
+<li>Measurement and review of financial performance.</li>
+</ol>
+</li>
+<li><strong>Risk Assessment Procedures</strong>: Inquiries of management, analytical procedures, and observation and inspection.</li>
+<li><strong>Significant Risks</strong>: Identifying and addressing risks that require special audit consideration.</li>
+<li><strong>Related Parties</strong>: Importance of identifying and evaluating related party transactions.</li>
+</ul>
+<h2>Practical Applications</h2>
+<ul>
+<li><strong>Risk Assessment</strong>: Implement procedures to gather information about the entity's environment.</li>
+<li><strong>Analytical Procedures</strong>: Use these to identify unusual relationships and potential audit focus areas.</li>
+<li><strong>Management Inquiries</strong>: Conduct thorough questioning to uncover significant business changes and risks.</li>
+</ul>
+<h2>Key Takeaways</h2>
+<ul>
+<li>Understanding the entity is not optional; it's a fundamental requirement under AU-C 315.</li>
+<li>The five areas of entity understanding are interconnected and crucial for identifying business risks that could lead to material misstatements.</li>
+<li>Proper documentation of the entity understanding is essential as it forms the foundation for the entire audit strategy.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Understanding an entity and its environment is crucial for effective risk assessment and is a foundational element of the audit process.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/content/dam/aicpa/research/standards/auditattest/downloadabledocuments/au-c-00315.pdf">AICPA AU-C Section 315</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS2110">PCAOB Auditing Standard 2110</a></li>
+<li><a href="https://www.coso.org/Documents/2017-COSO-ERM-Integrating-with-Strategy-and-Performance-Executive-Summary.pdf">COSO Enterprise Risk Management Framework</a></li>
+</ul>
+<h2>Next Episode Preview</h2>
+<p>In Episode 7, we will delve into internal controls, focusing on evaluation, testing, and integrating this with our understanding of the entity.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_06/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_06/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_06/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 2.2</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_06/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:06:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_06.mp3#v3-1772937539</guid>
+      <itunes:duration>18:04</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_06.mp3" length="17357467" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 7/24: [Gleim 2.3] Internal Controls: COSO and What Auditors Actually Test</title>
+      <description>Describe the five components of COSO internal control; Explain how auditors assess control risk; Distinguish between tests of controls and substantive tests. Covers Gleim Study Unit 2.3.</description>
+      <itunes:summary>Describe the five components of COSO internal control; Explain how auditors assess control risk; Distinguish between tests of controls and substantive tests. Covers Gleim Study Unit 2.3.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 7: Internal Controls — COSO and What Auditors Actually Test</h1>
+<p><strong>Podcast Series:</strong> CPA AUD Exam Prep<br />
+<strong>Duration:</strong> Approximately 20-25 minutes<br />
+<strong>Hosts:</strong> [Host Name] and Audit Expert</p>
+<h2>Episode Overview</h2>
+<p>In this episode, we delve into the practical aspects of internal controls, focusing on the COSO framework and the auditor's role in testing these controls. We explore the infamous Wells Fargo scandal as a case study of control environment failure and discuss how auditors assess control risk and plan their audit procedures.</p>
+<h2>Key Topics Covered</h2>
+<ol>
+<li><p><strong>Wells Fargo Scandal:</strong> An example of control environment failure where systemic issues led to the creation of unauthorized accounts, highlighting the importance of robust internal controls.</p>
+</li>
+<li><p><strong>COSO Framework:</strong></p>
+<ul>
+<li><strong>Definition:</strong> Internal control as a process providing reasonable assurance for achieving objectives in operations, reporting, and compliance.</li>
+<li><strong>Five Components:</strong> Control Environment, Risk Assessment, Control Activities, Information &amp; Communication, Monitoring.</li>
+<li><strong>17 Principles:</strong> Detailed principles within each component that auditors must understand for the CPA exam.</li>
+</ul>
+</li>
+<li><p><strong>Testing Internal Controls:</strong></p>
+<ul>
+<li><strong>Entity-Level vs. Transaction-Level Controls:</strong> Differences and examples.</li>
+<li><strong>Walkthroughs:</strong> Tracing transactions to understand processes and identify controls.</li>
+<li><strong>Tests of Controls:</strong> Inquiry, observation, inspection, and reperformance to evaluate control effectiveness.</li>
+</ul>
+</li>
+<li><p><strong>Control Deficiencies:</strong></p>
+<ul>
+<li><strong>Classification:</strong> Deficiency, Significant Deficiency, Material Weakness.</li>
+<li><strong>Communication Requirements:</strong> How auditors report these deficiencies.</li>
+</ul>
+</li>
+<li><p><strong>Audit Risk Model Connection:</strong> Understanding how control testing impacts control risk and the extent of substantive testing required.</p>
+</li>
+<li><p><strong>Practical Examples:</strong></p>
+<ul>
+<li><strong>Revenue Cycle Controls:</strong> Testing credit approval and billing controls.</li>
+<li><strong>Expenditure Cycle Controls:</strong> Testing the three-way match process.</li>
+<li><strong>IT General Controls:</strong> Access controls and change management.</li>
+</ul>
+</li>
+</ol>
+<h2>What to Remember</h2>
+<p>Internal controls are a systematic framework for managing risk, and auditors test these controls to assess control risk and determine the extent of additional testing needed.</p>
+<h2>Resources</h2>
+<ol>
+<li><a href="https://www.coso.org/Documents/990025P-Executive-Summary-final-may20.pdf">COSO Internal Control Framework (2013) - Executive Summary</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201">PCAOB AS 2201: An Audit of Internal Control Over Financial Reporting</a></li>
+<li><a href="https://www.aicpa.org/resources/download/audit-guide-assessing-and-responding-to-audit-risk">AICPA Audit Guide: Assessing and Responding to Audit Risk</a></li>
+</ol>
+<h2>Next Episode Preview</h2>
+<p>Join us next time as we explore substantive testing and audit evidence, discussing the various types of substantive procedures and how they contribute to forming an audit opinion.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_07/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_07/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_07/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 2.3</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_07/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:07:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_07.mp3#v3-1772937539</guid>
+      <itunes:duration>18:03</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_07.mp3" length="17344094" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 8/24: [Gleim 2.4] Materiality: Setting and Revising Thresholds</title>
+      <description>Define materiality and performance materiality; Calculate materiality benchmarks; Explain when and how materiality is revised. Covers Gleim Study Unit 2.4.</description>
+      <itunes:summary>Define materiality and performance materiality; Calculate materiality benchmarks; Explain when and how materiality is revised. Covers Gleim Study Unit 2.4.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 8: Materiality — Setting and Revising Thresholds</h1>
+<h2>Episode Overview</h2>
+<p>In this episode of CPA AUD Exam Prep, we explore the critical concept of materiality in auditing, focusing on how to set and revise materiality thresholds. Our host is joined by an audit expert who provides insights into both quantitative and qualitative aspects of materiality, performance materiality, and the clearly trivial threshold. The discussion emphasizes the importance of understanding the nature and circumstances of misstatements beyond just their monetary value.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Materiality Basics</strong>: Understanding the dual nature of materiality — quantitative and qualitative.</li>
+<li><strong>Setting Initial Materiality</strong>: Choosing the right benchmark based on user needs, such as net income, revenue, or equity.</li>
+<li><strong>Performance Materiality</strong>: Setting a buffer zone (50-75% of overall materiality) to account for sampling errors and undetected misstatements.</li>
+<li><strong>Clearly Trivial Threshold</strong>: Identifying misstatements so small they don't need documentation (3-5% of materiality).</li>
+<li><strong>Revising Materiality</strong>: Adjusting thresholds when significant changes occur, such as new risks or user needs.</li>
+<li><strong>Documentation</strong>: Properly documenting materiality decisions and revisions to withstand scrutiny.</li>
+</ul>
+<h2>Practical Scenarios</h2>
+<ul>
+<li><strong>Manufacturing Company</strong>: A $50,000 related-party transaction was missed due to qualitative factors, highlighting the importance of understanding transaction implications.</li>
+<li><strong>Tech Startup</strong>: Setting materiality based on revenue for an unprofitable company, adjusting for high-risk factors.</li>
+<li><strong>Debt Covenant Example</strong>: Lowering materiality when close to violating financial covenants.</li>
+</ul>
+<h2>Key Takeaways</h2>
+<ul>
+<li>Materiality involves both quantitative calculations and qualitative considerations.</li>
+<li>Multiple thresholds (overall, performance, clearly trivial) are essential for effective audit planning.</li>
+<li>Materiality thresholds should be continuously revised based on changing circumstances.</li>
+<li>Documentation of materiality decisions is crucial for audit defensibility.</li>
+</ul>
+<h2>Memory Device</h2>
+<p>Remember &quot;QCC&quot; — Quantitative calculation, Qualitative consideration, Continuous revision.</p>
+<h2>Resources</h2>
+<ul>
+<li><strong>AICPA Auditing Standards (AU-C Section 320)</strong>: <a href="https://www.aicpa.org/research/standards/auditattest/asb.html">AICPA Standards</a></li>
+<li><strong>PCAOB Auditing Standard 2105</strong>: <a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Standards</a></li>
+<li><strong>GAO Government Auditing Standards (Yellow Book)</strong>: <a href="https://www.gao.gov/yellowbook/overview">GAO Yellow Book</a></li>
+<li><strong>IFAC International Standards on Auditing (ISA 320)</strong>: <a href="https://www.ifac.org/publications-resources/2018-handbook-international-quality-control-auditing-review-other">IFAC Standards</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p>Join us next time as we delve into how materiality thresholds guide substantive testing procedures, including sample sizes and testing strategies.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_08/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_08/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_08/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 2.4</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_08/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:08:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_08.mp3#v3-1772937539</guid>
+      <itunes:duration>13:15</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_08.mp3" length="12730660" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 9/24: [Gleim 3.1] Audit Evidence: Types, Sufficiency, and Appropriateness</title>
+      <description>Define sufficient and appropriate audit evidence; Classify types of audit evidence by reliability; Explain the relationship between evidence and assertions. Covers Gleim Study Unit 3.1.</description>
+      <itunes:summary>Define sufficient and appropriate audit evidence; Classify types of audit evidence by reliability; Explain the relationship between evidence and assertions. Covers Gleim Study Unit 3.1.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Exam Prep: Episode 9 - Audit Evidence: Types, Sufficiency, and Appropriateness</h1>
+<p><strong>Host:</strong> [Name]<br />
+<strong>Expert:</strong> [Name]</p>
+<h2>Episode Summary</h2>
+<p>In this episode, we explore the critical role of audit evidence in the auditing process. We discuss the seven types of audit evidence, their reliability hierarchy, and how sufficiency and appropriateness influence audit decisions. The episode emphasizes the importance of balancing quality and quantity of evidence to support audit conclusions effectively.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><p><strong>Audit Evidence Types:</strong></p>
+<ul>
+<li>Physical Examination</li>
+<li>Confirmation</li>
+<li>Documentation</li>
+<li>Analytical Procedures</li>
+<li>Inquiries of Client</li>
+<li>Recalculation</li>
+<li>Reperformance</li>
+</ul>
+</li>
+<li><p><strong>Reliability Hierarchy:</strong></p>
+<ul>
+<li>External evidence is more reliable than internal.</li>
+<li>Auditor-generated evidence is more reliable than client-provided.</li>
+</ul>
+</li>
+<li><p><strong>Sufficiency vs. Appropriateness:</strong></p>
+<ul>
+<li>Sufficiency refers to the quantity of evidence.</li>
+<li>Appropriateness refers to the quality (relevance and reliability) of evidence.</li>
+</ul>
+</li>
+<li><p><strong>Evidence Gathering Strategies:</strong></p>
+<ul>
+<li>Align evidence types with specific assertions (e.g., existence, completeness).</li>
+<li>Use a mix of evidence types to address different risks and assertions.</li>
+<li>Consider cost-benefit and efficiency in evidence gathering.</li>
+</ul>
+</li>
+<li><p><strong>Common Mistakes in Evidence Gathering:</strong></p>
+<ul>
+<li>Over-reliance on inquiry evidence.</li>
+<li>Gathering irrelevant evidence that doesn't improve audit quality.</li>
+</ul>
+</li>
+</ul>
+<h2>Practical Scenarios Discussed</h2>
+<ul>
+<li><strong>Inventory Verification:</strong> Using multiple evidence types (e.g., physical count, external confirmation) to verify inventory balances.</li>
+<li><strong>Revenue Recognition:</strong> Gathering evidence for complex revenue transactions, focusing on occurrence and accuracy assertions.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Quality evidence can reduce the quantity needed, but both must meet assertion-level objectives.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/asb.html">AICPA Auditing Standards (AU-C 500)</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Auditing Standard 1105</a></li>
+<li><a href="https://www.gao.gov/yellowbook">GAO Government Auditing Standards - Chapter 7: &quot;Evidence&quot;</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p>Join us next week for Episode 10, where we'll discuss &quot;Audit Procedures and Testing Strategies,&quot; focusing on designing effective audit programs and matching procedures to evidence objectives.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_09/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_09/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_09/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.1</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_09/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:09:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_09.mp3#v3-1772937540</guid>
+      <itunes:duration>13:40</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_09.mp3" length="13133990" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 10/24: [Gleim 3.2] Substantive Procedures: Tests of Details and Analytics</title>
+      <description>Distinguish substantive analytical procedures from tests of details; Design substantive tests for key account balances; Apply analytical procedures in planning and substantive testing. Covers Gleim Study Unit 3.2.</description>
+      <itunes:summary>Distinguish substantive analytical procedures from tests of details; Design substantive tests for key account balances; Apply analytical procedures in planning and substantive testing. Covers Gleim Study Unit 3.2.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Exam Prep: Episode 10 - Substantive Procedures — Tests of Details and Analytics</h1>
+<h2>Episode Overview</h2>
+<p>In this episode, we delve into substantive procedures, the core of evidence gathering in auditing. We explore how to determine whether financial statements are materially correct through tests of details and analytical procedures. This episode builds on previous discussions about risk assessment and internal controls, focusing on practical application.</p>
+<h2>Key Topics Covered</h2>
+<h3>Introduction to Substantive Procedures</h3>
+<ul>
+<li><strong>Substantive Procedures</strong>: Techniques to gather audit evidence, ensuring financial statements are free from material misstatement.</li>
+<li><strong>Tests of Details vs. Analytical Procedures</strong>: Two main approaches to evidence gathering.</li>
+</ul>
+<h3>Tests of Details</h3>
+<ul>
+<li><strong>Characteristics</strong>: Direct examination of specific transactions, balances, or disclosures.</li>
+<li><strong>Best Used For</strong>: High-risk assertions, complex transactions, and year-end balances.</li>
+<li><strong>Examples</strong>: Accounts receivable confirmations, inventory observations.</li>
+<li><strong>Assertion Mapping</strong>: Effective for existence and accuracy assertions.</li>
+</ul>
+<h3>Analytical Procedures</h3>
+<ul>
+<li><strong>Characteristics</strong>: Based on developing expectations and comparing them to recorded amounts.</li>
+<li><strong>Best Used For</strong>: Stable accounts, low-risk assertions, and preliminary/review stages.</li>
+<li><strong>Examples</strong>: Ratio analysis, trend analysis.</li>
+<li><strong>Assertion Mapping</strong>: Effective for completeness and reasonableness assertions.</li>
+</ul>
+<h3>Integration Strategy</h3>
+<ul>
+<li>Combining tests of details and analytical procedures based on risk assessment.</li>
+<li>Use of &quot;substantive analytical procedures&quot; for efficient evidence gathering.</li>
+</ul>
+<h3>Practical Application</h3>
+<ul>
+<li><strong>Accounts Receivable Audit Example</strong>: Demonstrates how to assess risks, determine procedure nature, set timing, and calculate extent.</li>
+<li><strong>Integration</strong>: Combining confirmations with aging analysis for a comprehensive audit approach.</li>
+</ul>
+<h3>Key Takeaways</h3>
+<ul>
+<li>Substantive procedures are crucial for building a persuasive evidence portfolio.</li>
+<li>Strategic use of tests of details and analytical procedures is essential for effective auditing.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Substantive procedures are about building a persuasive evidence portfolio using tests of details for precision and analytical procedures for efficiency, strategically combined based on assessed risks.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AICPA Auditing Standards (AU-C Section 330)</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Auditing Standard 2301</a></li>
+<li><a href="https://www.gao.gov/yellowbook">GAO Government Auditing Standards (Yellow Book) Chapter 7</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p>Join us next time for Episode 11, where we'll explore audit sampling techniques and how they determine the extent of substantive testing.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_10/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_10/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_10/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.2</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_10/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:10:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_10.mp3#v3-1772937540</guid>
+      <itunes:duration>15:02</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_10.mp3" length="14439695" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 11/24: [Gleim 3.3] Sampling: Statistical and Non-Statistical Approaches</title>
+      <description>Differentiate statistical and non-statistical sampling; Calculate sample sizes for tests of controls and substantive tests; Evaluate sampling results and project misstatements. Covers Gleim Study Unit 3.3.</description>
+      <itunes:summary>Differentiate statistical and non-statistical sampling; Calculate sample sizes for tests of controls and substantive tests; Evaluate sampling results and project misstatements. Covers Gleim Study Unit 3.3.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 11: Sampling — Statistical and Non-Statistical Approaches</h1>
+<h2>Episode Overview</h2>
+<p>In this episode, we explore the intricacies of sampling in auditing, focusing on both statistical and non-statistical approaches. Our expert guest shares insights into how sampling decisions can significantly impact audit outcomes, illustrated by a real-world case study involving a large retail client's accounts receivable confirmations. We delve into the mechanics of attribute sampling, the factors influencing sample size, and the critical role of professional judgment in non-statistical sampling.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Statistical vs. Non-Statistical Sampling</strong>: Statistical sampling uses probability theory to measure sampling risk, while non-statistical sampling relies on auditor judgment.</li>
+<li><strong>Sampling Risk</strong>: The risk that conclusions drawn from a sample may differ from those if the entire population were tested.</li>
+<li><strong>Attribute Sampling</strong>: Used to test compliance with controls, involving key factors like confidence level, tolerable deviation rate, expected deviation rate, and population size.</li>
+<li><strong>Sample Size Calculation</strong>: Demonstrated using statistical tables, highlighting the relationship between sample size and precision requirements.</li>
+<li><strong>Upper Deviation Limit</strong>: Calculated to determine the maximum population deviation rate, impacting control reliance decisions.</li>
+<li><strong>Non-Statistical Sampling</strong>: Offers flexibility and efficiency, suitable for smaller populations or when judgment is paramount.</li>
+<li><strong>Selection Methods</strong>: Includes random number generation, systematic selection, and stratified sampling for improved efficiency.</li>
+<li><strong>Documentation</strong>: Essential for both approaches, detailing factors considered and results obtained.</li>
+</ul>
+<h2>Practical Applications</h2>
+<ul>
+<li><strong>Example</strong>: Testing purchase order approvals using attribute sampling to determine control effectiveness.</li>
+<li><strong>Common Pitfalls</strong>: Misinterpretation of results and inappropriate selection methods.</li>
+<li><strong>Exam Strategy</strong>: Focus on understanding when to use each approach, calculating sample sizes, and interpreting results.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Sampling allows auditors to draw conclusions about entire populations by testing a portion, requiring a clear understanding of both statistical and non-statistical approaches to make informed audit decisions.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/resources/download/audit-sampling-guide">AICPA Audit Guide: Audit Sampling</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS2315">PCAOB Auditing Standard 2315: Audit Sampling</a></li>
+<li><a href="https://www.gao.gov/yellowbook">GAO Government Auditing Standards (Yellow Book) Chapter 7</a></li>
+</ul>
+<h2>Next Episode Preview</h2>
+<p>We'll explore variables sampling for substantive testing, focusing on testing account balances and transaction amounts, building on the foundational concepts of sampling risk and selection methods discussed today.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_11/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_11/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_11/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.3</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_11/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:11:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_11.mp3#v3-1772937540</guid>
+      <itunes:duration>16:38</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_11.mp3" length="15982382" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 12/24: [Gleim 3.4] Audit Documentation: What Goes in the Workpapers</title>
+      <description>List the requirements for audit documentation; Explain the documentation completion date and retention period; Describe workpaper ownership and confidentiality rules. Covers Gleim Study Unit 3.4.</description>
+      <itunes:summary>List the requirements for audit documentation; Explain the documentation completion date and retention period; Describe workpaper ownership and confidentiality rules. Covers Gleim Study Unit 3.4.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Exam Prep: Episode 12 - Audit Documentation: What Goes in the Workpapers</h1>
+<h2>Episode Overview</h2>
+<p>In this episode, we delve into the critical topic of audit documentation, exploring what needs to be included in workpapers and the consequences of inadequate documentation. Our expert guest shares real-world examples and provides guidance on meeting professional standards to ensure audit files can withstand scrutiny.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Importance of Documentation:</strong> Real-world consequences of poor documentation, including career and firm risks.</li>
+<li><strong>Audit Documentation Basics:</strong> Defined under AU-C 230 as the written record of audit procedures, evidence, and conclusions.</li>
+<li><strong>Experienced Auditor Standard:</strong> Documentation must be clear enough for an experienced auditor with no prior involvement to understand.</li>
+<li><strong>GAAS vs. PCAOB Standards:</strong> Key differences include retention periods (5 years for GAAS, 7 years for PCAOB) and assembly periods (60 days post-report).</li>
+<li><strong>What to Document:</strong> Significant findings, consultations, changes in risk assessments, and superseded documentation.</li>
+<li><strong>Workpaper Organization:</strong> Proper headings, cross-referencing, and review notes are essential for clarity and compliance.</li>
+<li><strong>Electronic vs. Paper Files:</strong> Considerations for security and backup in electronic documentation.</li>
+</ul>
+<h2>Practical Insights</h2>
+<ul>
+<li><strong>Significant Findings:</strong> Must be thoroughly documented, including the issue, procedures, and resolution.</li>
+<li><strong>Consultations:</strong> Record details of discussions with specialists and how their input was integrated.</li>
+<li><strong>Superseded Documentation:</strong> Retain original workpapers, mark them as superseded, and explain changes.</li>
+<li><strong>Review Evidence:</strong> Review notes should indicate what was examined and any follow-up actions.</li>
+</ul>
+<h2>Exam Strategy Tips</h2>
+<ul>
+<li>Focus on the experienced auditor standard for documentation questions.</li>
+<li>Remember retention periods: 5 years for GAAS, 7 years for PCAOB.</li>
+<li>Document significant findings and consultations meticulously.</li>
+<li>During the assembly period, you can add but not delete documentation.</li>
+</ul>
+<h2>Resources for Further Study</h2>
+<ol>
+<li><a href="https://www.aicpa.org/content/dam/aicpa/research/standards/auditattest/downloadabledocuments/au-c-00230.pdf">AICPA AU-C Section 230 - Audit Documentation</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS1215">PCAOB Auditing Standard 1215 - Audit Documentation</a></li>
+<li><a href="https://www.aicpa.org/resources/download/audit-documentation-practice-aid">AICPA Practice Aid: Audit Documentation</a></li>
+</ol>
+<h2>What to Remember</h2>
+<p>Good documentation is not just about compliance; it enhances audit quality by ensuring clarity and facilitating effective review.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_12/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_12/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_12/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.4</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_12/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:12:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_12.mp3#v3-1772937540</guid>
+      <itunes:duration>14:31</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_12.mp3" length="13947339" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 13/24: [Gleim 4.1] The Unmodified Audit Report: Anatomy and Key Phrases</title>
+      <description>Identify all sections of a standard unmodified audit report; Explain key phrases and their significance; Describe the auditor's responsibility section. Covers Gleim Study Unit 4.1.</description>
+      <itunes:summary>Identify all sections of a standard unmodified audit report; Explain key phrases and their significance; Describe the auditor's responsibility section. Covers Gleim Study Unit 4.1.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 13: The Unmodified Audit Report — Anatomy and Key Phrases</h1>
+<h2>Overview</h2>
+<p>In this episode of CPA AUD Exam Prep, we explore the unmodified audit report, a critical yet often overlooked document in the auditing process. This episode breaks down the structure, language, and purpose of the unmodified audit report as governed by AU-C 700, emphasizing the importance of standardized phrases and the legal precision required in audit communication.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><p><strong>Importance of Audit Reports</strong>: Audit reports are essential for investors and stakeholders, providing assurance about a company's financial statements.</p>
+</li>
+<li><p><strong>Standardization and Language</strong>: The standardized language in audit reports ensures consistency and legal precision, allowing stakeholders to understand the level of assurance provided.</p>
+</li>
+<li><p><strong>AU-C 700 Requirements</strong>: The episode details the eight required elements of an unmodified audit report:</p>
+<ol>
+<li>Title with &quot;Independent&quot;</li>
+<li>Addressee</li>
+<li>Opinion Paragraph</li>
+<li>Basis for Opinion</li>
+<li>Management's Responsibilities</li>
+<li>Auditor's Responsibilities</li>
+<li>Signature</li>
+<li>Date</li>
+</ol>
+</li>
+<li><p><strong>Opinion Paragraph</strong>: The critical phrases include &quot;In our opinion,&quot; &quot;present fairly, in all material respects,&quot; and &quot;in accordance with accounting principles generally accepted in the United States.&quot;</p>
+</li>
+<li><p><strong>Reasonable vs. Absolute Assurance</strong>: Auditors provide reasonable assurance, not a guarantee, similar to a thorough medical exam.</p>
+</li>
+<li><p><strong>Responsibilities Sections</strong>: Management is responsible for preparing financial statements, while auditors express an opinion based on their audit.</p>
+</li>
+<li><p><strong>Practical Applications</strong>: Tips for identifying compliant audit reports and recognizing red flags, such as incorrect language or missing elements.</p>
+</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Master the unmodified audit report template, including its eight required elements and standardized language, as it is foundational for understanding all other types of audit reports.</p>
+<h2>Action Item</h2>
+<p>Practice identifying the eight required elements in real-world audit reports available from the SEC's EDGAR database.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AICPA AU-C Section 700</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Auditing Standard 3101</a></li>
+<li><a href="https://www.sec.gov/edgar.shtml">SEC EDGAR Database</a></li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_13/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_13/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_13/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.1</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_13/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:13:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_13.mp3#v3-1772937540</guid>
+      <itunes:duration>15:30</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_13.mp3" length="14884403" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 14/24: [Gleim 4.2] Modified Opinions: Qualified, Adverse, and Disclaimer</title>
+      <description>Determine when each type of modified opinion is appropriate; Distinguish between scope limitations and misstatements; Draft key paragraphs for modified reports. Covers Gleim Study Unit 4.2.</description>
+      <itunes:summary>Determine when each type of modified opinion is appropriate; Distinguish between scope limitations and misstatements; Draft key paragraphs for modified reports. Covers Gleim Study Unit 4.2.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 14: Modified Opinions — Qualified, Adverse, and Disclaimer</h1>
+<h2>Episode Overview</h2>
+<p>In this episode, we delve into the complexities of modified audit opinions, focusing on when and why auditors issue qualified, adverse, or disclaimer opinions. Understanding these modifications is crucial for CPA candidates, as they reflect the auditor's judgment when financial statements are not straightforwardly presented.</p>
+<h2>Key Topics Discussed</h2>
+<h3>Introduction to Modified Opinions</h3>
+<ul>
+<li><strong>Types of Modified Opinions</strong>: Qualified, Adverse, and Disclaimer.</li>
+<li><strong>Importance</strong>: Modified opinions are essential when financial statements have issues that prevent a clean, unmodified opinion.</li>
+</ul>
+<h3>Decision Framework</h3>
+<ul>
+<li><strong>Materiality and Pervasiveness</strong>: Key decision points for determining the type of opinion.<ul>
+<li><strong>Material</strong>: An issue that could influence economic decisions.</li>
+<li><strong>Pervasive</strong>: Issues that affect the financial statements as a whole or a substantial part.</li>
+</ul>
+</li>
+</ul>
+<h3>Types of Modified Opinions</h3>
+<ol>
+<li><p><strong>Qualified Opinion</strong>:</p>
+<ul>
+<li>Issued when misstatements are material but not pervasive.</li>
+<li>Can also result from scope limitations that are material but not pervasive.</li>
+<li>Opinion language includes &quot;except for&quot; specific issues.</li>
+</ul>
+</li>
+<li><p><strong>Adverse Opinion</strong>:</p>
+<ul>
+<li>Issued when misstatements are both material and pervasive.</li>
+<li>Indicates that financial statements do not present fairly.</li>
+</ul>
+</li>
+<li><p><strong>Disclaimer of Opinion</strong>:</p>
+<ul>
+<li>Issued due to material and pervasive scope limitations.</li>
+<li>Auditor cannot form an opinion due to insufficient evidence.</li>
+<li>Opinion paragraph is removed entirely.</li>
+</ul>
+</li>
+</ol>
+<h3>Practical Scenarios</h3>
+<ul>
+<li><strong>Qualified Opinion Example</strong>: A company capitalizing routine maintenance expenses incorrectly.</li>
+<li><strong>Adverse Opinion Example</strong>: Significant GAAP departure affecting multiple revenue streams.</li>
+<li><strong>Disclaimer Example</strong>: Scope limitations preventing sufficient evidence collection.</li>
+</ul>
+<h3>Exam Tips</h3>
+<ul>
+<li><strong>Common Traps</strong>: Misunderstanding materiality vs. pervasiveness, and scope limitations vs. misstatements.</li>
+<li><strong>Opinion Language</strong>: Know the specific modifications for each opinion type.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Understanding the decision-making process for issuing modified opinions is crucial for protecting financial statement users and maintaining audit integrity.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AICPA Auditing Standards (AU-C Section 705)</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Auditing Standard 3101</a></li>
+<li><a href="https://www.gao.gov/yellowbook/overview">GAO Government Auditing Standards (Yellow Book)</a></li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_14/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_14/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_14/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.2</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_14/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:14:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_14.mp3#v3-1772937540</guid>
+      <itunes:duration>14:00</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_14.mp3" length="13456238" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 15/24: [Gleim 4.3] Emphasis of Matter, Other Matter, and Going Concern</title>
+      <description>Differentiate emphasis-of-matter from other-matter paragraphs; Apply the going concern evaluation framework; Explain reporting implications of going concern doubts. Covers Gleim Study Unit 4.3.</description>
+      <itunes:summary>Differentiate emphasis-of-matter from other-matter paragraphs; Apply the going concern evaluation framework; Explain reporting implications of going concern doubts. Covers Gleim Study Unit 4.3.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 15: Emphasis of Matter, Other Matter, and Going Concern</h1>
+<p><strong>Podcast Series:</strong> CPA AUD Exam Prep<br />
+<strong>Episode Duration:</strong> Approximately 20-25 minutes<br />
+<strong>Host:</strong> [Host Name]<br />
+<strong>Expert Guest:</strong> [Expert Name]</p>
+<h2>Episode Summary</h2>
+<p>In this episode, we delve into the nuances of emphasis-of-matter and other-matter paragraphs, as well as going concern issues in audit reports. These elements are crucial for CPA candidates to understand, as they often appear on the exam and require a deep comprehension of when and how to apply them. We explore scenarios where financial statements are fairly presented but require additional emphasis, and when a modified opinion might be necessary due to going concern uncertainties.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Emphasis-of-Matter Paragraphs:</strong> Highlight matters disclosed in the financial statements that are crucial for users' understanding without modifying the auditor's opinion.</li>
+<li><strong>Other-Matter Paragraphs:</strong> Address matters not disclosed in the financial statements but relevant to understanding the audit or auditor's responsibilities.</li>
+<li><strong>Going Concern Evaluation:</strong> Assessing substantial doubt about an entity's ability to continue, considering management's mitigation plans and disclosures.</li>
+<li><strong>Audit Report Structure:</strong> Placement and language requirements for additional paragraphs, including emphasis-of-matter and other-matter sections.</li>
+<li><strong>Decision Framework:</strong> Steps to determine whether to issue an unmodified opinion with an emphasis-of-matter paragraph or a modified opinion.</li>
+</ul>
+<h2>Practical Scenarios</h2>
+<ul>
+<li><strong>Retail Chain Example:</strong> Evaluating the impact of store closures and debt covenant violations on going concern assessment.</li>
+<li><strong>Technology Startup Case:</strong> Handling recurring losses with investor commitments and management disclosures.</li>
+<li><strong>Manufacturing Company Situation:</strong> Addressing inadequate disclosure of going concern issues.</li>
+</ul>
+<h2>Exam Tips</h2>
+<ul>
+<li>Understand the distinction between emphasis-of-matter and other-matter paragraphs.</li>
+<li>Evaluate management's plans realistically when assessing going concern.</li>
+<li>Remember the specific placement and language requirements for additional paragraphs.</li>
+<li>Avoid common traps such as confusing when to use emphasis-of-matter versus modifying the opinion.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>These additional paragraphs are tools for communication, highlighting crucial information without altering the overall audit opinion unless necessary.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/asb.html">AICPA Auditing Standards (AU-C 570 - Going Concern)</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/asb.html">AICPA Auditing Standards (AU-C 706 - Emphasis-of-Matter and Other-Matter Paragraphs)</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Auditing Standards (AS 2415 - Consideration of an Entity's Ability to Continue as a Going Concern)</a></li>
+<li><a href="https://www.aicpa.org/resources/download/going-concern-audit-and-accounting-guide-pdf">AICPA Audit and Accounting Guide: Going Concern</a></li>
+</ul>
+<h2>Next Episode Preview</h2>
+<p>Join us next time as we transition to discussing attestation engagements and SSAE standards, exploring assurance on non-financial statement items.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_15/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_15/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_15/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.3</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_15/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:15:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_15.mp3#v3-1772937540</guid>
+      <itunes:duration>21:00</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_15.mp3" length="20172423" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 16/24: [Gleim 4.4] Group Audits, Subsequent Events, and Comparative Statements</title>
+      <description>Describe the component auditor framework for group audits; Classify subsequent events and their audit impact; Explain reporting on comparative financial statements. Covers Gleim Study Unit 4.4.</description>
+      <itunes:summary>Describe the component auditor framework for group audits; Classify subsequent events and their audit impact; Explain reporting on comparative financial statements. Covers Gleim Study Unit 4.4.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 16: Group Audits, Subsequent Events, and Comparative Statements</h1>
+<h2>Episode Overview</h2>
+<p>In Episode 16 of CPA AUD Exam Prep, we delve into the complexities of group audits, subsequent events, and comparative statements. This episode builds on previous discussions of audit principles and introduces the intricacies of coordinating audits across multiple entities, handling events that occur after the balance sheet date, and ensuring consistency in comparative financial statements.</p>
+<h2>Key Topics Covered</h2>
+<h3>Group Audits</h3>
+<ul>
+<li><strong>Definition</strong>: Group audits involve auditing financial statements that include work by component auditors on subsidiaries, divisions, or significant investees.</li>
+<li><strong>Group Engagement Partner</strong>: Responsible for the overall audit opinion, coordinating the work of component auditors.</li>
+<li><strong>Component Materiality</strong>: Set lower than group materiality to manage aggregation risk.</li>
+</ul>
+<h3>Subsequent Events</h3>
+<ul>
+<li><strong>Type I Events</strong>: Provide evidence about conditions existing at the balance sheet date, requiring adjustments.</li>
+<li><strong>Type II Events</strong>: Relate to conditions arising after the balance sheet date, typically requiring disclosure.</li>
+<li><strong>Coordination</strong>: Ensuring all component auditors are aware of significant subsequent events and evaluate their impact appropriately.</li>
+</ul>
+<h3>Comparative Statements</h3>
+<ul>
+<li><strong>Consistency</strong>: Ensuring accounting principles and restatements are applied consistently across all components and periods.</li>
+<li><strong>Predecessor Auditor Considerations</strong>: Evaluating reliance on prior auditors' work for comparative periods.</li>
+</ul>
+<h2>Practical Application</h2>
+<ul>
+<li><strong>Scenario Walkthrough</strong>: Detailed example of a multinational corporation with significant components, illustrating the coordination of group audits, subsequent events, and comparative statements.</li>
+<li><strong>Exam Strategy</strong>: Focus on understanding decision trees for component reliance, calculating component materiality, and categorizing subsequent events.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Group audits, subsequent events, and comparative statements are interconnected, requiring coordinated application of audit principles across multiple entities and periods.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AICPA Auditing Standards (AU-C 600)</a></li>
+<li><a href="https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html">AICPA AU-C 560</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards">PCAOB Auditing Standard 1205</a></li>
+<li><a href="https://www.aicpa.org/content/aicpa/resources/audit/auditingstandards.html">AICPA Practice Aid: Group Audits</a></li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_16/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_16/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_16/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.4</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_16/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:16:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_16.mp3#v3-1772937540</guid>
+      <itunes:duration>17:02</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_16.mp3" length="16357292" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 17/24: [Gleim 5.1] Reviews, Compilations, and Preparation Engagements</title>
+      <description>Distinguish reviews from audits in scope and assurance; Describe compilation and preparation engagement requirements; Identify reporting differences across engagement types. Covers Gleim Study Unit 5.1.</description>
+      <itunes:summary>Distinguish reviews from audits in scope and assurance; Describe compilation and preparation engagement requirements; Identify reporting differences across engagement types. Covers Gleim Study Unit 5.1.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 17: Reviews, Compilations, and Preparation Engagements</h1>
+<p><strong>Podcast Series:</strong> CPA AUD Exam Prep<br />
+<strong>Episode Duration:</strong> Approximately 20-25 minutes<br />
+<strong>Episode Number:</strong> 17 of 20</p>
+<h2>Episode Overview</h2>
+<p>In this episode, we explore the distinctions between reviews, compilations, and preparation engagements, often considered the &quot;little siblings&quot; of audits. These services provide varying levels of assurance and serve different purposes, from organizing financial statements to providing limited assurance to stakeholders.</p>
+<h2>Key Topics Discussed</h2>
+<ol>
+<li><p><strong>Understanding the Assurance Spectrum</strong></p>
+<ul>
+<li><strong>Preparation Engagements:</strong> No assurance provided; CPA assists in preparing financial statements without verifying the information. No independence required.</li>
+<li><strong>Compilation Engagements:</strong> No assurance provided, but with additional credibility due to CPA's independence. Requires a compilation report stating no assurance is given.</li>
+<li><strong>Review Engagements:</strong> Provides limited assurance through analytical procedures and inquiries. Requires independence and a management representation letter.</li>
+</ul>
+</li>
+<li><p><strong>Independence and Credibility</strong></p>
+<ul>
+<li>Independence is crucial for compilations and reviews but not required for preparations.</li>
+<li>Compilation can be performed without independence if disclosed in the report.</li>
+</ul>
+</li>
+<li><p><strong>Practical Application and Scenarios</strong></p>
+<ul>
+<li>Decision-making based on the level of assurance needed, cost considerations, and independence requirements.</li>
+<li>Example scenario: A small manufacturing company choosing between preparation, compilation, and review for different business needs.</li>
+</ul>
+</li>
+<li><p><strong>Common Exam Pitfalls</strong></p>
+<ul>
+<li>Misunderstanding independence requirements.</li>
+<li>Confusing procedures between reviews and compilations.</li>
+<li>Misidentifying when management representation letters are required.</li>
+</ul>
+</li>
+<li><p><strong>Decision Tree for CPAs</strong></p>
+<ul>
+<li>Determining the appropriate service based on user needs and CPA independence.</li>
+</ul>
+</li>
+</ol>
+<h2>What to Remember</h2>
+<p>These services are not just cheaper audits; they are distinct tools designed to meet specific client needs with varying levels of assurance and independence requirements.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards/compilationreview.html">AICPA SSARS Standards</a></li>
+<li><a href="https://www.aicpa.org/research/standards/codeofconduct.html">AICPA Code of Professional Conduct</a></li>
+<li><a href="https://www.aicpa.org/content/dam/aicpa/research/standards/compilationreview/downloadabledocuments/ssars-practice-guide.pdf">AICPA Practice Guide: Compilation and Review Engagements</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p>Join us next time as we delve into Government Auditing Standards and compliance audits, focusing on the Yellow Book requirements and their integration with GAAS.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_17/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_17/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_17/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 5.1</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_17/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:17:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_17.mp3#v3-1772937540</guid>
+      <itunes:duration>13:57</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_17.mp3" length="13394796" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 18/24: [Gleim 5.2] Attestation Engagements and SOC Reports</title>
+      <description>Define attestation engagements under the SSAE framework; Differentiate SOC 1, SOC 2, and SOC 3 reports; Explain the concept of suitable criteria. Covers Gleim Study Unit 5.2.</description>
+      <itunes:summary>Define attestation engagements under the SSAE framework; Differentiate SOC 1, SOC 2, and SOC 3 reports; Explain the concept of suitable criteria. Covers Gleim Study Unit 5.2.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 18: Attestation Engagements and SOC Reports</h1>
+<p><strong>Podcast Series:</strong> CPA AUD Exam Prep<br />
+<strong>Episode Number:</strong> 18<br />
+<strong>Duration:</strong> 20-25 minutes<br />
+<strong>Release Date:</strong> March 3, 2026</p>
+<h2>Episode Overview</h2>
+<p>In this episode, we delve into the intricacies of attestation engagements and SOC (Service Organization Control) reports, essential knowledge for the CPA AUD exam. Our expert guest clarifies the differences between audits and attestation engagements, explores the types of SOC reports, and discusses the significance of complementary user entity controls (CUECs).</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Difference Between Audits and Attestation Engagements:</strong> Audits focus on financial statements under SAS, while attestation engagements cover broader topics under SSAE standards.</li>
+<li><strong>Types of Attestation Engagements:</strong> Examination (high assurance), review (limited assurance), and agreed-upon procedures (specific tasks).</li>
+<li><strong>SOC Reports:</strong><ul>
+<li><strong>SOC 1:</strong> Focuses on financial reporting controls, with Type I (design effectiveness) and Type II (operating effectiveness over time).</li>
+<li><strong>SOC 2:</strong> Covers trust service criteria like security and privacy, relevant for operational controls.</li>
+<li><strong>SOC 3:</strong> Public summaries of SOC 2, for general use.</li>
+</ul>
+</li>
+<li><strong>CUECs:</strong> Controls expected to be implemented by the user entity to complement the service organization's controls.</li>
+<li><strong>Evaluating SOC Reports:</strong> Assess service auditor competence, scope, exceptions, and timing relevance.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Attestation engagements provide assurance on a wide range of subject matters beyond financial statements, with SOC reports being crucial for understanding service organization controls.</p>
+<h2>Resources</h2>
+<ol>
+<li><strong>AICPA Statements on Standards for Attestation Engagements (SSAE):</strong> <a href="https://www.aicpa.org/research/standards/auditattest/ssae.html">AICPA SSAE Standards</a></li>
+<li><strong>AICPA SOC for Service Organizations:</strong> <a href="https://www.aicpa.org/interestareas/frc/assuranceadvisoryservices/sorhome.html">AICPA SOC Reporting Framework</a></li>
+<li><strong>Trust Service Criteria (TSC) Framework:</strong> <a href="https://www.aicpa.org/content/dam/aicpa/interestareas/frc/assuranceadvisoryservices/downloadabledocuments/trust-services-criteria.pdf">Trust Services Criteria PDF</a></li>
+</ol>
+<h2>Next Episode</h2>
+<p>Join us next time as we explore government auditing standards and compliance requirements, building on the attestation concepts discussed today.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_18/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_18/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_18/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 5.2</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_18/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:18:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_18.mp3#v3-1772937540</guid>
+      <itunes:duration>14:22</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_18.mp3" length="13808159" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 19/24: [Gleim 5.3] Government Auditing and Single Audits</title>
+      <description>Describe Government Auditing Standards (Yellow Book) requirements; Explain the Single Audit Act and Uniform Guidance; Identify compliance and internal control reporting differences. Covers Gleim Study Unit 5.3.</description>
+      <itunes:summary>Describe Government Auditing Standards (Yellow Book) requirements; Explain the Single Audit Act and Uniform Guidance; Identify compliance and internal control reporting differences. Covers Gleim Study Unit 5.3.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 19: Government Auditing and Single Audits — Yellow Book Standards and Compliance Testing</h1>
+<p><strong>Duration:</strong> 20-25 minutes<br />
+<strong>Host:</strong> [Name]<br />
+<strong>Expert Guest:</strong> [Name]</p>
+<h2>Episode Summary</h2>
+<p>In this episode, we explore the complexities of government auditing and single audits, focusing on the Yellow Book standards and compliance testing. We discuss why government audits require additional layers beyond GAAS, emphasizing the importance of compliance with laws and regulations when auditing entities that receive federal funding. The episode covers the Government Auditing Standards (GAGAS), single audit requirements, and the role of the Compliance Supplement in guiding auditors through compliance testing.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Yellow Book (GAGAS):</strong> Government Auditing Standards issued by the GAO, providing additional requirements beyond GAAS for government audits.</li>
+<li><strong>Single Audit:</strong> A comprehensive audit combining financial statement and compliance auditing for entities expending $750,000 or more in federal awards.</li>
+<li><strong>Major Programs:</strong> Federal programs selected for compliance testing based on risk assessment and dollar thresholds.</li>
+<li><strong>Compliance Supplement:</strong> OMB guidance document detailing compliance requirements and suggested audit procedures for federal programs.</li>
+<li><strong>Independence Requirements:</strong> Enhanced independence standards under GAGAS, prohibiting auditors from providing certain non-audit services.</li>
+<li><strong>Documentation and Reporting:</strong> More detailed requirements under GAGAS, including separate reports on internal control and compliance.</li>
+<li><strong>Questioned Costs:</strong> Costs that do not comply with federal requirements, which must be reported and could lead to financial consequences for the entity.</li>
+</ul>
+<h2>Learning Objectives</h2>
+<ul>
+<li>Understand the dual purpose of government auditing: financial and compliance accountability.</li>
+<li>Recognize the additional requirements of GAGAS compared to GAAS.</li>
+<li>Apply risk-based approaches to select major programs for compliance testing.</li>
+<li>Evaluate internal controls over compliance with federal award requirements.</li>
+</ul>
+<h2>Practical Application</h2>
+<ul>
+<li>Plan and execute compliance testing procedures using the Compliance Supplement.</li>
+<li>Identify and report questioned costs.</li>
+<li>Prepare management letters communicating internal control deficiencies and recommendations.</li>
+</ul>
+<h2>Resources</h2>
+<ul>
+<li><strong>Government Auditing Standards (Yellow Book):</strong> <a href="https://www.gao.gov/yellowbook">GAO Yellow Book</a></li>
+<li><strong>OMB Uniform Guidance:</strong> <a href="https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200">2 CFR Part 200</a></li>
+<li><strong>Compliance Supplement:</strong> <a href="https://www.whitehouse.gov/omb/compliance-supplement/">OMB Compliance Supplement</a></li>
+<li><strong>AICPA Government Audit Quality Center:</strong> <a href="https://www.aicpa.org/interestareas/governmentalauditquality.html">AICPA Resources</a></li>
+</ul>
+<h2>What to Remember</h2>
+<p>Government auditing ensures both financial and compliance accountability, protecting taxpayer funds and ensuring adherence to laws and regulations.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_19/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_19/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_19/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 5.3</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_19/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:19:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_19.mp3#v3-1772937541</guid>
+      <itunes:duration>15:22</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_19.mp3" length="14758598" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 20/24: [Gleim 5.4] Integrated Audits and PCAOB Requirements</title>
+      <description>Describe integrated audit requirements under AS 2201; Explain PCAOB vs AICPA standards differences; Identify key PCAOB inspection and enforcement processes. Covers Gleim Study Unit 5.4.</description>
+      <itunes:summary>Describe integrated audit requirements under AS 2201; Explain PCAOB vs AICPA standards differences; Identify key PCAOB inspection and enforcement processes. Covers Gleim Study Unit 5.4.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 20: Integrated Audits and PCAOB Requirements</h1>
+<h2>Episode Overview</h2>
+<p>In this final episode of the CPA AUD Exam Prep series, we delve into the intricacies of integrated audits and PCAOB requirements. Our expert guest explains how integrated audits combine financial statement audits with internal control audits under the Sarbanes-Oxley Act, providing dual opinions in a single engagement. We explore the top-down, risk-based approach mandated by PCAOB's AS 2201 and the role of the COSO framework in evaluating internal controls.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Integrated Audits</strong>: Definition and dual objectives—auditing financial statements and internal controls over financial reporting (ICFR) simultaneously.</li>
+<li><strong>PCAOB AS 2201</strong>: The auditing standard that outlines the requirements for integrated audits, emphasizing a top-down, risk-based approach.</li>
+<li><strong>COSO Framework</strong>: The five components—control environment, risk assessment, control activities, information and communication, and monitoring—used to evaluate ICFR.</li>
+<li><strong>Deficiency Classification</strong>: Understanding control deficiencies, significant deficiencies, and material weaknesses, and their implications for audit opinions.</li>
+<li><strong>Management's Role</strong>: The requirement for management to assess ICFR effectiveness and issue a report, which auditors must evaluate.</li>
+<li><strong>Timing and Testing</strong>: The importance of testing controls throughout the year and performing roll-forward procedures to ensure controls are effective as of year-end.</li>
+<li><strong>Entity-Level vs. Transaction-Level Controls</strong>: Differentiating between controls that affect the entire organization and those specific to individual transactions.</li>
+</ul>
+<h2>Practical Insights</h2>
+<ul>
+<li><strong>Control Testing</strong>: Strategies for selecting and timing control tests, and how findings inform substantive testing.</li>
+<li><strong>Documentation</strong>: The necessity of clear documentation linking controls to financial statement assertions.</li>
+<li><strong>Common Pitfalls</strong>: Avoid treating integrated audits as separate engagements and ensure adequate documentation of control-assertion links.</li>
+<li><strong>Future Trends</strong>: The impact of technology and data analytics on integrated audits, including continuous auditing techniques.</li>
+</ul>
+<h2>Exam Preparation Tips</h2>
+<ul>
+<li>Focus on understanding deficiency classifications and their impact on audit opinions.</li>
+<li>Practice scenarios involving the relationship between ICFR testing and substantive testing.</li>
+<li>Master the top-down, risk-based approach and its application in audit planning and execution.</li>
+</ul>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201">PCAOB Auditing Standard 2201</a></li>
+<li><a href="https://www.sec.gov/rules/final/33-8238.htm">SEC Final Rule: Management's Reports on Internal Control Over Financial Reporting</a></li>
+<li><a href="https://www.coso.org/Pages/ic.aspx">COSO Internal Control — Integrated Framework (2013)</a></li>
+<li><a href="https://pcaobus.org/oversight/standards/staff-guidance">PCAOB Staff Guidance: Auditing Internal Control Over Financial Reporting</a></li>
+<li><a href="https://www.gao.gov/products/gao-14-704g">GAO Standards for Internal Control in the Federal Government (Green Book)</a></li>
+</ul>
+<h2>What to Remember</h2>
+<p>Integrated audits provide comprehensive assurance on both financial statements and the processes that produce them, crucial for investor confidence and regulatory compliance.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_20/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_20/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_20/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 5.4</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_20/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:20:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_20.mp3#v3-1772937541</guid>
+      <itunes:duration>17:55</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_20.mp3" length="17214944" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 21/24: [Gleim 6.1] Professional Ethics and the AICPA Code of Conduct</title>
+      <description>List the six principles of the AICPA Code of Professional Conduct; Apply independence rules to common scenarios; Identify prohibited non-audit services. Covers Gleim Study Unit 6.1.</description>
+      <itunes:summary>List the six principles of the AICPA Code of Professional Conduct; Apply independence rules to common scenarios; Identify prohibited non-audit services. Covers Gleim Study Unit 6.1.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 21: Professional Ethics and the AICPA Code of Conduct</h1>
+<p><strong>Podcast:</strong> CPA AUD Exam Prep<br />
+<strong>Episode:</strong> 21<br />
+<strong>Duration:</strong> 20-25 minutes<br />
+<strong>Host:</strong> [Host Name]<br />
+<strong>Expert Guest:</strong> [Expert Name]</p>
+<h2>Episode Overview</h2>
+<p>In this episode, we explore the critical role of professional ethics in the CPA profession, focusing on the AICPA Code of Professional Conduct. Ethics is not just about following rules but about applying a structured framework to navigate complex situations. This episode delves into the six fundamental principles, the conceptual framework, and the five categories of threats to ethical compliance.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Importance of Ethics:</strong> Ethics is foundational to all professional standards and practices, ensuring public trust in the profession.</li>
+<li><strong>AICPA Code of Conduct:</strong> Introduction to the six fundamental principles: integrity, objectivity, professional competence and due care, confidentiality, professional behavior, and independence.</li>
+<li><strong>Conceptual Framework:</strong> A systematic approach to identifying, evaluating, and addressing threats to ethical principles.</li>
+<li><strong>Categories of Threats:</strong> Self-interest, self-review, advocacy, familiarity, and intimidation threats.</li>
+<li><strong>Safeguards:</strong> Measures to mitigate threats, including those created by the profession, law, firm policies, and work environment.</li>
+<li><strong>Real-World Scenarios:</strong> Application of the conceptual framework to practical ethical dilemmas, such as contingent fees and client pressures.</li>
+<li><strong>Independence vs. Objectivity:</strong> Understanding the distinction and their application in professional services.</li>
+</ul>
+<h2>Practical Applications</h2>
+<ul>
+<li><strong>Scenario Analysis:</strong> Learn to apply the conceptual framework to evaluate ethical scenarios on the CPA exam and in practice.</li>
+<li><strong>Documentation:</strong> Importance of documenting ethical decisions to demonstrate compliance and protect professional integrity.</li>
+<li><strong>Consultation:</strong> Encouragement to seek guidance when facing ethical dilemmas, using available professional resources.</li>
+</ul>
+<h2>Exam Strategy</h2>
+<ul>
+<li><strong>Focus on Application:</strong> Understand how to apply the conceptual framework rather than memorizing rules.</li>
+<li><strong>Context Matters:</strong> Recognize that ethical decisions depend on specific facts and circumstances.</li>
+<li><strong>Multiple Principles:</strong> Be prepared for scenarios involving multiple ethical principles and competing considerations.</li>
+</ul>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/resources/download/code-of-professional-conduct-pdf">AICPA Code of Professional Conduct</a></li>
+<li><a href="https://www.aicpa.org/content/aicpa/interestareas/professionalethics/resources/ethicsinterpretations.html">AICPA Professional Ethics Executive Committee Interpretations</a></li>
+<li><a href="https://www.nasba.org/ethics/">NASBA Ethics Self-Study Course</a></li>
+</ul>
+<h2>What to Remember</h2>
+<p>Ethics in the CPA profession is about applying a structured framework to navigate complex situations, ensuring decisions align with fundamental principles and serve the public interest.</p>
+<h2>Next Episode</h2>
+<p>Join us next time as we discuss quality control and peer review, exploring how firms implement ethical principles to ensure consistent quality across engagements.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_21/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_21/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_21/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 6.1</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_21/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:21:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_21.mp3#v3-1772937541</guid>
+      <itunes:duration>18:25</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_21.mp3" length="17694761" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 22/24: [Gleim 6.2] Quality Control and Peer Review</title>
+      <description>Describe SQCS elements of quality control; Explain the peer review process and types; Identify engagement quality review requirements. Covers Gleim Study Unit 6.2.</description>
+      <itunes:summary>Describe SQCS elements of quality control; Explain the peer review process and types; Identify engagement quality review requirements. Covers Gleim Study Unit 6.2.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 22: Quality Control and Peer Review — SQCS No. 8 and Monitoring Requirements</h1>
+<h2>Episode Overview</h2>
+<p>In this episode of CPA AUD Exam Prep, we explore the critical concepts of quality control systems and peer review requirements, focusing on SQCS No. 8. Our expert guest shares insights into the importance of firm-level quality control and how it differs from engagement-level procedures. We also delve into the consequences of inadequate quality control and the role of peer reviews in maintaining audit quality.</p>
+<h2>Key Topics Covered</h2>
+<ul>
+<li><strong>Quality Control System</strong>: Defined as policies and procedures ensuring compliance with professional standards.</li>
+<li><strong>SQCS No. 8</strong>: Establishes six essential elements of a quality control system:<ol>
+<li>Leadership responsibilities for quality</li>
+<li>Relevant ethical requirements</li>
+<li>Acceptance and continuance of client relationships</li>
+<li>Human resources</li>
+<li>Engagement performance</li>
+<li>Monitoring</li>
+</ol>
+</li>
+<li><strong>Peer Review</strong>: External evaluation of a firm's quality control system, with three types:<ul>
+<li><strong>System Review</strong>: Comprehensive, for high-risk engagements.</li>
+<li><strong>Engagement Review</strong>: Focuses on selected engagements.</li>
+<li><strong>Report Review</strong>: Limited, for compilation-only firms.</li>
+</ul>
+</li>
+<li><strong>Monitoring</strong>: Ongoing evaluation of the quality control system's effectiveness.</li>
+<li><strong>Engagement Quality Control Review</strong>: Independent review of significant judgments before report issuance.</li>
+</ul>
+<h2>Real-World Example</h2>
+<p>A mid-sized CPA firm faced PCAOB sanctions and a $2.4 million penalty due to a breakdown in their quality control system, highlighting the severe consequences of neglecting quality control.</p>
+<h2>Practical Application</h2>
+<p>Listeners are guided through designing a quality control monitoring program for a small CPA firm, emphasizing the importance of leadership commitment, clear policies, and ongoing monitoring.</p>
+<h2>What to Remember</h2>
+<p>Quality control must be integrated into a firm's operations from day one, with leadership commitment, systematic policies, and external validation through peer review.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/content/dam/aicpa/research/standards/auditattest/downloadabledocuments/sqc-00008.pdf">AICPA Statement on Quality Control Standards No. 8</a></li>
+<li><a href="https://www.aicpa.org/interestareas/peerreview/resources/materials/downloadabledocuments/prp-manual.pdf">AICPA Peer Review Program Manual</a></li>
+<li><a href="https://www.aicpa.org/interestareas/peerreview/resources/materials/qcmaterials.html">AICPA Quality Control Materials Guide</a></li>
+</ul>
+<h2>Upcoming Episode</h2>
+<p>Join us next time for Episode 23, where we'll cover integrated auditing concepts and review exam strategies.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_22/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_22/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_22/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 6.2</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_22/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:22:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_22.mp3#v3-1772937541</guid>
+      <itunes:duration>17:37</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_22.mp3" length="16921955" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 23/24: [Gleim 6.3] Legal Liability: Common Law and Statutory</title>
+      <description>Distinguish common law and statutory liability; Apply the Ultramares doctrine and subsequent developments; Identify auditor defenses against liability claims. Covers Gleim Study Unit 6.3.</description>
+      <itunes:summary>Distinguish common law and statutory liability; Apply the Ultramares doctrine and subsequent developments; Identify auditor defenses against liability claims. Covers Gleim Study Unit 6.3.</itunes:summary>
+      <content:encoded><![CDATA[<h1>CPA AUD Episode 23: Legal Liability — Common Law and Statutory</h1>
+<h2>Episode Overview</h2>
+<p>In this episode, we delve into the critical topic of legal liability for auditors, exploring both common law and statutory frameworks. Our expert guest explains the circumstances under which auditors can be held liable and the potential consequences of such liability.</p>
+<h2>Key Topics Covered</h2>
+<h3>Real-World Example</h3>
+<ul>
+<li><strong>Scenario:</strong> An auditor issues a clean opinion for a bank in 2008, which later fails due to undisclosed loan losses, leading to lawsuits from investors and creditors.</li>
+</ul>
+<h3>Legal Liability Frameworks</h3>
+<ul>
+<li><p><strong>Common Law Liability:</strong></p>
+<ul>
+<li>Based on negligence and breach of contract.</li>
+<li>Key concepts include privity of contract, foreseeability, and the Restatement approach.</li>
+<li>Levels of negligence: ordinary negligence, gross negligence, and fraud.</li>
+</ul>
+</li>
+<li><p><strong>Statutory Liability:</strong></p>
+<ul>
+<li>Governed by federal securities laws, particularly the Securities Act of 1933 and the Securities Exchange Act of 1934.</li>
+<li>Concepts like strict liability and scienter are crucial.</li>
+<li>Due diligence defense and protections under the PSLRA and Sarbanes-Oxley.</li>
+</ul>
+</li>
+</ul>
+<h3>Practical Implications</h3>
+<ul>
+<li><strong>Common Law Defenses:</strong> Privity, foreseeability, contributory negligence, and in pari delicto.</li>
+<li><strong>Statutory Defenses:</strong> Due diligence and compliance with professional standards.</li>
+<li><strong>Risk Mitigation:</strong> Importance of GAAS compliance, thorough documentation, and professional liability insurance.</li>
+</ul>
+<h3>Connection to CPA Exam</h3>
+<ul>
+<li>Understanding legal liability is essential for the CPA AUD exam, particularly in scenarios involving professional responsibilities and legal liability.</li>
+</ul>
+<h2>What to Remember</h2>
+<p>Auditors face potential liability under both common law and statutory frameworks, and rigorous adherence to professional standards is their best defense.</p>
+<h2>Resources</h2>
+<ul>
+<li><a href="https://www.aicpa.org/research/standards.html">AICPA Professional Standards</a></li>
+<li><a href="https://www.sec.gov/divisions/enforce/friactions.htm">SEC Division of Enforcement Actions Database</a></li>
+<li><a href="https://www.law.cornell.edu/wex/negligence">Legal Information Institute - Cornell Law School</a></li>
+<li><a href="https://pcaobus.org/oversight/enforcement/enforcement-actions">PCAOB Enforcement Actions</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p>Episode 24 will focus on &quot;Professional Ethics and Quality Control,&quot; exploring how firms prevent liability scenarios through robust systems.</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_23/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_23/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_23/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 6.3</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_23/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:23:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_23.mp3#v3-1772937541</guid>
+      <itunes:duration>15:40</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_23.mp3" length="15050334" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 24/24: [Gleim 6.4] AUD Comprehensive Review: Putting It All Together</title>
+      <description>Synthesize key AUD concepts across all study units; Apply multi-topic scenarios to exam-style questions; Identify high-weight areas and common exam traps. Covers Gleim Study Unit 6.4.</description>
+      <itunes:summary>Synthesize key AUD concepts across all study units; Apply multi-topic scenarios to exam-style questions; Identify high-weight areas and common exam traps. Covers Gleim Study Unit 6.4.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Episode 24: CPA AUD Comprehensive Review — Putting It All Together</h1>
+<p><strong>Duration:</strong> ~20 minutes | <strong>Timestamp estimates based on 120 words/minute</strong></p>
+<h2>What to Remember</h2>
+<p>The audit process integrates four interconnected pillars where risk assessment drives all subsequent decisions about control testing, substantive procedures, and reporting conclusions.</p>
+<h2>Episode Overview</h2>
+<p>This final episode synthesizes 23 episodes of CPA AUD content into a cohesive framework for understanding how all audit concepts work together in practice. Rather than reviewing individual topics, this episode focuses on the critical connections and decision points that drive real audit engagements and exam success.</p>
+<h2>The Four Pillars Framework <em>(3:00)</em></h2>
+<h3>Pillar 1: Planning &amp; Risk Assessment <em>(Episodes 1-8)</em></h3>
+<ul>
+<li>Engagement acceptance and independence evaluation</li>
+<li>Understanding the entity and its environment</li>
+<li>Risk assessment procedures and materiality determination</li>
+<li>Overall audit strategy development</li>
+</ul>
+<h3>Pillar 2: Internal Controls &amp; Testing <em>(Episodes 9-12)</em></h3>
+<ul>
+<li>Understanding internal controls (always required)</li>
+<li>Testing controls (optional, based on audit strategy)</li>
+<li>Control deficiency evaluation and communication</li>
+<li>Impact on substantive testing scope</li>
+</ul>
+<h3>Pillar 3: Substantive Procedures &amp; Evidence <em>(Episodes 13-18)</em></h3>
+<ul>
+<li>Evidence sufficiency and appropriateness</li>
+<li>Assertion-level procedure selection</li>
+<li>Sampling vs. detailed testing decisions</li>
+<li>Documentation requirements</li>
+</ul>
+<h3>Pillar 4: Completion &amp; Reporting <em>(Episodes 19-23)</em></h3>
+<ul>
+<li>Misstatement evaluation and projection</li>
+<li>Going concern assessment</li>
+<li>Subsequent events consideration</li>
+<li>Opinion formation and report modification</li>
+</ul>
+<h2>Critical Integration Points <em>(8:00)</em></h2>
+<h3>How Risk Assessment Drives Everything</h3>
+<p><strong>The Connection:</strong> High inherent risk + High control risk = Low detection risk needed = Extensive substantive testing required</p>
+<p><strong>Example Scenario:</strong> Manufacturing client with inventory at multiple locations and recent warehouse management turnover</p>
+<ul>
+<li><strong>Risk Assessment:</strong> High inherent risk for inventory existence and valuation</li>
+<li><strong>Control Decision:</strong> If controls are unreliable, assess control risk as high</li>
+<li><strong>Testing Impact:</strong> Requires extensive substantive procedures (observation, detailed testing)</li>
+</ul>
+<h3>The Audit Risk Model in Practice <em>(10:30)</em></h3>
+<p><strong>Formula:</strong> AR = IR × CR × DR</p>
+<p><strong>Decision Tree:</strong></p>
+<ol>
+<li>Assess inherent risk for each assertion</li>
+<li>Decide whether to test controls or assess control risk as high</li>
+<li>If testing controls and they're effective → Reduce substantive testing</li>
+<li>If not testing controls or controls are ineffective → Increase substantive testing</li>
+</ol>
+<h3>Evidence and Assertion Matching <em>(12:00)</em></h3>
+<p><strong>Key Principle:</strong> Different assertions require different types of evidence</p>
+<p><strong>Examples:</strong></p>
+<ul>
+<li><strong>Existence:</strong> Physical observation, confirmation</li>
+<li><strong>Valuation:</strong> Recalculation, market value testing, subsequent sales</li>
+<li><strong>Completeness:</strong> Analytical procedures, cutoff testing</li>
+<li><strong>Rights/Obligations:</strong> Legal documentation review</li>
+</ul>
+<h2>Exam Strategy Framework <em>(15:00)</em></h2>
+<h3>Question Analysis Process</h3>
+<ol>
+<li><strong>Identify the audit phase:</strong> Planning? Controls? Evidence? Reporting?</li>
+<li><strong>Determine the specific risk or assertion being tested</strong></li>
+<li><strong>Consider the client context and any control deficiencies</strong></li>
+<li><strong>Select procedures that directly address the identified risk</strong></li>
+</ol>
+<h3>Complex Simulation Approach <em>(17:00)</em></h3>
+<p><strong>Systematic Breakdown:</strong></p>
+<ol>
+<li><strong>Identify all issues</strong> in the fact pattern</li>
+<li><strong>Categorize by audit phase</strong> (planning, controls, substantive, reporting)</li>
+<li><strong>Prioritize by significance</strong> (independence issues first, then material matters)</li>
+<li><strong>Address each issue</strong> using appropriate frameworks</li>
+</ol>
+<p><strong>Example Priority Order:</strong></p>
+<ul>
+<li>Independence concerns (if not independent, nothing else matters)</li>
+<li>Material weaknesses in controls</li>
+<li>Going concern uncertainties</li>
+<li>Subsequent events requiring disclosure</li>
+</ul>
+<h2>Professional Skepticism Throughout <em>(18:30)</em></h2>
+<p><strong>Definition:</strong> Maintaining an attitude of healthy doubt and questioning throughout the engagement</p>
+<p><strong>Application:</strong></p>
+<ul>
+<li>Question management representations and verify independently</li>
+<li>Investigate unusual fluctuations or unexpected results</li>
+<li>Don't accept the first plausible explanation</li>
+<li>Test controls even when they appear effective</li>
+</ul>
+<h2>Key Takeaways for Exam Success <em>(19:00)</em></h2>
+<h3>The Big Four Principles</h3>
+<ol>
+<li><strong>Auditing is risk-based</strong> — Everything flows from risk assessment</li>
+<li><strong>Phases are interconnected</strong> — Decisions in one phase affect all others</li>
+<li><strong>Focus on professional judgment</strong> — Understand the &quot;why&quot; behind procedures</li>
+<li><strong>Practice integration</strong> — Exam tests across multiple areas simultaneously</li>
+</ol>
+<h3>Building Confidence</h3>
+<ul>
+<li>Trust your preparation and the frameworks learned</li>
+<li>Fall back on systematic approaches when questions seem complex</li>
+<li>Remember that your first instinct is often correct with thorough preparation</li>
+<li>Every concept serves the fundamental purpose of providing assurance to financial statement users</li>
+</ul>
+<h2>Resources</h2>
+<ul>
+<li><strong>AICPA Auditing Standards:</strong> https://www.aicpa.org/research/standards/auditattest/clarifiedsas.html</li>
+<li><strong>PCAOB Standards:</strong> https://pcaobus.org/Standards/Auditing/Pages/default.aspx</li>
+<li><strong>CPA Exam Blueprints:</strong> https://www.aicpa.org/becomeacpa/cpaexam/examinationcontent.html</li>
+</ul>
+<hr />
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_24/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_24/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_24/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 6.4</li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/episode_24/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 10:24:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-aud/audio/episode_24.mp3#v3-1772937541</guid>
+      <itunes:duration>16:16</itunes:duration>
+      <itunes:author>Isaiah Jefferson</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://github.com/idallasjlabs/pa-c654db0d/releases/download/audio-oke/oke-cpa-aud-episode_24.mp3" length="15627953" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>

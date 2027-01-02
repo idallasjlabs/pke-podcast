@@ -1,0 +1,122 @@
+{
+  "episode_number": 6,
+  "title": "Powder XRD Applications — Phase ID, Peak Broadening, and Thermal Effects",
+  "chapter": "10",
+  "hw_questions": ["HW6_Q3", "HW7_Q1", "study_problem_vi"],
+  "runtime_estimate_min": 35,
+  "key_terms": [
+    "icdd",
+    "pdf_card",
+    "phase_identification",
+    "scherrer_equation",
+    "fwhm",
+    "crystallite_size",
+    "grain_size_vs_crystallite_size",
+    "microstrain",
+    "williamson_hall_plot",
+    "thermal_expansion",
+    "debye_scherrer_camera"
+  ],
+  "created": "2026-03-26",
+  "channel": "oke2",
+  "feed": "mems-1053-xrd-exam",
+  "series": "X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide",
+  "persona": "Professor T",
+  "learning_objectives": [
+    "State and apply the Scherrer equation: B_t = 0.9 lambda / (t cos theta), with B_t in radians",
+    "State and apply the strain broadening equation: B_epsilon = 4 epsilon tan(theta)",
+    "Construct a Williamson-Hall plot to separate size and strain contributions to peak broadening",
+    "Calculate 2theta peak shift from thermal expansion: delta(2theta) = -2 alpha_L delta_T tan(theta)",
+    "Describe the ICDD database and the search/match procedure for phase identification",
+    "Distinguish crystallite size from grain size",
+    "Index an unknown cubic powder pattern and identify the compound (HW7 Q1)",
+    "Work the full Al (220) thermal expansion calculation (HW6 Q3)"
+  ],
+  "equations": [
+    "B_t = 0.9 * lambda / (t * cos(theta))",
+    "B_epsilon = 4 * epsilon * tan(theta)",
+    "B * cos(theta) = 0.9 * lambda / t + 4 * epsilon * sin(theta)",
+    "delta(2theta) = -2 * alpha_L * delta_T * tan(theta)",
+    "delta_a / a = alpha_L * delta_T",
+    "B_rad = B_deg * pi / 180"
+  ],
+  "worked_problems": {
+    "HW7_Q1": {
+      "type": "cubic_indexing_phase_id",
+      "given": {
+        "compound": "unknown binary cubic sulfide (likely FeS2 pyrite)",
+        "radiation": "Cu K-alpha",
+        "lambda_A": 1.5418
+      },
+      "approach": [
+        "Measure 2theta positions",
+        "Calculate sin^2(theta) for each peak",
+        "Form ratios to identify N values",
+        "Determine Bravais lattice from N pattern",
+        "Calculate a from each peak",
+        "Compare to ICDD: pyrite FeS2, a ~ 5.418 A"
+      ]
+    },
+    "HW6_Q3": {
+      "type": "thermal_expansion_peak_shift",
+      "given": {
+        "material": "Al",
+        "alpha_L_per_K": 2.3e-5,
+        "a_RT_nm": 0.405,
+        "lambda_nm": 0.15412,
+        "T_initial_K": 293,
+        "T_final_K": 800,
+        "hkl": [2, 2, 0]
+      },
+      "answer": {
+        "d_220_nm": 0.14320,
+        "sin_theta": 0.5382,
+        "theta_deg": 32.58,
+        "two_theta_RT_deg": 65.16,
+        "delta_T_K": 507,
+        "tan_theta": 0.6401,
+        "delta_two_theta_rad": -0.01493,
+        "delta_two_theta_deg": -0.855,
+        "two_theta_800K_deg": 64.31,
+        "direction": "shifts LEFT (lower 2theta)"
+      }
+    }
+  },
+  "connections_to_previous_episodes": [
+    {
+      "episode": 1,
+      "topic": "Cu K-alpha wavelength",
+      "connection": "All calculations use lambda = 1.5418 A from Cu K-alpha source"
+    },
+    {
+      "episode": 2,
+      "topic": "Bragg's Law",
+      "connection": "Thermal peak shift derived by differentiating Bragg's Law"
+    },
+    {
+      "episode": 3,
+      "topic": "Cubic indexing procedure",
+      "connection": "HW7 Q1 uses the sin^2(theta) ratio method from Episode 3"
+    },
+    {
+      "episode": 4,
+      "topic": "Structure factor",
+      "connection": "Pyrite motif causes additional absences beyond Bravais lattice rules"
+    },
+    {
+      "episode": 5,
+      "topic": "Relative intensity I/I0",
+      "connection": "ICDD PDF cards list relative intensities used for phase matching"
+    }
+  ],
+  "files": [
+    "curriculum.md",
+    "script.md",
+    "transcript.md",
+    "show_notes.md",
+    "cheatsheet.md",
+    "equations.md",
+    "glossary.json",
+    "metadata.json"
+  ]
+}

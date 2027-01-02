@@ -1,0 +1,778 @@
+{
+  "series": "The Transformation Files -- MEMS 1063 Exam 2 Study Guide",
+  "channel": "oke2",
+  "generated_date": "2026-03-24",
+  "total_terms": 42,
+  "terms": [
+    {
+      "term": "Activation energy for diffusion",
+      "technical_definition": "The energy barrier Q (in J/mol or kJ/mol) that a diffusing atom must overcome to execute a diffusive jump from one lattice site to an adjacent site. For vacancy diffusion, Q = Q_vacancy_formation + Q_atom_migration. For interstitial diffusion, Q = Q_atom_squeezing_through_aperture. Extracted from the slope (-Q/R) of a ln(D) vs. 1/T Arrhenius plot. Determines the temperature sensitivity of diffusion through the Arrhenius equation. Higher Q means diffusion is slower at a given temperature and more sensitive to temperature changes. Always positive.",
+      "layman_definition": "The energy 'hill' an atom has to climb to jump from one position to the next in the crystal -- like the minimum push you need to get a ball over a hill. Higher barrier means fewer atoms can make the jump at a given temperature.",
+      "examples": [
+        "C in gamma-Fe: Q = 142 kJ/mol -- interstitial mechanism, moderate barrier, practical carburizing achievable at 900-1000 C",
+        "Fe self-diffusion: Q = 284 kJ/mol -- vacancy mechanism, high barrier, only significant above ~1100 C",
+        "H in Pd: Q ~ 23 kJ/mol -- extremely low barrier, hydrogen passes through Pd even at room temperature",
+        "Problem 2.2 extraction: Q = 169 kJ/mol from two D measurements at 900 C and 1000 C -- in the range of substitutional diffusion in iron"
+      ],
+      "related_terms": ["Arrhenius equation for diffusivity", "diffusivity", "interstitial diffusion", "vacancy diffusion"],
+      "equations": ["D = D_0 * exp(-Q/(R*T))"],
+      "episodes": [6, 7]
+    },
+    {
+      "term": "Arrhenius equation for diffusivity",
+      "technical_definition": "D = D_0 * exp(-Q/RT). Describes the exponential temperature dependence of diffusivity. D_0 is the pre-exponential factor [m^2/s], Q is the activation energy [J/mol], R = 8.314 J/mol*K, and T is absolute temperature in Kelvin. Linearizes to ln(D) = ln(D_0) - Q/R * (1/T), enabling Q and D_0 to be extracted from the slope and intercept of an Arrhenius plot.",
+      "layman_definition": "Temperature is the accelerator pedal for diffusion. The Arrhenius equation tells you exactly how hard to press: every 10-50 C increase can double or quadruple D, depending on Q. High Q means diffusion is very temperature-sensitive -- small temperature changes have huge effects.",
+      "examples": [
+        "C in gamma-Fe: D_1(900 C) ~ 5.9e-12 vs D_2(1000 C) ~ 2.3e-11 m^2/s -- factor of ~4 for 100 C increase",
+        "Cu in Al: negligible D at 25 C (alloy stays supersaturated); D becomes significant above 100 C (natural aging begins)",
+        "Al self-diffusion: controls creep rate in Al alloys -- explains why Al creeps at temperatures above ~150 C in service",
+        "Fe self-diffusion: at 1200 C, D is large enough for powder metallurgy sintering to bond iron particles in hours"
+      ],
+      "related_terms": ["activation energy for diffusion", "diffusivity", "pre-exponential factor", "Fick's First Law", "Fick's Second Law"],
+      "equations": ["D = D_0 * exp(-Q/(R*T))", "ln(D) = ln(D_0) - Q/R * (1/T)"],
+      "episodes": [6, 7]
+    },
+    {
+      "term": "Chill zone",
+      "technical_definition": "The thin outermost layer of fine equiaxed grains in a solidified ingot or casting, formed at the mold wall due to the high cooling rate and large undercooling at the mold-metal interface; many grains nucleate simultaneously on the mold surface and on oxide inclusions or impurities in the melt near the wall.",
+      "layman_definition": "The thin crust of tiny, randomly oriented grains that forms instantly when liquid metal hits the cold mold wall -- like the fine-grained skin that forms when you splash boiling candy on a cold surface -- fast cooling means many nuclei, many nuclei mean tiny grains.",
+      "examples": [
+        "Aluminum die casting: mold wall is water-cooled steel; chill zone can be <1 mm thick but is clearly visible after acid macroetch; fine equiaxed grains provide good surface finish and dimensional accuracy",
+        "Sand cast steel: sand mold extracts heat slowly; chill zone is thin and not well-developed; equiaxed zone is larger relative to columnar; product requires more post-processing for grain size control",
+        "Chilled iron casting: cast iron poured into a mold with metal inserts (chills) at wear surfaces; extremely fine equiaxed white iron at the chill surface (hard, wear-resistant); transitions to gray iron in unchill regions",
+        "Investment casting superalloy equiaxed blades: ceramic mold has relatively low heat extraction; thin chill zone; mainly equiaxed nucleation from mold walls and grain refiner additions"
+      ],
+      "related_terms": ["columnar zone", "equiaxed zone", "undercooling"],
+      "equations": [],
+      "episodes": [5]
+    },
+    {
+      "term": "Coherency strain energy",
+      "technical_definition": "The elastic strain energy stored in the crystal lattice surrounding a coherent precipitate, arising from the constrained misfit between the precipitate and matrix lattice parameters; for a spherical precipitate of radius r and misfit delta in a matrix with shear modulus G, the coherency strain energy scales as G * delta^2 * (4pi/3) * r^3 -- proportional to precipitate volume; this volumetric scaling (r^3) is why coherency is eventually lost as precipitates grow, because it grows faster than the linear (r) cost of introducing a misfit dislocation.",
+      "layman_definition": "The bottled-up pressure stored in the material around a coherent precipitate -- like the spring tension when you compress a spring into a box. The bigger the precipitate, the more spring you are compressing, and the more total stored energy. Eventually the box breaks -- that is when a dislocation nucleates and coherency is lost.",
+      "examples": [
+        "GP zones in Al-Cu: the thin disc geometry minimizes coherency strain by concentrating mismatch along the disc normal; this clever geometry reduces the total coherency strain energy compared to a spherical precipitate",
+        "Gamma-prime in nickel superalloys: low misfit delta < 0.3% is achieved by alloy design to keep coherency strain energy low, allowing large precipitate sizes before coherency loss",
+        "Tetragonal martensite: the carbon atoms in octahedral interstitial sites expand the iron lattice preferentially along one direction, producing coherency strains around each martensite plate",
+        "Epitaxial InGaAs films on GaAs substrates: the biaxial coherency strain shifts the band gap and creates piezoelectric effects"
+      ],
+      "related_terms": ["coherent interface", "misfit parameter", "misfit dislocation"],
+      "equations": ["E_coherency ~ G * delta^2 * r^3"],
+      "episodes": [1]
+    },
+    {
+      "term": "Coherent interface",
+      "technical_definition": "A boundary between two crystalline phases where perfect lattice registry is maintained across the interface; every atom on one side of the boundary corresponds to an atom on the other side; crystal planes are continuous; the only contribution to interfacial energy is the chemical term (~10-200 mJ/m^2); coherency requires elastic strain distributed through the adjacent lattice to accommodate any lattice parameter mismatch.",
+      "layman_definition": "A boundary so perfectly matched that you cannot see where one crystal ends and the other begins -- like two stacks of oranges the same size lined up perfectly side by side, every orange across from another orange, no gaps, no extra rows.",
+      "examples": [
+        "GP zones in Al-Cu: flat copper-rich discs lying on {100} planes of the aluminum matrix, formed in early-stage aging; the copper atoms simply substitute onto aluminum lattice sites with continuous crystal planes",
+        "Gamma-prime precipitates in nickel superalloys: the L1-2 ordered phase has the same FCC lattice as the gamma matrix with lattice mismatch engineered below 0.3%",
+        "Thin Al2O3 films on aluminum metal in the very early stage of oxidation: the native oxide is thin enough to be elastically strained into registry with the aluminum substrate",
+        "Martensite lath boundaries in the early stage of martensite formation: the martensite inherits the austenite lattice by diffusionless shear"
+      ],
+      "related_terms": ["semi-coherent interface", "incoherent interface", "misfit parameter", "interfacial energy", "coherency strain energy"],
+      "equations": ["gamma = excess free energy per unit area (J/m^2)"],
+      "episodes": [1, 7]
+    },
+    {
+      "term": "Columnar zone",
+      "technical_definition": "The region in a solidified ingot or casting between the chill zone and the equiaxed center, consisting of elongated grains growing parallel to the heat flow direction (perpendicular to the mold wall); results from competitive grain growth in which grains with the fast-growth crystallographic direction aligned with heat flow direction overgrow and eliminate misoriented neighbors.",
+      "layman_definition": "The zone of long, straight grain columns in a casting that point inward from the mold wall -- like an army marching in from all sides toward the center, with the best-aligned soldiers outpacing and eliminating the others.",
+      "examples": [
+        "Steel ingot columnar zone: very large; columnar grains can span most of the ingot cross-section in medium-carbon steel; columnar zone is anisotropic",
+        "Directionally solidified Ni superalloy turbine vanes: intentionally produced 100% columnar zone with all columns aligned with blade axis",
+        "Al DC casting WITHOUT grain refiner: strong columnar zone; grains with <100> direction aligned to heat flow grow from the surface",
+        "Continuous casting steel: mold oscillation and electromagnetic stirring control the columnar zone thickness"
+      ],
+      "related_terms": ["chill zone", "equiaxed zone", "dendritic solidification"],
+      "equations": [],
+      "episodes": [5]
+    },
+    {
+      "term": "Concentration gradient",
+      "technical_definition": "The spatial rate of change of composition in the direction of diffusion. Units: mol/m^4 (= [mol/m^3] per meter). Mathematically the first derivative of the concentration profile C(x). The magnitude and sign of the gradient determine the magnitude and direction of diffusion flux via Fick's First Law.",
+      "layman_definition": "How steeply the 'pile' of atoms drops off as you move away from the source. Like the steepness of a hill -- steeper hill means faster rolling. Shallower gradient means slower diffusion.",
+      "examples": [
+        "Carbon concentration dropping from 1.0 wt% at the surface to 0.2 wt% at depth during carburizing: dC/dx ~ -8000 wt%/m at the start",
+        "Copper concentration increasing from dendrite core to boundary in a cored Al-Cu casting: driving force for homogenization anneal",
+        "Boron dopant gradient in a silicon wafer after ion implantation and partial anneal: controls pn junction depth in transistors",
+        "Hydrogen concentration gradient through a Pd membrane between high-pressure feed and low-pressure permeate sides"
+      ],
+      "related_terms": ["diffusion flux", "Fick's First Law", "diffusivity"],
+      "equations": ["J = -D * dC/dx"],
+      "episodes": [6]
+    },
+    {
+      "term": "Constitutional supercooling",
+      "technical_definition": "The condition in which the liquid ahead of a solidification front is supercooled relative to its LOCAL liquidus temperature, not the bulk liquidus. It arises because solute with partition coefficient K < 1 is rejected at the advancing front, enriching the liquid in a boundary layer ahead of the interface and depressing the local liquidus temperature below the actual temperature at that location. CS is the thermodynamic driving force for morphological instability of planar solidification fronts. The criterion for planar front stability is G/v >= -m_L * C_0 * (1-K) / (D_L * K).",
+      "layman_definition": "When the liquid right in front of the growing crystal is actually below its freezing point -- not because it is cold, but because it is so loaded with rejected solute that its freezing point has dropped below the actual temperature. This makes the flat crystal front break up into bumps, cells, or tree-like branches.",
+      "examples": [
+        "Al-Cu permanent mold casting: copper rejected ahead of the solidification front creates a constitutionally supercooled zone that drives the cellular-to-dendritic transition",
+        "Silicon Czochralski crystal growth: dopant atoms (phosphorus, boron) are rejected into the melt; the entire process engineering is devoted to maintaining G/v above the CS threshold",
+        "Steel continuous casting mushy zone: carbon rejection creates a wide constitutionally supercooled zone responsible for the large mushy zone",
+        "Sea ice formation: salt rejection creates constitutional supercooling ahead of the freezing front, driving the formation of hexagonal brine channel networks"
+      ],
+      "related_terms": ["partition coefficient", "thermal supercooling", "diffusion boundary layer", "steady-state solute profile", "dendritic solidification"],
+      "equations": ["G/v >= -m_L * C_0 * (1-K) / (D_L * K)"],
+      "episodes": [4, 7]
+    },
+    {
+      "term": "Coring",
+      "technical_definition": "The specific form of microsegregation in which the composition within individual dendrite arms varies radially from the dendrite core (first to solidify, richest in the lower-K element) to the outer surface (last to solidify, enriched in the partitioned solute for K<1). For K<1, the core is solute-depleted and the outer interdendritic regions are solute-enriched. Described quantitatively by the Scheil equation.",
+      "layman_definition": "The center of a crystal grain has a different composition than the outside -- like an apple core compared to the apple flesh. For most engineering alloys, the center has less impurity and the outside has more.",
+      "examples": [
+        "Al-4%Cu: dendrite cores at ~0.68% Cu (K * C_0 = 0.17 * 4%) surrounded by progressively copper-richer solid, visible as concentric etching bands",
+        "Bronze (Cu-10%Sn): tin-poor cores at ~1.9% Sn surrounded by interdendritic regions at or above eutectic Sn content",
+        "Austenitic stainless steel welds: chromium (K slightly above 1 in some systems) can core inversely -- dendrite cores enriched in Cr",
+        "Iron meteorites: kamacite and taenite banding known as Widmanstatten structure is partially a macroscale expression of coring"
+      ],
+      "related_terms": ["microsegregation", "Scheil equation", "partition coefficient", "homogenization anneal"],
+      "equations": ["C_S* = k_0 * C_0 * (1 - f_S)^(k_0 - 1)"],
+      "episodes": [3, 5]
+    },
+    {
+      "term": "Dendritic solidification",
+      "technical_definition": "A solidification morphology in which the solid-liquid interface breaks up into tree-like branching structures called dendrites, with primary arms growing along preferred crystallographic directions and secondary/tertiary branches extending laterally. Caused by strong constitutional supercooling and anisotropic interfacial energy.",
+      "layman_definition": "Crystal growth that looks like a tiny tree -- a main trunk with branches, sub-branches, and so on. This happens when the liquid in front of the crystal is so unstable that any small bump on the surface grows faster than the flat regions, creating the branching pattern.",
+      "examples": [
+        "Dendritic grains visible in as-cast aluminum alloys, with secondary arm spacings of 20-100 micrometers depending on cooling rate",
+        "Columnar dendrites in continuously cast steel slabs, growing inward from the mold walls",
+        "Equiaxed dendrites in the center of a large casting, nucleated ahead of the main solidification front",
+        "Dendritic microstructure in a solidified Pb-Sn solder joint visible under optical microscopy"
+      ],
+      "related_terms": ["constitutional supercooling", "mushy zone", "microsegregation", "columnar zone", "equiaxed zone"],
+      "equations": ["G/v >= -m_L * C_0 * (1 - k_0) / (D_L * k_0)"],
+      "episodes": [7]
+    },
+    {
+      "term": "Diffusion boundary layer",
+      "technical_definition": "The solute-enriched (or solute-depleted, for K > 1) zone in the liquid immediately ahead of a moving solidification front, characterized by a thickness delta = D_L / v, where D_L is the diffusivity of the solute in the liquid and v is the front velocity. Within this boundary layer, the solute concentration varies exponentially from C_0/K at the interface to C_0 in the bulk.",
+      "layman_definition": "The zone where the lemon juice piles up in front of the advancing ice. It is not infinitely thick -- diffusion is constantly spreading the enrichment away from the front. At steady state, the pile-up reaches a fixed shape: exponentially decaying enrichment over a thickness of D_L/v.",
+      "examples": [
+        "Copper in liquid aluminum at v = 1 mm/s: D_L ~ 3e-9 m^2/s, delta = 3 um; the entire enriched zone is confined to a layer thinner than a human hair",
+        "Copper in liquid aluminum at v = 10 um/s: delta = 300 um; the boundary layer is 100x thicker",
+        "Dopant in Czochralski silicon, v = 0.1 mm/s: D_L ~ 1e-8 m^2/s, delta = 100 um",
+        "Carbon in liquid iron during continuous casting at v = 20 mm/s: delta = 1 um; extremely thin boundary layer"
+      ],
+      "related_terms": ["steady-state solute profile", "constitutional supercooling", "partition coefficient"],
+      "equations": ["delta = D_L / v"],
+      "episodes": [4]
+    },
+    {
+      "term": "Diffusion flux",
+      "technical_definition": "The rate of atom or mass transport per unit cross-sectional area per unit time, defined as J = -D * dC/dx. Units: mol/m^2*s or kg/m^2*s. Represents the net flow of diffusing species through a plane perpendicular to the diffusion direction.",
+      "layman_definition": "How many atoms squeeze through a one-square-meter doorway every second. More atoms per second = higher flux. Atoms always flow from crowded rooms to empty ones.",
+      "examples": [
+        "Carbon atoms flowing from the surface of a carburizing gear tooth into its interior: J ~ 1e-6 mol/m^2*s at 950 C",
+        "Hydrogen permeating through a palladium membrane in a H2 purification unit: among the highest fluxes known",
+        "Copper atoms drifting along grain boundaries in a microelectronics interconnect due to electromigration",
+        "Oxygen ions diffusing through the Al2O3 scale on a turbine blade surface -- a very low flux that self-limits oxidation"
+      ],
+      "related_terms": ["Fick's First Law", "diffusivity", "concentration gradient"],
+      "equations": ["J = -D * dC/dx"],
+      "episodes": [6]
+    },
+    {
+      "term": "Diffusion length",
+      "technical_definition": "The characteristic distance that a diffusion front penetrates in time t with diffusivity D. Defined as 2*sqrt(D*t). Appears directly in the argument of the error function: z = x/[2*sqrt(D*t)]. Larger D or longer time produces greater diffusion length. Dimension: meters.",
+      "layman_definition": "The 'reach' of diffusion. After time t, atoms have meaningfully spread across a distance roughly equal to 2*sqrt(Dt). Double the time, get sqrt(2) more reach. Double the temperature (raising D exponentially), get far more reach.",
+      "examples": [
+        "Carburizing at 950 C for 4 h: 2*sqrt(Dt) ~ 1 mm -- significant carbon penetration at 1 mm depth",
+        "Boron in silicon at 1000 C for 30 min: 2*sqrt(Dt) ~ 15 nm -- nanometer-scale junction depth for transistor fabrication",
+        "Al-Cu homogenization at 500 C: must achieve 2*sqrt(Dt) >= lambda/2 = 50 um -- requires hours because D_S is tiny",
+        "Dendrite arm spacing comparison: if 2*sqrt(Dt) << lambda/2, homogenization is incomplete"
+      ],
+      "related_terms": ["error function", "Fick's Second Law", "diffusivity"],
+      "equations": ["2*sqrt(D*t)"],
+      "episodes": [6]
+    },
+    {
+      "term": "Diffusivity",
+      "technical_definition": "The proportionality constant in Fick's First Law relating diffusion flux to concentration gradient: J = -D * dC/dx. Units: m^2/s. D is a material property that depends strongly on temperature (Arrhenius) and on the diffusing species/host crystal combination.",
+      "layman_definition": "How slippery the highway is for diffusing atoms. A high D means atoms zip through easily. A low D means they barely budge. Temperature is the on/off switch -- crank it up and D skyrockets.",
+      "examples": [
+        "C in gamma-Fe at 950 C: D ~ 1.7e-11 m^2/s -- fast enough for practical carburizing in hours",
+        "Fe self-diffusion in Fe at 25 C: D ~ 1e-36 m^2/s -- effectively zero; steel at room temperature is immovable",
+        "Cu in Al at 150 C (aging temperature): D ~ 1e-20 m^2/s -- slow but enough to grow GP zones over days",
+        "H in Pd at 25 C: D ~ 1e-9 m^2/s -- enormous; hydrogen moves through palladium nearly as fast as in a liquid"
+      ],
+      "related_terms": ["Fick's First Law", "Arrhenius equation for diffusivity", "activation energy for diffusion"],
+      "equations": ["D = D_0 * exp(-Q/(R*T))"],
+      "episodes": [6]
+    },
+    {
+      "term": "Entropy of fusion",
+      "technical_definition": "The change in entropy per mole of substance when it transitions from liquid to solid at the equilibrium melting temperature T_m. Derived from the thermodynamic equilibrium condition delta_G = 0 at T_m, giving delta_S_f = L_f / T_m, where L_f is the molar latent heat of fusion. Quantifies the increase in configurational and vibrational disorder upon melting.",
+      "layman_definition": "A number that measures how much more 'ordered' a material becomes when it solidifies. Big number means the liquid was very disordered compared to the solid -- a lot of ordering happens on freezing. Small number means the liquid and solid were already fairly similar.",
+      "examples": [
+        "Aluminum: delta_S_f = 11.4 J/mol*K ~ 1.37R -- follows Richard's Rule as a simple FCC metal",
+        "Silicon: delta_S_f = 27.5 J/mol*K = 3.31R -- much larger than R, because silicon's covalent bond network is destroyed on melting",
+        "Bismuth: delta_S_f = 20.8 J/mol*K -- intermediate, explaining its tendency toward hopper crystal formation",
+        "Water (ice): delta_S_f ~ 22 J/mol*K -- higher than simple metals, consistent with the directional hydrogen-bond network"
+      ],
+      "related_terms": ["latent heat of fusion", "Jackson alpha factor", "Richard's Rule", "rough interface", "faceted interface"],
+      "equations": ["delta_S_f = L_f / T_m = delta_H_f / T_m"],
+      "episodes": [2, 7]
+    },
+    {
+      "term": "Equiaxed zone",
+      "technical_definition": "The central region of a solidified ingot, characterized by randomly oriented equiaxed (roughly equal dimensions in all directions) dendritic grains; forms when the thermal gradient falls below a critical value allowing equiaxed nucleation ahead of the advancing columnar solidification front; the columnar-to-equiaxed transition (CET) is controlled by the ratio of thermal gradient G to solidification velocity V.",
+      "layman_definition": "The central zone in a casting where grains grew equally in all directions because there was no strong temperature gradient to force them to grow in a particular direction -- like seeds sprouting equally in all directions when the soil temperature is uniform.",
+      "examples": [
+        "Al billet with Al-Ti-B grain refiner: TiB2 particles act as potent nucleation sites throughout the melt; large equiaxed zone replaces columnar zone",
+        "Ni superalloy equiaxed turbine disk: investment casting with high nucleation density produces fully equiaxed microstructure",
+        "Steel ingot center equiaxed zone: last to solidify; highest concentration of rejected solute (macrosegregation)",
+        "Electromagnetic stirring in continuous casting: Lorentz force stirs the liquid pool; promotes copious nucleation; enlarges equiaxed zone"
+      ],
+      "related_terms": ["columnar zone", "chill zone", "dendritic solidification"],
+      "equations": [],
+      "episodes": [5]
+    },
+    {
+      "term": "Equilibrium partition coefficient",
+      "technical_definition": "The ratio k_0 = C_S / C_L, where C_S is the equilibrium solid composition at the solidus and C_L is the equilibrium liquid composition at the liquidus for a given temperature on the phase diagram. For systems where solute depresses the melting point, k_0 < 1, meaning the solid rejects solute into the liquid. Equivalent to the ratio of liquidus slope to solidus slope for straight-line phase diagrams.",
+      "layman_definition": "A number that tells you how much solute the solid crystal accepts compared to the liquid it is growing from. If k_0 is 0.17, the solid only takes 17% of the solute concentration that the liquid has -- the rest gets pushed into the remaining liquid.",
+      "examples": [
+        "Cu in Al: K = 0.17; only 17% as much copper goes into solid as is in liquid at the interface",
+        "Sn in Cu: K ~ 0.19; explains why Cu-Sn bronze alloys show severe coring and interdendritic eutectic",
+        "Si in Al: K ~ 0.13; even stronger partitioning; Al-Si alloys show extreme Scheil behavior",
+        "Ni in Fe: K ~ 0.83-0.95; weak partitioning; Ni distributes much more evenly"
+      ],
+      "related_terms": ["liquidus", "solidus", "Scheil equation", "lever rule", "microsegregation", "constitutional supercooling"],
+      "equations": ["k_0 = C_S / C_L"],
+      "episodes": [3, 4, 5, 7]
+    },
+    {
+      "term": "Error function",
+      "technical_definition": "erf(z) = (2/sqrt(pi)) * integral from 0 to z of exp(-u^2) du. A tabulated mathematical function with erf(0)=0 and erf(infinity)=1. Appears as the exact solution to Fick's Second Law for a semi-infinite solid with constant surface concentration. The argument z = x/(2*sqrt(Dt)) is dimensionless. Key exam values: erf(0.5) ~ 0.520, erf(1.0) ~ 0.843, erf(1.5) ~ 0.966.",
+      "layman_definition": "A special S-shaped curve that describes how a diffusion front spreads. At z=0 (the surface), erf is 0, meaning the composition is fully at C_s. At z=infinity (deep in the material), erf approaches 1, meaning the composition is unchanged at C_0. In between, it tells you exactly how far the diffusion front has reached.",
+      "examples": [
+        "Carbon profile in a carburized steel: C(x,t) = C_0 + (C_s-C_0)*[1-erf(x/2*sqrt(Dt))] -- the erf determines the shape at every depth",
+        "Boron junction depth in silicon: the depth where erf(z) = some target value gives the required anneal time",
+        "Ni-Cu diffusion couple: both Ni-in-Cu and Cu-in-Ni profiles are error function shapes; measuring them gives D(T)",
+        "Homogenization check: when 2*sqrt(Dt) ~ lambda/2, erf(1.0) ~ 0.84, meaning ~84% of the composition difference has been eliminated"
+      ],
+      "related_terms": ["Fick's Second Law", "diffusion length", "diffusivity"],
+      "equations": ["C(x,t) = C_s - (C_s - C_0) * erf(x / (2*sqrt(D*t)))"],
+      "episodes": [6, 7]
+    },
+    {
+      "term": "Eutectic microstructure",
+      "technical_definition": "The characteristic two-phase solid microstructure produced by cooperative growth of two phases from a eutectic liquid; typically lamellar (alternating flat plates) or rod-shaped (one phase as cylinders in a matrix); interlamellar spacing determined by growth rate and diffusivity via Jackson-Hunt theory.",
+      "layman_definition": "The microscopic pattern you see when a eutectic reaction finishes -- two different solid phases growing side by side in regular, interlocking layers or rods, like alternating stripes of two colors, each one only micrometers thick.",
+      "examples": [
+        "Pb-Sn eutectic: fine regular lamellae of lead-rich alpha and tin-rich beta, spacing 1-10 micrometers; textbook lamellar eutectic",
+        "Al-Si eutectic (unmodified): coarse irregular 'Chinese script' silicon plates in an aluminum matrix; anomalous eutectic morphology",
+        "Al-Si eutectic (Sr-modified): fine fibrous silicon needles in aluminum matrix; strontium poisons silicon growth direction; dramatically improves ductility",
+        "Gray cast iron graphite: flake graphite in austenite matrix; flakes act as pre-existing cracks limiting tensile strength"
+      ],
+      "related_terms": ["eutectic reaction", "hypoeutectic", "hypereutectic", "Jackson alpha factor"],
+      "equations": [],
+      "episodes": [5]
+    },
+    {
+      "term": "Eutectic reaction",
+      "technical_definition": "An invariant reaction in a binary phase diagram in which a single liquid phase decomposes simultaneously into two distinct solid phases at a fixed temperature and fixed composition; described as L -> alpha + beta; governed by Gibbs Phase Rule giving F = C - P + 1 = 2 - 3 + 1 = 0 at constant pressure.",
+      "layman_definition": "A special transformation where a liquid metal mixture freezes into two different solid phases at the exact same moment, at one specific temperature and one specific composition -- like water that can only freeze into a mixture of ice and salt crystals at one exact salt concentration.",
+      "examples": [
+        "Al-Si system: eutectic at 577 C and 12.6 wt% Si; liquid transforms simultaneously into alpha-Al and Si phases; basis of A356, A380 foundry alloys",
+        "Al-Cu system: eutectic at 548.2 C and 33 wt% Cu; liquid transforms into alpha-Al and Al2Cu (theta phase)",
+        "Pb-Sn solder: eutectic at 183 C and 61.9 wt% Sn; lowest melting point in entire Pb-Sn system",
+        "Fe-C system: eutectic at 1148 C and 4.3 wt% C; liquid iron transforms into austenite + Fe3C (ledeburite)"
+      ],
+      "related_terms": ["eutectic microstructure", "hypoeutectic", "hypereutectic", "Scheil equation"],
+      "equations": [],
+      "episodes": [5, 7]
+    },
+    {
+      "term": "Faceted interface",
+      "technical_definition": "A solid-liquid interface that is atomically flat at the equilibrium scale, with atoms attaching preferentially at surface steps and kinks (ledge-kink-site mechanism). Growth is strongly anisotropic -- the rate depends heavily on crystallographic direction. Results in geometric crystal faces and angular morphologies. Characteristic of materials with Jackson alpha > ~2.",
+      "layman_definition": "Imagine the interface as a perfectly flat floor with only a few ramps along the edges where atoms can walk on. Atoms can only join the crystal at those ramps, so growth is slow and highly directional -- you get flat faces, sharp corners, geometric shapes.",
+      "examples": [
+        "Silicon (alpha=3.31): flat {111} and {100} faces in Czochralski crystal growth -- the physical basis of semiconductor wafer manufacturing",
+        "Bismuth (alpha=2.50): hopper crystals with characteristic stepped cubic faces",
+        "Ice (alpha~2.7): flat hexagonal prismatic faces in snowflakes, explaining the six-fold symmetry",
+        "Diamond (alpha>>2): cubic and octahedral faces in natural diamond crystals and CVD-grown diamond films"
+      ],
+      "related_terms": ["rough interface", "Jackson alpha factor", "entropy of fusion"],
+      "equations": ["alpha = xi * delta_H_f / (R * T_m)"],
+      "episodes": [2]
+    },
+    {
+      "term": "Fick's First Law",
+      "technical_definition": "J = -D * dC/dx. States that at steady state, the diffusion flux J is proportional to the concentration gradient dC/dx through the diffusivity D. The negative sign ensures flux flows down the gradient (from high to low concentration). Applicable only when the composition profile is constant in time (steady-state conditions).",
+      "layman_definition": "Atoms flow downhill. The steeper the hill (gradient), the faster they flow. The slipperiness of the surface (D) multiplies the steepness. And the minus sign just says they always go DOWN, never up.",
+      "examples": [
+        "Steady-state carbon flux through a thin carburized case in a gear tooth held at constant boundary conditions",
+        "Hydrogen flux through a palladium membrane under constant pressure difference -- the design equation for membrane reactor sizing",
+        "Oxygen flux through the Al2O3 scale on a turbine blade after the scale has reached a quasi-steady thickness",
+        "Copper flux through an Au-Cu interconnect segment under maintained composition boundary conditions"
+      ],
+      "related_terms": ["Fick's Second Law", "diffusivity", "diffusion flux", "concentration gradient"],
+      "equations": ["J = -D * dC/dx"],
+      "episodes": [6, 7]
+    },
+    {
+      "term": "Fick's Second Law",
+      "technical_definition": "dC/dt = D * d^2C/dx^2. States that the local time rate of change of concentration is proportional to the second spatial derivative (curvature) of the concentration profile. Applies to non-steady-state (transient) diffusion where the composition profile is evolving in time. Assumes D is constant (concentration-independent). Derived from Fick's First Law plus conservation of mass.",
+      "layman_definition": "If the pile of atoms has a peaked shape, the peak will flatten over time. If there is a valley, it will fill. The second law describes how bumpy concentration profiles smooth themselves out. Higher D means faster smoothing.",
+      "examples": [
+        "Carbon profile development during the early stages of carburizing -- the profile grows from a step function toward the error function shape",
+        "Boron concentration profile in a silicon wafer smoothing out during a post-implantation drive-in anneal",
+        "Copper redistribution from dendrite boundaries into dendrite cores during homogenization anneal of an Al-Cu casting",
+        "Composition profile evolution in a Ni-Cu diffusion couple annealed at 1000 C"
+      ],
+      "related_terms": ["Fick's First Law", "error function", "diffusivity", "Arrhenius equation for diffusivity"],
+      "equations": ["dC/dt = D * d^2C/dx^2"],
+      "episodes": [6, 7]
+    },
+    {
+      "term": "Grain boundary",
+      "technical_definition": "A planar or curved defect that separates two grains of the same crystalline phase that differ only in crystallographic orientation. Classified as low-angle (misorientation < ~15 degrees, described by dislocation arrays via Read-Shockley model) or high-angle (misorientation > ~15 degrees, disordered slab structure). High-angle boundaries have higher energy and act as fast diffusion pathways.",
+      "layman_definition": "The border between two regions of the same crystal that are tilted or rotated relative to each other -- like two identical tile floors meeting at different angles. Same tiles, same spacing, just oriented differently.",
+      "examples": [
+        "Low-angle tilt boundary in a deformed single crystal, consisting of an array of edge dislocations",
+        "High-angle grain boundaries visible under optical microscopy after chemical etching of a polycrystalline metal",
+        "Twin boundaries in annealed FCC metals like copper or brass",
+        "Grain boundaries in a polycrystalline steel sample revealed by nital etching"
+      ],
+      "related_terms": ["grain boundary diffusion", "interfacial energy", "dihedral angle"],
+      "equations": ["gamma_GB = gamma_0 * theta * (A - ln(theta))"],
+      "episodes": [7]
+    },
+    {
+      "term": "Grain boundary diffusion",
+      "technical_definition": "Enhanced atomic transport along the disordered, open structure of grain boundaries in polycrystalline materials. D_gb >> D_bulk because the lower packing density reduces the energy barrier to atomic motion. The activation energy for grain boundary diffusion Q_gb ~ 0.4-0.6 * Q_bulk. Dominant at low temperatures where bulk diffusion is too slow.",
+      "layman_definition": "The service corridor between rooms. The grain boundary is a disordered zone between perfect crystals -- atoms can slip through it much more easily than through the crystal itself. At low temperatures, this is the only game in town for diffusion.",
+      "examples": [
+        "Nanocrystalline metals with 10 nm grain size: fraction of atoms at boundaries is 30-50%; grain boundary diffusion dominates even at 300 C",
+        "Copper interconnects in semiconductor chips: grain boundary diffusion drives electromigration failure at 100-150 C operating temperature",
+        "Oxidation of polycrystalline Al2O3 scale: oxygen diffuses faster along grain boundaries in the scale",
+        "Radioactive tracer measurements: deep tails in diffusion profiles after annealing are the fingerprint of grain boundary diffusion"
+      ],
+      "related_terms": ["grain boundary", "vacancy diffusion", "interstitial diffusion", "diffusivity"],
+      "equations": [],
+      "episodes": [6]
+    },
+    {
+      "term": "Homogenization anneal",
+      "technical_definition": "A high-temperature, long-duration heat treatment applied to a cast alloy below the solidus temperature to eliminate or reduce microsegregation by solid-state diffusion. The required time scales with the square of the dendrite arm spacing divided by the diffusivity: t_hom ~ (lambda/2)^2 / (pi^2 * D_S). Cannot remove macrosegregation because diffusion distances are orders of magnitude too small over practical timescales.",
+      "layman_definition": "You put the casting in a furnace at high temperature for many hours. The composition gradients drive atoms to diffuse from rich regions to poor regions, evening out the chemistry. It's like letting ink diffuse through water -- given enough time and high enough temperature, the composition becomes uniform.",
+      "examples": [
+        "Al-4%Cu (2024 alloy): homogenized at ~515 C for 8-24 hours to dissolve the interdendritic CuAl2 eutectic phase",
+        "Cu-10%Sn bronze: homogenized at 700-800 C for extended times due to low Sn diffusivity in Cu",
+        "Nickel superalloy billets: solution heat treatment at 1200-1250 C for several hours to reduce Re, W, and Ta microsegregation",
+        "Steel slabs before hot rolling: soaked at 1200-1250 C for 1-4 hours to reduce Mn and S microsegregation"
+      ],
+      "related_terms": ["microsegregation", "coring", "diffusivity", "diffusion length"],
+      "equations": ["t_hom ~ (lambda/2)^2 / (pi^2 * D_S)"],
+      "episodes": [3]
+    },
+    {
+      "term": "Hypereutectic",
+      "technical_definition": "Describing an alloy composition that lies to the right of the eutectic point on a binary phase diagram; upon cooling, primary beta phase (or intermetallic compound) solidifies first, enriching the liquid in solute A until the remaining liquid reaches the eutectic composition from the right.",
+      "layman_definition": "An alloy that is 'too rich' in solute -- the solute-rich solid phase freezes out first, and only what's left over undergoes the eutectic transformation.",
+      "examples": [
+        "Al-18%Si piston alloy: above 12.6% Si eutectic; primary silicon particles (hard, wear-resistant) nucleate first; refined with phosphorus addition",
+        "White cast iron at 4.8%C: above 4.3% Fe-C eutectic; primary Fe3C forms first -- extremely hard and brittle",
+        "Hypereutectic Pb-Sn at 80%Sn: right of 61.9% eutectic; primary tin-rich beta solidifies first",
+        "Cu-P braze alloys: some compositions are hypereutectic in the Cu-P system; primary phases form and eutectic flows by capillary action into joint gaps"
+      ],
+      "related_terms": ["hypoeutectic", "eutectic reaction", "eutectic microstructure"],
+      "equations": [],
+      "episodes": [5]
+    },
+    {
+      "term": "Hypoeutectic",
+      "technical_definition": "Describing an alloy composition that lies to the left of the eutectic point on a binary phase diagram; upon cooling, primary alpha phase solidifies first, depleting the liquid in solute A and enriching it in solute B until the remaining liquid reaches the eutectic composition, whereupon the eutectic reaction completes solidification.",
+      "layman_definition": "An alloy that is 'not rich enough' in solute to be eutectic -- like having a dilute solution that partially freezes into a nearly pure crystal first, and only the concentrated dregs undergo the eutectic transformation.",
+      "examples": [
+        "Al-4%Cu: far left of the 33% Cu eutectic; primary alpha-Al dendrites form first; typical automotive and aerospace casting alloy family",
+        "A356 (Al-7%Si): below the 12.6% Si eutectic; most widely used structural aluminum casting alloy globally",
+        "Hypoeutectic gray cast iron at 3.2%C: below 4.3% Fe-C eutectic; primary austenite dendrites form first",
+        "40/60 Pb-Sn solder (40%Sn): left of 61.9% eutectic; solidifies over a temperature range (mushy zone)"
+      ],
+      "related_terms": ["hypereutectic", "eutectic reaction", "eutectic microstructure"],
+      "equations": [],
+      "episodes": [5]
+    },
+    {
+      "term": "Incoherent interface",
+      "technical_definition": "A boundary between two crystalline phases with no crystallographic registry; no systematic lattice relationship exists across the boundary; the interface is a disordered transition zone; interfacial energy has both chemical and high structural contributions; typical energy 500-1000 mJ/m^2; isotropic (energy independent of interface plane orientation).",
+      "layman_definition": "A boundary where there is no pattern -- like where a brick wall meets a pile of rubble. The bricks are ordered, the rubble is ordered internally, but where they meet there is no correspondence, no matching, just atoms packed as best they can in the gap.",
+      "examples": [
+        "Equilibrium theta phase (Al2Cu) in aged Al-Cu alloy: the body-centered tetragonal theta phase has a completely different crystal structure from the FCC aluminum matrix",
+        "Slag inclusions in steel: non-metallic oxide or sulfide particles formed during solidification have completely different crystal structures",
+        "High-angle grain boundaries in polycrystalline aluminum: grain boundaries with misorientation greater than ~15 degrees",
+        "Graphite flakes in gray cast iron: the hexagonal graphite phase interfaces with BCC or FCC iron with no crystallographic registry"
+      ],
+      "related_terms": ["coherent interface", "semi-coherent interface", "interfacial energy"],
+      "equations": ["gamma = excess free energy per unit area (J/m^2)"],
+      "episodes": [1, 7]
+    },
+    {
+      "term": "Interfacial energy",
+      "technical_definition": "The excess Gibbs free energy per unit area of an interface relative to the bulk phases on either side, denoted gamma; units J/m^2 or mJ/m^2; arises from the chemical contribution (unlike-neighbor bonds at the boundary) and, for semi-coherent and incoherent interfaces, a structural contribution (dislocation strain fields, disordered boundary region); appears cubed in the nucleation barrier expression delta-G* = (16pi/3) * gamma^3 / (delta-Gv)^2.",
+      "layman_definition": "The cost of creating a new surface between two different crystals -- like the surface tension of a soap bubble, but for a crystal boundary. The higher the energy, the harder it is to form that boundary, the larger the nucleation barrier.",
+      "examples": [
+        "Coherent GP zones in Al-Cu have gamma ~10-30 mJ/m^2; this low value is why GP zones nucleate profusely",
+        "Semi-coherent theta-prime has gamma ~200-400 mJ/m^2; higher energy means fewer, more widely spaced nuclei",
+        "Incoherent theta has gamma ~500-1000 mJ/m^2; the high energy drives Ostwald ripening",
+        "Grain boundaries in aluminum have gamma ~500-600 mJ/m^2; this drives grain growth during annealing"
+      ],
+      "related_terms": ["coherent interface", "semi-coherent interface", "incoherent interface", "Ostwald's Rule of Stages"],
+      "equations": ["gamma = delta_G_interface / A", "delta-G* = (16pi/3) * gamma^3 / (delta-Gv)^2"],
+      "episodes": [1]
+    },
+    {
+      "term": "Interstitial diffusion",
+      "technical_definition": "A diffusion mechanism in which a small atom (C, N, H, B) occupies and hops between interstitial sites (gaps between host lattice atoms). Does not require vacancies. Q is lower than vacancy diffusion because only the aperture-squeezing energy must be overcome. Dominant for C, N, H in metals. Typically faster than vacancy diffusion by several orders of magnitude at the same temperature.",
+      "layman_definition": "The mouse-in-the-walls mechanism. Small atoms slip through the gaps in the crystal without waiting for big atoms to move. No empty chair needed -- they use the spaces between the chairs. That is why carburizing works fast: carbon is small enough to slip through iron.",
+      "examples": [
+        "Carbon in gamma-Fe (austenite): C in octahedral holes of FCC Fe; D ~ 1.7e-11 m^2/s at 950 C -- fast enough for practical case hardening",
+        "Nitrogen in Fe during nitriding at 500 C: N is smaller than C, even faster interstitial diffusion",
+        "Hydrogen in steel: H is the smallest atom; even at room temperature, H diffuses measurably -- basis of hydrogen embrittlement",
+        "Hydrogen in Pd membrane: H occupies interstitial sites in Pd FCC lattice; Q ~ 23 kJ/mol, D enormous even at low temperature"
+      ],
+      "related_terms": ["vacancy diffusion", "activation energy for diffusion", "diffusivity"],
+      "equations": [],
+      "episodes": [6]
+    },
+    {
+      "term": "Jackson alpha factor",
+      "technical_definition": "A dimensionless parameter defined as alpha = xi * delta_H_f / (R * T_m), where xi is a crystallographic factor (~1 for close-packed planes), delta_H_f is the molar enthalpy of fusion, R is the universal gas constant, and T_m is the equilibrium melting temperature. Originally derived by K.A. Jackson (1958) from a statistical mechanical model of the solid-liquid interface. The critical threshold is alpha ~ 2: below this value the interface is thermodynamically rough; above it the interface is faceted.",
+      "layman_definition": "A single number that tells you whether a crystal grows with smooth flat faces (like a gem) or rough rounded shapes (like a snowflake's arm). Below 2, the interface is rough and growth is rounded. Above 2, the interface is smooth and growth is faceted.",
+      "examples": [
+        "Aluminum: alpha = 1.37 -> rough interface -> dendritic solidification in all Al castings",
+        "Silicon: alpha = 3.31 -> faceted interface -> flat {111} faces on Czochralski-grown semiconductor wafers",
+        "Bismuth: alpha = 2.50 -> borderline faceted -> hopper crystals with stepped cubic faces",
+        "Gallium: alpha = 2.21 -> borderline faceted -> unusual faceted droplets in gallium-based liquid metal electronics"
+      ],
+      "related_terms": ["entropy of fusion", "rough interface", "faceted interface", "Richard's Rule"],
+      "equations": ["alpha = xi * delta_H_f / (R * T_m)"],
+      "episodes": [2, 7]
+    },
+    {
+      "term": "Latent heat of fusion",
+      "technical_definition": "The enthalpy change per unit amount when a substance transitions between solid and liquid phases at constant temperature and pressure. Released on solidification, absorbed on melting. Used in two distinct unit systems: J/mol for thermodynamic calculations (delta_S_f) and J/kg for heat transfer calculations (solidification front heat balance).",
+      "layman_definition": "The hidden energy stored in the difference between solid and liquid. When ice melts, it absorbs energy without changing temperature -- that is latent heat. When water freezes, it releases that same energy as heat.",
+      "examples": [
+        "Aluminum: L_f = 10,670 J/mol = 398,000 J/kg -- the energy released per kilogram when molten Al solidifies",
+        "Silicon: L_f = 46,440 J/mol -- roughly 4x higher than Al per mole, reflecting silicon's stronger bonding",
+        "Water: L_f = 6,010 J/mol = 334,000 J/kg -- ice packs work because this energy is absorbed from the food as ice melts",
+        "Steel (iron): L_f ~ 13,800 J/mol = 247,000 J/kg -- released as the shell solidifies in a continuous casting mold"
+      ],
+      "related_terms": ["entropy of fusion", "Richard's Rule"],
+      "equations": ["delta_S_f = L_f / T_m"],
+      "episodes": [2]
+    },
+    {
+      "term": "Liquidus",
+      "technical_definition": "The locus of temperatures in a binary phase diagram above which only liquid is thermodynamically stable. Below the liquidus, the alloy enters a two-phase (solid + liquid) region. For most binary eutectic systems with solute B dissolved in solvent A, adding B depresses the liquidus (m_L is negative). The slope m_L is used in computing K = m_L/m_S.",
+      "layman_definition": "The line on a phase diagram above which everything is liquid. If your alloy's temperature is above this line, it's completely melted. Cross below it and solid starts to form.",
+      "examples": [
+        "In Al-Cu, the liquidus at 4 wt% Cu is approximately 648 C -- below the melting point of pure Al (660 C)",
+        "In the Si-B system, the liquidus slope m_L determines K ~ 0.8 for boron",
+        "In steel (Fe-C), the liquidus in the hypo-peritectic region has slope m_L ~ -70 C/wt%",
+        "In Pb-Sn solder, the liquidus reaches the eutectic minimum at 183 C at 63Sn/37Pb"
+      ],
+      "related_terms": ["solidus", "partition coefficient", "constitutional supercooling"],
+      "equations": ["T = T_m + m_L * C"],
+      "episodes": [3]
+    },
+    {
+      "term": "Local equilibrium",
+      "technical_definition": "The assumption that thermodynamic equilibrium is maintained at the solid-liquid interface during solidification, even though the bulk material may be far from equilibrium. Under this assumption, the compositions of the solid and liquid phases immediately adjacent to the interface follow the equilibrium phase diagram. This assumption is the physical justification for using K derived from the equilibrium phase diagram to describe non-equilibrium solidification kinetics.",
+      "layman_definition": "Even when a casting is freezing too fast for the bulk to keep up with equilibrium, the actual boundary between solid and liquid is still in equilibrium -- the two phases right at that boundary always obey the phase diagram rules.",
+      "examples": [
+        "In Al-Cu solidification at typical casting rates, the solid-liquid interface temperature and compositions lie on the equilibrium phase diagram even though the bulk solid shows coring",
+        "Zone refining calculations use K derived from equilibrium phase diagrams because local equilibrium holds at the narrow molten zone boundary",
+        "In steel continuous casting, local equilibrium at the solidification front allows use of equilibrium K values to predict centerline segregation",
+        "Local equilibrium breaks down at very rapid solidification rates (e.g., laser surface melting at >1e6 C/s), where solute trapping occurs and K approaches 1"
+      ],
+      "related_terms": ["partition coefficient", "Scheil equation", "constitutional supercooling"],
+      "equations": [],
+      "episodes": [3]
+    },
+    {
+      "term": "Macrosegregation",
+      "technical_definition": "Compositional non-uniformity at the scale of the casting (centimeters to meters), caused by large-scale fluid flow during solidification rather than the local partitioning effect. Driving forces include thermosolutal convection, shrinkage-driven flow of solute-enriched interdendritic liquid, and mechanical deformation of the mushy zone. Unlike microsegregation, macrosegregation cannot be eliminated by solid-state homogenization annealing due to the excessive diffusion distances required.",
+      "layman_definition": "When you cut a large casting in half and test the chemistry across its cross-section, you find it's not uniform -- one side or the center is richer or poorer in certain elements. This happened because liquid metal physically flowed around during freezing.",
+      "examples": [
+        "Steel continuous casting: carbon and sulfur concentrate at the billet centerline; centerline carbon can be 1.5-2x the nominal steel composition",
+        "Aluminum direct chill casting: inverse segregation enriches the billet surface in solute",
+        "Nickel superalloy freckles: solute-rich low-density channels form by convective instability in the mushy zone during directional solidification",
+        "Historical bronze cannons: tin macrosegregated toward the casting center via shrinkage flow"
+      ],
+      "related_terms": ["microsegregation", "partition coefficient", "mushy zone"],
+      "equations": [],
+      "episodes": [3]
+    },
+    {
+      "term": "Microsegregation",
+      "technical_definition": "Compositional non-uniformity within a solidified microstructure at the length scale of the dendrite arm spacing, typically ranging from tens to hundreds of micrometers. Arises because K != 1 causes the first solid to have a different composition than the last solid, creating a continuous composition gradient from the dendrite core (first to solidify, composition ~ K*C_0 for K<1) to the interdendritic region (last to solidify, approaching eutectic composition). Described quantitatively by the Scheil equation.",
+      "layman_definition": "Tiny-scale composition differences within a single grain of solidified metal -- the center of the grain is lean in alloying elements because it solidified first, while the edges are enriched because the last liquid was loaded with rejected solute.",
+      "examples": [
+        "Al-4%Cu: dendrite cores contain ~0.68 wt% Cu while interdendritic regions approach 33% Cu (eutectic composition), a ~50-fold variation",
+        "Cu-Sn bronze (K_Sn ~ 0.19): heavy coring creates tin-poor ductile cores and tin-rich brittle interdendritic regions",
+        "Nickel superalloy castings: rhenium and tungsten segregate across 100-500 um dendrite arm spacings",
+        "Steel welds: carbon and sulfur (both with K < 0.2) segregate to interdendritic regions in the weld fusion zone"
+      ],
+      "related_terms": ["coring", "Scheil equation", "partition coefficient", "homogenization anneal", "macrosegregation"],
+      "equations": ["C_S* = k_0 * C_0 * (1 - f_S)^(k_0 - 1)"],
+      "episodes": [3, 5, 7]
+    },
+    {
+      "term": "Misfit dislocation",
+      "technical_definition": "An edge dislocation introduced at a semi-coherent interface to accommodate the lattice parameter mismatch that can no longer be sustained elastically; the dislocations are periodically spaced at intervals D = b/delta, where b is the Burgers vector magnitude and delta is the misfit parameter; they relieve coherency strain by absorbing the accumulated misregistry at discrete cores.",
+      "layman_definition": "An extra row of atoms inserted at the boundary to take up the size difference -- like a tailor's dart in a garment: rather than stretching the fabric everywhere, you put one discrete fold in one place to take up the extra material.",
+      "examples": [
+        "Theta-prime in Al-Cu: as the precipitate radius exceeds ~10 nm, edge dislocations nucleate at the broad face",
+        "Gamma-prime in overaged nickel superalloys: dislocation networks visible in TEM after extended aging",
+        "SiC precipitates in aluminum matrix composites: the large lattice mismatch produces a high density of misfit dislocations",
+        "Epitaxial thin films in semiconductor heterostructures: GaAs on Si develops a misfit dislocation array because the 4% lattice mismatch cannot be sustained"
+      ],
+      "related_terms": ["misfit parameter", "semi-coherent interface", "coherency strain energy"],
+      "equations": ["D = b / delta"],
+      "episodes": [1]
+    },
+    {
+      "term": "Misfit parameter",
+      "technical_definition": "delta = (d_beta - d_alpha) / d_alpha; a dimensionless measure of the fractional difference in interplanar spacing between the precipitate phase (d_beta) and the matrix phase (d_alpha) in the plane of the interface; positive delta indicates the precipitate lattice spacing exceeds the matrix; controls the dislocation spacing D = b/delta at a semi-coherent interface.",
+      "layman_definition": "A number that tells you how badly the two crystals want to have different spacings -- like a shoe size difference. The bigger the mismatch, the more the lattice has to strain or the more dislocations it needs to accommodate the difference.",
+      "examples": [
+        "GP zones in Al-Cu: the misfit arises from copper atoms (atomic radius ~128 pm) substituting on aluminum sites (atomic radius ~143 pm)",
+        "Gamma-prime in nickel superalloys: alloy compositions are engineered to keep delta below 0.3%",
+        "Theta-prime in Al-Cu: larger mismatch than GP zones along the plate normal direction",
+        "Hafnium carbide in tungsten matrix: large lattice parameter mismatch leads to a small dislocation spacing D"
+      ],
+      "related_terms": ["misfit dislocation", "coherent interface", "semi-coherent interface", "coherency strain energy"],
+      "equations": ["delta = (d_beta - d_alpha) / d_alpha"],
+      "episodes": [1]
+    },
+    {
+      "term": "Moving reference frame",
+      "technical_definition": "A coordinate system that translates with the solidification front at velocity v. In this frame, x = 0 is always at the solid-liquid interface and x > 0 extends into the liquid. The transformation from the lab-frame coordinate X to the moving coordinate x is x = X - vt. Under this transformation, at steady state the unsteady diffusion equation reduces to the ODE D_L * d^2C/dx^2 + v * dC/dx = 0, which has the exponential solution.",
+      "layman_definition": "Instead of watching the ice front move through the lemonade, imagine you are riding on the front -- moving with it. From your perspective, the ice front is stationary, and the lemonade is flowing toward you at speed v. The moving reference frame converts a hard time-dependent problem into a simple steady-state one.",
+      "examples": [
+        "Bridgman furnace crystal growth: the furnace withdraws the mold at a controlled rate v; in the frame moving with the withdrawal, the profiles are at steady state",
+        "Czochralski crystal growth: the crystal is pulled upward at velocity v; in the frame of the crystal-melt interface, the silicon melt appears to flow downward",
+        "Zone refining pass: both the melting front and solidification front move at the same velocity v",
+        "Electrodeposition of alloys: the growing deposit front moves at a controlled rate and the concentration profile is governed by the same moving-frame ODE"
+      ],
+      "related_terms": ["steady-state solute profile", "constitutional supercooling", "diffusion boundary layer"],
+      "equations": ["D_L * d^2C/dx^2 + v * dC/dx = 0"],
+      "episodes": [4]
+    },
+    {
+      "term": "Mushy zone",
+      "technical_definition": "The semi-solid region between the solidus and liquidus isotherms during solidification where solid and liquid coexist. In alloy castings, constitutional supercooling produces a mushy zone of intertwined dendrites and interdendritic liquid, with width determined by the temperature range between liquidus and solidus and the local temperature gradient.",
+      "layman_definition": "The slushy region during solidification where the metal is part solid and part liquid -- like a snow cone that is not fully frozen. The solid forms a sponge-like network of dendrites with liquid filling the gaps between the branches.",
+      "examples": [
+        "Mushy zone in a steel continuous casting strand, extending several centimeters between the fully liquid core and fully solid shell",
+        "Interdendritic feeding difficulties in the mushy zone of Al-Si castings, leading to microporosity",
+        "Hot tearing susceptibility in the mushy zone of Ni-based superalloy castings when liquid films are trapped between dendrites",
+        "Mushy zone in directional solidification experiments, visible as the transition region in transparent model alloys"
+      ],
+      "related_terms": ["constitutional supercooling", "dendritic solidification", "microsegregation"],
+      "equations": ["G/v >= -m_L * C_0 * (1 - k_0) / (D_L * k_0)"],
+      "episodes": [7]
+    },
+    {
+      "term": "Ostwald's Rule of Stages",
+      "technical_definition": "An empirical rule stating that in a phase transformation, the first phase to nucleate is not the most thermodynamically stable phase but the least stable phase whose free energy is closest to that of the parent matrix; quantitative justification: the nucleation barrier delta-G* = (16pi/3) * gamma^3 / (delta-Gv)^2 is dominated by the gamma^3 term; the metastable phase has lower gamma (coherent interface) which more than compensates for its lower driving force.",
+      "layman_definition": "In a transformation sequence, nature takes the easiest first step, not the final destination. Like a hiker descending a mountain: you do not jump from the peak to the valley in one step, you go to the first ledge, then the next.",
+      "examples": [
+        "Al-Cu precipitation sequence: supersaturated alpha -> GP zones -> theta-double-prime -> theta-prime -> theta; each phase is more stable and has a higher interfacial energy",
+        "Fe-C decomposition below the eutectoid: epsilon-carbide (metastable) forms before the equilibrium cementite (Fe3C) during tempering",
+        "Beta-titanium alloy precipitation: metastable omega phase forms before the equilibrium alpha phase",
+        "Calcium carbonate crystallization from solution: amorphous calcium carbonate and vaterite form before the equilibrium calcite"
+      ],
+      "related_terms": ["interfacial energy", "coherent interface", "nucleation"],
+      "equations": ["delta-G* = (16pi/3) * gamma^3 / (delta-Gv)^2"],
+      "episodes": [1]
+    },
+    {
+      "term": "Pre-exponential factor",
+      "technical_definition": "The temperature-independent prefactor D_0 in the Arrhenius equation D = D_0 * exp(-Q/RT). Units: m^2/s. Physically encodes the attempt frequency of atomic jumps (related to Debye frequency ~1e13 Hz), the geometry of jump paths, and the vibrational entropy. Extracted from the intercept ln(D_0) on an Arrhenius plot of ln(D) vs. 1/T.",
+      "layman_definition": "How frequently atoms try to jump, ignoring whether they have enough energy to succeed. A high D_0 means atoms are vibrating fast and attempting jumps constantly. The actual diffusivity is D_0 multiplied down by the exponential penalty for not having enough energy.",
+      "examples": [
+        "C in gamma-Fe: D_0 = 2.0e-5 m^2/s -- typical for interstitial diffusion in FCC iron",
+        "Fe self-diffusion: D_0 = 4.9e-5 m^2/s -- higher D_0 but also much higher Q, net result is slower diffusion",
+        "Cu in Al: D_0 = 6.5e-5 m^2/s -- extracted from Arrhenius measurements across multiple temperatures",
+        "Al self-diffusion: D_0 = 1.7e-4 m^2/s -- slightly higher, consistent with lower melting point and more open FCC lattice"
+      ],
+      "related_terms": ["Arrhenius equation for diffusivity", "activation energy for diffusion"],
+      "equations": ["D = D_0 * exp(-Q/(R*T))"],
+      "episodes": [6]
+    },
+    {
+      "term": "Richard's Rule",
+      "technical_definition": "An empirical rule stating that the entropy of fusion for simple metals (FCC, BCC, HCP crystal structures) is approximately equal to the universal gas constant R = 8.314 J/mol*K. This holds because metallic bonding is non-directional -- melting destroys only translational positional order, contributing approximately R of entropy per mole.",
+      "layman_definition": "A rule of thumb that says: for ordinary metals like aluminum, copper, and iron, the 'ordering on solidification' is always about the same size -- roughly equal to a fundamental physical constant R. Covalent materials like silicon break this rule because they have much more complex ordering.",
+      "examples": [
+        "Aluminum: delta_S_f = 11.4 J/mol*K ~ 1.37R -- follows Richard's Rule as a simple FCC metal",
+        "Copper: delta_S_f ~ 9.6 J/mol*K ~ 1.15R -- close to R, consistent with FCC close-packed structure",
+        "Iron (delta-BCC): delta_S_f ~ 8.5 J/mol*K ~ 1.02R -- almost exactly R, textbook example",
+        "Silicon: delta_S_f = 27.5 J/mol*K = 3.31R -- violates Richard's Rule; covalent bonding requires far more ordering"
+      ],
+      "related_terms": ["entropy of fusion", "Jackson alpha factor"],
+      "equations": ["delta_S_f ~ R"],
+      "episodes": [2]
+    },
+    {
+      "term": "Rough interface",
+      "technical_definition": "A solid-liquid interface in which the transition between solid and liquid occurs over multiple atomic layers, with a statistically disordered arrangement of atoms at the boundary. On a rough interface, essentially any site is energetically available for atomic attachment. Growth is isotropic, producing dendritic or equiaxed grain morphologies. Characteristic of materials with Jackson alpha < ~2.",
+      "layman_definition": "Imagine the interface between the solid and liquid as a brick wall where some bricks are missing randomly -- atoms can stick to any open spot, so growth happens equally fast in all directions. The result looks like a branching tree or snowflake.",
+      "examples": [
+        "Aluminum (alpha=1.37): classic rough interface -- every Al casting shows dendritic microstructure",
+        "Steel solidification: rough interface produces columnar dendrites perpendicular to the mold wall in continuous casting",
+        "Copper welding: rough interface solidification in the weld pool produces characteristic columnar dendritic grains",
+        "Nickel superalloy casting: rough interface allows directional solidification into single-crystal turbine blades"
+      ],
+      "related_terms": ["faceted interface", "Jackson alpha factor", "entropy of fusion", "dendritic solidification"],
+      "equations": ["alpha = xi * delta_H_f / (R * T_m)"],
+      "episodes": [2]
+    },
+    {
+      "term": "Scheil equation",
+      "technical_definition": "A mathematical relationship describing the composition of solid forming at each increment of solidification under the assumptions of perfect liquid mixing, zero solid back-diffusion, and local interface equilibrium: C_S* = K * C_0 * (1 - f_S)^(K-1), where C_S* is the instantaneous solid composition, K is the partition coefficient, C_0 is the initial bulk composition, and f_S is the fraction solid.",
+      "layman_definition": "An equation that predicts how solute concentration builds up in the last-to-freeze liquid during casting, when the solid cannot re-mix its composition -- like predicting how strong your tea gets as you steep it without ever stirring it back.",
+      "examples": [
+        "Al-4%Cu: K=0.17, C_0=4%; first solid forms at 0.68 wt% Cu; liquid enriches to 33 wt% Cu at f_S ~ 0.92; eutectic forms in interdendritic channels",
+        "Cu-5%Sn bronze: K(Sn) ~ 0.19; Scheil predicts interdendritic liquid reaches Cu-Sn eutectic composition even at 5% Sn",
+        "ProCAST/MAGMAsoft casting simulation: software uses Scheil equation to predict fraction eutectic and shrinkage porosity",
+        "Calculating that an Al-2wt%Cu alloy produces approximately 5.7% non-equilibrium eutectic under Scheil conditions"
+      ],
+      "related_terms": ["partition coefficient", "microsegregation", "coring", "lever rule", "eutectic reaction"],
+      "equations": ["C_S* = k_0 * C_0 * (1 - f_S)^(k_0 - 1)"],
+      "episodes": [5, 7]
+    },
+    {
+      "term": "Semi-coherent interface",
+      "technical_definition": "A boundary between two crystalline phases where partial lattice registry is maintained through a periodic network of misfit dislocations spaced D = b/delta apart; regions between dislocations are locally coherent; dislocation cores break the registry; interfacial energy has both chemical (gamma_chem) and structural (gamma_struct proportional to delta/b) contributions; typical energy 200-500 mJ/m^2.",
+      "layman_definition": "A boundary that tries to stay in registry but needs a stitch here and there to take up the slack -- like two stacks of oranges where the bottom stack's oranges are slightly bigger, so every ten rows you need to insert an extra orange on one side.",
+      "examples": [
+        "Theta-prime precipitates in Al-Cu beyond approximately 10 nm radius: the accumulated coherency strain energy exceeds the cost of introducing misfit dislocations",
+        "Gamma-prime in nickel superalloys after extended high-temperature aging: even low-mismatch gamma-prime eventually develops misfit dislocation networks",
+        "Carbide precipitates in tempered martensite: during tempering, carbides precipitate with partial registry",
+        "Pearlite colony boundaries: the ferrite-cementite interface follows the Pitsch-Petch orientation relationship"
+      ],
+      "related_terms": ["coherent interface", "incoherent interface", "misfit dislocation", "misfit parameter"],
+      "equations": ["gamma_semi = gamma_chemical + gamma_structural", "D = b / delta"],
+      "episodes": [1, 7]
+    },
+    {
+      "term": "Solidification velocity",
+      "technical_definition": "The speed at which the solid-liquid interface advances into the liquid. Together with the temperature gradient G, it determines the solidification microstructure: the ratio G/v controls constitutional supercooling tendency. Appears in the heat balance as the rate at which latent heat is generated per unit interface area: latent heat flux = rho * L_f * v [W/m^2].",
+      "layman_definition": "How fast the freezing front is moving -- like the speed at which ice is growing across a pond. Faster front means more latent heat released per second, which means you need a steeper temperature gradient to carry that heat away.",
+      "examples": [
+        "HW7 Q5: v = 0.001 m/s = 1 mm/s -- a realistic velocity for controlled laboratory directional solidification of aluminum",
+        "Continuous casting of steel: v ~ 0.02-0.05 m/s for slab casting",
+        "Laser powder bed fusion: v can exceed 1 m/s at the melt pool edge -- extremely rapid solidification",
+        "Welding solidification: v ranges from ~0.001 to ~0.1 m/s depending on heat input and travel speed"
+      ],
+      "related_terms": ["temperature gradient", "constitutional supercooling", "dendritic solidification"],
+      "equations": ["K_S * G = rho * L_f * v"],
+      "episodes": [2]
+    },
+    {
+      "term": "Solidus",
+      "technical_definition": "The locus of temperatures in a binary phase diagram below which only solid (alpha phase) is thermodynamically stable for a given composition. Above the solidus but below the liquidus, the alloy is in the two-phase solid + liquid region. The solidus composition at temperature T gives the equilibrium concentration C_S used to compute K = C_S/C_L.",
+      "layman_definition": "The line on a phase diagram below which everything is solid. Above it (but below the liquidus), you have a mixture of liquid and solid.",
+      "examples": [
+        "In Al-Cu at 4 wt% Cu, the solidus is at approximately 548 C; the two-phase region spans from ~648 C to ~548 C",
+        "In Fe-C, the solidus of the delta-ferrite phase is used with the liquidus to compute K(C in delta-Fe) ~ 0.19",
+        "In Ni superalloys, the solidus temperature (typically 1280-1340 C) sets the upper temperature for solution heat treatment",
+        "In zone refining, the solidus composition at each pass determines how much impurity is rejected"
+      ],
+      "related_terms": ["liquidus", "partition coefficient", "mushy zone"],
+      "equations": ["T = T_m + m_S * C"],
+      "episodes": [3]
+    },
+    {
+      "term": "Steady-state solute profile",
+      "technical_definition": "The solution to the diffusion equation in the liquid reference frame of the moving solidification front at steady state: C_L(x) = (C_0/K) * [K + (1-K) * exp(-vx/D_L)], where x is distance ahead of the interface. At steady state, the interface concentration is always C_L(0) = C_0/K, regardless of other parameters. Boundary layer thickness is delta = D_L/v.",
+      "layman_definition": "The exact shape of the solute pile-up in front of the advancing solidification front. It is an exponential curve: maximum concentration right at the front, decaying back to normal over a characteristic distance. The math tells you exactly how high the peak is (C_0/K) and how fast it decays.",
+      "examples": [
+        "Al-4wt%Cu at v = 1 mm/s: C_L(0) = 4/0.14 ~ 28.6 wt% Cu at the interface -- over 7x the bulk concentration",
+        "Si with phosphorus doping (Czochralski): C_L(0) = C_0/K = C_0/0.35 ~ 2.9 * C_0",
+        "Zone refining pass: the steady-state profile quantifies the efficiency of each purification pass",
+        "Fe-0.5wt%C at moderate casting velocity: C_L(0) = 0.5/0.34 ~ 1.47 wt% C at the interface"
+      ],
+      "related_terms": ["constitutional supercooling", "partition coefficient", "diffusion boundary layer", "moving reference frame"],
+      "equations": ["C_L(x) = (C_0/K) * [K + (1-K) * exp(-vx/D_L)]"],
+      "episodes": [4, 7]
+    },
+    {
+      "term": "Temperature gradient",
+      "technical_definition": "The spatial derivative of temperature with respect to position in the solid at the solid-liquid interface, oriented in the direction of heat flow (away from the interface into the solid). G = dT/dx. Units: K/m or K/mm. In the context of solidification, G drives Fourier's law heat conduction: q = K_S * G. The heat balance at the solidification front requires K_S * G = rho * L_f * v.",
+      "layman_definition": "How steeply the temperature changes as you move away from the solidification front into the solid. Think of it as the slope of the temperature hill that the latent heat has to 'roll down' to escape from the interface. Steeper hill = more heat removed per second = can sustain a faster-moving front.",
+      "examples": [
+        "Sand casting of aluminum: G ~ 0.1-1 K/mm -> slow heat removal -> coarse dendrite arm spacing (100-500 um)",
+        "Directional solidification of Ni turbine blades: G ~ 5-10 K/mm imposed by radiation baffle -> enables single-crystal blades",
+        "HW7 Q5 answer: G = 4,776 K/m = 4.78 K/mm for Al solidifying at 0.001 m/s",
+        "Laser powder bed fusion (metal 3D printing): G ~ 1e4-1e6 K/mm -> ultra-fine solidification cells"
+      ],
+      "related_terms": ["solidification velocity", "constitutional supercooling"],
+      "equations": ["K_S * G = rho * L_f * v"],
+      "episodes": [2]
+    },
+    {
+      "term": "Thermal supercooling",
+      "technical_definition": "Supercooling caused solely by the actual temperature falling below the equilibrium liquidus temperature of the BULK alloy composition C_0, without any contribution from solute concentration gradients. Can occur in pure metals and in well-mixed alloy melts far from any interface. Distinct from constitutional supercooling in that it requires no solute redistribution.",
+      "layman_definition": "The straightforward version of supercooling: you cool the liquid below its normal melting point, and it solidifies. No composition tricks, no solute pushing the goalposts. Just too cold.",
+      "examples": [
+        "Undercooled pure nickel droplets in containerless solidification experiments: the droplet temperature falls below the melting point before a nucleus forms",
+        "Snowflake formation in supersaturated water vapor: the vapor is thermally undercooled below the frost point",
+        "Rapid quenching of pure iron: rapid cooling can produce thermal supercooling sufficient to bypass the BCC-FCC transition kinetically",
+        "Metallic glass formation: extreme thermal supercooling during rapid quenching suppresses crystallization entirely"
+      ],
+      "related_terms": ["constitutional supercooling", "undercooling"],
+      "equations": ["delta_T = T_m - T"],
+      "episodes": [4]
+    },
+    {
+      "term": "Undercooling",
+      "technical_definition": "The difference between the equilibrium melting (or liquidus) temperature and the actual temperature of the liquid, delta_T = T_m - T. Provides the thermodynamic driving force for nucleation and solidification. Larger undercooling increases the driving force for transformation but the specific undercooling achieved depends on nucleation kinetics.",
+      "layman_definition": "How far below the freezing point the liquid has cooled without actually freezing yet -- like supercooled water that stays liquid below 0 degrees C until something triggers it to freeze. The bigger the undercooling, the stronger the push to solidify.",
+      "examples": [
+        "Homogeneous nucleation of pure nickel requires approximately 250 K of undercooling",
+        "Heterogeneous nucleation on mold walls requires only 1-10 K of undercooling in most casting situations",
+        "Rapid solidification processing exploits large undercooling (100+ K) to produce amorphous metals or ultrafine grains",
+        "Inoculation of Al-Si alloys with TiB2 particles reduces the undercooling needed for nucleation"
+      ],
+      "related_terms": ["thermal supercooling", "constitutional supercooling", "chill zone"],
+      "equations": ["delta_T = T_m - T"],
+      "episodes": [7]
+    },
+    {
+      "term": "Vacancy diffusion",
+      "technical_definition": "A diffusion mechanism in which a substitutional lattice atom jumps into an adjacent vacant site (vacancy). Requires both the existence of a vacancy next to the diffusing atom and sufficient thermal energy. Activation energy Q includes a contribution from vacancy formation energy plus migration energy. Dominant mechanism for metal-in-metal (substitutional solute) diffusion. Q typically 100-300 kJ/mol.",
+      "layman_definition": "The musical chairs mechanism. An atom can only move if the seat next to it is empty. Vacancies are rare, so you have to wait. And even when a vacancy shows up, the atom needs to squeeze past its neighbors to get in -- that takes energy.",
+      "examples": [
+        "Cu diffusing in Al: Cu substitutes for Al on the FCC lattice, swaps with vacancies; D is negligible at room temperature, significant above 100 C",
+        "Fe self-diffusion: Fe atoms in FCC iron swap with vacancies at 1200 C during sintering of iron powder compacts",
+        "Ni diffusing in Fe: controls homogenization rate in Ni-alloyed steel castings; requires hours at 1200 C",
+        "Zn diffusing out of Cu in dezincification of brass: vacancy mechanism allows Zn to slowly migrate out"
+      ],
+      "related_terms": ["interstitial diffusion", "activation energy for diffusion", "diffusivity"],
+      "equations": [],
+      "episodes": [6]
+    },
+    {
+      "term": "Zone refining",
+      "technical_definition": "A purification technique developed by W.G. Pfann (Bell Labs, 1952) that exploits the partition coefficient K < 1 to progressively sweep impurities toward one end of a solid rod. A narrow molten zone is passed slowly from one end to the other. Because K < 1, each solidification event at the trailing edge produces solid that is purer than the liquid (C_S = K*C_L < C_L). After many passes, the impurity-rich end is cut off. Achieves extraordinary purity: silicon can reach 99.9999999% (nine-nines).",
+      "layman_definition": "A way to purify a solid by slowly moving a tiny melted spot from one end to the other, over and over. Each time the melt refreezes, it leaves impurities behind in the melt -- so they travel along with the moving melt spot and pile up at the end. Cut off the dirty end and you're left with ultra-pure material.",
+      "examples": [
+        "Silicon for semiconductors: K(metallic impurities in Si) << 1 -- zone refining achieves 9-nines purity, enabling modern integrated circuits",
+        "Germanium: K(Cu in Ge) ~ 1.5e-5 -- extraordinarily effective zone refining reduces Cu impurities to parts per trillion",
+        "Organic compounds: zone refining of naphthalene and anthracene is used in organic semiconductor research",
+        "Gallium: K values for common impurities in Ga are very small, making zone refining the preferred purification method"
+      ],
+      "related_terms": ["partition coefficient", "local equilibrium"],
+      "equations": ["C_S = K * C_L"],
+      "episodes": [3]
+    }
+  ]
+}

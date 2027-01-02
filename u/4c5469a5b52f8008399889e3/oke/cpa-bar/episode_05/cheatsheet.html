@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cost Behavior and Cost-Volume-Profit Analysis — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasj.github.io/pke/oke/cpa-bar/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<h1>Episode 5 Cheat Sheet: Cost Behavior and Cost-Volume-Profit Analysis</h1>
+<h2>Cost Classification — Know Cold</h2>
+<table>
+<thead>
+<tr>
+  <th>Cost Type</th>
+  <th>Total Behavior</th>
+  <th>Per-Unit Behavior</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Fixed</strong></td>
+  <td>Constant (within relevant range)</td>
+  <td>Decreases as volume rises</td>
+  <td>Rent, straight-line depreciation</td>
+</tr>
+<tr>
+  <td><strong>Variable</strong></td>
+  <td>Changes proportionally with volume</td>
+  <td>Constant</td>
+  <td>Direct materials, sales commissions</td>
+</tr>
+<tr>
+  <td><strong>Mixed (semi-variable)</strong></td>
+  <td>Has both a fixed base and a variable rate</td>
+  <td>Neither purely constant nor purely proportional</td>
+  <td>Utilities, some equipment leases</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Memory trick:</strong> Fixed = Flat in Total. Variable = Value per unit never changes. Mixed = Meets in the Middle.</p>
+</blockquote>
+<h2>Formula Reference Table — CVP and Variance-Adjacent Formulas</h2>
+<table>
+<thead>
+<tr>
+  <th>Formula</th>
+  <th>Equation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Contribution margin (CM) per unit</td>
+  <td>Sales price per unit − Variable cost per unit</td>
+</tr>
+<tr>
+  <td>Contribution margin ratio</td>
+  <td>CM per unit ÷ Sales price per unit (or Total CM ÷ Total Sales)</td>
+</tr>
+<tr>
+  <td>High-low: variable cost per unit</td>
+  <td>(Cost at high activity − Cost at low activity) ÷ (High activity level − Low activity level)</td>
+</tr>
+<tr>
+  <td>High-low: fixed cost</td>
+  <td>Total cost at high (or low) activity − (Variable cost per unit × activity level)</td>
+</tr>
+<tr>
+  <td>Break-even point (units)</td>
+  <td>Total fixed costs ÷ Contribution margin per unit</td>
+</tr>
+<tr>
+  <td>Break-even point (dollars)</td>
+  <td>Total fixed costs ÷ Contribution margin ratio</td>
+</tr>
+<tr>
+  <td>Margin of safety (units)</td>
+  <td>Actual (or budgeted) sales units − Break-even sales units</td>
+</tr>
+<tr>
+  <td>Margin of safety (dollars)</td>
+  <td>Actual (or budgeted) sales dollars − Break-even sales dollars</td>
+</tr>
+<tr>
+  <td>Margin of safety (%)</td>
+  <td>Margin of safety in dollars ÷ Actual sales dollars</td>
+</tr>
+<tr>
+  <td>Degree of operating leverage (DOL)</td>
+  <td>Total contribution margin ÷ Operating income</td>
+</tr>
+<tr>
+  <td>Target profit units</td>
+  <td>(Fixed costs + Target operating income) ÷ Contribution margin per unit</td>
+</tr>
+</tbody>
+</table>
+<h2>Worked Example Quick Reference — Aria Audio Co.</h2>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Sales price per unit</td>
+  <td>$80</td>
+</tr>
+<tr>
+  <td>Variable cost per unit</td>
+  <td>$50</td>
+</tr>
+<tr>
+  <td>Contribution margin per unit</td>
+  <td>$30</td>
+</tr>
+<tr>
+  <td>Contribution margin ratio</td>
+  <td>37.5%</td>
+</tr>
+<tr>
+  <td>Fixed costs</td>
+  <td>$240,000</td>
+</tr>
+<tr>
+  <td>Break-even units</td>
+  <td>8,000 units</td>
+</tr>
+<tr>
+  <td>Break-even sales dollars</td>
+  <td>$640,000</td>
+</tr>
+<tr>
+  <td>Actual units sold</td>
+  <td>10,000</td>
+</tr>
+<tr>
+  <td>Margin of safety (units / $ / %)</td>
+  <td>2,000 units / $160,000 / 20%</td>
+</tr>
+<tr>
+  <td>Operating income at 10,000 units</td>
+  <td>$60,000</td>
+</tr>
+<tr>
+  <td>Degree of operating leverage</td>
+  <td>5.0</td>
+</tr>
+</tbody>
+</table>
+<h2>Mnemonics</h2>
+<ul>
+<li><strong>&quot;CM first, fixed costs second, profit third&quot;</strong> — every sale's contribution margin pays down fixed costs before anything becomes profit</li>
+<li><strong>&quot;Units need CM-per-unit; dollars need the CM ratio&quot;</strong> — the denominator rule for break-even</li>
+<li><strong>&quot;High-low sorts by activity, not dollars&quot;</strong> — pick your two points by the activity level, then read off the cost</li>
+</ul>
+<h2>Exam Traps to Avoid</h2>
+<ol>
+<li><strong>Dividing fixed costs by sales price instead of contribution margin</strong> → WRONG. Gives a meaningless number, not break-even units</li>
+<li><strong>Picking high/low points by total cost instead of activity level</strong> → WRONG. Could select the wrong two data points entirely</li>
+<li><strong>Using contribution margin <em>ratio</em> when the question asks for units</strong> (or vice versa) → WRONG. Ratio is for dollars; per-unit CM is for units</li>
+<li><strong>Confusing contribution margin with gross margin</strong> → WRONG. Gross margin (GAAP) deducts fixed manufacturing overhead too; contribution margin does not</li>
+<li><strong>Treating &quot;fixed&quot; as fixed at any volume</strong> → WRONG. Fixed costs are only fixed within the relevant range</li>
+</ol>
+<h2>Key Acronyms</h2>
+<table>
+<thead>
+<tr>
+  <th>Acronym</th>
+  <th>Full Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>BAR</td>
+  <td>Business Analysis and Reporting</td>
+</tr>
+<tr>
+  <td>CVP</td>
+  <td>Cost-Volume-Profit</td>
+</tr>
+<tr>
+  <td>CM</td>
+  <td>Contribution Margin</td>
+</tr>
+<tr>
+  <td>DOL</td>
+  <td>Degree of Operating Leverage</td>
+</tr>
+<tr>
+  <td>GAAP</td>
+  <td>Generally Accepted Accounting Principles</td>
+</tr>
+<tr>
+  <td>COGS</td>
+  <td>Cost of Goods Sold</td>
+</tr>
+</tbody>
+</table>
+<h2>Homework: Gleim SU 2.1 MCQ Focus Areas</h2>
+<ol>
+<li>Classify costs as fixed, variable, or mixed from scenario descriptions</li>
+<li>Apply the high-low method to compute variable cost per unit and fixed cost</li>
+<li>Compute break-even point in both units and sales dollars</li>
+<li>Compute and interpret margin of safety and degree of operating leverage</li>
+</ol>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

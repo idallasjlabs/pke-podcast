@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capital Budgeting: NPV, IRR, and Payback</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_08/show_notes.html">← Ep. 8</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_10/show_notes.html">Ep. 10 →</a></nav>
+<h1>Episode 9 Show Notes: Capital Budgeting — NPV, IRR, and Payback</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes kicks off Series 3 by building the core capital budgeting toolkit every BAR (Business Analysis and Reporting) candidate needs: net present value (NPV), internal rate of return (IRR), and payback period (including discounted payback). We work through a full numeric example — a $500,000 machine generating $150,000/year for five years at a 10% discount rate — and walk through two CPA exam-style MCQs with full wrong-answer elimination.</p>
+<p><strong>Gleim Study Unit:</strong> 3.1 — Capital Budgeting
+<strong>Exam Section:</strong> Business Analysis and Reporting (BAR)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>NPV = PV of all cash inflows − initial investment.</strong> Accept if NPV ≥ 0.</li>
+<li><strong>IRR = the discount rate at which NPV = 0.</strong> Accept if IRR ≥ the hurdle rate.</li>
+<li><strong>NPV and IRR agree for a single, independent project with conventional cash flows</strong> — but NPV is preferred when they disagree (e.g., mutually exclusive projects), because of NPV's more conservative reinvestment assumption.</li>
+<li><strong>Payback period</strong> = initial investment ÷ annual cash flow (when flows are level); ignores time value of money and all cash flows after the cutoff.</li>
+<li><strong>Discounted payback period</strong> improves on payback by using present values, but still ignores post-cutoff cash flows.</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>Net Present Value (NPV)</h3>
+<p>The sum of the present values of a project's expected future cash flows, minus the initial investment. Worked example: $500,000 investment, $150,000/year for 5 years, 10% discount rate → PV of inflows = $568,618 → NPV = $568,618 − $500,000 = <strong>$68,618</strong> (positive → accept).</p>
+<h3>Internal Rate of Return (IRR)</h3>
+<p>The discount rate at which a project's NPV equals zero. For the same example project, IRR ≈ <strong>15.24%</strong>, which exceeds the 10% hurdle rate → accept. IRR assumes cash flows are reinvested at the IRR itself — a less conservative (and often unrealistic) assumption than NPV's, which assumes reinvestment at the discount rate.</p>
+<h3>Payback Period vs. Discounted Payback Period</h3>
+<ul>
+<li><strong>Simple payback:</strong> $500,000 ÷ $150,000 = <strong>3.33 years</strong> (ignores time value of money and post-payback cash flows)</li>
+<li><strong>Discounted payback:</strong> Using the present value of each year's cash flow, cumulative PV crosses $500,000 partway through Year 5 → <strong>≈ 4.26 years</strong></li>
+</ul>
+<h3>Comparison of Capital Budgeting Methods</h3>
+<table>
+<thead>
+<tr>
+  <th>Method</th>
+  <th>What It Measures</th>
+  <th>Strength</th>
+  <th>Weakness</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>NPV</strong></td>
+  <td>Dollar value added, in today's dollars</td>
+  <td>Directly measures value creation; correct reinvestment assumption</td>
+  <td>Requires an accurate discount rate; result is a dollar amount, not a rate</td>
+</tr>
+<tr>
+  <td><strong>IRR</strong></td>
+  <td>Project's intrinsic percentage return</td>
+  <td>Intuitive, expressed as a rate</td>
+  <td>Reinvestment-at-IRR assumption can overstate attractiveness; multiple IRRs possible with non-conventional cash flows</td>
+</tr>
+<tr>
+  <td><strong>Payback Period</strong></td>
+  <td>Time to recover initial investment</td>
+  <td>Simple; useful liquidity/risk screen</td>
+  <td>Ignores time value of money; ignores cash flows after cutoff</td>
+</tr>
+<tr>
+  <td><strong>Discounted Payback</strong></td>
+  <td>Time to recover investment in PV terms</td>
+  <td>Respects time value of money</td>
+  <td>Still ignores cash flows after cutoff</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li>Watch for keywords: &quot;discount rate&quot; or &quot;value created&quot; → NPV. &quot;Hurdle rate&quot; or &quot;required rate of return&quot; comparison → IRR. &quot;Time to recover investment&quot; → payback or discounted payback.</li>
+<li>A very common wrong answer is the <strong>pre-subtraction PV of inflows</strong> (e.g., $568,618 instead of the final NPV of $68,618) — always subtract the initial investment.</li>
+<li>For mutually exclusive projects, trust <strong>NPV</strong> over IRR when the two methods disagree.</li>
+<li>Non-conventional cash flow patterns (more than one sign change) can produce <strong>multiple IRRs</strong> — a known exam trap.</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 3.1)</h2>
+<ol>
+<li>NPV computation from a multi-year cash flow schedule</li>
+<li>IRR vs. hurdle rate accept/reject decisions</li>
+<li>Payback period and discounted payback period computation and interpretation</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://corporatefinanceinstitute.com/resources/valuation/net-present-value-npv/">Corporate Finance Institute — Net Present Value (NPV)</a></li>
+<li><a href="https://corporatefinanceinstitute.com/resources/valuation/internal-rate-return-irr/">Corporate Finance Institute — Internal Rate of Return (IRR)</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-bar">AICPA CPA Exam Blueprints — BAR Discipline Section</a></li>
+<li><a href="https://www.gleim.com/cpa-review/">Gleim CPA Review — BAR Study Unit 3: Financial Management</a></li>
+<li><a href="https://www.investopedia.com/terms/p/paybackperiod.asp">Investopedia — Payback Period</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 10:</strong> Cost of Capital and WACC — Building the discount rate from the after-tax cost of debt and the CAPM-based cost of equity (Gleim SU 3.2)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_09/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_09/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_09/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.1</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

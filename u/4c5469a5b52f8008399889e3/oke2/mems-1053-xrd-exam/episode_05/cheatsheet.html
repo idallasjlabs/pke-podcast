@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diffraction Intensities — Multiplicity, LP Factor, and Ideal Powder Patterns — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_04/show_notes.html">← Ep. 4</a> <a href="https://idallasj.github.io/pke/episode_06/show_notes.html">Ep. 6 →</a></nav>
+<hr />
+<h2>channel: oke2
+series: &quot;X-Ray Diffraction Unlocked&quot;
+episode: 5
+title: &quot;Diffraction Intensities Cheat Sheet&quot;
+format: cheatsheet
+created: &quot;2026-03-26&quot;</h2>
+<h1>Episode 5 Cheat Sheet — Diffraction Intensities</h1>
+<p><strong>MEMS 1053 XRD Exam | Chapters 4-5 (Cullity)</strong></p>
+<hr />
+<h2>THE COMPLETE INTENSITY FORMULA</h2>
+<p>$$I_{hkl} \propto |F_{hkl}|^2 \cdot p_{hkl} \cdot \text{LP}(\theta) \cdot e^{-2M}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Factor</th>
+  <th>Symbol</th>
+  <th>What It Does</th>
+  <th>Angular Trend</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Structure factor squared</td>
+  <td>|F|^2</td>
+  <td>Encodes atom arrangement + scattering power</td>
+  <td>Decreases (f drops with angle)</td>
+</tr>
+<tr>
+  <td>Multiplicity</td>
+  <td>p</td>
+  <td>Counts equivalent planes piling into one peak</td>
+  <td>Constant per hkl family</td>
+</tr>
+<tr>
+  <td>Lorentz-polarization</td>
+  <td>LP</td>
+  <td>Geometric + polarization corrections</td>
+  <td><strong>Peaks at low angles</strong></td>
+</tr>
+<tr>
+  <td>Debye-Waller</td>
+  <td>e^(-2M)</td>
+  <td>Thermal vibration attenuation</td>
+  <td><strong>Decreases at high angles</strong></td>
+</tr>
+<tr>
+  <td>Absorption</td>
+  <td>A</td>
+  <td>Sample absorption correction</td>
+  <td>Constant (flat plate) — cancels</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>MULTIPLICITY TABLE — CUBIC</h2>
+<table>
+<thead>
+<tr>
+  <th>{hkl}</th>
+  <th>N = h^2+k^2+l^2</th>
+  <th>p (cubic)</th>
+  <th>Pattern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>{100}</td>
+  <td>1</td>
+  <td><strong>6</strong></td>
+  <td>3 axes x 2 signs</td>
+</tr>
+<tr>
+  <td>{110}</td>
+  <td>2</td>
+  <td><strong>12</strong></td>
+  <td>3 pairs x 4 signs</td>
+</tr>
+<tr>
+  <td>{111}</td>
+  <td>3</td>
+  <td><strong>8</strong></td>
+  <td>2^3 sign combos</td>
+</tr>
+<tr>
+  <td>{200}</td>
+  <td>4</td>
+  <td><strong>6</strong></td>
+  <td>same as {100}</td>
+</tr>
+<tr>
+  <td>{210}</td>
+  <td>5</td>
+  <td><strong>24</strong></td>
+  <td>3! perms x 2^2 signs</td>
+</tr>
+<tr>
+  <td>{211}</td>
+  <td>6</td>
+  <td><strong>24</strong></td>
+  <td>3 perms x 2^3 signs</td>
+</tr>
+<tr>
+  <td>{220}</td>
+  <td>8</td>
+  <td><strong>12</strong></td>
+  <td>same as {110}</td>
+</tr>
+<tr>
+  <td>{221}</td>
+  <td>9</td>
+  <td><strong>24</strong></td>
+  <td></td>
+</tr>
+<tr>
+  <td>{300}</td>
+  <td>9</td>
+  <td><strong>6</strong></td>
+  <td>same as {100}</td>
+</tr>
+<tr>
+  <td>{310}</td>
+  <td>10</td>
+  <td><strong>24</strong></td>
+  <td>same as {210}</td>
+</tr>
+<tr>
+  <td>{311}</td>
+  <td>11</td>
+  <td><strong>24</strong></td>
+  <td>same as {211}</td>
+</tr>
+<tr>
+  <td>{222}</td>
+  <td>12</td>
+  <td><strong>8</strong></td>
+  <td>same as {111}</td>
+</tr>
+<tr>
+  <td>{320}</td>
+  <td>13</td>
+  <td><strong>24</strong></td>
+  <td>same as {210}</td>
+</tr>
+<tr>
+  <td>{321}</td>
+  <td>14</td>
+  <td><strong>48</strong></td>
+  <td>3! x 2^3 (general)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rule:</strong> General {hkl} with all different, all nonzero → p = 48 (maximum in cubic)</p>
+<hr />
+<h2>MULTIPLICITY COMPARISON ACROSS CRYSTAL SYSTEMS (Study Problem 7)</h2>
+<table>
+<thead>
+<tr>
+  <th>{hkl}</th>
+  <th>Orthorhombic</th>
+  <th>Tetragonal</th>
+  <th>Cubic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>{100}</td>
+  <td>2</td>
+  <td>4</td>
+  <td>6</td>
+</tr>
+<tr>
+  <td>{110}</td>
+  <td>4</td>
+  <td>4</td>
+  <td>12</td>
+</tr>
+<tr>
+  <td>{111}</td>
+  <td>8</td>
+  <td>8</td>
+  <td>8</td>
+</tr>
+<tr>
+  <td>{120}</td>
+  <td>4</td>
+  <td>8</td>
+  <td>24</td>
+</tr>
+<tr>
+  <td>{321}</td>
+  <td>8</td>
+  <td>16</td>
+  <td>48</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key insight:</strong> {111} has p=8 in ALL systems because only sign permutations matter (all indices same magnitude).</p>
+<hr />
+<h2>LORENTZ-POLARIZATION FACTOR</h2>
+<p>$$\text{LP} = \frac{1 + \cos^2(2\theta)}{\sin^2(\theta) \cdot \cos(\theta)}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Component</th>
+  <th>Formula</th>
+  <th>Physical Origin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Polarization</td>
+  <td>(1 + cos^2(2theta)) / 2</td>
+  <td>Partial polarization of scattered X-rays</td>
+</tr>
+<tr>
+  <td>Lorentz</td>
+  <td>1 / (2 sin^2(theta) cos(theta))</td>
+  <td>Fraction of crystallites diffracting + sweep rate</td>
+</tr>
+</tbody>
+</table>
+<h3>LP Quick Values</h3>
+<table>
+<thead>
+<tr>
+  <th>theta (deg)</th>
+  <th>2theta (deg)</th>
+  <th>LP (approx)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>5</td>
+  <td>10</td>
+  <td>~263</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>20</td>
+  <td>~66</td>
+</tr>
+<tr>
+  <td>15</td>
+  <td>30</td>
+  <td>~28</td>
+</tr>
+<tr>
+  <td>20</td>
+  <td>40</td>
+  <td>~15</td>
+</tr>
+<tr>
+  <td>30</td>
+  <td>60</td>
+  <td>~6.0</td>
+</tr>
+<tr>
+  <td>40</td>
+  <td>80</td>
+  <td>~3.3</td>
+</tr>
+<tr>
+  <td>45</td>
+  <td>90</td>
+  <td>~2.8</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Exam takeaway:</strong> LP is HUGE at low angles, small at high angles. This is WHY strong peaks cluster at low 2theta.</p>
+<hr />
+<h2>DEBYE-WALLER (TEMPERATURE) FACTOR</h2>
+<p>$$e^{-2M}, \quad M = \frac{8\pi^2 \langle u^2 \rangle \sin^2\theta}{\lambda^2}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Material</th>
+  <th>T (K)</th>
+  <th>&lt;u^2&gt; (Angstroms^2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Cu</td>
+  <td>293</td>
+  <td>0.019</td>
+</tr>
+<tr>
+  <td>Al</td>
+  <td>293</td>
+  <td>0.026</td>
+</tr>
+<tr>
+  <td>W</td>
+  <td>293</td>
+  <td>0.003</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Rules:</strong></p>
+<ul>
+<li>Higher T → larger &lt;u^2&gt; → more attenuation</li>
+<li>Higher theta → larger sin^2(theta) → more attenuation</li>
+<li>Light atoms vibrate more → larger &lt;u^2&gt;</li>
+<li>Stiff/heavy atoms vibrate less → smaller &lt;u^2&gt;</li>
+</ul>
+<hr />
+<h2>IDEAL POWDER PATTERN CONSTRUCTION — 5 STEPS</h2>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Action</th>
+  <th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>List all allowed hkl (selection rules)</td>
+  <td>Structure factor from Ep 4</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Calculate 2theta for each hkl</td>
+  <td>Bragg's Law: 2d sin(theta) = lambda</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Calculate |F|^2 at each angle</td>
+  <td>f from scattering factor tables</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Multiply by p x LP(theta)</td>
+  <td>Multiplicity table + LP formula</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Normalize strongest = 100%</td>
+  <td>Division</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Result = ICDD reference card pattern</strong></p>
+<hr />
+<h2>BCC IDENTIFICATION FROM POWDER PATTERN</h2>
+<p><strong>Signature:</strong> N values are ALL EVEN → 2, 4, 6, 8, 10, 12, 14...</p>
+<p><strong>Selection rule:</strong> h + k + l = even (required for nonzero F)</p>
+<p><strong>Comparison:</strong></p>
+<table>
+<thead>
+<tr>
+  <th>Lattice</th>
+  <th>N sequence</th>
+  <th>First 7 allowed N</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>cP (simple)</td>
+  <td>1,2,3,4,5,6,8...</td>
+  <td>1, 2, 3, 4, 5, 6, 8</td>
+</tr>
+<tr>
+  <td>cI (BCC)</td>
+  <td>2,4,6,8,10,12,14...</td>
+  <td>2, 4, 6, 8, 10, 12, 14</td>
+</tr>
+<tr>
+  <td>cF (FCC)</td>
+  <td>3,4,8,11,12,16,19...</td>
+  <td>3, 4, 8, 11, 12, 16, 19</td>
+</tr>
+</tbody>
+</table>
+<p><strong>N = 7 is impossible</strong> (no integer h,k,l satisfy h^2+k^2+l^2 = 7)</p>
+<hr />
+<h2>HW6 Q1 QUICK REFERENCE</h2>
+<table>
+<thead>
+<tr>
+  <th>Peak</th>
+  <th>theta</th>
+  <th>hkl</th>
+  <th>N</th>
+  <th>d (A)</th>
+  <th>a (A)</th>
+  <th>p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>14.89</td>
+  <td>110</td>
+  <td>2</td>
+  <td>3.001</td>
+  <td>4.244</td>
+  <td>12</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>21.31</td>
+  <td>200</td>
+  <td>4</td>
+  <td>2.121</td>
+  <td>4.242</td>
+  <td>6</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>26.43</td>
+  <td>211</td>
+  <td>6</td>
+  <td>1.732</td>
+  <td>4.243</td>
+  <td>24</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>30.93</td>
+  <td>220</td>
+  <td>8</td>
+  <td>1.500</td>
+  <td>4.243</td>
+  <td>12</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>35.08</td>
+  <td>310</td>
+  <td>10</td>
+  <td>1.341</td>
+  <td>4.241</td>
+  <td>24</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>39.01</td>
+  <td>222</td>
+  <td>12</td>
+  <td>1.225</td>
+  <td>4.244</td>
+  <td>8</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>42.84</td>
+  <td>321</td>
+  <td>14</td>
+  <td>1.134</td>
+  <td>4.243</td>
+  <td>48</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bravais lattice:</strong> cI (BCC) | <strong>a = 4.243 Angstroms</strong></p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

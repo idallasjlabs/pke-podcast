@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Constitutional Supercooling and the Instability of Flat Fronts — Equations Reference</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_03/show_notes.html">← Ep. 3</a> <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/episode_05/show_notes.html">Ep. 5 →</a></nav>
+<hr />
+<h2>topic: &quot;Constitutional Supercooling and the Instability of Flat Fronts&quot;
+episode: 4
+channel: oke2
+series: &quot;The Transformation Files&quot;
+type: equations_reference
+created: &quot;2026-03-24&quot;</h2>
+<h1>Equations Reference: Episode 4 — Constitutional Supercooling</h1>
+<hr />
+<h2>Equation 1: Constitutional Supercooling Criterion</h2>
+<h3>Name</h3>
+<p>Constitutional supercooling (CS) onset criterion — condition for morphological instability of a planar solidification front</p>
+<h3>LaTeX</h3>
+<p>CS occurs when:
+$$\frac{G}{v} &lt; \frac{-m_L \cdot C_0 \cdot (1-K)}{D_L \cdot K}$$</p>
+<p>To maintain a planar (stable) front — avoid CS:
+$$\frac{G}{v} &gt; \frac{-m_L \cdot C_0 \cdot (1-K)}{D_L \cdot K}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;G divided by v is less than negative m-sub-L times C-sub-zero times the quantity one minus K, all divided by D-sub-L times K&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>G</td>
+  <td>Temperature gradient in liquid at the solidification front</td>
+  <td>K/m</td>
+  <td>Rate of temperature increase moving away from the interface into the liquid; high G means aggressive cooling from mold or heat sink</td>
+</tr>
+<tr>
+  <td>v</td>
+  <td>Front velocity</td>
+  <td>m/s</td>
+  <td>Speed at which the solid-liquid interface advances; set by heat extraction rate</td>
+</tr>
+<tr>
+  <td>m_L</td>
+  <td>Slope of the liquidus line on the binary phase diagram</td>
+  <td>K/wt% (or K per unit concentration)</td>
+  <td>NEGATIVE for systems where solute depresses the liquidus (most engineering alloys); quantifies how much the liquidus temperature drops per unit concentration increase</td>
+</tr>
+<tr>
+  <td>C_0</td>
+  <td>Bulk alloy composition</td>
+  <td>wt% (consistent with m_L units)</td>
+  <td>Nominal alloy concentration; the composition far from any solidification front; higher C_0 means more solute to reject and stronger liquidus depression</td>
+</tr>
+<tr>
+  <td>K</td>
+  <td>Partition coefficient</td>
+  <td>Dimensionless</td>
+  <td>K = C_S/C_L at interface equilibrium; for K &lt; 1, solute is rejected into the liquid; (1−K) is the fraction rejected; small K (near 0) means almost all solute is rejected</td>
+</tr>
+<tr>
+  <td>D_L</td>
+  <td>Diffusivity of solute in liquid</td>
+  <td>m²/s</td>
+  <td>Controls how fast solute can diffuse away from the interface; high D_L means enrichment dissipates quickly and CS is less severe</td>
+</tr>
+</tbody>
+</table>
+<h3>Derivation Summary (Qualitative)</h3>
+<ol>
+<li>Steady-state interface enrichment: C_L(0) = C_0/K (from Equation 3)</li>
+<li>Liquidus temperature profile ahead of front: T_liq(x) = T_melt + m_L × C_L(x); since m_L &lt; 0, T_liq increases as x increases (liquidus rises away from interface)</li>
+<li>Liquidus temperature gradient at x = 0:
+dT_liq/dx|₀ = m_L × dC_L/dx|₀ = m_L × (−v/D_L) × (C_0/K)(1−K)</li>
+<li>CS condition: actual gradient G is less than liquidus gradient magnitude:
+G &lt; −m_L × (v/D_L) × (C_0/K)(1−K)</li>
+<li>Rearranging: G/v &lt; −m_L × C_0 × (1−K) / (D_L × K)</li>
+</ol>
+<h3>Notes</h3>
+<ul>
+<li>The RHS is always positive: m_L &lt; 0, C_0 &gt; 0, (1−K) &gt; 0 for K &lt; 1, D_L &gt; 0, K &gt; 0</li>
+<li>G/v must be compared to the RHS — both have units of K·s/m²</li>
+<li>Increasing G (steeper gradient) or decreasing v (slower growth) pushes toward stability</li>
+<li>Increasing K toward 1 → RHS approaches 0 → easier to avoid CS (less rejection)</li>
+<li>Increasing D_L → larger RHS denominator → smaller RHS → easier to avoid CS (faster diffusion)</li>
+<li>This form assumes steady-state, planar front, no convection — same assumptions as Equation 3</li>
+</ul>
+<hr />
+<h2>Equation 2: Diffusion Equation in the Moving Reference Frame</h2>
+<h3>Name</h3>
+<p>Steady-state diffusion equation in the frame of the moving solidification front</p>
+<h3>LaTeX</h3>
+<p>$$D_L \frac{d^2 C}{dx^2} + v \frac{dC}{dx} = 0$$</p>
+<h3>Origin (Lab-frame to Moving-frame transformation)</h3>
+<p>Lab frame (unsteady):
+$$\frac{\partial C}{\partial t} = D_L \frac{\partial^2 C}{\partial X^2}$$</p>
+<p>Moving frame transformation: x = X − vt; at steady state (∂C/∂t|moving = 0):
+$$D_L \frac{d^2 C}{dx^2} + v \frac{dC}{dx} = 0$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;D-sub-L times C double-prime plus v times C-prime equals zero&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>D_L</td>
+  <td>Liquid diffusivity</td>
+  <td>m²/s</td>
+  <td>Diffusion coefficient of solute in the liquid phase</td>
+</tr>
+<tr>
+  <td>v</td>
+  <td>Front velocity</td>
+  <td>m/s</td>
+  <td>Velocity of the solidification front; enters as the apparent advection velocity in the moving frame</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>Solute concentration</td>
+  <td>wt% or mol/m³</td>
+  <td>Concentration of solute in the liquid at position x</td>
+</tr>
+<tr>
+  <td>x</td>
+  <td>Distance from interface</td>
+  <td>m</td>
+  <td>x = 0 at the interface; x &gt; 0 into the liquid</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>The v × dC/dx term is the key feature of the moving-frame formulation; it represents the apparent convective transport of liquid toward the interface as seen from the moving frame</li>
+<li>Physical interpretation: in the moving frame, liquid appears to flow toward the interface at speed v; diffusion (D_L × d²C/dx²) opposes this by spreading the solute; at steady state these balance</li>
+<li>This ODE is second-order, linear, homogeneous with constant coefficients; general solution is exponential</li>
+<li>Setting C' = u reduces to a first-order separable ODE: D_L × u' + v × u = 0 → u = A × exp(−vx/D_L) → C = A₁ + A₂ × exp(−vx/D_L)</li>
+</ul>
+<hr />
+<h2>Equation 3: Steady-State Solute Profile (HW7 Q7 Final Result)</h2>
+<h3>Name</h3>
+<p>Steady-state solute concentration profile in the liquid ahead of the solidification front</p>
+<h3>LaTeX</h3>
+<p>$$C_L(x) = \frac{C_0}{K} \left[ K + (1-K) , e^{-vx/D_L} \right]$$</p>
+<p>Equivalent forms:</p>
+<p>$$C_L(x) = C_0 + \frac{C_0}{K}(1-K) , e^{-vx/D_L}$$</p>
+<p>$$C_L(x) = \frac{C_0}{K} \left[ 1 - (1-K)\left(1 - e^{-vx/D_L}\right) \right]$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;C-L of x equals C-sub-zero divided by K, times the quantity K plus (1 minus K) times e to the power of negative v times x over D-sub-L&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>C_L(x)</td>
+  <td>Solute concentration in liquid at position x</td>
+  <td>wt%</td>
+  <td>The concentration profile in the liquid ahead of the front</td>
+</tr>
+<tr>
+  <td>x</td>
+  <td>Distance from interface into liquid</td>
+  <td>m</td>
+  <td>x = 0 at the solid-liquid interface; x &gt; 0 into the liquid</td>
+</tr>
+<tr>
+  <td>C_0</td>
+  <td>Bulk alloy composition</td>
+  <td>wt%</td>
+  <td>Nominal alloy concentration; value at x → ∞</td>
+</tr>
+<tr>
+  <td>K</td>
+  <td>Partition coefficient</td>
+  <td>Dimensionless</td>
+  <td>Controls magnitude of enrichment at interface</td>
+</tr>
+<tr>
+  <td>v</td>
+  <td>Front velocity</td>
+  <td>m/s</td>
+  <td>Higher v → thinner boundary layer</td>
+</tr>
+<tr>
+  <td>D_L</td>
+  <td>Liquid diffusivity</td>
+  <td>m²/s</td>
+  <td>Higher D_L → thicker boundary layer</td>
+</tr>
+<tr>
+  <td>C_0/K</td>
+  <td>Interface concentration</td>
+  <td>wt%</td>
+  <td>Maximum enrichment; always &gt; C_0 for K &lt; 1</td>
+</tr>
+<tr>
+  <td>D_L/v</td>
+  <td>Boundary layer thickness (delta)</td>
+  <td>m</td>
+  <td>Characteristic decay length of the exponential</td>
+</tr>
+</tbody>
+</table>
+<h3>Profile Behavior at Key Locations</h3>
+<table>
+<thead>
+<tr>
+  <th>Location</th>
+  <th>Substitution</th>
+  <th>Result</th>
+  <th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>x = 0 (interface)</td>
+  <td>exp(0) = 1</td>
+  <td>C_0/K × [K + (1−K)] = C_0/K</td>
+  <td>Interface enriched to C_0/K; maximum enrichment</td>
+</tr>
+<tr>
+  <td>x = D_L/v (= delta)</td>
+  <td>exp(−1) ≈ 0.368</td>
+  <td>C_0 + 0.368 × (C_0/K − C_0)</td>
+  <td>37% of maximum excess enrichment above C_0</td>
+</tr>
+<tr>
+  <td>x → ∞</td>
+  <td>exp(−∞) = 0</td>
+  <td>C_0/K × K = C_0</td>
+  <td>Bulk composition recovered; no enrichment</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Equation 4: Full Step-by-Step Derivation of the Solute Profile</h2>
+<h3>Assumptions</h3>
+<ol>
+<li>Steady state: ∂C/∂t = 0 in the moving frame</li>
+<li>Planar interface: one-dimensional problem</li>
+<li>No convection in liquid: transport by diffusion only</li>
+<li>No back-diffusion in solid: D_S ≈ 0</li>
+<li>Constant D_L (independent of concentration and position)</li>
+<li>Local equilibrium at interface: C_S(0) = K × C_L(0)</li>
+</ol>
+<h3>Derivation Steps</h3>
+<p><strong>Step 1: ODE in moving frame</strong>
+$$D_L C'' + v C' = 0$$
+Source: steady-state Fick's second law in a frame moving at velocity v (lab-frame unsteady term cancels at steady state, leaving the convective term v × dC/dx).</p>
+<p><strong>Step 2: General solution</strong>
+Let C' = u → D_L u' + v u = 0 → u = A × exp(−vx/D_L)
+Integrate:
+$$C_L(x) = A_1 + A_2 , e^{-vx/D_L}$$
+Two arbitrary constants A₁ and A₂ require two boundary conditions.</p>
+<p><strong>Step 3: Boundary Condition 1 — Far field (x → ∞)</strong>
+$$\lim_{x \to \infty} C_L(x) = C_0 \implies A_1 = C_0$$
+Updated solution:
+$$C_L(x) = C_0 + A_2 , e^{-vx/D_L}$$</p>
+<p><strong>Step 4: Boundary Condition 2 — Mass balance at interface (x = 0)</strong></p>
+<p>Rate of solute rejection = diffusive flux carrying solute away:
+$$v [C_L(0) - C_S(0)] = -D_L \left.\frac{dC_L}{dx}\right|_0$$</p>
+<p>Apply local equilibrium C_S(0) = K × C_L(0):
+$$v \cdot C_L(0)(1-K) = -D_L \cdot A_2 \cdot \left(-\frac{v}{D_L}\right) = v \cdot A_2$$</p>
+<p>Cancel v:
+$$A_2 = C_L(0)(1-K)$$</p>
+<p><strong>Step 5: Solve for interface concentration C_L(0)</strong></p>
+<p>At x = 0:
+$$C_L(0) = C_0 + A_2 = C_0 + C_L(0)(1-K)$$
+$$C_L(0) - C_L(0)(1-K) = C_0$$
+$$C_L(0)[1-(1-K)] = C_0$$
+$$C_L(0) \cdot K = C_0$$
+$$\boxed{C_L(0) = \frac{C_0}{K}}$$</p>
+<p><strong>Step 6: Find A₂ and write the complete solution</strong>
+$$A_2 = \frac{C_0}{K}(1-K)$$</p>
+<p>$$\boxed{C_L(x) = \frac{C_0}{K}\left[K + (1-K),e^{-vx/D_L}\right]}$$</p>
+<hr />
+<h2>Equation 5: Diffusion Boundary Layer Thickness</h2>
+<h3>Name</h3>
+<p>Diffusion boundary layer thickness (characteristic decay length of solute profile)</p>
+<h3>LaTeX</h3>
+<p>$$\delta = \frac{D_L}{v}$$</p>
+<h3>Plain-Text Spoken Version</h3>
+<p>&quot;delta equals D-sub-L divided by v&quot;</p>
+<h3>Variables</h3>
+<table>
+<thead>
+<tr>
+  <th>Symbol</th>
+  <th>Name</th>
+  <th>Units</th>
+  <th>Physical Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>delta (δ)</td>
+  <td>Boundary layer thickness</td>
+  <td>m</td>
+  <td>The e-folding length of the exponential solute decay; at x = delta, the excess concentration above C_0 has fallen to 1/e ≈ 37% of its maximum value</td>
+</tr>
+<tr>
+  <td>D_L</td>
+  <td>Liquid diffusivity</td>
+  <td>m²/s</td>
+  <td>Controls how fast solute diffuses away from the interface; higher D_L → thicker layer</td>
+</tr>
+<tr>
+  <td>v</td>
+  <td>Front velocity</td>
+  <td>m/s</td>
+  <td>Controls how fast solute is deposited at the interface; higher v → thinner layer</td>
+</tr>
+</tbody>
+</table>
+<h3>Notes</h3>
+<ul>
+<li>Units check: [m²/s] / [m/s] = [m] ✓</li>
+<li>Physical interpretation: delta is the length scale over which the solute concentration returns from C_0/K at the interface to C_0 in the bulk; at x = 3–4 × delta, concentration is essentially C_0</li>
+<li>Fast growth (large v) → thin layer (small delta): solute rejection rate high, diffusion cannot keep up, enrichment is concentrated near interface</li>
+<li>Slow growth (small v) → thick layer (large delta): enrichment extends further into the liquid, creating a larger constitutionally supercooled zone ahead of the front</li>
+<li>The boundary layer thickness appears directly in the exponent of the solute profile: exp(−vx/D_L) = exp(−x/delta)</li>
+</ul>
+<hr />
+<h2>Summary: Equations and Their Exam Relevance</h2>
+<table>
+<thead>
+<tr>
+  <th>Equation</th>
+  <th>Exam Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>G/v &lt; −m_L × C_0 × (1−K) / (D_L × K)</td>
+  <td>HW7 Q6: given parameters, determine if CS occurs; calculate critical v_crit or G_crit</td>
+</tr>
+<tr>
+  <td>D_L d²C/dx² + v dC/dx = 0</td>
+  <td>HW7 Q7 Step 1: starting point for the full derivation; must state assumptions before writing this</td>
+</tr>
+<tr>
+  <td>C_L(x) = A₁ + A₂ exp(−vx/D_L)</td>
+  <td>HW7 Q7 Step 2: general solution; required intermediate step</td>
+</tr>
+<tr>
+  <td>C_L(0) = C_0/K</td>
+  <td>HW7 Q7 Step 5: interface enrichment result; also appears in the CS criterion derivation</td>
+</tr>
+<tr>
+  <td>C_L(x) = (C_0/K)[K + (1−K)exp(−vx/D_L)]</td>
+  <td>HW7 Q7 Final result: full steady-state solute profile</td>
+</tr>
+<tr>
+  <td>delta = D_L/v</td>
+  <td>Boundary layer thickness; used in numerical estimates and physical interpretation</td>
+</tr>
+</tbody>
+</table>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/oke2/the-transformation-files/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

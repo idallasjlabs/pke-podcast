@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ep 19/24: [Gleim 5.3] Partnership Taxation: Formation and Basis — Script</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-reg/episode_18/script.html">← Ep. 18</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-reg/episode_20/script.html">Ep. 20 →</a></nav>
+<h1>Episode 19: Partnership Taxation — Formation and Basis</h1>
+<p>[HOST]: Welcome back to CPA REG Prep. I'm your host, and Professor Matilda Reyes is back with me — CPA, former Big Four audit manager, and your guide through the REG section. Matilda, we've now covered C corporations and S corporations. What's the third entity type?</p>
+<p>[EXPERT]: Partnerships! [laughs] And honestly, I think this is the entity type that best represents &quot;pure&quot; pass-through taxation. No entity-level tax, ever — not even the conditional pass-through we saw with S corporations. Income and loss flow straight through to the partners.</p>
+<p>[HOST]: Let's connect this to what we already know. In Episode 17, we covered Section 351 — nonrecognition when property goes into a corporation, but only if the contributor group controls at least 80% afterward. Does partnership formation work the same way?</p>
+<p>[EXPERT]: Similar concept, but actually even more generous. That's IRC Section 721 — the general rule is that no gain or loss is recognized to a partner OR to the partnership when property is contributed to a partnership in exchange for a partnership interest. [pauses] And here's the key difference from Section 351: there's no control requirement at all. You could contribute property for a 1% partnership interest, and Section 721 nonrecognition still applies. No 80% test, no group aggregation rules to worry about.</p>
+<p>[HOST]: That's much simpler than the corporate rule.</p>
+<p>[EXPERT]: It really is, with two important exceptions you need to know. First, if the contributed property would cause the partnership to be treated as an &quot;investment company&quot; — basically, a partnership that's just a diversified basket of securities and similar assets — Section 721 nonrecognition doesn't apply. That's a narrow exception and not heavily tested. Second — and this one IS heavily tested — a partner who contributes only SERVICES, not property, does not get nonrecognition treatment. If someone receives a partnership interest in exchange for services rendered, they recognize ordinary income equal to the fair market value of the interest received.</p>
+<p>[HOST]: So sweat equity is taxable, but contributing your truck or your cash isn't?</p>
+<p>[EXPERT]: Exactly right. Services aren't &quot;property&quot; for Section 721 purposes, so that exchange looks like compensation income to the IRS, not a tax-free contribution.</p>
+<p>[HOST]: Okay, let's talk basis. In Episode 18, we spent a lot of time on S corporation shareholder stock and debt basis. Is partnership basis similar?</p>
+<p>[EXPERT]: There's a similar SPIRIT, but the mechanics diverge in an important way, and this is really the heart of today's episode. First, I need to introduce two terms: outside basis and inside basis. [pauses] Outside basis is the partner's own basis in their partnership interest — think of it as parallel to the S corporation shareholder's stock basis from last episode. Inside basis is the partnership's basis in the assets it actually holds — parallel to the corporation's basis in contributed property from Episode 17.</p>
+<p>[HOST]: So outside basis belongs to the partner, inside basis belongs to the partnership itself.</p>
+<p>[EXPERT]: Exactly. At the moment of formation, in a simple contribution, these two numbers start out equal — if a partner contributes property with a basis of $25,000, the partner's outside basis is $25,000, and the partnership's inside basis in that same property is $25,000. But they can diverge over time — for instance, if a partner sells their partnership interest to a third party, the buyer's outside basis is whatever they paid for the interest, but the partnership's inside basis in its assets doesn't automatically change to match. That divergence is exactly why the distinction matters — they're two different assets, from two different points of view, that just happen to start at the same number.</p>
+<p>[HOST]: Got it. Now, where does this get complicated?</p>
+<p>[EXPERT]: Liabilities. [laughs] This is where partnership basis really earns its reputation as one of the trickiest numeric topics in REG. Here's the rule, under IRC Section 752: when a partner contributes property that's subject to a liability, and the partnership assumes that liability, two things happen simultaneously. First, the contributing partner is treated as receiving a deemed cash distribution equal to the FULL amount of the liability they're relieved of. Second — and this is the part people forget — the contributing partner is simultaneously treated as making a deemed cash CONTRIBUTION equal to their own continuing share of that same liability, because after formation, all the partners — including the contributing partner — now bear a proportionate share of that partnership debt.</p>
+<p>[HOST]: So it's not a clean &quot;subtract the whole liability&quot; — some of it comes back?</p>
+<p>[EXPERT]: Exactly. The NET effect on the contributing partner's basis is a decrease equal only to the portion of the liability now shifted onto the OTHER partners — not the whole liability. Recourse liabilities get allocated based on economic risk of loss — basically, who would actually have to pay if the partnership defaulted. Nonrecourse liabilities are generally allocated based on the partners' profit-sharing ratios.</p>
+<p>[HOST]: Let's run the numbers, because I think that's the only way this really lands.</p>
+<p>[EXPERT]: Absolutely. Say a partner contributes property with an adjusted basis of $25,000 and a fair market value of $50,000. That property is subject to a $20,000 recourse liability, and the partnership assumes it. After formation, this partner's overall share of partnership liabilities is 40%. [pauses] Step one: figure out the partner's own continuing share of that $20,000 liability. Forty percent of $20,000 is $8,000 — that's the deemed contribution, the share the partner still bears.</p>
+<p>[HOST]: So $8,000 comes back to the partner as basis.</p>
+<p>[EXPERT]: Right. Step two: the deemed distribution is the FULL $20,000 liability relief. Step three: net the two together. The partner's outside basis starts with their $25,000 basis in the contributed property, minus the full $20,000 liability relief, plus their $8,000 continuing share. $25,000 minus $20,000 plus $8,000 equals $13,000.</p>
+<p>[HOST]: Outside basis of $13,000.</p>
+<p>[EXPERT]: Exactly. And notice the shortcut: the NET decrease to basis is really just the OTHER partners' 60% share of the liability — 60% of $20,000 is $12,000, and $25,000 minus $12,000 also gets you to $13,000. Same answer, two ways to think about it.</p>
+<p>[HOST]: Does this ever trigger a taxable gain?</p>
+<p>[EXPERT]: Great question, and this is the analytical trap the exam loves. Under IRC Section 731, if the deemed cash distribution — meaning the NET decrease from the liability shift — exceeds the partner's basis in their partnership interest BEFORE considering the liability, the excess is treated as gain from the sale or exchange of the partnership interest. [pauses] In our example, the net decrease was $12,000, and the partner's basis before the liability effect was $25,000. Since $12,000 is less than $25,000, there's no gain — the basis simply steps down to $13,000. But if that liability had been large enough that the OTHER partners' share exceeded $25,000, the excess over $25,000 would be taxable gain to the contributing partner.</p>
+<p>[HOST]: So you always have to check: does the net decrease exceed the pre-liability basis?</p>
+<p>[EXPERT]: Every single time. That's the check most candidates skip, and it's exactly the check the exam wants you to perform.</p>
+<p>[HOST]: What about basis adjustments after formation — during the life of the partnership?</p>
+<p>[EXPERT]: Same general shape as what we saw with S corporations, plus the liability piece. Outside basis increases for additional contributions, the partner's distributive share of partnership income — including tax-exempt income — and increases in the partner's share of partnership liabilities. Outside basis decreases for distributions, the partner's distributive share of partnership losses, and decreases in the partner's share of partnership liabilities. Notice liabilities show up on BOTH sides — an increase in your share of partnership debt increases your basis, just like a cash contribution would, and a decrease in your share works like a distribution.</p>
+<p>[HOST]: That's a really important nuance — debt isn't just a debt-basis side conversation like it was for S corporations. It's baked directly into outside basis.</p>
+<p>[EXPERT]: Exactly, and that's the single biggest structural difference between partnership basis and S corporation basis. S corporation shareholders track stock basis and debt basis as two separate buckets, and debt basis only arises from direct loans. Partners have just ONE basis number — outside basis — and their share of ANY partnership liability, whether the partner personally loaned money or not, feeds directly into that single number.</p>
+<p>[HOST]: Let's do an exam-style question.</p>
+<p>[EXPERT]: Let's go.</p>
+<p>[HOST]: &quot;Which statement correctly distinguishes a partner's outside basis from the partnership's inside basis in contributed property? A) They must always remain equal for the life of the partnership. B) Outside basis is the partnership's basis in its assets; inside basis is the partner's basis in the partnership interest. C) Outside basis is the partner's basis in the partnership interest; inside basis is the partnership's basis in its assets — the two may diverge over time. D) Inside basis is only relevant for S corporations, not partnerships.&quot;</p>
+<p>[EXPERT]: Let's eliminate. [pauses] Option A — claiming they must ALWAYS remain equal — is wrong. They start equal at a simple formation, but events like a partner selling their interest to a third party can cause them to diverge. Eliminate. Option B has the definitions completely backwards — outside is the partner's, inside is the partnership's, not the reverse. Eliminate. Option D is simply false — inside basis is a partnership concept, not an S corporation concept; S corporations don't use this outside/inside basis framework at all. Eliminate. That leaves option C, which correctly states outside basis is the partner's interest, inside basis is the partnership's asset basis, and that they can diverge. The answer is C.</p>
+<p>[HOST]: That's a clean test of whether you actually know which basis belongs to whom.</p>
+<p>[EXPERT]: And that's exactly why it's tested so often — it's conceptually simple once you have it, but very easy to flip the definitions under exam pressure if you haven't drilled it.</p>
+<p>[HOST]: Great episode. Let's wrap up the must-knows.</p>
+<p>[EXPERT]: Four things. First: Section 721 gives nonrecognition on partnership formation with NO control requirement — broader than Section 351 — but services contributions are taxable as ordinary income at fair market value. Second: outside basis is the partner's, inside basis is the partnership's — they start equal but can diverge. Third: partnership liabilities directly affect a partner's outside basis under Section 752 — the net effect is a decrease equal to the OTHER partners' share of any liability relief, with recourse debt allocated by economic risk of loss and nonrecourse debt generally by profit-sharing ratio. Fourth: always check whether that net decrease exceeds the partner's pre-liability basis — if it does, the excess is taxable gain under Section 731.</p>
+<p>[HOST]: Excellent. What's coming up next?</p>
+<p>[EXPERT]: Episode 20 builds directly on today's basis foundation — we're covering partnership distributions, the difference between current and liquidating distributions, and what actually terminates a partnership for tax purposes. It's the natural next step once you understand how basis is built. That's Gleim Study Unit 5.4.</p>
+<p>[HOST]: Looking forward to it. Homework?</p>
+<p>[EXPERT]: Work the Gleim Study Unit 5.3 MCQs. Focus on three things: Section 721 nonrecognition and its services-contribution exception, calculating outside basis when liabilities are involved, and clearly distinguishing outside basis from inside basis.</p>
+<p>[HOST]: Perfect. Listeners, the show notes have the full liability basis walkthrough and links to the IRC sections we covered today. Until next time — remember, outside basis is yours, inside basis is the partnership's, and liabilities move both numbers. See you in Episode 20!</p>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-reg/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

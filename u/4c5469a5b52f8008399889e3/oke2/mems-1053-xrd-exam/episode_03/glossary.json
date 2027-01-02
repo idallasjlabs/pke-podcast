@@ -1,0 +1,123 @@
+[
+  {
+    "term": "Miller indices",
+    "technical_def": "A set of three integers (hkl) that uniquely identify a crystallographic plane by the reciprocals of the fractional intercepts the plane makes with the unit cell axes; negative indices are denoted with a bar; the notation extends to {hkl} for families of symmetry-equivalent planes, [uvw] for specific directions, and <uvw> for families of equivalent directions.",
+    "layman_def": "A three-number code that tells you how a flat plane slices through a crystal — like GPS coordinates for a crystal plane. You find them by looking at where the plane crosses the three crystal axes, flipping those numbers upside down, and clearing fractions.",
+    "examples": [
+      "(100): a plane that intercepts the a-axis at one unit and is parallel to the b and c axes — it slices the unit cell parallel to one face.",
+      "(110): a plane that intercepts the a-axis and b-axis at one unit each and is parallel to c — it cuts diagonally across the unit cell.",
+      "(210): a plane intercepting the a-axis at 1/2, the b-axis at 1, and parallel to c — found by taking reciprocals of (1/2, 1, infinity) to get (2, 1, 0).",
+      "{111} in cubic: the family of 8 equivalent planes including (111), (bar-1,1,1), (1,bar-1,1), (1,1,bar-1) and their negatives — the octahedral planes."
+    ]
+  },
+  {
+    "term": "Bravais lattice",
+    "technical_def": "One of exactly 14 distinct three-dimensional lattice types that describe all possible periodic arrangements of lattice points in space, classified by crystal system (7 types) and centering type (P, I, F, C, R); each Bravais lattice has characteristic translational symmetry that determines which diffraction peaks are systematically absent.",
+    "layman_def": "One of 14 possible patterns for arranging identical points in three-dimensional space so the arrangement looks the same from every point — like 14 different wallpaper patterns, but in 3D. The pattern type tells you which X-ray peaks will appear and which will be missing.",
+    "examples": [
+      "cP (simple cubic): lattice points only at cube corners; only polonium crystallizes this way among elements.",
+      "cI (BCC, body-centered cubic): lattice points at corners plus the cube center; iron at room temperature, tungsten, molybdenum, chromium.",
+      "cF (FCC, face-centered cubic): lattice points at corners plus each face center; copper, aluminum, nickel, gold, silver.",
+      "Hexagonal P: lattice points at corners of a hexagonal prism; zinc, magnesium, titanium (HCP metals use this lattice with a two-atom motif)."
+    ]
+  },
+  {
+    "term": "Crystal system",
+    "technical_def": "One of seven categories that classify unit cells by the symmetry constraints on their lattice parameters (edge lengths a, b, c and angles alpha, beta, gamma); from lowest to highest symmetry: triclinic, monoclinic, orthorhombic, tetragonal, trigonal, hexagonal, cubic; each system supports specific Bravais lattice centering types.",
+    "layman_def": "One of seven basic box shapes that crystals can use as their building block — from the least symmetric (a totally lopsided box with no right angles) to the most symmetric (a perfect cube). The shape determines how many numbers you need to describe the box.",
+    "examples": [
+      "Triclinic: a != b != c, alpha != beta != gamma != 90 degrees — maximum 6 independent parameters; example: kyanite (Al2SiO5).",
+      "Tetragonal: a = b != c, all angles 90 degrees — 2 independent parameters (a and c); example: BaTiO3 below 125 degrees C, tin (white).",
+      "Cubic: a = b = c, alpha = beta = gamma = 90 degrees — 1 independent parameter (a); most metals, many ceramics, most semiconductors.",
+      "Hexagonal: a = b != c, alpha = beta = 90 degrees, gamma = 120 degrees — 2 independent parameters; example: graphite, zinc, ice."
+    ]
+  },
+  {
+    "term": "Systematic absence",
+    "technical_def": "A diffraction peak that is forbidden (has zero structure factor F_hkl = 0) due to the translational symmetry of the Bravais lattice or the presence of glide planes or screw axes; for cubic lattices, cI requires h+k+l = even (all odd sums absent), and cF requires h,k,l all even or all odd (mixed indices absent); also called extinction rules or selection rules.",
+    "layman_def": "A peak that should exist based on Bragg's Law but is missing from the diffraction pattern because waves from different atoms in the unit cell cancel each other out perfectly — like two speakers playing the same note exactly out of phase so you hear silence.",
+    "examples": [
+      "BCC (cI): the (100) reflection is absent because the body-center atom scatters exactly out of phase with the corner atoms when h+k+l is odd.",
+      "FCC (cF): the (110) reflection is absent because face-center atoms create destructive interference when indices are mixed (some odd, some even).",
+      "Diamond cubic: additional absences beyond FCC rules — (222) is absent because the two-atom motif causes cancellation when h+k+l = 4n+2.",
+      "Simple cubic (cP): no systematic absences from the lattice — all hkl reflections are allowed."
+    ]
+  },
+  {
+    "term": "N value",
+    "technical_def": "The integer N = h^2 + k^2 + l^2 that characterizes a set of Miller indices (hkl) for cubic crystals; N determines the d-spacing via d = a/sqrt(N) and the diffraction angle via sin^2(theta) = lambda^2 * N / (4a^2); the sequence of observed N values uniquely identifies the Bravais lattice type (cP, cI, or cF).",
+    "layman_def": "A single number that summarizes the Miller indices of a peak — just add up the squares of h, k, and l. Higher N means the planes are closer together and the peak appears at a larger angle. The pattern of which N values show up tells you the crystal type.",
+    "examples": [
+      "N = 1: the (100) plane; only appears in cP patterns.",
+      "N = 3: the (111) plane; appears in cP, cF, and diamond cubic patterns but not cI.",
+      "N = 7: impossible — no combination of three integers squared sums to 7; a critical exam trap.",
+      "N = 14: the (321) plane; h+k+l = 6 (even), so it appears in cI; indices are mixed, so it does not appear in cF."
+    ]
+  },
+  {
+    "term": "cP (simple cubic / primitive cubic)",
+    "technical_def": "The cubic Bravais lattice with lattice points only at the eight corners of the cube; one lattice point per unit cell; Pearson symbol cP; all reflections with N = h^2+k^2+l^2 >= 1 are allowed (no systematic absences from the lattice); the rarest cubic structure among elements.",
+    "layman_def": "The simplest cubic arrangement — atoms only at the corners of the cube, nothing in the middle or on the faces. It is so inefficient at packing atoms (only 52% of space filled) that almost no real material uses it.",
+    "examples": [
+      "Polonium (Po): the only element that crystallizes in the simple cubic structure at standard conditions; a = 3.359 Angstroms.",
+      "Alpha-manganese has a complex cubic structure sometimes described with cP Bravais lattice but with a large motif of 58 atoms per unit cell.",
+      "Many AB compounds with CsCl structure use cP Bravais lattice with a two-atom motif: CsCl, CsBr, NiAl.",
+      "In diffraction: cP patterns show all possible N values (1, 2, 3, 4, 5, 6, 8, 9...) — the most peaks of any cubic type."
+    ]
+  },
+  {
+    "term": "cI (body-centered cubic / BCC)",
+    "technical_def": "The cubic Bravais lattice with lattice points at the eight corners and one at the body center (1/2, 1/2, 1/2); two lattice points per unit cell; Pearson symbol cI; selection rule requires h+k+l = even for allowed reflections; observed N sequence: 2, 4, 6, 8, 10, 12, 14, 16...",
+    "layman_def": "A cubic arrangement with atoms at every corner plus one atom right in the middle of the cube. The center atom causes certain X-ray reflections to cancel out — specifically, any peak where the three Miller indices add up to an odd number vanishes.",
+    "examples": [
+      "Iron (alpha-Fe, ferrite): a = 2.866 Angstroms; the stable room-temperature form of iron; BCC structure makes it magnetic.",
+      "Tungsten (W): a = 3.165 Angstroms; the prototypical refractory BCC metal; highest melting point of any element.",
+      "Chromium (Cr): a = 2.884 Angstroms; BCC; used in stainless steel and hard chrome plating.",
+      "Molybdenum (Mo): a = 3.147 Angstroms; BCC; common X-ray tube anode material."
+    ]
+  },
+  {
+    "term": "cF (face-centered cubic / FCC)",
+    "technical_def": "The cubic Bravais lattice with lattice points at the eight corners and six face centers; four lattice points per unit cell; Pearson symbol cF; selection rule requires h, k, l to be all even or all odd (unmixed) for allowed reflections; observed N sequence: 3, 4, 8, 11, 12, 16, 19, 20...",
+    "layman_def": "A cubic arrangement with atoms at every corner plus one atom in the center of each of the six faces. The face-center atoms cause any peak with a mix of odd and even Miller indices to cancel out.",
+    "examples": [
+      "Copper (Cu): a = 3.615 Angstroms; the standard calibration material for powder XRD; cF structure.",
+      "Aluminum (Al): a = 4.049 Angstroms; cF; lightweight structural metal; first peak is (111) at N = 3.",
+      "Gold (Au): a = 4.078 Angstroms; cF; used in thin-film XRD calibration and electron microscopy standards.",
+      "Gamma-iron (austenite): a = 3.591 Angstroms; cF; the high-temperature form of iron stable above 912 degrees C."
+    ]
+  },
+  {
+    "term": "Powder diffraction pattern",
+    "technical_def": "The intensity-versus-2theta record obtained by directing a monochromatic X-ray beam at a polycrystalline (powder) sample and measuring the diffracted intensity as a function of the scattering angle 2theta; peaks appear at angles satisfying Bragg's Law for each allowed set of (hkl) planes; the pattern is characteristic of the crystal structure and lattice parameters and serves as a fingerprint for phase identification.",
+    "layman_def": "A chart that shows where and how strongly X-rays bounce off a powdered crystal sample at different angles — like a barcode that is unique to each crystal structure. The positions of the peaks tell you the size and shape of the unit cell, and which peaks are present or absent tells you the arrangement of atoms.",
+    "examples": [
+      "Copper powder pattern: peaks at N = 3, 4, 8, 11, 12, 16... confirming FCC structure; used as the standard reference material.",
+      "Steel XRD: two overlapping patterns — BCC ferrite (N = 2, 4, 6, 8...) and FCC austenite (N = 3, 4, 8, 11...) — indicate a dual-phase microstructure.",
+      "ICDD Powder Diffraction File: a database of over 384,000 reference patterns used for search-match phase identification.",
+      "HW6 Q1: seven peaks indexed as N = 2, 4, 6, 8, 10, 12, 14 identifying a BCC material with a = 4.238 Angstroms."
+    ]
+  },
+  {
+    "term": "Indexing (powder pattern)",
+    "technical_def": "The process of assigning Miller indices (hkl) and N values to each peak in a powder diffraction pattern by analyzing the ratios of sin^2(theta) values; for cubic crystals, the 7-step procedure involves computing sin^2(theta), forming ratios, identifying the N-value sequence to determine the Bravais lattice type, assigning hkl, and calculating the lattice parameter a from each peak.",
+    "layman_def": "The detective work of figuring out which crystal plane caused each peak in an X-ray pattern — like decoding a barcode. You compare the peak positions mathematically, look for patterns in the numbers, and use those patterns to identify the crystal type and measure its dimensions.",
+    "examples": [
+      "HW6 Q1: seven peaks with sin^2(theta) ratios of 1:2:3:4:5:6:7 — recognized as cI (BCC) by noting that N = 7 is impossible, so true N values are 2, 4, 6, 8, 10, 12, 14.",
+      "FCC indexing: sin^2(theta) ratios of 1:1.33:2.67:3.67:4:5.33 — the non-integer ratios are the fingerprint of face-centered cubic.",
+      "Verification step: after indexing, calculate a from each peak — if all values agree within experimental error, the indexing is correct.",
+      "Failed indexing: if no cubic N-value sequence fits the data, the crystal may be tetragonal, hexagonal, or lower symmetry."
+    ]
+  },
+  {
+    "term": "Nelson-Riley extrapolation",
+    "technical_def": "A precision method for determining the lattice parameter of a cubic crystal by plotting the calculated lattice parameter a from each peak against the Nelson-Riley function f(theta) = cos^2(theta)/sin(theta) + cos^2(theta)/theta, then extrapolating the linear fit to f(theta) = 0 (corresponding to theta = 90 degrees) where systematic errors vanish; the y-intercept is the best estimate of a.",
+    "layman_def": "A plotting trick that corrects for measurement errors in X-ray diffraction. You calculate the lattice parameter from each peak, plot them on a graph, draw a best-fit line, and read off where the line hits the y-axis — that point gives you the most accurate answer because it corresponds to an angle where errors disappear.",
+    "examples": [
+      "Silicon lattice parameter: Nelson-Riley extrapolation from high-angle peaks gives a = 5.43102 Angstroms, matching the NIST certified reference value to 5 decimal places.",
+      "Thermal expansion study: measure a at multiple temperatures using Nelson-Riley at each temperature to get precise a values, then calculate the coefficient of thermal expansion.",
+      "Quality check: if the Nelson-Riley plot is not linear, systematic errors other than those corrected by the method are present — possibly sample displacement or transparency effects.",
+      "High-angle peaks cluster near f(theta) = 0 and give the most reliable individual a values, confirming that high-angle data should be weighted more heavily."
+    ]
+  }
+]

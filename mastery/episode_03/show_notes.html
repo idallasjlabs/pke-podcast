@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Skills, hooks and subagents: the harness around the model</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_02/show_notes.html">← Ep. 2</a> <a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_04/show_notes.html">Ep. 4 →</a></nav>
+<h1>Mastery Plan, Episode 3: Agent Skills, Hooks and Subagents, and What Fails Open</h1>
+<h2>Summary</h2>
+<ul>
+<li>A skill is a folder with SKILL.md; only name and description load at startup, the body loads when used, and custom commands are merged into skills.</li>
+<li>MCP loads tools on demand through tool search by default; skills teach workflows, MCP connects live systems (the keep/replace judgment in this episode is the host's opinion, not sourced).</li>
+<li>Hooks: exit 2 blocks, exit 1 and other codes do not, the default is fail-open, and <code>&quot;onFailure&quot;: &quot;block&quot;</code> (v2.1.295) makes command, http and mcp_tool hooks fail closed, except on Stop-type events.</li>
+<li>Subagents run in their own context without your conversation, can be tool-restricted and worktree-isolated, and are a poor fit for iterative, shared-context work.</li>
+<li>Headless runs execute project hooks unless <code>--bare</code> is used, which skips them.</li>
+</ul>
+<h2>Exercises (run on your Mac, in pke, llm_settings and agentshroud)</h2>
+<p>Block 1 tie-in: these produce (a) one skills/instructions layout that works in Claude Code and Antigravity CLI, (b) an audit of every MCP server (keep, replace by CLI plus skill, or drop) with context tokens at session start before and after, and cover knowledge-check points 1 (why the harness matters as much as the model) and 2 (loading tools on demand; when MCP is still right).</p>
+<h3>1. Move a repeated instruction from CLAUDE.md into a skill and measure it</h3>
+<ol>
+<li>In a fresh <code>claude</code> session in pke or llm_settings, run <code>/context</code> and note the total.</li>
+<li>Pick a block that repeats, for example the graph workflow or ticket closeout steps. Create <code>.claude/skills/&lt;name&gt;/SKILL.md</code> with <code>name</code>, a sharp <code>description</code>, and the block as the body (under 500 lines). Add <code>disable-model-invocation: true</code> if it has side effects.</li>
+<li>Delete the block from <code>CLAUDE.md</code>.</li>
+<li>Start a fresh session, run <code>/context</code> again, and note the difference. Run <code>/skill-doctor</code> to see what each skill costs and how often it is used.</li>
+</ol>
+<ul>
+<li>Improvement: keep CLAUDE.md for rules needed every session; move occasional procedures to skills.</li>
+</ul>
+<h3>2. Prove a hook blocks (exit 2) and that exit 1 would not</h3>
+<ol>
+<li>Copy one commit-guard hook script into a scratch worktree (<code>claude --worktree guard-test</code>).</li>
+<li>Make the script <code>exit 1</code> on a bad commit; show the commit still goes through.</li>
+<li>Change it to <code>exit 2</code> with a reason on stderr; show it is blocked.</li>
+<li>Add <code>&quot;onFailure&quot;: &quot;block&quot;</code> to the hook, break the script so it cannot start, and confirm the action is now blocked.</li>
+<li>List which of your guards would have failed open.</li>
+</ol>
+<ul>
+<li>Improvement: add <code>&quot;onFailure&quot;: &quot;block&quot;</code> to every commit guard that is meant as a gate (not effective on Stop, SubagentStop, TaskCompleted, TeammateIdle or background hooks).</li>
+</ul>
+<h3>3. MCP audit</h3>
+<ol>
+<li>List every MCP server in use across pke, llm_settings and agentshroud (<code>claude mcp list</code>, and <code>/mcp</code> in a session).</li>
+<li>For each, run <code>/context</code> at session start and record the total (before).</li>
+<li>Decide keep (live, authenticated system), replace by CLI plus skill, or drop.</li>
+<li>Apply the change, start a fresh session, record the total again (after).</li>
+<li>Note whether tool search is on (default); <code>ENABLE_TOOL_SEARCH=false</code> loads tools up front.</li>
+</ol>
+<ul>
+<li>Improvement: one table in llm_settings with server, decision and before/after tokens.</li>
+</ul>
+<h3>4. One skills layout for both tools</h3>
+<ol>
+<li>Put one skill in <code>.claude/skills/&lt;name&gt;/SKILL.md</code> in llm_settings; keep shared instructions in <code>AGENTS.md</code> imported from <code>CLAUDE.md</code>.</li>
+<li>Open the repo in Antigravity CLI and test by hand whether it finds the skill and the instructions. Record &quot;found&quot; or &quot;not found&quot; as your own observation.</li>
+</ol>
+<ul>
+<li>Improvement: a single documented layout, with the tool-specific adjustments only where your test showed a difference.</li>
+</ul>
+<h3>5. Subagent definition review</h3>
+<ol>
+<li>For each file in <code>.claude/agents/</code> (and <code>~/.claude/agents/</code>), check <code>tools</code>/<code>disallowedTools</code>, that rules the agent must follow are written into the definition (it does not see your conversation), and <code>isolation: worktree</code> if it edits files in parallel.</li>
+<li>For each task you delegate, apply the documented test: verbose and self-contained with a summary back, or needs enforced tool limits; otherwise keep it in the main conversation.</li>
+</ol>
+<ul>
+<li>Improvement: one restated-rules block at the top of each agent definition.</li>
+</ul>
+<h3>6. Unattended jobs and guards</h3>
+<ol>
+<li>For each scheduled <code>claude -p</code> job, record whether it uses <code>--bare</code> (skips hooks) and whether its guards are expected to run.</li>
+<li>Fix any mismatch.</li>
+</ol>
+<h2>Sources (all fetched 2026-12-31; docs pages show no publish date)</h2>
+<ul>
+<li>https://code.claude.com/docs/en/skills (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/slash-commands (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/hooks (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/sub-agents (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/mcp (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/headless (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/permissions (seen 2026-12-31)</li>
+<li>https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills (published 2025-10-16; update note 2025-12-18; seen 2026-12-31)</li>
+<li>https://github.com/anthropics/skills (seen 2026-12-31)</li>
+<li>https://github.com/anthropics/claude-code/releases and https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md (v2.1.295 released 2026-10-08, v2.1.349 2026-12-16, v2.1.353 2026-12-18; seen 2026-12-31)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Anything about Antigravity CLI.</li>
+<li>Exact publish dates of docs pages.</li>
+<li>The Stop hook's repeat-protection field and the general exit-code-2 section of the hooks page (in unread parts).</li>
+<li>What <code>/context</code> breaks down per tool or per skill.</li>
+<li>Agent SDK package install names.</li>
+<li>The MCP-versus-skills comparison: the sources give no direct one; the keep/replace guidance is the host's judgment.</li>
+<li>Classifier accuracy (vendor-reported only).</li>
+<li>About 14K of the sub-agents page and the last ~10K of the skills page were not read.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_03/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/mastery/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

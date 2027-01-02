@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Financial Risk Management: Derivatives and Hedging</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_10/show_notes.html">← Ep. 10</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_12/show_notes.html">Ep. 12 →</a></nav>
+<h1>Episode 11 Show Notes: Financial Risk Management — Derivatives and Hedging</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes shifts from valuation math into financial risk management. We identify the three core financial risks — interest rate, foreign currency, and commodity price risk — and walk through the four main derivative instruments (forwards, futures, options, swaps) companies use to hedge them. We then dig into hedge accounting classification under ASC 815 (Accounting Standards Codification Topic 815, Derivatives and Hedging): fair value hedges vs. cash flow hedges, and close with two CPA exam-style MCQs distinguishing hedging from speculating.</p>
+<p><strong>Gleim Study Unit:</strong> 3.3 — Financial Risk Management
+<strong>Exam Section:</strong> Business Analysis and Reporting (BAR)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>Three core financial risks:</strong> interest rate risk, foreign currency (FX) risk, and commodity price risk.</li>
+<li><strong>Four derivative tools:</strong> forwards (customized, OTC, counterparty risk), futures (standardized, exchange-traded, marked to market daily), options (right not obligation, premium paid), and swaps (exchange of cash flows, often fixed-for-floating).</li>
+<li><strong>Fair value hedge:</strong> hedges changes in the fair value of a recognized asset/liability or firm commitment — gains/losses hit earnings immediately.</li>
+<li><strong>Cash flow hedge:</strong> hedges variability in cash flows from a forecasted transaction — effective portion goes to Other Comprehensive Income (OCI) first, then reclassified to earnings when the transaction affects earnings.</li>
+<li><strong>Hedging requires an underlying exposure being offset</strong> — without one, the same derivative position is speculation, not hedging.</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>The Three Core Financial Risks</h3>
+<ul>
+<li><strong>Interest rate risk</strong> — Exposure from variable-rate debt or fixed-rate instrument value changes</li>
+<li><strong>Foreign currency (FX) risk</strong> — Exposure from transactions, assets, or liabilities denominated in a foreign currency</li>
+<li><strong>Commodity price risk</strong> — Exposure from raw material or output price swings (e.g., jet fuel, wheat, copper)</li>
+</ul>
+<h3>The Derivative Toolkit</h3>
+<table>
+<thead>
+<tr>
+  <th>Instrument</th>
+  <th>Customization</th>
+  <th>Where Traded</th>
+  <th>Key Feature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Forward</strong></td>
+  <td>Customized</td>
+  <td>Over-the-counter (private)</td>
+  <td>Carries counterparty risk</td>
+</tr>
+<tr>
+  <td><strong>Future</strong></td>
+  <td>Standardized</td>
+  <td>Exchange</td>
+  <td>Marked to market daily; reduces counterparty risk</td>
+</tr>
+<tr>
+  <td><strong>Option</strong></td>
+  <td>Standardized or OTC</td>
+  <td>Exchange or OTC</td>
+  <td>Right, not obligation; premium paid</td>
+</tr>
+<tr>
+  <td><strong>Swap</strong></td>
+  <td>Customized</td>
+  <td>OTC</td>
+  <td>Exchange of cash flows (e.g., fixed-for-floating)</td>
+</tr>
+</tbody>
+</table>
+<h3>Fair Value Hedge vs. Cash Flow Hedge</h3>
+<table>
+<thead>
+<tr>
+  <th></th>
+  <th>Fair Value Hedge</th>
+  <th>Cash Flow Hedge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Hedges</strong></td>
+  <td>Changes in fair value of a recognized asset/liability or firm commitment</td>
+  <td>Variability in cash flows from a forecasted transaction or variable-rate item</td>
+</tr>
+<tr>
+  <td><strong>Gain/loss treatment</strong></td>
+  <td>Recognized in earnings immediately</td>
+  <td>Effective portion in OCI, reclassified to earnings later</td>
+</tr>
+<tr>
+  <td><strong>Example</strong></td>
+  <td>Hedging fair value swings on fixed-rate debt</td>
+  <td>Hedging future variable interest payments or a forecasted purchase</td>
+</tr>
+<tr>
+  <td><strong>Signal phrase</strong></td>
+  <td>&quot;Changes in fair value&quot;</td>
+  <td>&quot;Forecasted transaction&quot;</td>
+</tr>
+</tbody>
+</table>
+<h3>Hedging vs. Speculating</h3>
+<p>Hedging offsets an existing, identifiable business exposure. Speculating takes on a new derivative position purely for profit potential, with no offsetting exposure — same instrument, different business purpose and risk profile.</p>
+<h2>Exam Tips</h2>
+<ul>
+<li>Watch for the phrase <strong>&quot;forecasted transaction&quot;</strong> — a strong signal for a cash flow hedge.</li>
+<li>Watch for <strong>&quot;changes in fair value&quot;</strong> of a recognized asset/liability or firm commitment — a signal for a fair value hedge.</li>
+<li>Ask <strong>&quot;is there an underlying exposure?&quot;</strong> — if yes, it's a hedge; if no, it's speculation, regardless of instrument sophistication.</li>
+<li>Don't confuse a <strong>currency swap</strong> with an <strong>interest rate swap</strong> — read the scenario for which risk is actually being addressed.</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 3.3)</h2>
+<ol>
+<li>Risk identification (interest rate, FX, or commodity price) from a scenario</li>
+<li>Derivative instrument matching to a hedging need</li>
+<li>Fair value hedge vs. cash flow hedge classification, including OCI treatment</li>
+<li>Hedging vs. speculating determination</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://asc.fasb.org/815/">FASB Accounting Standards Codification — Topic 815: Derivatives and Hedging</a></li>
+<li><a href="https://corporatefinanceinstitute.com/resources/derivatives/hedging/">Corporate Finance Institute — Hedging</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-bar">AICPA CPA Exam Blueprints — BAR Discipline Section</a></li>
+<li><a href="https://www.gleim.com/cpa-review/">Gleim CPA Review — BAR Study Unit 3: Financial Management</a></li>
+<li><a href="https://www.investopedia.com/ask/answers/06/cashflowvsfairvaluehedge.asp">Investopedia — Fair Value Hedge vs. Cash Flow Hedge</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 12:</strong> Working Capital Management — Economic order quantity (EOQ), cash management techniques, and accounts receivable credit policy (Gleim SU 3.4) — the Series 3 finale</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_11/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_11/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/episode_11/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 3.3</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-bar/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

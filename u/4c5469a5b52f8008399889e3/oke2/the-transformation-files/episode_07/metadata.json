@@ -1,0 +1,35 @@
+{
+  "episode_number": 7,
+  "title": "Exam 2 Full Review — The Transformation Files: Final Session",
+  "series": "The Transformation Files — MEMS 1063 Exam 2 Study Guide",
+  "channel": "oke2",
+  "format": "solo",
+  "host": "Professor T",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "target_runtime_minutes": 50,
+  "chapters_covered": ["2", "3", "4"],
+  "hw7_questions_covered": ["Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7"],
+  "is_bonus_episode": true,
+  "tags": [
+    "exam review",
+    "phase transformations",
+    "MEMS 1063",
+    "interfaces",
+    "solidification",
+    "diffusion",
+    "partition coefficient",
+    "constitutional supercooling",
+    "eutectic",
+    "Scheil equation"
+  ],
+  "textbook": {
+    "title": "Phase Transformations in Metals and Alloys",
+    "authors": ["Porter, D.A.", "Easterling, K.E.", "Sherif, M.Y."],
+    "edition": "4th",
+    "year": 2022,
+    "publisher": "CRC Press",
+    "isbn": "9780367430344"
+  },
+  "generated_date": "2026-03-24",
+  "status": "complete"
+}

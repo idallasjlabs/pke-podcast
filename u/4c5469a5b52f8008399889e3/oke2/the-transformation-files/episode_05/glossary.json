@@ -1,0 +1,123 @@
+[
+  {
+    "term": "eutectic reaction",
+    "technical_def": "An invariant reaction in a binary phase diagram in which a single liquid phase decomposes simultaneously into two distinct solid phases at a fixed temperature and fixed composition; described as L → α + β; governed by Gibbs Phase Rule giving F = C − P + 1 = 2 − 3 + 1 = 0 at constant pressure.",
+    "layman_def": "A special transformation where a liquid metal mixture freezes into two different solid phases at the exact same moment, at one specific temperature and one specific composition — like water that can only freeze into a mixture of ice and salt crystals at one exact salt concentration.",
+    "examples": [
+      "Al-Si system: eutectic at 577°C and 12.6 wt% Si; liquid aluminum-silicon transforms simultaneously into alpha-Al and Si phases; basis of A356, A380 foundry alloys",
+      "Al-Cu system: eutectic at 548.2°C and 33 wt% Cu; liquid transforms into alpha-Al and Al2Cu (theta phase); forms in interdendritic regions of Al-Cu castings via Scheil enrichment",
+      "Pb-Sn solder: eutectic at 183°C and 61.9 wt% Sn; lowest melting point in entire Pb-Sn system; used for decades in electronics joining because it minimizes thermal damage to components",
+      "Fe-C system: eutectic at 1148°C and 4.3 wt% C; liquid iron transforms into austenite + Fe3C (ledeburite) in white iron, or austenite + graphite in gray iron; foundation of cast iron metallurgy"
+    ]
+  },
+  {
+    "term": "eutectic microstructure",
+    "technical_def": "The characteristic two-phase solid microstructure produced by cooperative growth of two phases from a eutectic liquid; typically lamellar (alternating flat plates) or rod-shaped (one phase as cylinders in a matrix); interlamellar spacing determined by growth rate and diffusivity via Jackson-Hunt theory.",
+    "layman_def": "The microscopic pattern you see when a eutectic reaction finishes — two different solid phases growing side by side in regular, interlocking layers or rods, like alternating stripes of two colors, each one only micrometers thick.",
+    "examples": [
+      "Pb-Sn eutectic: fine regular lamellae of lead-rich alpha and tin-rich beta, spacing 1-10 micrometers; textbook lamellar eutectic because both phases have rough (non-faceted) solid-liquid interfaces",
+      "Al-Si eutectic (unmodified): coarse irregular 'Chinese script' silicon plates in an aluminum matrix; silicon is faceted, creating anomalous eutectic morphology; detrimental to fatigue properties",
+      "Al-Si eutectic (Sr-modified): fine fibrous silicon needles in aluminum matrix; strontium poisons silicon growth direction, breaking up the coarse flakes; dramatically improves ductility and fatigue life",
+      "Gray cast iron graphite: flake graphite in austenite matrix; graphite grows in basal plane due to hexagonal crystal structure; flakes act as pre-existing cracks limiting tensile strength; converted to nodular morphology by Mg treatment"
+    ]
+  },
+  {
+    "term": "Scheil equation",
+    "technical_def": "A mathematical relationship describing the composition of solid forming at each increment of solidification under the assumptions of perfect liquid mixing, zero solid back-diffusion, and local interface equilibrium: C_S* = K × C_0 × (1 − f_S)^(K−1), where C_S* is the instantaneous solid composition, K is the partition coefficient, C_0 is the initial bulk composition, and f_S is the fraction solid.",
+    "layman_def": "An equation that predicts how solute concentration builds up in the last-to-freeze liquid during casting, when the solid cannot re-mix its composition — like predicting how strong your tea gets as you steep it without ever stirring it back.",
+    "examples": [
+      "Al-4%Cu: K=0.17, C_0=4%; first solid forms at 0.68 wt% Cu; liquid enriches to 33 wt% Cu at f_S≈0.92; eutectic forms in interdendritic channels even though bulk is only 4% Cu",
+      "Cu-5%Sn bronze: K(Sn)≈0.19; Scheil predicts interdendritic liquid reaches Cu-Sn eutectic composition even at 5% Sn; explains why bronze castings require long homogenization at 700-800°C",
+      "ProCAST/MAGMAsoft casting simulation: software uses Scheil equation to predict fraction eutectic, solidification range, and shrinkage porosity locations in complex aluminum castings before tooling is built",
+      "Gray cast iron at 3.2%C: Scheil behavior with enhanced Si effect predicts significant graphite-austenite eutectic in interdendritic regions even though bulk carbon is below 4.3% eutectic; controls graphite distribution and mechanical properties"
+    ]
+  },
+  {
+    "term": "partition coefficient",
+    "technical_def": "The ratio of solute concentration in the solid phase to solute concentration in the liquid phase at the solid-liquid interface under local equilibrium conditions; K = C_S / C_L (at interface); for K < 1, solute is rejected into the liquid; K is derived from the slopes of the liquidus and solidus lines on the binary phase diagram.",
+    "layman_def": "A number that describes how much a solid 'wants' versus 'doesn't want' to accept a foreign atom compared to the liquid — K=0.17 for Cu in Al means the solid only accepts 17% as much copper as the liquid has at that moment.",
+    "examples": [
+      "Cu in Al: K=0.17; only 17% as much copper goes into solid as is in liquid at the interface; strong partitioning into liquid drives rapid liquid enrichment toward eutectic composition",
+      "Sn in Cu: K≈0.19; very similar to Cu/Al; explains why Cu-Sn bronze alloys show severe coring and interdendritic eutectic in as-cast condition",
+      "Si in Al: K≈0.13; even stronger partitioning than Cu; Al-Si alloys show extreme Scheil behavior; commercial simulation tools carefully calibrate K values from CALPHAD databases",
+      "Ni in Fe: K≈0.83; much closer to 1; weak partitioning; Ni distributes much more evenly between dendrite core and interdendritic regions; explains why Ni-alloyed steels show less microsegregation than Cu-alloyed aluminum"
+    ]
+  },
+  {
+    "term": "hypoeutectic",
+    "technical_def": "Describing an alloy composition that lies to the left of the eutectic point on a binary phase diagram; upon cooling, primary alpha phase solidifies first, depleting the liquid in solute A and enriching it in solute B until the remaining liquid reaches the eutectic composition, whereupon the eutectic reaction completes solidification.",
+    "layman_def": "An alloy that is 'not rich enough' in solute to be eutectic — like having a dilute solution that partially freezes into a nearly pure crystal first, and only the concentrated dregs undergo the eutectic transformation.",
+    "examples": [
+      "Al-4%Cu: far left of the 33% Cu eutectic; primary alpha-Al dendrites form first; non-equilibrium Scheil behavior causes remaining liquid to reach eutectic composition; typical automotive and aerospace casting alloy family",
+      "A356 (Al-7%Si): below the 12.6% Si eutectic; large fraction of primary alpha-Al dendrites; eutectic fills interdendritic spaces; most widely used structural aluminum casting alloy globally",
+      "Hypoeutectic gray cast iron at 3.2%C: below 4.3% Fe-C eutectic; primary austenite dendrites form first; graphite-austenite eutectic fills interdendritic spaces; cast iron for pipe, cookware, engine blocks",
+      "40/60 Pb-Sn solder (40%Sn): left of 61.9% eutectic; solidifies over a temperature range (mushy zone); primary Pb-rich solid forms first; harder to work with than eutectic solder for electronics"
+    ]
+  },
+  {
+    "term": "hypereutectic",
+    "technical_def": "Describing an alloy composition that lies to the right of the eutectic point on a binary phase diagram; upon cooling, primary beta phase (or intermetallic compound) solidifies first, enriching the liquid in solute A until the remaining liquid reaches the eutectic composition from the right.",
+    "layman_def": "An alloy that is 'too rich' in solute — the solute-rich solid phase freezes out first, and only what's left over undergoes the eutectic transformation.",
+    "examples": [
+      "Al-18%Si piston alloy: above 12.6% Si eutectic; primary silicon particles (hard, wear-resistant) nucleate first; refined with phosphorus addition; used in racing engine pistons for exceptional wear resistance and low thermal expansion",
+      "White cast iron at 4.8%C: above 4.3% Fe-C eutectic; primary Fe3C (cementite) forms first — extremely hard and brittle; eutectic ledeburite fills remainder; used for grinding balls, mill liners, wear plates",
+      "Hypereutectic Pb-Sn at 80%Sn: right of 61.9% eutectic; primary tin-rich beta solidifies first; academic example for understanding phase diagram traversal from the right",
+      "Cu-P braze alloys: some compositions are hypereutectic in the Cu-P system; primary phases form and eutectic flows by capillary action into joint gaps; used for HVAC copper pipe brazing"
+    ]
+  },
+  {
+    "term": "microsegregation",
+    "technical_def": "Compositional variation in a solidified alloy on the length scale of the dendrite arm spacing (typically 10-500 micrometers); produced by Scheil-type non-equilibrium solidification in which solute is rejected from the solidifying solid into the interdendritic liquid, creating solute-lean dendrite cores and solute-rich interdendritic regions.",
+    "layman_def": "Compositional banding at the microscale within a single dendrite — the center has less solute, the outer layers have more — like a tree ring pattern of chemical composition, each ring reflecting the composition at the moment it froze.",
+    "examples": [
+      "Al-4%Cu as-cast: dendrite cores have ~0.68 wt% Cu; outer layers have progressively more; interdendritic eutectic at 33% Cu; homogenization at 495-505°C for 8-24 hours reduces gradient by allowing back-diffusion",
+      "Ni superalloy single crystals: significant microsegregation of refractory elements (Re, W, Mo) after directional solidification; must be homogenized at 1280-1310°C for 24-48 hours to achieve uniform chemistry needed for solution treatment",
+      "Dendritic arm spacing measurement: DAS measured from microsegregation profiles; finer DAS = shorter diffusion distance = faster homogenization; DAS controlled by cooling rate during solidification",
+      "EPMA analysis of stainless steel welds: electron probe microanalysis maps reveal Cr and Ni microsegregation across weld dendrites; affects corrosion resistance locally; controlled by post-weld heat treatment"
+    ]
+  },
+  {
+    "term": "coring",
+    "technical_def": "A form of microsegregation in which dendrites have a graded chemical composition from core to surface — solute-lean at the center (earliest to solidify) and solute-rich at the outer layers (latest to solidify) — resulting from Scheil-type solidification in which no back-diffusion occurs in the solid.",
+    "layman_def": "The apple-core effect in a dendrite: the center that froze first is lean in solute, and the outside layers that froze last are rich in solute — like a piece of candy with a plain center and a flavored coating, formed by the order in which each layer hardened.",
+    "examples": [
+      "Al-Cu dendrites in as-cast cylinder head: copper-lean core (~0.68 wt%), progressively copper-rich outer layers; interdendritic eutectic at 33% Cu; coring visible by optical metallography after deep etching or by SEM-EDS line scan",
+      "Bronze (Cu-Sn) as-cast: tin-lean dendrite cores, tin-rich outer shells, Cu-Sn eutectic at grain boundaries; produces hard outer-layer regions and soft core; must be homogenized before working",
+      "Stainless steel weld metal: Cr-lean dendrite cores and Cr-rich interdendritic zones; Cr depletion near grain boundaries can cause sensitization and intergranular corrosion in certain alloys",
+      "Superalloy DS castings: gamma-prime-forming elements (Al, Ti) depleted in dendrite cores; gamma-prime precipitates non-uniformly until homogenization is complete; homogenization cycle specification is a critical manufacturing parameter"
+    ]
+  },
+  {
+    "term": "columnar zone",
+    "technical_def": "The region in a solidified ingot or casting between the chill zone and the equiaxed center, consisting of elongated grains growing parallel to the heat flow direction (perpendicular to the mold wall); results from competitive grain growth in which grains with the fast-growth crystallographic direction aligned with heat flow direction overgrow and eliminate misoriented neighbors.",
+    "layman_def": "The zone of long, straight grain columns in a casting that point inward from the mold wall — like an army marching in from all sides toward the center, with the best-aligned soldiers outpacing and eliminating the others.",
+    "examples": [
+      "Steel ingot columnar zone: very large; columnar grains can span most of the ingot cross-section in medium-carbon steel; columnar zone is anisotropic — stronger along grain axis, weaker transverse; controlled by superheat and mold geometry",
+      "Directionally solidified Ni superalloy turbine vanes: intentionally produced 100% columnar zone with all columns aligned with blade axis; eliminates transverse grain boundaries that fail under thermal cycling; DS blades intermediate between equiaxed and single crystal",
+      "Al DC casting WITHOUT grain refiner: strong columnar zone; grains with <100> direction aligned to heat flow grow from the surface; grain refiner (Al-Ti-B) addition eliminates columnar in favor of equiaxed",
+      "Continuous casting steel: mold oscillation and electromagnetic stirring control the columnar zone thickness; thin-slab casters produce nearly fully columnar product for certain electrical steel grades requiring grain alignment"
+    ]
+  },
+  {
+    "term": "equiaxed zone",
+    "technical_def": "The central region of a solidified ingot, characterized by randomly oriented equiaxed (roughly equal dimensions in all directions) dendritic grains; forms when the thermal gradient falls below a critical value allowing equiaxed nucleation ahead of the advancing columnar solidification front; the columnar-to-equiaxed transition (CET) is controlled by the ratio of thermal gradient G to solidification velocity V.",
+    "layman_def": "The central zone in a casting where grains grew equally in all directions because there was no strong temperature gradient to force them to grow in a particular direction — like seeds sprouting equally in all directions when the soil temperature is uniform.",
+    "examples": [
+      "Al billet with Al-Ti-B grain refiner: TiB2 particles act as potent nucleation sites throughout the melt; large equiaxed zone replaces columnar zone; product has isotropic properties and better formability for subsequent extrusion or rolling",
+      "Ni superalloy equiaxed turbine disk: investment casting with high nucleation density produces fully equiaxed microstructure; equiaxed polycrystalline disk has good creep resistance in all directions; lower cost than DS or SX but cannot match blade performance",
+      "Steel ingot center equiaxed zone: last to solidify; highest concentration of rejected solute (macrosegregation); may contain shrinkage porosity; V-segregates and A-segregates form here; processed by cropping in high-quality steel production",
+      "Electromagnetic stirring in continuous casting: Lorentz force stirs the liquid pool; promotes copious nucleation ahead of solidification front; enlarges equiaxed zone; reduces centerline segregation in structural steel slabs"
+    ]
+  },
+  {
+    "term": "chill zone",
+    "technical_def": "The thin outermost layer of fine equiaxed grains in a solidified ingot or casting, formed at the mold wall due to the high cooling rate and large undercooling at the mold-metal interface; many grains nucleate simultaneously on the mold surface and on oxide inclusions or impurities in the melt near the wall.",
+    "layman_def": "The thin crust of tiny, randomly oriented grains that forms instantly when liquid metal hits the cold mold wall — like the fine-grained skin that forms when you splash boiling candy on a cold surface — fast cooling means many nuclei, many nuclei mean tiny grains.",
+    "examples": [
+      "Aluminum die casting: mold wall is water-cooled steel; chill zone can be <1 mm thick but is clearly visible after acid macroetch; fine equiaxed grains provide good surface finish and dimensional accuracy",
+      "Sand cast steel: sand mold extracts heat slowly; chill zone is thin and not well-developed; equiaxed zone is larger relative to columnar; product requires more post-processing for grain size control",
+      "Chilled iron casting: cast iron poured into a mold with metal inserts (chills) at wear surfaces; extremely fine equiaxed white iron at the chill surface (hard, wear-resistant); transitions to gray iron in unchill regions; used for camshafts, rolls",
+      "Investment casting superalloy equiaxed blades: ceramic mold has relatively low heat extraction; thin chill zone; mainly equiaxed nucleation from mold walls and grain refiner additions; controlled to give ~ASTM 3-5 grain size"
+    ]
+  }
+]

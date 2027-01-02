@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Information Security Fundamentals: The CIA Triad and Threat Landscape</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_12/show_notes.html">← Ep. 12</a> <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_14/show_notes.html">Ep. 14 →</a></nav>
+<h1>Episode 13 Show Notes: Information Security Fundamentals — The CIA Triad and Threat Landscape</h1>
+<h2>Episode Summary</h2>
+<p>In this episode, Professor Matilda Reyes opens Series 4 (Security, Confidentiality &amp; Privacy) by building the foundational vocabulary of information security. We cover the CIA triad (Confidentiality, Integrity, Availability), the critical distinction between threat, vulnerability, and risk, common threat actors and attack vectors (phishing, malware, ransomware, social engineering), and the six-phase security incident response lifecycle — closing with two full CPA exam-style MCQ walkthroughs.</p>
+<p><strong>Gleim Study Unit:</strong> 4.1 — Information Security Fundamentals
+<strong>Exam Section:</strong> Information Systems and Controls (ISC)</p>
+<h2>Key Takeaways</h2>
+<ol>
+<li><strong>The CIA triad is the universal lens for security scenarios:</strong> Confidentiality (no unauthorized disclosure), Integrity (no unauthorized alteration), Availability (accessible when needed)</li>
+<li><strong>A single incident can violate multiple triad elements at once</strong> — modern &quot;double-extortion&quot; ransomware typically threatens both confidentiality (data theft/leak) and availability (encryption/lockout)</li>
+<li><strong>Vulnerability → Threat → Risk is a chain, not a set of synonyms:</strong> vulnerability is the weakness, threat is the potential exploiter, risk is likelihood × impact</li>
+<li><strong>Threat actors include insiders, not just external hackers</strong> — malicious insiders (intentional) and negligent insiders (accidental) are both tested categories</li>
+<li><strong>The incident response lifecycle has six phases:</strong> preparation, identification, containment, eradication, recovery, lessons learned</li>
+</ol>
+<h2>Key Concepts Explained</h2>
+<h3>The CIA Triad</h3>
+<ul>
+<li><strong>Confidentiality</strong> — information accessible only to authorized parties (encryption, access controls, need-to-know)</li>
+<li><strong>Integrity</strong> — information is accurate, complete, and free from unauthorized alteration (hashing, checksums, audit trails)</li>
+<li><strong>Availability</strong> — authorized users can access systems/information when needed (redundancy, backups, business continuity)</li>
+</ul>
+<h3>Vulnerability vs. Threat vs. Risk</h3>
+<table>
+<thead>
+<tr>
+  <th>Term</th>
+  <th>Definition</th>
+  <th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Vulnerability</strong></td>
+  <td>A weakness that could be exploited</td>
+  <td>Unpatched server, weak password policy</td>
+</tr>
+<tr>
+  <td><strong>Threat</strong></td>
+  <td>A potential danger (actor or event) that could exploit the vulnerability</td>
+  <td>A cybercriminal, a piece of malware, a natural disaster</td>
+</tr>
+<tr>
+  <td><strong>Risk</strong></td>
+  <td>Likelihood a threat exploits a vulnerability, combined with impact</td>
+  <td>Probability of exploitation × business impact if it occurs</td>
+</tr>
+</tbody>
+</table>
+<h3>Attack Vectors</h3>
+<ul>
+<li><strong>Phishing</strong> — deceptive email/messaging to harvest credentials or deliver malware; spear phishing (targeted individual) and whaling (targeted executive) are variants</li>
+<li><strong>Malware</strong> — viruses (attach/replicate via files), worms (self-propagate without user action), trojans (disguised as legitimate software), spyware (covert monitoring)</li>
+<li><strong>Ransomware</strong> — malware that encrypts data/systems and demands payment; &quot;double extortion&quot; adds data theft/exfiltration before encryption</li>
+<li><strong>Social engineering</strong> — exploits human trust rather than technical flaws; includes pretexting, baiting, and tailgating in addition to phishing</li>
+</ul>
+<h3>Incident Response Lifecycle (Six Phases)</h3>
+<table>
+<thead>
+<tr>
+  <th>Phase</th>
+  <th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Preparation</td>
+  <td>Build the plan, train staff, ready tools before an incident occurs</td>
+</tr>
+<tr>
+  <td>Identification</td>
+  <td>Detect and confirm an incident has occurred</td>
+</tr>
+<tr>
+  <td>Containment</td>
+  <td>Limit the damage/spread (e.g., isolate affected systems)</td>
+</tr>
+<tr>
+  <td>Eradication</td>
+  <td>Remove the root cause (e.g., delete malware, close the vulnerability)</td>
+</tr>
+<tr>
+  <td>Recovery</td>
+  <td>Restore systems to normal operation, monitor for recurrence</td>
+</tr>
+<tr>
+  <td>Lessons Learned</td>
+  <td>Post-incident review to improve the plan</td>
+</tr>
+</tbody>
+</table>
+<h2>Exam Tips</h2>
+<ul>
+<li>If a scenario describes a technical weakness (unpatched software, misconfiguration), that's a <strong>vulnerability</strong>, not a threat</li>
+<li>A described actor or potential exploiter (hacker, malware, disaster) is the <strong>threat</strong></li>
+<li>Risk requires both a likelihood/probability component and an impact component — a scenario missing either isn't describing risk yet</li>
+<li>Isolating a compromised system is <strong>containment</strong>, not eradication — eradication is the actual removal of the root cause</li>
+<li>Watch for scenarios naming a specific individual (e.g., a CFO) with personalized detail — that signals <strong>spear phishing</strong>, not generic phishing</li>
+</ul>
+<h2>MCQ Practice Themes (Gleim SU 4.1)</h2>
+<ol>
+<li>CIA triad classification — which element(s) does a scenario violate?</li>
+<li>Threat vs. vulnerability vs. risk — correctly labeling each term</li>
+<li>Attack vector identification from a narrative (phishing variants, malware types, social engineering)</li>
+<li>Incident response phase matching</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/12/r1/final">NIST SP 800-12: An Introduction to Information Security</a></li>
+<li><a href="https://csrc.nist.gov/pubs/ir/7298/r3/final">NIST IR 7298: Glossary of Key Information Security Terms</a></li>
+<li><a href="https://csrc.nist.gov/pubs/sp/800/61/r2/final">NIST SP 800-61: Computer Security Incident Handling Guide</a></li>
+<li><a href="https://www.aicpa-cima.com/resources/download/cpa-exam-blueprints-isc-discipline">AICPA CPA Exam Blueprints — ISC Discipline</a></li>
+<li><a href="https://www.cisa.gov/topics/cyber-threats-and-advisories/phishing">CISA — Phishing Guidance</a></li>
+</ul>
+<h2>Next Episode</h2>
+<p><strong>Episode 14:</strong> Access Controls and Identity Management — Authentication vs. authorization, multi-factor authentication, least privilege, single sign-on, and federated identity (Gleim SU 4.2)</p>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_13/cheatsheet.html">Cheat Sheet</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_13/script.html">Full Script</a></li>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/episode_13/curriculum.html">Curriculum</a></li>
+  <li>Gleim Study Unit: 4.1</li>
+</ul>
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasjlabs.github.io/pke-podcast/u/4c5469a5b52f8008399889e3/oke/cpa-isc/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

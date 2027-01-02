@@ -1,0 +1,392 @@
+[
+  {
+    "term": "X-ray",
+    "episode": 1,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "Electromagnetic radiation with wavelengths in the range 0.01 to 10 nm, overlapping with interatomic spacings in crystals (0.1-0.5 nm), making them suitable for probing crystal structure via diffraction.",
+    "layman_definition": "A type of light with wavelengths so short they are comparable to the distances between atoms in a crystal, allowing them to reveal atomic arrangements.",
+    "examples": ["Medical imaging (Bremsstrahlung from tungsten anode)", "XRD diffractometers (characteristic Cu Kα radiation)", "Synchrotron light sources (tunable wavelength)", "Airport security scanners"],
+    "related_terms": ["Bremsstrahlung", "characteristic radiation", "wavelength"],
+    "equations": ["λ_min = 1.24 / V [kV]"]
+  },
+  {
+    "term": "Bremsstrahlung",
+    "episode": 1,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "Continuous-spectrum X-radiation produced when electrons decelerate upon hitting the anode target in an X-ray tube, with a minimum wavelength set by λ_min = hc/(eV) = 1.24/V(kV) nm, corresponding to complete conversion of electron kinetic energy to photon energy.",
+    "layman_definition": "The broad, continuous background of X-ray wavelengths produced when fast electrons slam into a metal target and brake suddenly, also called 'white radiation.'",
+    "examples": ["Short-wavelength limit at 40 kV: λ_min = 0.031 nm", "Hospital X-ray imaging uses Bremsstrahlung spectrum", "Background radiation in XRD patterns that must be subtracted"],
+    "related_terms": ["characteristic radiation", "X-ray tube", "lambda_min"],
+    "equations": ["λ_min [nm] = 1.24 / V [kV]"]
+  },
+  {
+    "term": "characteristic radiation",
+    "episode": 1,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "Discrete-wavelength X-ray emission lines produced when incident electrons eject inner-shell electrons from anode atoms and outer-shell electrons fill the vacancies, emitting photons with energies equal to the difference between electron energy levels.",
+    "layman_definition": "Sharp, specific-wavelength X-ray peaks that are fingerprints of the anode metal, produced when electrons knock out core electrons and the atom fills the hole by emitting an X-ray.",
+    "examples": ["Cu Kα: λ = 1.5406 Å (most common lab source)", "Mo Kα: λ = 0.7107 Å (used for higher-energy work)", "Co Kα: λ = 1.789 Å (preferred for Fe-alloys to avoid fluorescence)"],
+    "related_terms": ["Bremsstrahlung", "Kα", "Kβ", "Moseley's Law"],
+    "equations": []
+  },
+  {
+    "term": "Bragg's Law",
+    "episode": 2,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "The condition for constructive interference of X-rays scattered from parallel crystal planes: 2d_hkl sin θ = nλ, where d is the interplanar spacing, θ is the Bragg angle, n is the diffraction order, and λ is the X-ray wavelength.",
+    "layman_definition": "The rule that tells you at what angle X-rays will bounce off a set of crystal planes and add up constructively: it happens when the extra path traveled by deeper reflections equals a whole number of wavelengths.",
+    "examples": ["Finding d-spacings from measured 2θ peak positions", "Predicting peak positions for a known crystal structure", "Indexing powder diffraction patterns"],
+    "related_terms": ["d-spacing", "theta", "interplanar spacing", "constructive interference"],
+    "equations": ["2d sin θ = nλ"]
+  },
+  {
+    "term": "d-spacing",
+    "episode": 2,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "The perpendicular distance between adjacent parallel lattice planes (hkl) in a crystal, denoted d_hkl. For cubic crystals: d_hkl = a/√(h² + k² + l²).",
+    "layman_definition": "The gap between repeating layers of atoms in a crystal, like the spacing between floors in a building. Different sets of planes have different spacings.",
+    "examples": ["Cu (111): d = 3.6149/√3 = 2.087 Å", "Fe (110): d = 2.866/√2 = 2.027 Å", "Al (220): d = 4.0494/√8 = 1.432 Å"],
+    "related_terms": ["Bragg's Law", "interplanar spacing", "Miller indices", "lattice parameter"],
+    "equations": ["d_hkl = a / √(h²+k²+l²)", "1/d² = (h²+k²)/a² + l²/c²", "1/d² = h²/a² + k²/b² + l²/c²"]
+  },
+  {
+    "term": "Miller indices",
+    "episode": 3,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "A set of three integers (hkl) that specify a set of parallel lattice planes in a crystal, derived by taking the reciprocals of the plane's fractional intercepts on the crystallographic axes and clearing fractions.",
+    "layman_definition": "A three-number label for a family of parallel planes in a crystal, like an address system for atomic layers.",
+    "examples": ["(100): plane perpendicular to the a-axis", "(111): plane cutting all three axes equally", "(220): second-order reflection of (110) planes"],
+    "related_terms": ["d-spacing", "hkl", "crystal planes", "zone axis"],
+    "equations": ["d_hkl = a / √(h²+k²+l²)"]
+  },
+  {
+    "term": "Bravais lattice",
+    "episode": 3,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "One of 14 distinct three-dimensional lattice types that describe the translational symmetry of crystal structures, classified by crystal system (cubic, tetragonal, orthorhombic, etc.) and centering (P, I, F, C, R).",
+    "layman_definition": "One of 14 basic patterns of points that describe how atoms can be arranged to fill space with perfect repeating symmetry.",
+    "examples": ["cP (simple cubic): Po", "cI (BCC): W, Mo, Fe-α", "cF (FCC): Cu, Al, Ni, Au", "Tetragonal: BaTiO3 below 125°C"],
+    "related_terms": ["crystal system", "unit cell", "lattice parameter"],
+    "equations": []
+  },
+  {
+    "term": "lattice parameter",
+    "episode": 3,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "The edge lengths (a, b, c) and angles (α, β, γ) that define the size and shape of the crystallographic unit cell. For cubic systems, a single parameter a fully defines the unit cell.",
+    "layman_definition": "The ruler measurement of the repeating box of atoms — how wide, tall, and deep the basic building block of the crystal is.",
+    "examples": ["Cu: a = 3.6149 Å (FCC)", "W: a = 3.165 Å (BCC)", "Al: a = 4.0494 Å (FCC)", "Si: a = 5.431 Å (diamond cubic)"],
+    "related_terms": ["d-spacing", "unit cell", "Bravais lattice"],
+    "equations": ["a = λ√N / (2 sin θ)"]
+  },
+  {
+    "term": "powder diffraction",
+    "episode": 3,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "An X-ray diffraction technique applied to a polycrystalline sample containing many randomly oriented crystallites, producing a pattern of diffraction cones (Debye-Scherrer rings) whose 2θ positions and intensities characterize the crystal structure.",
+    "layman_definition": "Shining X-rays on a crushed-up crystal sample and reading the pattern of reflected beams to figure out the atomic arrangement.",
+    "examples": ["Phase identification using ICDD database matching", "Lattice parameter determination from peak positions", "Quality control of pharmaceutical polymorphs"],
+    "related_terms": ["Bragg's Law", "Debye-Scherrer", "ICDD", "2theta"],
+    "equations": ["2d sin θ = nλ"]
+  },
+  {
+    "term": "atomic scattering factor",
+    "episode": 4,
+    "chapter": "Cullity Ch. 4",
+    "technical_definition": "The ratio f of the amplitude of X-rays scattered by an atom to the amplitude scattered by a single free electron, depending on the atom type (Z) and the scattering angle via sin θ/λ. At forward scattering (sin θ/λ = 0), f = Z.",
+    "layman_definition": "A number that tells you how strongly one atom bounces X-rays at a particular angle — bigger atoms with more electrons scatter more strongly, and scattering gets weaker at higher angles.",
+    "examples": ["Al: f = 13 at θ = 0", "Fe: f = 26 at θ = 0", "Cu: f = 29 at θ = 0", "f decreases with increasing sin θ/λ for all atoms"],
+    "related_terms": ["structure factor", "electron density", "scattering"],
+    "equations": ["f(sin θ/λ); f → Z at θ = 0"]
+  },
+  {
+    "term": "structure factor",
+    "episode": 4,
+    "chapter": "Cullity Ch. 4",
+    "technical_definition": "A complex quantity F_hkl = Σ f_m exp[2πi(hu_m + kv_m + lw_m)] that represents the total amplitude and phase of X-rays scattered by all atoms in one unit cell for reflection (hkl). When |F|² = 0, the reflection is systematically absent.",
+    "layman_definition": "The combined scattering from all atoms in the unit cell for a particular set of crystal planes — if the waves cancel out (F = 0), that peak is missing from the diffraction pattern.",
+    "examples": ["BCC: F = 2f when h+k+l even; F = 0 when h+k+l odd", "FCC: F = 4f when hkl unmixed; F = 0 when mixed", "NaCl: F involves f_Na ± f_Cl depending on hkl parity"],
+    "related_terms": ["atomic scattering factor", "systematic absence", "selection rules"],
+    "equations": ["F_hkl = Σ f_m exp[2πi(hu_m + kv_m + lw_m)]", "|F|² = (Re F)² + (Im F)²"]
+  },
+  {
+    "term": "systematic absence",
+    "episode": 4,
+    "chapter": "Cullity Ch. 4-5",
+    "technical_definition": "A reflection (hkl) for which the structure factor F_hkl is identically zero due to the symmetry of the crystal structure (lattice centering or motif), resulting in zero diffracted intensity regardless of the atomic scattering factors.",
+    "layman_definition": "A missing peak in the diffraction pattern that is missing not by accident but because the crystal's symmetry forces certain reflected waves to perfectly cancel each other.",
+    "examples": ["BCC: all hkl with h+k+l = odd are absent", "FCC: all hkl with mixed indices are absent", "Diamond cubic: (200) absent because h+k+l = 4n+2"],
+    "related_terms": ["structure factor", "selection rules", "extinction"],
+    "equations": ["F_hkl = 0 when cancellation conditions are met"]
+  },
+  {
+    "term": "selection rules",
+    "episode": 4,
+    "chapter": "Cullity Ch. 4-5",
+    "technical_definition": "Conditions on the Miller indices (hkl) that determine which reflections have nonzero structure factors for a given crystal structure. Derived from evaluating the structure factor sum for the specific atom positions in the unit cell.",
+    "layman_definition": "The allowed and forbidden patterns of Miller indices for each crystal type — a quick-reference set of rules that tells you which peaks will appear and which will not.",
+    "examples": ["cP: all hkl allowed", "cI: h+k+l = even only", "cF: hkl unmixed (all odd or all even)", "Diamond: FCC rules + h+k+l ≠ 4n+2"],
+    "related_terms": ["systematic absence", "structure factor", "Bravais lattice"],
+    "equations": []
+  },
+  {
+    "term": "multiplicity",
+    "episode": 5,
+    "chapter": "Cullity Ch. 4-5",
+    "technical_definition": "The number p_hkl of symmetry-equivalent sets of lattice planes {hkl} that contribute to the same powder diffraction ring, determined by the point group symmetry of the crystal system.",
+    "layman_definition": "How many different plane orientations in the crystal are equivalent by symmetry and add their scattered intensity into the same peak on the powder pattern.",
+    "examples": ["{100} cubic: p = 6", "{110} cubic: p = 12", "{111} cubic: p = 8", "{321} cubic: p = 48 (general case, all indices different and nonzero)"],
+    "related_terms": ["relative intensity", "symmetry", "point group"],
+    "equations": ["I ∝ |F|² · p · LP"]
+  },
+  {
+    "term": "Lorentz-polarization factor",
+    "episode": 5,
+    "chapter": "Cullity Ch. 4",
+    "technical_definition": "A combined correction factor LP = (1 + cos²2θ)/(sin²θ · cosθ) applied to powder diffraction intensities, accounting for the polarization of scattered X-rays (numerator) and the geometric probability of crystallites being in diffracting orientation plus the angular width of the diffraction peak (denominator).",
+    "layman_definition": "A mathematical correction that accounts for how the geometry of a powder experiment and the partial polarization of X-rays affect the observed peak intensities — it boosts low-angle peaks and suppresses high-angle peaks.",
+    "examples": ["LP at θ = 10°: very large (strong low-angle enhancement)", "LP at θ = 45°: moderate", "LP at θ = 80°: small"],
+    "related_terms": ["relative intensity", "multiplicity", "Debye-Waller factor"],
+    "equations": ["LP = (1 + cos²2θ) / (sin²θ · cosθ)"]
+  },
+  {
+    "term": "Debye-Waller factor",
+    "episode": 5,
+    "chapter": "Cullity Ch. 4-5",
+    "technical_definition": "The temperature factor exp(−2M), where M = 8π²⟨u²⟩ sin²θ/λ² and ⟨u²⟩ is the mean square atomic displacement from thermal vibration, that reduces diffraction peak intensity, especially at high angles and high temperatures.",
+    "layman_definition": "The weakening of diffraction peaks caused by atoms vibrating around their equilibrium positions due to thermal energy — hotter samples have weaker high-angle peaks.",
+    "examples": ["Room temperature metals: mild reduction at high angles", "High-temperature XRD: significant peak weakening across the pattern", "Cryogenic XRD: minimal thermal effect, strongest peaks"],
+    "related_terms": ["relative intensity", "thermal vibration", "temperature factor"],
+    "equations": ["exp(−2M); M = 8π²⟨u²⟩ sin²θ/λ²"]
+  },
+  {
+    "term": "ICDD database",
+    "episode": 6,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "The International Centre for Diffraction Data Powder Diffraction File (PDF), containing over 384,000 reference diffraction patterns with 2θ positions, d-spacings, relative intensities, and crystallographic data for known materials, used for phase identification by search-match against experimental patterns.",
+    "layman_definition": "A massive library of known diffraction fingerprints — you match your unknown sample's pattern against the database to identify what material it is.",
+    "examples": ["Phase identification of corrosion products on steel", "Verifying pharmaceutical polymorph", "Identifying unknown precipitates in alloys"],
+    "related_terms": ["phase identification", "powder diffraction", "PDF card"],
+    "equations": []
+  },
+  {
+    "term": "Scherrer equation",
+    "episode": 6,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "The relation B_t = 0.9λ/(t cosθ) connecting peak broadening B_t (FWHM in radians) to crystallite size t, where 0.9 is the Scherrer constant, λ is the wavelength, and θ is the Bragg angle. Valid for crystallite sizes approximately 5–200 nm.",
+    "layman_definition": "An equation that lets you estimate how small the crystal grains are by measuring how wide the diffraction peaks are — smaller crystals make broader peaks.",
+    "examples": ["Nanocrystalline metals from ball milling: t ≈ 5–20 nm", "Thin film grain size characterization", "Nanopowder quality control"],
+    "related_terms": ["FWHM", "crystallite size", "peak broadening", "Williamson-Hall"],
+    "equations": ["B_t = 0.9λ / (t cosθ)", "t = 0.9λ / (B_t cosθ)"]
+  },
+  {
+    "term": "crystallite size",
+    "episode": 6,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "The linear dimension t of a coherently diffracting domain within a polycrystalline material, as determined by the Scherrer equation from peak broadening analysis. A crystallite is the largest volume within which the crystal lattice is essentially perfect and continuous.",
+    "layman_definition": "The size of the smallest perfect crystal region inside a grain — it can be smaller than the grain itself because grains can contain internal boundaries that break up the coherence.",
+    "examples": ["Nanocrystalline Cu: crystallite size 10 nm, grain size may be 50 nm", "Single-crystal Si wafer: crystallite size = sample size (peaks are instrument-limited)"],
+    "related_terms": ["Scherrer equation", "grain size", "coherent domain", "peak broadening"],
+    "equations": ["t = 0.9λ / (B_t cosθ)"]
+  },
+  {
+    "term": "microstrain",
+    "episode": 6,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "Non-uniform lattice strain ε = Δd/d within a sample, caused by dislocations, vacancies, stacking faults, or compositional gradients, that produces peak broadening with angular dependence |B_ε| = 4ε tanθ, distinguishable from size broadening by its different θ-dependence.",
+    "layman_definition": "Tiny, non-uniform stretching and squeezing of the crystal lattice caused by defects, which blurs the d-spacings and broadens the diffraction peaks, especially at high angles.",
+    "examples": ["Cold-worked metals with high dislocation density", "Ball-milled powders with accumulated strain", "Thin films with residual deposition stress"],
+    "related_terms": ["strain broadening", "Williamson-Hall", "FWHM", "dislocation"],
+    "equations": ["|B_ε| = 4ε tanθ", "B cosθ = 0.9λ/t + 4ε sinθ"]
+  },
+  {
+    "term": "Williamson-Hall plot",
+    "episode": 6,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "A graphical method for separating crystallite size and microstrain contributions to peak broadening by plotting B cosθ versus sinθ, where the y-intercept gives 0.9λ/t (crystallite size) and the slope gives 4ε (microstrain).",
+    "layman_definition": "A graph that untangles whether broad peaks are caused by small crystals, internal strain, or both — the intercept tells you size and the slope tells you strain.",
+    "examples": ["Separating size and strain in nanocrystalline powders", "Monitoring strain relief during annealing"],
+    "related_terms": ["Scherrer equation", "microstrain", "crystallite size", "peak broadening"],
+    "equations": ["B cosθ = 0.9λ/t + 4ε sinθ"]
+  },
+  {
+    "term": "thermal expansion",
+    "episode": 6,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "The increase in lattice parameters with increasing temperature, characterized by the linear coefficient of thermal expansion α_L = (1/L)(dL/dT), which causes d-spacings to increase and diffraction peaks to shift to lower 2θ values according to Δ(2θ) = −2α_L ΔT tanθ.",
+    "layman_definition": "Crystals expand when heated, making the atomic spacing larger, which shifts diffraction peaks to lower angles — like the ruler getting longer, so the readings change.",
+    "examples": ["Al heated from 293K to 800K: (220) peak shifts ~0.86° to lower 2θ", "In-situ high-temperature XRD tracking phase transformations"],
+    "related_terms": ["peak shift", "lattice parameter", "temperature"],
+    "equations": ["Δ(2θ) = −2α_L ΔT tanθ"]
+  },
+  {
+    "term": "FWHM",
+    "episode": 6,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "Full Width at Half Maximum — the width of a diffraction peak measured at half its maximum intensity, used as a measure of peak broadening in the Scherrer equation and strain analysis. Must be expressed in radians for use in Scherrer and Williamson-Hall equations.",
+    "layman_definition": "How wide a diffraction peak is at its halfway point — broader peaks indicate smaller crystals or more strain.",
+    "examples": ["Sharp peak: FWHM ≈ 0.1° (large crystallite)", "Broad peak: FWHM ≈ 2° (nanocrystalline)"],
+    "related_terms": ["Scherrer equation", "peak broadening", "crystallite size"],
+    "equations": ["B_rad = B_deg × π/180"]
+  },
+  {
+    "term": "reciprocal lattice",
+    "episode": 2,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "A mathematical construct in which each set of crystal planes (hkl) with spacing d maps to a point at distance 1/d from the origin, with reciprocal lattice vectors a*, b*, c* defined such that a·a* = 1, a·b* = 0, etc. Diffraction occurs when a reciprocal lattice point intersects the Ewald sphere.",
+    "layman_definition": "An imaginary lattice where each point represents a set of real crystal planes — it translates the diffraction problem from angles to geometry, making it easier to visualize which planes will diffract.",
+    "examples": ["For cubic crystal with parameter a: reciprocal lattice is cubic with parameter 1/a", "Ewald sphere intersections determine diffraction conditions"],
+    "related_terms": ["Ewald sphere", "Bragg's Law", "diffraction condition"],
+    "equations": []
+  },
+  {
+    "term": "Ewald sphere",
+    "episode": 2,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "A sphere of radius 1/λ in reciprocal space, centered on the start of the incident beam vector, whose surface defines the set of all possible scattering vectors. A Bragg reflection occurs whenever a reciprocal lattice point lies on the Ewald sphere surface.",
+    "layman_definition": "An imaginary sphere drawn in reciprocal space that shows which crystal planes are currently in position to diffract — rotating the crystal rotates the reciprocal lattice, bringing different points onto the sphere.",
+    "examples": ["Powder diffraction: random orientations mean many points touch the sphere simultaneously", "Single-crystal: must rotate sample to bring specific reflections into condition"],
+    "related_terms": ["reciprocal lattice", "Bragg's Law", "diffraction condition"],
+    "equations": []
+  },
+  {
+    "term": "perovskite",
+    "episode": 7,
+    "chapter": "Cullity Ch. 5, 10",
+    "technical_definition": "A crystal structure type with general formula ABX3 and prototype CaTiO3, where A atoms occupy corner positions, B atoms occupy body-center positions, and X atoms occupy face-center positions of a cubic unit cell. BaTiO3 is the canonical example, with cubic (above 125°C) and tetragonal (below 125°C) phases.",
+    "layman_definition": "A specific crystal arrangement where three types of atoms sit at the corners, center, and face-centers of a cube — BaTiO3 is the textbook example, used in capacitors and sensors.",
+    "examples": ["BaTiO3 cubic: Pm-3m, a ≈ 4.00 Å", "BaTiO3 tetragonal: a = 3.992 Å, c = 4.036 Å", "PbTiO3: ferroelectric perovskite"],
+    "related_terms": ["structure factor", "tetragonal", "ferroelectric"],
+    "equations": ["F = f_Ba + f_Ti exp(iπ(h+k+l)) + f_O[exp(iπ(h+k)) + exp(iπ(h+l)) + exp(iπ(k+l))]"]
+  },
+  {
+    "term": "superstructure reflection",
+    "episode": 7,
+    "chapter": "Cullity Ch. 5",
+    "technical_definition": "A diffraction peak that appears in an ordered alloy or compound due to the chemical ordering of different atom types on specific sublattice sites, which would be absent (systematic absence) if all sites were occupied by the same atom type.",
+    "layman_definition": "Extra diffraction peaks that show up when atoms of different types arrange themselves in an orderly pattern on the lattice — they disappear if the arrangement becomes random.",
+    "examples": ["FePt L1_0: superstructure peaks when Fe and Pt order on alternate planes", "Cu3Au: ordered alloy shows extra peaks not present in disordered FCC"],
+    "related_terms": ["ordered alloy", "structure factor", "systematic absence"],
+    "equations": []
+  },
+  {
+    "term": "zinc-blende structure",
+    "episode": 4,
+    "chapter": "Cullity Ch. 4-5",
+    "technical_definition": "A crystal structure based on two interpenetrating FCC sublattices displaced by (¼,¼,¼), with different atom types on each sublattice (e.g., Ga and As in GaAs). Same geometry as diamond cubic but with two species, leading to partially relaxed extinction rules where some peaks forbidden in diamond appear weakly.",
+    "layman_definition": "The crystal structure of GaAs and many semiconductors — like diamond's structure but with two different atoms alternating, which causes some 'forbidden' peaks to appear weakly.",
+    "examples": ["GaAs: Ga at FCC positions, As at (¼,¼,¼)+FCC", "ZnS: the original zinc-blende", "InP, CdTe"],
+    "related_terms": ["diamond cubic", "structure factor", "FCC"],
+    "equations": []
+  },
+  {
+    "term": "diamond cubic structure",
+    "episode": 4,
+    "chapter": "Cullity Ch. 4-5",
+    "technical_definition": "A crystal structure consisting of two interpenetrating FCC sublattices displaced by (¼,¼,¼), with identical atoms on both sublattices. Selection rules: hkl must be unmixed (FCC condition) AND h+k+l ≠ 4n+2.",
+    "layman_definition": "The crystal structure of silicon and germanium — two FCC lattices nested inside each other with the same type of atom, creating extra forbidden peaks beyond what regular FCC has.",
+    "examples": ["Si: a = 5.431 Å", "Ge: a = 5.658 Å", "C (diamond): a = 3.567 Å"],
+    "related_terms": ["zinc-blende", "FCC", "structure factor", "selection rules"],
+    "equations": []
+  },
+  {
+    "term": "N value",
+    "episode": 3,
+    "chapter": "Cullity Ch. 3, 10",
+    "technical_definition": "The quantity N = h² + k² + l² for a reflection (hkl), used in the cubic d-spacing formula d = a/√N and in powder pattern indexing to identify the Bravais lattice type from the sequence of observed N values.",
+    "layman_definition": "The sum of the squares of the Miller indices — a simple number that determines the d-spacing of each set of planes in a cubic crystal and helps identify whether the crystal is simple cubic, BCC, or FCC.",
+    "examples": ["N = 3: (111) reflection", "N = 4: (200) reflection", "N = 7: impossible (no integer solution)", "N = 15: impossible"],
+    "related_terms": ["d-spacing", "Miller indices", "powder pattern indexing"],
+    "equations": ["d = a/√N", "N = h² + k² + l²"]
+  },
+  {
+    "term": "Nelson-Riley extrapolation",
+    "episode": 3,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "A precision method for determining lattice parameters by plotting calculated a values versus the error function cos²θ/sinθ and extrapolating to θ = 90°, where systematic errors vanish. High-angle peaks provide more accurate lattice parameters.",
+    "layman_definition": "A graphing trick that gives you the most accurate lattice parameter by plotting your calculated values against an error function and drawing a line to where the errors go to zero.",
+    "examples": ["Precision lattice parameter of Si: a = 5.43102 Å ± 0.00001 Å", "Multiple peaks → plot → extrapolate → best a"],
+    "related_terms": ["lattice parameter", "powder pattern indexing", "precision"],
+    "equations": []
+  },
+  {
+    "term": "Moseley's Law",
+    "episode": 1,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "The empirical relation √ν ∝ (Z − σ), where ν is the frequency of a characteristic X-ray emission line, Z is the atomic number of the emitting element, and σ is a screening constant, demonstrating that characteristic X-ray frequencies scale systematically with atomic number.",
+    "layman_definition": "A rule saying that the frequency of an element's characteristic X-rays increases predictably with its atomic number — heavier elements produce higher-frequency X-rays.",
+    "examples": ["Used to identify anode materials from their emission spectra", "Historical importance: proved that atomic number, not atomic weight, orders the elements"],
+    "related_terms": ["characteristic radiation", "atomic number", "X-ray spectrum"],
+    "equations": ["√ν ∝ (Z − σ)"]
+  },
+  {
+    "term": "fluorescence",
+    "episode": 1,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "Secondary X-ray emission that occurs when the incident X-ray beam has sufficient energy to eject inner-shell electrons from the sample atoms, which then emit their own characteristic X-rays, raising the background and reducing the signal-to-noise ratio.",
+    "layman_definition": "When X-rays hit a sample and cause it to glow with its own X-rays, creating unwanted background noise in the diffraction pattern.",
+    "examples": ["Cu Kα on Fe samples causes Fe fluorescence (high background)", "Solution: use Co Kα source instead (below Fe K-edge)", "XRF analyzers deliberately exploit fluorescence for composition analysis"],
+    "related_terms": ["characteristic radiation", "absorption edge", "background"],
+    "equations": []
+  },
+  {
+    "term": "phase identification",
+    "episode": 6,
+    "chapter": "Cullity Ch. 10",
+    "technical_definition": "The process of determining the crystalline phase(s) present in a sample by matching the measured powder diffraction pattern (peak positions and relative intensities) against reference patterns in the ICDD database.",
+    "layman_definition": "Figuring out what crystal is in your sample by matching its diffraction fingerprint against a database of known materials.",
+    "examples": ["Identifying corrosion products on steel (Fe2O3, Fe3O4, FeOOH)", "Confirming pharmaceutical polymorph", "Identifying unknown precipitates in alloys"],
+    "related_terms": ["ICDD database", "powder diffraction", "search-match"],
+    "equations": []
+  },
+  {
+    "term": "KCl extinction paradox",
+    "episode": 7,
+    "chapter": "Cullity Ch. 5",
+    "technical_definition": "The phenomenon where KCl, which has the NaCl structure (cF Bravais lattice with Fm-3m space group), produces a diffraction pattern that appears to be simple cubic because K⁺ (18 electrons) and Cl⁻ (18 electrons) have nearly identical scattering factors, causing reflections with F ∝ (f_K − f_Cl) to have negligible intensity.",
+    "layman_definition": "KCl's diffraction pattern looks like it comes from a simple cubic crystal, even though it is actually FCC like NaCl — because K+ and Cl- ions have the same number of electrons and scatter X-rays almost identically, making half the peaks vanish.",
+    "examples": ["KCl appears cP with a ≈ 3.15 Å (half the true a ≈ 6.29 Å)", "NaCl does NOT show this because Na⁺ (10e) ≠ Cl⁻ (18e)", "Direct evidence of ionic bonding in KCl"],
+    "related_terms": ["systematic absence", "structure factor", "NaCl structure", "isoelectronic"],
+    "equations": ["F_odd = 4(f_K − f_Cl) ≈ 0 when f_K ≈ f_Cl"]
+  },
+  {
+    "term": "unit cell",
+    "episode": 3,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "The smallest repeating parallelepiped that, when translated by the lattice vectors, generates the entire crystal structure. Defined by lattice parameters a, b, c and angles α, β, γ.",
+    "layman_definition": "The smallest box of atoms that you can copy-paste in all three directions to build the entire crystal.",
+    "examples": ["BCC unit cell: 2 atoms per cell", "FCC unit cell: 4 atoms per cell", "Diamond cubic: 8 atoms per cell"],
+    "related_terms": ["Bravais lattice", "lattice parameter", "fractional coordinates"],
+    "equations": []
+  },
+  {
+    "term": "2theta",
+    "episode": 2,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "The diffraction angle measured by the detector in a powder diffractometer, equal to twice the Bragg angle θ. The detector moves in an arc, and the angle between the incident beam direction and the diffracted beam direction is 2θ.",
+    "layman_definition": "The angle your detector reads — it is always twice the Bragg angle θ, so you must divide by 2 before using Bragg's Law.",
+    "examples": ["Cu (111) with Cu Kα: 2θ ≈ 43.3°, so θ ≈ 21.65°", "Common exam trap: using 2θ directly in sin(2θ) instead of sin(θ)"],
+    "related_terms": ["Bragg's Law", "theta", "diffractometer"],
+    "equations": ["θ = (2θ)/2; use θ in Bragg's Law"]
+  },
+  {
+    "term": "constructive interference",
+    "episode": 2,
+    "chapter": "Cullity Ch. 3",
+    "technical_definition": "The condition where scattered waves from different scattering centers are in phase (path difference = integer multiple of wavelength), resulting in maximum amplitude of the combined wave. Bragg's Law defines the angular conditions for constructive interference from crystal planes.",
+    "layman_definition": "When waves line up perfectly crest-to-crest and add together to make a stronger signal — this is what creates the bright spots in a diffraction pattern.",
+    "examples": ["Bragg's Law satisfied: constructive interference, peak observed", "Path difference = nλ between adjacent plane reflections"],
+    "related_terms": ["Bragg's Law", "destructive interference", "diffraction"],
+    "equations": ["2d sinθ = nλ"]
+  },
+  {
+    "term": "fractional coordinates",
+    "episode": 4,
+    "chapter": "Cullity Ch. 4",
+    "technical_definition": "The position of an atom within the unit cell expressed as fractions (u, v, w) of the lattice parameters a, b, c, ranging from 0 to 1. Used in the structure factor calculation to determine the phase of each atom's scattering contribution.",
+    "layman_definition": "An atom's address inside the unit cell, given as fractions of the cell edges — (0,0,0) is one corner, (½,½,½) is dead center.",
+    "examples": ["BCC body-center atom: (½,½,½)", "FCC face-center atoms: (½,½,0), (½,0,½), (0,½,½)", "Diamond second sublattice: (¼,¼,¼)"],
+    "related_terms": ["unit cell", "structure factor", "atom positions"],
+    "equations": ["F_hkl = Σ f_m exp[2πi(hu_m + kv_m + lw_m)]"]
+  }
+]

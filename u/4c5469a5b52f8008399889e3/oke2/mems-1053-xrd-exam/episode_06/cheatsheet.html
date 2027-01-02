@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Powder XRD Applications — Phase ID, Peak Broadening, and Thermal Effects — Cheat Sheet</title>
+  <style>
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+h1 { color: #a8d8ea; border-bottom: 1px solid #333; padding-bottom: 0.4rem; }
+h2 { color: #c3a8ea; }
+h3 { color: #a8eac3; }
+h4 { color: #eac3a8; }
+a { color: #7ec8e3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+code {
+    background: #2a2a3e;
+    border-radius: 3px;
+    padding: 0.1em 0.35em;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 0.9em;
+}
+pre {
+    background: #2a2a3e;
+    border-radius: 6px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+pre code { background: none; padding: 0; }
+ul, ol { padding-left: 1.5rem; }
+li { margin-bottom: 0.3rem; }
+hr { border: none; border-top: 1px solid #333; margin: 1.5rem 0; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #444; padding: 0.5rem 0.75rem; text-align: left; }
+th { background: #2a2a3e; color: #a8d8ea; }
+tr:nth-child(even) { background: #1f1f35; }
+.nav { display: flex; gap: 1rem; margin-bottom: 1.5rem; font-size: 0.9em; }
+.nav a { color: #7ec8e3; }
+  </style>
+</head>
+<body>
+<nav class="nav"><a href="https://idallasj.github.io/pke/episode_05/show_notes.html">← Ep. 5</a> <a href="https://idallasj.github.io/pke/episode_07/show_notes.html">Ep. 7 →</a></nav>
+<hr />
+<h2>channel: oke2
+series: &quot;X-Ray Diffraction Unlocked — MEMS 1053 Exam Study Guide&quot;
+episode: 6
+title: &quot;Powder XRD Applications Cheat Sheet&quot;
+format: cheatsheet
+created: &quot;2026-03-26&quot;</h2>
+<h1>Episode 6 Cheat Sheet — Powder XRD Applications</h1>
+<p><strong>MEMS 1053 XRD Exam | Chapter 10</strong></p>
+<hr />
+<h2>PHASE IDENTIFICATION (ICDD DATABASE)</h2>
+<table>
+<thead>
+<tr>
+  <th>Item</th>
+  <th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>ICDD</strong></td>
+  <td>International Centre for Diffraction Data</td>
+</tr>
+<tr>
+  <td><strong>PDF cards</strong></td>
+  <td>Powder Diffraction File — 384,000+ reference patterns</td>
+</tr>
+<tr>
+  <td><strong>Card contents</strong></td>
+  <td>Material, formula, crystal system, a/b/c, 2theta positions, I/I0</td>
+</tr>
+<tr>
+  <td><strong>Procedure</strong></td>
+  <td>Measure pattern --&gt; search ICDD --&gt; confirm full-pattern match</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>SCHERRER EQUATION (Crystallite Size from Peak Width)</h2>
+<p>$$t = \frac{0.9 , \lambda}{B_t , \cos\theta}$$</p>
+<table>
+<thead>
+<tr>
+  <th>Variable</th>
+  <th>What It Is</th>
+  <th>Units</th>
+  <th>Watch Out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>t</td>
+  <td>Crystallite size</td>
+  <td>nm or A</td>
+  <td>NOT grain size</td>
+</tr>
+<tr>
+  <td>B_t</td>
+  <td>FWHM of peak</td>
+  <td><strong>RADIANS</strong></td>
+  <td>Convert from degrees: B_rad = B_deg x pi/180</td>
+</tr>
+<tr>
+  <td>lambda</td>
+  <td>X-ray wavelength</td>
+  <td>nm or A</td>
+  <td>1.5418 A for Cu K-alpha</td>
+</tr>
+<tr>
+  <td>theta</td>
+  <td>Bragg angle</td>
+  <td>deg</td>
+  <td>= (2theta)/2</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Valid range:</strong> ~5-200 nm
+<strong>Above 200 nm:</strong> instrument broadening dominates; Scherrer cannot help</p>
+<h3>Quick Conversion</h3>
+<p>B_rad = B_deg x 0.01745</p>
+<hr />
+<h2>STRAIN BROADENING</h2>
+<p>$$B_\varepsilon = 4 , \varepsilon , \tan\theta$$</p>
+<table>
+<thead>
+<tr>
+  <th>Variable</th>
+  <th>What It Is</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>B_epsilon</td>
+  <td>Strain broadening</td>
+  <td>radians</td>
+</tr>
+<tr>
+  <td>epsilon</td>
+  <td>Microstrain = delta_d / d</td>
+  <td>dimensionless</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Key:</strong> Strain broadening ~ tan(theta) [grows steeply at high angle]
+<strong>Compare:</strong> Size broadening ~ 1/cos(theta) [grows slowly]</p>
+<hr />
+<h2>WILLIAMSON-HALL PLOT (Separate Size and Strain)</h2>
+<p>$$B\cos\theta = \frac{0.9\lambda}{t} + 4\varepsilon\sin\theta$$</p>
+<p><strong>How to use:</strong></p>
+<ol>
+<li>Measure FWHM (in radians) for multiple peaks</li>
+<li>Subtract instrumental broadening (quadrature: B_sample^2 = B_total^2 - B_inst^2)</li>
+<li>Plot B cos(theta) [y-axis] vs sin(theta) [x-axis]</li>
+<li><strong>Intercept</strong> = 0.9 lambda / t --&gt; solve for t</li>
+<li><strong>Slope</strong> = 4 epsilon --&gt; solve for epsilon</li>
+</ol>
+<table>
+<thead>
+<tr>
+  <th>Observation</th>
+  <th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Flat line (slope ~ 0)</td>
+  <td>No strain; all broadening from size</td>
+</tr>
+<tr>
+  <td>Strong positive slope</td>
+  <td>Strain-dominated broadening</td>
+</tr>
+<tr>
+  <td>Mixed</td>
+  <td>Both size and strain present</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>THERMAL PEAK SHIFT</h2>
+<p>$$\Delta(2\theta) = -2 , \alpha_L , \Delta T , \tan\theta$$</p>
+<table>
+<thead>
+<tr>
+  <th>Variable</th>
+  <th>What It Is</th>
+  <th>Units</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>delta(2theta)</td>
+  <td>Peak shift</td>
+  <td><strong>radians</strong> (convert: x 180/pi for degrees)</td>
+</tr>
+<tr>
+  <td>alpha_L</td>
+  <td>Linear thermal expansion coefficient</td>
+  <td>K^-1</td>
+</tr>
+<tr>
+  <td>delta_T</td>
+  <td>T_final - T_initial</td>
+  <td>K</td>
+</tr>
+<tr>
+  <td>tan(theta)</td>
+  <td>Tangent of Bragg angle</td>
+  <td>—</td>
+</tr>
+<tr>
+  <td>Negative sign</td>
+  <td>Heating = peaks shift LEFT (lower 2theta)</td>
+  <td>—</td>
+</tr>
+</tbody>
+</table>
+<h3>alpha_L Values (Memorize for Exam)</h3>
+<table>
+<thead>
+<tr>
+  <th>Material</th>
+  <th>alpha_L (x 10^-6 K^-1)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Al</strong></td>
+  <td><strong>23</strong></td>
+</tr>
+<tr>
+  <td>Cu</td>
+  <td>17</td>
+</tr>
+<tr>
+  <td>Fe (alpha)</td>
+  <td>12</td>
+</tr>
+<tr>
+  <td>Si</td>
+  <td>2.6</td>
+</tr>
+<tr>
+  <td>Al2O3</td>
+  <td>8</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>WORKED EXAMPLE: Al (220) PEAK SHIFT (HW6 Q3)</h2>
+<p><strong>Setup:</strong> Al, alpha_L = 23e-6 K^-1, a = 0.405 nm, Cu K-alpha, 293 K --&gt; 800 K</p>
+<table>
+<thead>
+<tr>
+  <th>Step</th>
+  <th>Formula</th>
+  <th>Numbers</th>
+  <th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. d_220</td>
+  <td>a / sqrt(8)</td>
+  <td>0.405 / 2.828</td>
+  <td>0.14320 nm</td>
+</tr>
+<tr>
+  <td>2. sin(theta)</td>
+  <td>lambda / 2d</td>
+  <td>0.15412 / 0.28640</td>
+  <td>0.5382</td>
+</tr>
+<tr>
+  <td>3. theta</td>
+  <td>arcsin(0.5382)</td>
+  <td>—</td>
+  <td>32.58 deg</td>
+</tr>
+<tr>
+  <td>4. 2theta_RT</td>
+  <td>2 x theta</td>
+  <td>—</td>
+  <td>65.16 deg</td>
+</tr>
+<tr>
+  <td>5. delta_T</td>
+  <td>800 - 293</td>
+  <td>—</td>
+  <td>507 K</td>
+</tr>
+<tr>
+  <td>6. tan(theta)</td>
+  <td>tan(32.58)</td>
+  <td>—</td>
+  <td>0.6401</td>
+</tr>
+<tr>
+  <td>7. delta(2theta)</td>
+  <td>-2 x 23e-6 x 507 x 0.6401</td>
+  <td>—</td>
+  <td><strong>-0.0149 rad</strong></td>
+</tr>
+<tr>
+  <td>8. Convert</td>
+  <td>x 180/pi</td>
+  <td>—</td>
+  <td><strong>-0.85 deg</strong></td>
+</tr>
+<tr>
+  <td>9. New 2theta</td>
+  <td>65.16 - 0.85</td>
+  <td>—</td>
+  <td><strong>64.31 deg</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>EXAM TRAPS (Episode 6)</h2>
+<table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Trap</th>
+  <th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td><strong>B_t in degrees instead of radians</strong></td>
+  <td>B_rad = B_deg x pi/180. Error factor: ~57x</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td><strong>Crystallite size = grain size</strong></td>
+  <td>NO. Crystallite &lt;= grain. Scherrer gives crystallite (coherent domain)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td><strong>Positive peak shift for heating</strong></td>
+  <td>Sign is NEGATIVE. Heating = expand = lower 2theta = LEFT</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td><strong>Thermal shift in radians not converted</strong></td>
+  <td>Multiply by 180/pi if answer needed in degrees</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td><strong>Using only Scherrer when strain present</strong></td>
+  <td>Use Williamson-Hall to separate size and strain</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td><strong>Pyrite indexing: assuming simple FCC/BCC</strong></td>
+  <td>Pyrite is cP with complex motif; motif causes extra absences</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>DECISION TREE: What Does My XRD Data Tell Me?</h2>
+<pre><code>Peak POSITIONS known?
+  |
+  +--&gt; Phase ID: compare to ICDD database
+  +--&gt; Index pattern: find Bravais lattice + lattice parameter
+  +--&gt; Temperature shift: use thermal expansion equation
+
+Peak WIDTHS known?
+  |
+  +--&gt; Single peak: Scherrer equation (crystallite size only)
+  +--&gt; Multiple peaks: Williamson-Hall (separate size + strain)
+  +--&gt; Compare to instrument standard to subtract instrument broadening
+</code></pre>
+
+<hr />
+<p style="font-size:0.85em;color:#888;">
+  <a href="https://idallasj.github.io/pke/feed.xml">Subscribe via RSS</a>
+</p>
+</body>
+</html>

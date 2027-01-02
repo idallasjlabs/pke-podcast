@@ -1,0 +1,856 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mastery Plan</title>
+    <description>A Q1 2027 study series for one engineer working on one Mac: agent harnesses, local inference, and agents behind a security proxy. Each episode ends with exercises built for your own setup, and says plainly what could not be verified.</description>
+    <link>https://idallasjlabs.github.io/pke-podcast/mastery/feed.xml</link>
+    <language>en-us</language>
+    <atom:link href="https://idallasjlabs.github.io/pke-podcast/mastery/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Mastery Plan</itunes:author>
+    <itunes:owner>
+      <itunes:name>Mastery Plan</itunes:name>
+    </itunes:owner>
+
+    <itunes:category text="Technology">
+      <itunes:category text="Tech News" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+
+    <item>
+      <title>Ep. 0/8: Series trailer: how the Mastery Plan works</title>
+      <description>A six-minute tour of the Q1 2027 Mastery Plan: three blocks, a weekly background track, and how each episode ends with exercises on your own setup.</description>
+      <itunes:summary>A six-minute tour of the Q1 2027 Mastery Plan: three blocks, a weekly background track, and how each episode ends with exercises on your own setup.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Mastery Plan, Episode 0: Series trailer and overview</h1>
+<h2>Summary</h2>
+<ul>
+<li>A 13-week series for one engineer on one Mac, Monday 4 January to Friday 2 April 2027.</li>
+<li>Block 1 (weeks 1-4): agent harness and interfaces, ending in one skills and instructions layout that works in both Claude Code and Antigravity CLI.</li>
+<li>Block 2 (weeks 5-8): local inference on a Mac; clustering across machines is on hold for cost and remains a watched topic.</li>
+<li>Block 3 (weeks 9-12): agents behind a security proxy; week 13 is review; a weekly background track runs alongside.</li>
+<li>Rules: tools without a primary source are skipped and said so; vendor benchmarks are labelled vendor-reported; each episode lands before its study week.</li>
+</ul>
+<h2>Exercises (your Mac)</h2>
+<ol>
+<li>Choose your three exercise repositories: a pipeline repo, a settings/harness repo, and a security-minded project. List them in one note.</li>
+<li>Confirm your Claude Code <code>.claude/settings.json</code> and CLAUDE.md files are committed: <code>git status</code> in each repo should show them clean. Commit any that are not.</li>
+<li>Write one line per repo describing what &quot;working&quot; means, so later exercises have a baseline.</li>
+<li>Decide the account rule: personal accounts only for any new tool; write it at the top of your harness notes.</li>
+<li>Put the quarter dates (4 January to 2 April 2027) and the four blocks in your calendar or task tool.</li>
+</ol>
+<p>Improvement to keep: one committed note in your harness repo with the repo list, the account rule and the two sourcing rules.</p>
+<h2>Sources</h2>
+<ul>
+<li>None. This episode describes the series plan; no external facts were taken from outside sources.</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>No tools were run for this episode.</li>
+<li>Tools named in the plan (herdr, Code Mode, Hermes, OpenClaw, OpenBot, Omarchy, the protocols) have not yet been sourced; each will be checked against primary sources in its own episode, and skipped with a statement if none is found.</li>
+<li>Dates promised: only that each episode lands before its study week.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_00/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_00/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 18:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_00.mp3#v3-1798739526</guid>
+      <itunes:duration>6:34</itunes:duration>
+      <itunes:author>Mastery Plan</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>0</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_00.mp3?v=1798739526" length="6318750" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 1/8: Claude Code: settings, permissions, auto mode and headless jobs</title>
+      <description>How Claude Code layers settings and permissions, what auto mode does and does not guarantee, worktrees, instruction files, headless runs, and exercises on your own repos.</description>
+      <itunes:summary>How Claude Code layers settings and permissions, what auto mode does and does not guarantee, worktrees, instruction files, headless runs, and exercises on your own repos.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Mastery Plan, Episode 1: Claude Code, the Harness You Actually Configure</h1>
+<h2>Summary</h2>
+<ul>
+<li>Settings come from user, shared project and local project files; permission lists merge, scalar keys follow precedence, and the local file lives at the repo root since v2.1.211.</li>
+<li>Permission rules are evaluated deny, then ask, then allow; a hook's allow cannot beat a deny, and an exit 2 blocks before rules are checked.</li>
+<li>Auto mode is classifier-based (vendor-reported safety), drops broad allow rules on entry, and cannot be set as the default from a committed project file.</li>
+<li>Worktrees, CLAUDE.md/AGENTS.md loading and headless <code>claude -p</code> (Manual by default since v2.1.302; <code>--bare</code> skips hooks) each have documented traps for unattended jobs.</li>
+<li>Current models per Anthropic's models page: Fable 5.2, Opus 5.6, Sonnet 5.6, Haiku 5.5, all listed at 1M context (vendor-reported).</li>
+</ul>
+<h2>Exercises (run on your Mac, in pke, llm_settings and agentshroud)</h2>
+<p>Block 1 tie-in: these feed (a) one skills/instructions layout that works in Claude Code and Antigravity CLI, (b) the MCP audit baseline (context tokens at session start, before and after), and knowledge-check points 1 (why the harness matters as much as the model) and 2 (loading tools on demand; when MCP is still right).</p>
+<h3>1. Audit what each settings file contributes</h3>
+<ol>
+<li><code>cd</code> into each repo in turn (pke, llm_settings, agentshroud) and start <code>claude</code>.</li>
+<li>Run <code>/status</code> and read the &quot;Setting sources&quot; line. Note which of User, Project, Project local loaded.</li>
+<li>Run <code>/permissions</code> and note which file each allow, ask and deny rule comes from.</li>
+<li>Run <code>/context</code> and write down the total at session start (this is your baseline for exercise 5).</li>
+<li>Open <code>.claude/settings.local.json</code> in each repo. Remove approvals you do not recognise (approvals made in a worktree land here too, because the file lives at the main checkout root).</li>
+<li>Run <code>claude doctor</code> and note any rejected entries.</li>
+</ol>
+<ul>
+<li>Improvement: commit a short comment-free rule set in <code>.claude/settings.json</code> and keep only genuinely personal rules in the local file.</li>
+</ul>
+<h3>2. Find allow rules that auto mode drops</h3>
+<ol>
+<li>Run: <code>grep -n -E '&quot;(Bash|PowerShell)\((\*|python\*|node\*|timeout \*)\)&quot;|&quot;Agent|&quot;Monitor' ~/.claude/settings.json */.claude/settings*.json</code> from the folder holding your repos (adjust the glob to your layout).</li>
+<li>For each hit, decide: replace with a narrow rule such as <code>Bash(npm test)</code>, or delete.</li>
+<li>Run <code>claude auto-mode defaults</code> to see the built-in auto-mode rule lists.</li>
+</ol>
+<ul>
+<li>Improvement: delete dead wildcard allows so the file shows what is actually permitted.</li>
+</ul>
+<h3>3. Audit every scheduled <code>claude -p</code> job</h3>
+<ol>
+<li>List your scheduled jobs and open each command line.</li>
+<li>For each, record: does it pass an MCP config file; does it set <code>--permission-mode</code> or have narrow allow rules (headless runs start in Manual and deny anything needing approval); does it use <code>--bare</code> (which skips hooks, including your commit guards)?</li>
+<li>Run your own <code>llm-init doctor --mcp-jobs</code> check.</li>
+</ol>
+<ul>
+<li>Improvement: add the missing MCP config / permission mode to each job and write the per-job decision on bare or not bare next to the job definition.</li>
+</ul>
+<h3>4. One instructions layout</h3>
+<ol>
+<li>In llm_settings, make a single <code>AGENTS.md</code> the shared source and add <code>@AGENTS.md</code> to <code>CLAUDE.md</code>.</li>
+<li>Do not leave a <code>CLAUDE.local.md</code> that would stop <code>AGENTS.md</code> loading on its own (the docs say it counts as a CLAUDE file).</li>
+<li>In a fresh session run <code>/context all</code> and confirm both files appear under Memory files.</li>
+<li>Open the same repo in Antigravity CLI and record by your own test whether it reads <code>AGENTS.md</code>. This is not verified from any source.</li>
+</ol>
+<ul>
+<li>Improvement: one shared instruction file, imported rather than duplicated.</li>
+</ul>
+<h3>5. Worktree hook check</h3>
+<ol>
+<li>Create a throwaway worktree: <code>claude --worktree scratch-guard</code>.</li>
+<li>Trigger a commit guard inside it and confirm the guard reads the <code>cwd</code> field of its input JSON (not <code>${CLAUDE_PROJECT_DIR}</code>, which stays at the session start directory).</li>
+<li>Exit and remove the worktree.</li>
+</ol>
+<ul>
+<li>Improvement: patch any guard that uses the project-directory variable to judge branches.</li>
+</ul>
+<h2>Sources (all fetched 2026-12-31; docs pages show no publish date)</h2>
+<ul>
+<li>https://code.claude.com/docs/en/settings (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/permissions (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/permission-modes (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/worktrees (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/memory (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/headless (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/agent-sdk/overview (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/model-config (seen 2026-12-31)</li>
+<li>https://platform.claude.com/docs/en/about-claude/models/overview (seen 2026-12-31)</li>
+<li>https://github.com/anthropics/claude-code/releases (v2.1.358, released 2026-12-24; version dates from the releases list)</li>
+<li>https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md (top entries, seen 2026-12-31)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Anything about Antigravity CLI (discovery paths, AGENTS.md support).</li>
+<li>The <code>--strict-mcp-config</code> flag (taken from your own instructions, not found in the pages read).</li>
+<li>Exact publish dates of any docs page; release date of v2.1.211.</li>
+<li>Agent SDK package install names.</li>
+<li>Auto mode <code>soft_deny</code> / <code>hard_deny</code> configuration page.</li>
+<li>What <code>/context</code> breaks down beyond Memory files and totals.</li>
+<li>Classifier accuracy and all model figures (context, output, defaults) are vendor-reported; pricing not cross-checked.</li>
+<li>Tail ends (about 10K to 47K characters) of several long pages were not read.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_01/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_01/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 18:01:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_01.mp3#v3-1798739526</guid>
+      <itunes:duration>21:07</itunes:duration>
+      <itunes:author>Mastery Plan</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_01.mp3?v=1798739526" length="20284019" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 2/8: Antigravity CLI (agy): one layout for two agents</title>
+      <description>What Google's Antigravity CLI is, how it relates to Gemini CLI, where it reads instructions and skills, and how to share one layout with Claude Code.</description>
+      <itunes:summary>What Google's Antigravity CLI is, how it relates to Gemini CLI, where it reads instructions and skills, and how to share one layout with Claude Code.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Mastery Plan, Episode 2: Antigravity CLI (agy) next to Claude Code</h1>
+<h2>Summary</h2>
+<ul>
+<li>Antigravity CLI (<code>agy</code>) is Google's terminal agent, one surface of the wider Antigravity platform, per the official docs.</li>
+<li>Per the official Gemini CLI readme, free and Google AI Pro/Ultra access moved to Antigravity CLI on June 18, 2026; Gemini CLI stays maintained for enterprise Code Assist.</li>
+<li>agy reads AGENTS.md and GEMINI.md, keeps skills in <code>.agents/skills/</code>, and supports MCP, hooks, subagents and Agent Skills.</li>
+<li>Hooks fail open for user and workspace hooks, which differs from a guard you may rely on today.</li>
+<li>The CLI sandbox setting defaults to off outside auto mode; check your mode before trusting it.</li>
+</ul>
+<h2>Exercises (your Mac, personal Google account only)</h2>
+<p>Use your own repos: pke (podcast pipeline), llm_settings (harness), agentshroud (agent security). Finish each exercise with one setup improvement you keep and commit.</p>
+<ol>
+<li>Install in a sandbox first. Download the installer to a file, read it, then run it in a scratch user, VM or container, not your main account.
+<code>curl -fsSL &lt;installer-url-from-the-official-quickstart&gt; -o /tmp/agy-install.sh &amp;&amp; less /tmp/agy-install.sh</code>
+Confirm the binary lands at <code>~/.local/bin/agy</code> and run <code>agy --version</code>. Improvement: note the version and date in your harness notes.</li>
+<li>Sign in with a personal Google account only. Run <code>agy login --status; echo $?</code> (expect 1), then <code>agy login</code>, then <code>agy login --status; echo $?</code> (expect 0). Improvement: add the status check to your tool-doctor script.</li>
+<li>Read-only trial in pke. <code>cd ~/Development/pke &amp;&amp; agy -p &quot;List the instruction files you loaded for this repo. Do not edit anything.&quot;</code> Improvement: record what it loaded.</li>
+<li>Shared skills layout in llm_settings. Create <code>.agents/skills/&lt;name&gt;/SKILL.md</code> (real copy of one skill you use daily), then link it: <code>mkdir -p .claude/skills &amp;&amp; ln -s ../../.agents/skills/&lt;name&gt; .claude/skills/&lt;name&gt;</code> (or mirror with a copy script). In agy run <code>/skills reload</code>. Confirm both tools list and trigger the skill. Improvement: commit the layout plus a one-line check script.</li>
+<li>Instruction check in pke. In each tool ask: &quot;Quote the first line of the project rules you loaded.&quot; Then test: does Claude Code load AGENTS.md, and does agy load CLAUDE.md? Record yes or no for each. Improvement: make the single source of truth explicit (AGENTS.md or CLAUDE.md) and have the other file point to it only if the test passes.</li>
+<li>Hook fail-open proof in llm_settings. Convert one real hook from <code>.claude/settings.json</code> into <code>.agents/hooks.json</code> (event <code>PreToolUse</code>, type <code>command</code>). Make it fail on purpose (non-zero exit, or a missing binary). Run the same action in agy and in Claude Code and write down whether each proceeds. Improvement: add a note or a wrapper so a failing guard is visible.</li>
+<li>Permissions and sandbox in agentshroud. Run <code>/permissions</code>, check the mode, add one deny rule for something that must never run, then confirm it fires. Check whether the sandbox is on (<code>agy --sandbox</code> or <code>agy --mode=auto</code>) and test that a command is really confined. Improvement: commit the deny rule.</li>
+<li>Measure startup context. Fresh session in the same repo in both tools; run <code>/context</code> in agy and use your usual context view in Claude Code. Write the two numbers side by side. Improvement: trim one oversized skill description or instruction block.</li>
+</ol>
+<p>Block 1 exit criterion: one skills and instructions layout that works in both Claude Code and Antigravity CLI.</p>
+<h2>Sources (all seen 2026-12-31 unless noted)</h2>
+<ul>
+<li>https://antigravity.google/docs/getting-started/ (platform, surfaces, nav)</li>
+<li>https://antigravity.google/docs/cli/install (install, auth, login commands, flags)</li>
+<li>https://antigravity.google/docs/business/authentication/ (Workspace, Team, Enterprise, Cloud project; IDE personal only)</li>
+<li>https://antigravity.google/docs/cli/gcli-migration/ (Gemini CLI migration; no date on page)</li>
+<li>https://github.com/google-gemini/gemini-cli (readme notice, June 18, 2026)</li>
+<li>https://antigravity.google/docs/customization-discovery/ (AGENTS.md, GEMINI.md, <code>.agents/</code>, precedence)</li>
+<li>https://antigravity.google/docs/skills/ (SKILL.md, Agent Skills standard)</li>
+<li>https://antigravity.google/docs/subagents/</li>
+<li>https://antigravity.google/docs/mcp/</li>
+<li>https://antigravity.google/docs/hooks/ (six events, fail open)</li>
+<li>https://antigravity.google/docs/permissions/</li>
+<li>https://antigravity.google/docs/sandbox/</li>
+<li>https://antigravity.google/docs/models/</li>
+<li>https://antigravity.google/docs/plans/</li>
+<li>https://antigravity.google/docs/changelog/ (v1.6.7 dated December 31, 2026)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>The macOS/Linux install one-liner and any Homebrew, winget or Chocolatey package names (only third-party pages showed them).</li>
+<li>Prices and numeric rate limits (the plans page gives none; the separate pricing page was not read).</li>
+<li>A real launch date (the changelog's v1.0.0 entry dated January 1, 2026 is empty and conflicts with the June 2026 handover).</li>
+<li>Whether agy reads CLAUDE.md (not documented), and whether Claude Code reads AGENTS.md or follows symlinked skills (no source gathered; test it).</li>
+<li>Second half of the changelog page, the CLI reference page and the headless-mode page were not read.</li>
+<li>Nothing here was run; all statements are per the official docs. Third-party guides were not used.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_02/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_02/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 18:02:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_02.mp3#v3-1798739526</guid>
+      <itunes:duration>22:20</itunes:duration>
+      <itunes:author>Mastery Plan</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_02.mp3?v=1798739526" length="21455976" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 3/8: Agent Skills, hooks and subagents: the harness around the model</title>
+      <description>How skills load on demand, why hooks must exit 2 to block, fail-open versus fail-closed, and when a subagent is worth it.</description>
+      <itunes:summary>How skills load on demand, why hooks must exit 2 to block, fail-open versus fail-closed, and when a subagent is worth it.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Mastery Plan, Episode 3: Agent Skills, Hooks and Subagents, and What Fails Open</h1>
+<h2>Summary</h2>
+<ul>
+<li>A skill is a folder with SKILL.md; only name and description load at startup, the body loads when used, and custom commands are merged into skills.</li>
+<li>MCP loads tools on demand through tool search by default; skills teach workflows, MCP connects live systems (the keep/replace judgment in this episode is the host's opinion, not sourced).</li>
+<li>Hooks: exit 2 blocks, exit 1 and other codes do not, the default is fail-open, and <code>&quot;onFailure&quot;: &quot;block&quot;</code> (v2.1.295) makes command, http and mcp_tool hooks fail closed, except on Stop-type events.</li>
+<li>Subagents run in their own context without your conversation, can be tool-restricted and worktree-isolated, and are a poor fit for iterative, shared-context work.</li>
+<li>Headless runs execute project hooks unless <code>--bare</code> is used, which skips them.</li>
+</ul>
+<h2>Exercises (run on your Mac, in pke, llm_settings and agentshroud)</h2>
+<p>Block 1 tie-in: these produce (a) one skills/instructions layout that works in Claude Code and Antigravity CLI, (b) an audit of every MCP server (keep, replace by CLI plus skill, or drop) with context tokens at session start before and after, and cover knowledge-check points 1 (why the harness matters as much as the model) and 2 (loading tools on demand; when MCP is still right).</p>
+<h3>1. Move a repeated instruction from CLAUDE.md into a skill and measure it</h3>
+<ol>
+<li>In a fresh <code>claude</code> session in pke or llm_settings, run <code>/context</code> and note the total.</li>
+<li>Pick a block that repeats, for example the graph workflow or ticket closeout steps. Create <code>.claude/skills/&lt;name&gt;/SKILL.md</code> with <code>name</code>, a sharp <code>description</code>, and the block as the body (under 500 lines). Add <code>disable-model-invocation: true</code> if it has side effects.</li>
+<li>Delete the block from <code>CLAUDE.md</code>.</li>
+<li>Start a fresh session, run <code>/context</code> again, and note the difference. Run <code>/skill-doctor</code> to see what each skill costs and how often it is used.</li>
+</ol>
+<ul>
+<li>Improvement: keep CLAUDE.md for rules needed every session; move occasional procedures to skills.</li>
+</ul>
+<h3>2. Prove a hook blocks (exit 2) and that exit 1 would not</h3>
+<ol>
+<li>Copy one commit-guard hook script into a scratch worktree (<code>claude --worktree guard-test</code>).</li>
+<li>Make the script <code>exit 1</code> on a bad commit; show the commit still goes through.</li>
+<li>Change it to <code>exit 2</code> with a reason on stderr; show it is blocked.</li>
+<li>Add <code>&quot;onFailure&quot;: &quot;block&quot;</code> to the hook, break the script so it cannot start, and confirm the action is now blocked.</li>
+<li>List which of your guards would have failed open.</li>
+</ol>
+<ul>
+<li>Improvement: add <code>&quot;onFailure&quot;: &quot;block&quot;</code> to every commit guard that is meant as a gate (not effective on Stop, SubagentStop, TaskCompleted, TeammateIdle or background hooks).</li>
+</ul>
+<h3>3. MCP audit</h3>
+<ol>
+<li>List every MCP server in use across pke, llm_settings and agentshroud (<code>claude mcp list</code>, and <code>/mcp</code> in a session).</li>
+<li>For each, run <code>/context</code> at session start and record the total (before).</li>
+<li>Decide keep (live, authenticated system), replace by CLI plus skill, or drop.</li>
+<li>Apply the change, start a fresh session, record the total again (after).</li>
+<li>Note whether tool search is on (default); <code>ENABLE_TOOL_SEARCH=false</code> loads tools up front.</li>
+</ol>
+<ul>
+<li>Improvement: one table in llm_settings with server, decision and before/after tokens.</li>
+</ul>
+<h3>4. One skills layout for both tools</h3>
+<ol>
+<li>Put one skill in <code>.claude/skills/&lt;name&gt;/SKILL.md</code> in llm_settings; keep shared instructions in <code>AGENTS.md</code> imported from <code>CLAUDE.md</code>.</li>
+<li>Open the repo in Antigravity CLI and test by hand whether it finds the skill and the instructions. Record &quot;found&quot; or &quot;not found&quot; as your own observation.</li>
+</ol>
+<ul>
+<li>Improvement: a single documented layout, with the tool-specific adjustments only where your test showed a difference.</li>
+</ul>
+<h3>5. Subagent definition review</h3>
+<ol>
+<li>For each file in <code>.claude/agents/</code> (and <code>~/.claude/agents/</code>), check <code>tools</code>/<code>disallowedTools</code>, that rules the agent must follow are written into the definition (it does not see your conversation), and <code>isolation: worktree</code> if it edits files in parallel.</li>
+<li>For each task you delegate, apply the documented test: verbose and self-contained with a summary back, or needs enforced tool limits; otherwise keep it in the main conversation.</li>
+</ol>
+<ul>
+<li>Improvement: one restated-rules block at the top of each agent definition.</li>
+</ul>
+<h3>6. Unattended jobs and guards</h3>
+<ol>
+<li>For each scheduled <code>claude -p</code> job, record whether it uses <code>--bare</code> (skips hooks) and whether its guards are expected to run.</li>
+<li>Fix any mismatch.</li>
+</ol>
+<h2>Sources (all fetched 2026-12-31; docs pages show no publish date)</h2>
+<ul>
+<li>https://code.claude.com/docs/en/skills (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/slash-commands (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/hooks (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/sub-agents (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/mcp (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/headless (seen 2026-12-31)</li>
+<li>https://code.claude.com/docs/en/permissions (seen 2026-12-31)</li>
+<li>https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills (published 2025-10-16; update note 2025-12-18; seen 2026-12-31)</li>
+<li>https://github.com/anthropics/skills (seen 2026-12-31)</li>
+<li>https://github.com/anthropics/claude-code/releases and https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md (v2.1.295 released 2026-10-08, v2.1.349 2026-12-16, v2.1.353 2026-12-18; seen 2026-12-31)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Anything about Antigravity CLI.</li>
+<li>Exact publish dates of docs pages.</li>
+<li>The Stop hook's repeat-protection field and the general exit-code-2 section of the hooks page (in unread parts).</li>
+<li>What <code>/context</code> breaks down per tool or per skill.</li>
+<li>Agent SDK package install names.</li>
+<li>The MCP-versus-skills comparison: the sources give no direct one; the keep/replace guidance is the host's judgment.</li>
+<li>Classifier accuracy (vendor-reported only).</li>
+<li>About 14K of the sub-agents page and the last ~10K of the skills page were not read.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_03/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_03/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 18:03:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_03.mp3#v3-1798739527</guid>
+      <itunes:duration>20:19</itunes:duration>
+      <itunes:author>Mastery Plan</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_03.mp3?v=1798739527" length="19512465" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 4/8: One instructions layout, and Code Mode: AGENTS.md, CLAUDE.md and loading tools on demand</title>
+      <description>How to share one instructions layout between Claude Code and Antigravity CLI, what Code Mode and tool search change about context, which numbers are vendor-reported, and exercises on your own repos and MCP servers.</description>
+      <itunes:summary>How to share one instructions layout between Claude Code and Antigravity CLI, what Code Mode and tool search change about context, which numbers are vendor-reported, and exercises on your own repos and MCP servers.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Mastery Plan, Episode 4: One Instructions File, and Loading Tools on Demand</h1>
+<h2>Summary</h2>
+<ul>
+<li>AGENTS.md is an open, plain-Markdown format for agent instructions (site: agents.md; stewarded by the Agentic AI Foundation under the Linux Foundation, per the site). Claude Code reads it directly only when no CLAUDE.md exists in or above the working directory (v2.1.277+); otherwise put <code>@AGENTS.md</code> in CLAUDE.md.</li>
+<li>Antigravity CLI reads AGENTS.md and GEMINI.md, cumulatively, from the start folder up to the repository root, with a 24,000-byte per-file and 20,000-token shared budget (per its docs).</li>
+<li>Layering (docs plus host judgment): instructions for every-session facts (target under 200 lines), skills for occasional procedures, hooks for anything that must be enforced.</li>
+<li>Code execution with MCP (Anthropic, 2025-11-04) and Code Mode (Cloudflare, about 2025-09-26) present tools as code so definitions and intermediate results stay out of context; VENDOR-REPORTED example: 150,000 to 2,000 tokens (98.7%).</li>
+<li>Claude Code tool search defers MCP tool definitions by default (names only at start); it addresses definition bloat, not result bloat. When it beats a CLI plus skill is your measurement.</li>
+</ul>
+<h2>Exercises (run on your Mac, in pke, llm_settings and agentshroud)</h2>
+<p>Block 1 tie-in: (a) one skills and instructions layout working in both Claude Code and Antigravity CLI; (b) an audit of every MCP server (keep, replace by CLI plus skill, or drop) with context tokens before and after. Knowledge-check point 1: the harness matters as much as the model. Point 2: load tools on demand, and know when MCP is still right.</p>
+<h3>1. One shared AGENTS.md, imported by CLAUDE.md</h3>
+<ol>
+<li>In llm_settings: <code>claude --version</code> (need 2.1.277 or later for direct AGENTS.md reading).</li>
+<li>Move the shared rules into <code>AGENTS.md</code>. Make <code>CLAUDE.md</code> start with the line <code>@AGENTS.md</code>, then only Claude-specific lines.</li>
+<li>Fresh <code>claude</code> session: ask &quot;quote the first line of AGENTS.md without opening any file&quot;, then run <code>/context</code> and note the total.</li>
+<li>Open the same repo with the Antigravity CLI (<code>agy</code>), ask the same question, and record what it loaded. If you also keep a GEMINI.md, check whether the text appears twice.</li>
+<li>Check any <code>@</code> import you put in AGENTS.md: Antigravity's include syntax is <code>@[label](path)</code>, so test, do not assume.</li>
+</ol>
+<ul>
+<li>Improvement: delete duplicated rule text from every other instruction file; one source of truth.</li>
+</ul>
+<h3>2. Move a procedure from instructions into a skill, and measure</h3>
+<ol>
+<li>In pke, fresh session, <code>/context</code>, note total. Count lines: <code>wc -l CLAUDE.md</code> (target under 200).</li>
+<li>Move one multi-step procedure into <code>.claude/skills/&lt;name&gt;/SKILL.md</code> with a sharp <code>description</code>; leave a one-line pointer.</li>
+<li>Fresh session, <code>/context</code>, note total. Run <code>/doctor prompt-audit</code> (v2.1.283+) and read the findings without applying blindly.</li>
+</ol>
+<ul>
+<li>Improvement: one table of before/after totals in llm_settings.</li>
+</ul>
+<h3>3. MCP audit: CLI plus skill versus server</h3>
+<ol>
+<li><code>claude mcp list</code>; mark servers exposing many tools.</li>
+<li>Pick one with a CLI equivalent (ticket CLI, GitHub CLI, AWS CLI). Record <code>/context</code> total at session start (tool search on, the default).</li>
+<li>Remove the server (<code>claude mcp remove &lt;name&gt;</code>), add a skill telling Claude which CLI commands to run, record the total again.</li>
+<li>Once, run <code>ENABLE_TOOL_SEARCH=false claude</code>, record <code>/context</code>, to see what the default saves.</li>
+</ol>
+<ul>
+<li>Improvement: decide keep, replace or drop for every server; record three numbers per server you test.</li>
+</ul>
+<h3>4. A tiny code-mode style script</h3>
+<ol>
+<li>Pick one repeated task chaining several tools with bulky output (for example open tickets, matched to pull requests, mismatches flagged).</li>
+<li>Write one script that calls your CLIs, filters in code, and prints at most 20 lines. Read-only, with a timeout, credentials only in your shell.</li>
+<li>Run the task once through the script and once with direct tool calls; compare <code>/context</code> totals. Label both as your own measurements.</li>
+</ol>
+<ul>
+<li>Improvement: keep the script in llm_settings with a skill that calls it.</li>
+</ul>
+<h3>5. Does Antigravity find your skills folder?</h3>
+<ol>
+<li>Record one line describing your layout (AGENTS.md shared, CLAUDE.md importing it, skills folder).</li>
+<li>In Antigravity CLI, test whether it finds the same skill. Log found or not found, by your own test.</li>
+</ol>
+<h2>Sources (all seen 2026-12-31)</h2>
+<ul>
+<li>https://agents.md/ (undated; stewardship statement and tool list are the site's own claims)</li>
+<li>https://code.claude.com/docs/en/memory (undated; AGENTS.md section, imports, size guidance, v2.1.277 / v2.1.281 / v2.1.283 notes)</li>
+<li>https://code.claude.com/docs/en/mcp (undated; &quot;Scale with MCP tool search&quot;, <code>ENABLE_TOOL_SEARCH</code>, <code>alwaysLoad</code>)</li>
+<li>https://antigravity.google/docs/rules.md (undated; AGENTS.md, GEMINI.md, CLI rule resolution, size limits, <code>@[label](path)</code> include)</li>
+<li>https://www.anthropic.com/engineering/code-execution-with-mcp (published 2025-11-04)</li>
+<li>https://blog.cloudflare.com/code-mode/ (page structured data 2025-09-26; later modified date not reconciled)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Whether Antigravity CLI finds skills in the same folder as Claude Code; how it treats a Claude-style <code>@</code> import in a shared file.</li>
+<li>Any AGENTS.md versus GEMINI.md precedence rule (only a third-party blog claimed one; not used).</li>
+<li>Which other tools read which file beyond the agents.md site's own list; the contents of the agents.md GitHub repository (not read).</li>
+<li>Methodology behind the 150,000 to 2,000 token example; any independent figure for either vendor; Cloudflare reported no token numbers.</li>
+<li>Exact Cloudflare publication date and current status of its loader beta.</li>
+<li>The comparison of tool search with code execution, and the keep/replace advice: host judgment, no vendor document compares them.</li>
+<li>What <code>/context</code> breaks down per tool or per skill.</li>
+<li>Pages were fetched through a summarizing tool; the memory page was read in full from a saved copy, the MCP page's tool-search section likewise, but the first 100,000 characters of the MCP page were only summarized.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_04/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_04/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 18:04:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_04.mp3#v3-1798741126</guid>
+      <itunes:duration>22:06</itunes:duration>
+      <itunes:author>Mastery Plan</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_04.mp3?v=1798741126" length="21226099" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 5/8: herdr: a runtime for your coding agents, and whether it replaces tmux</title>
+      <description>What herdr is, what its docs say it does, how it compares with tmux, worktrees and Claude Code's own background sessions, and a decision test on your own setup.</description>
+      <itunes:summary>What herdr is, what its docs say it does, how it compares with tmux, worktrees and Claude Code's own background sessions, and a decision test on your own setup.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Mastery Plan, Episode 5: Herdr, and Whether It Replaces tmux for You</h1>
+<h2>Summary</h2>
+<ul>
+<li>Herdr is real and current: an Apache-2.0 open-source &quot;runtime your coding agents live on&quot;, a single Rust binary that works as an agent-aware terminal multiplexer (GitHub organization <code>herdrdev</code>, site herdr.dev; no company or person is named). Latest stable v0.9.5 (2026-10-14); a pre-release preview build dated 2026-12-05.</li>
+<li>Two products share the name: Herdr TUI (the original terminal app) and a newer native desktop app; the site says they do not share agents. This episode's detail is from the TUI docs.</li>
+<li>It labels each pane idle, working or blocked by reading the process and screen (vendor-reported), and its Claude integration edits <code>settings.json</code> in the Claude config directory.</li>
+<li>It documents nothing about git worktrees, telemetry, resource use or socket permissions. Claude Code itself documents worktrees under <code>.claude/worktrees/</code>, background sessions (<code>claude --bg</code>, <code>claude agents</code>) and subagents.</li>
+<li>Decision rule for you: run the exercises in a throwaway user, compare on four criteria, write &quot;replaces tmux&quot; or &quot;does not, because ...&quot;.</li>
+</ul>
+<h2>Exercises (run on your Mac; sandbox = a spare standard macOS user, or a Linux container for the Linux build only)</h2>
+<p>Block 1 tie-in: exit criterion &quot;herdr running my multi-agent workflow, or a written reason it does not replace tmux for me&quot;. Knowledge-check point 1: the harness matters as much as the model.</p>
+<h3>1. Read before you install</h3>
+<ol>
+<li>In the sandbox user, in an empty folder:
+<code>mkdir -p ~/herdr-read &amp;&amp; cd ~/herdr-read</code>
+<code>curl -fsSL https://herdr.dev/install.sh -o install.sh</code>
+<code>curl -fsSL https://herdr.dev/latest.json -o latest.json</code></li>
+<li>Read the script: <code>less install.sh</code>. Confirm it matches the episode: manifest fetch, SHA-256 check, install to <code>~/.local/bin</code> (or <code>HERDR_INSTALL_DIR</code>), no sudo, no profile edits.</li>
+<li>Pick the route: <code>brew install herdr</code>, or download the macOS binary from the GitHub release and compare <code>shasum -a 256 &lt;file&gt;</code> with the value in <code>latest.json</code>. Do not run <code>install.sh</code> until you have read it; running the local copy after reading is fine.</li>
+<li>Note: the checksum comes from the same site as the binary, so it catches corruption, not a compromised site.</li>
+</ol>
+<ul>
+<li>Improvement: write a &quot;read before run&quot; checklist (fetch to file, read, verify checksum, install in sandbox first) in your settings repo and use it for every <code>curl | sh</code> in the plan.</li>
+</ul>
+<h3>2. What the Claude integration changes, and who can reach the socket</h3>
+<ol>
+<li>In the sandbox user, give Claude Code a copy of your settings with secrets removed: <code>cp &lt;settings copy&gt; ~/.claude/settings.json</code>, then <code>cp ~/.claude/settings.json ~/herdr-read/settings.before.json</code>.</li>
+<li><code>herdr integration install claude</code>, then <code>diff ~/herdr-read/settings.before.json ~/.claude/settings.json</code> and <code>ls ~/.claude/hooks/</code>.</li>
+<li><code>herdr integration uninstall claude</code>, then diff again. Record anything left behind.</li>
+<li>Start <code>herdr</code>, then <code>ls -l ~/.config/herdr/</code> and write down the socket file's owner and mode. The docs do not state it.</li>
+</ol>
+<ul>
+<li>Improvement: record the result as a one-line rule (&quot;integration edits X; socket mode Y&quot;) in your harness notes before any install on your main user.</li>
+</ul>
+<h3>3. One real multi-repo task</h3>
+<ol>
+<li>In Herdr, make two panes, one per small throwaway repository (each with at least one commit).</li>
+<li>In each pane: <code>claude --worktree &lt;name&gt;</code>; give each a task that ends in a commit.</li>
+<li>Observe and write down: do your commit guards fire from inside <code>.claude/worktrees/&lt;name&gt;/</code>; does auto mode behave as in tmux; what Herdr shows (idle, working, blocked) when a guard blocks or an approval appears.</li>
+<li>Check the hook path rule from the Claude docs: hooks should read the <code>cwd</code> input field for the worktree path, not <code>${CLAUDE_PROJECT_DIR}</code>.</li>
+</ol>
+<ul>
+<li>Improvement: add a test line to each commit-guard hook that logs <code>cwd</code> once, to prove it sees the worktree.</li>
+</ul>
+<h3>4. Compare against your tmux layout on four criteria</h3>
+<ol>
+<li>Reboot recovery: with sessions running, restart the sandbox session or the machine. Record what returns: layout, shells, agent sessions. For Claude Code run <code>claude agents</code> and note which background sessions show as failed and restartable.</li>
+<li>Notifications: leave a session waiting for approval for five minutes with the pane out of view; record whether and how you were told. Repeat with <code>claude --bg &quot;&lt;small task&gt;&quot;</code> and its terminal notification.</li>
+<li>Resource use: in Activity Monitor or <code>ps -o rss,pcpu,command -p &lt;pid&gt;</code>, record memory and CPU for the Herdr server and client versus your tmux server with the same panes.</li>
+<li>Worktrees and hooks: record any difference from step 3 of exercise 3.</li>
+</ol>
+<ul>
+<li>Improvement: add one notification route for your own sessions that does not need you to watch a pane (Claude Code's terminal notification, or a notification hook), and confirm it reaches you with the screen locked.</li>
+</ul>
+<h3>5. Write the decision</h3>
+<ol>
+<li>In your plan file, write one sentence: &quot;herdr replaces tmux for me&quot; or &quot;it does not, because ...&quot;, then the four measurements from exercise 4.</li>
+<li>If it does not, state whether <code>claude agents</code> plus tmux covers the gap.</li>
+</ol>
+<ul>
+<li>Improvement: date the decision and set a recheck for the next stable release.</li>
+</ul>
+<h2>Sources (all seen 2026-12-31)</h2>
+<ul>
+<li>https://herdr.dev/ (undated; desktop app page, limitations, platforms, Herdr TUI versus app)</li>
+<li>https://herdr.dev/docs (undated; section list: agents, sessions, config, API, plugins)</li>
+<li>https://herdr.dev/tui/docs/agents/ (undated; detection, states, tmux note, limitations)</li>
+<li>https://herdr.dev/tui/docs/integrations/ (undated; what <code>integration install claude</code> writes)</li>
+<li>https://herdr.dev/tui/docs/socket-api/ (undated; socket path, methods)</li>
+<li>https://herdr.dev/install.sh (read, not run; script as of 2026-12-31)</li>
+<li>https://herdr.dev/latest.json (release manifest; version 0.9.5, no date field)</li>
+<li>https://raw.githubusercontent.com/herdrdev/herdr/master/README.md (undated)</li>
+<li>https://github.com/herdrdev/herdr (page and API repository data: Apache-2.0, created 2026-03-27, last push 2026-12-05, not archived)</li>
+<li>GitHub releases API for herdrdev/herdr (v0.9.5 published 2026-10-14; preview build 2026-12-05, pre-release)</li>
+<li>https://code.claude.com/docs/en/worktrees (undated)</li>
+<li>https://code.claude.com/docs/en/agent-view (undated; research preview)</li>
+<li>https://code.claude.com/docs/en/sub-agents (undated)</li>
+<li>https://code.claude.com/docs/en/common-workflows (undated)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Who makes Herdr (only the organization name is given); whether the personal-account repository address seen in search redirects to the organization.</li>
+<li>The license text itself; only the README and GitHub's identifier say Apache-2.0.</li>
+<li>The desktop app's installer (not read); which app resumes agents after a reboot, and how; the exact Claude detection behavior in practice.</li>
+<li>Socket file permissions and any authentication; telemetry; notification delivery; resource use. The security reading of the socket (shell access to every pane, secrets in output, plugins as code) is inference, not the docs.</li>
+<li>Whether Herdr works with Claude Code worktrees, your commit-guard hooks and auto mode: its docs do not mention worktrees.</li>
+<li>tmux's own behavior (no tmux documentation read); Claude Code agent teams (page not read); the last part of the agent-view and sub-agents pages (cut off in fetches).</li>
+<li>Any independent test or benchmark of Herdr; all capability claims are vendor-reported. Pages were fetched through a summarizing tool, so exact wording may differ.</li>
+<li>The comparison and the &quot;Herdr is for interactive hours, not scheduled jobs&quot; view are host judgment.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_05/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_05/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 18:05:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_05.mp3#v3-1798742767</guid>
+      <itunes:duration>20:45</itunes:duration>
+      <itunes:author>Mastery Plan</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_05.mp3?v=1798742767" length="19925410" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 6/8: Your MCP servers and command-line tools: keep, replace or drop</title>
+      <description>An audit of macuse, Artifacts, the Atlassian tools, the AWS tools, GitHub's gh and MCP server and the Easel chart plugin, with the case for CLI plus skill versus MCP.</description>
+      <itunes:summary>An audit of macuse, Artifacts, the Atlassian tools, the AWS tools, GitHub's gh and MCP server and the Easel chart plugin, with the case for CLI plus skill versus MCP.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Mastery Plan, Episode 6: The MCP Audit, Keep, Replace with CLI Plus Skill, or Drop</h1>
+<h2>Summary</h2>
+<ul>
+<li>Claude Code defers MCP tool definitions by default (tool names and server instructions only at session start), so the audit is about credentials, write power, duplicates and unattended jobs as much as tokens.</li>
+<li>Six groups audited from primary docs: Macuse (local macOS MCP server), the built-in Artifacts server, twg CLI vs Atlassian remote MCP server, AWS CLI vs the AWS API MCP server (README says it is superseded by the official AWS MCP Server), gh vs the GitHub MCP server, and the Easel chart plugin (no primary doc found).</li>
+<li>Comparison: MCP deferral, skills loaded by description, hooks; Anthropic's &quot;Code execution with MCP&quot; (2025-11-04) example 150,000 to 2,000 tokens (98.7%) is VENDOR-REPORTED.</li>
+<li>MCP stays right for authenticated live systems (OAuth), remote shared servers, and local capabilities with no CLI; for text from a CLI you trust, a skill is the cheaper default (host judgment).</li>
+<li>Unattended <code>claude -p</code> jobs should name their own servers with <code>--mcp-config</code> and <code>--strict-mcp-config</code> (the rule is from the engineer's own repo instructions, not verified in a vendor doc).</li>
+</ul>
+<h2>Exercises (run on your Mac)</h2>
+<p>Block 1 tie-in: exit criterion &quot;audit of every MCP server (keep, replace by CLI plus skill, or drop) with context tokens before and after&quot;. Knowledge-check point 1: the harness matters as much as the model. Point 2: load tools on demand, and know when MCP is still right.</p>
+<h3>1. Build the MCP audit table</h3>
+<ol>
+<li><code>claude mcp list</code> and copy every server name and status.</li>
+<li>Fresh session, no prompt, run <code>/context</code> and note the total.</li>
+<li>Make a table: server | group | tools | auth method | write tools | tokens at start | verdict.</li>
+<li>Repeat step 2 with <code>ENABLE_TOOL_SEARCH=false claude</code> and note the total (what the default saves). Record the total; the per-server breakdown of <code>/context</code> is not verified.</li>
+</ol>
+<ul>
+<li>Improvement: save the table in your settings repo and date it.</li>
+</ul>
+<h3>2. Decide keep, replace or drop for the six groups</h3>
+<ol>
+<li>For Macuse, Artifacts, Atlassian (twg and MCP), AWS (CLI and MCP), GitHub (gh and MCP), Easel chart plugin: write the verdict and one sentence of reason.</li>
+<li>Use four questions: cost at start; what it can do (write tools); how it authenticates; is there a simpler path.</li>
+<li>Suggested defaults from the episode (host judgment): Macuse keep with deny rules; Artifacts keep; one Atlassian path; deprecated AWS API server drop; GitHub reads to gh; chart plugin undecided until its manifest is read.</li>
+</ol>
+<ul>
+<li>Improvement: one documented path per system.</li>
+</ul>
+<h3>3. Replace one server with CLI plus skill</h3>
+<ol>
+<li><code>/context</code>, note the total with the GitHub MCP server connected.</li>
+<li><code>claude mcp remove &lt;github-server-name&gt;</code>.</li>
+<li>Create <code>.claude/skills/gh-read/SKILL.md</code>: a description that starts with the key use case (&quot;read pull requests, issues and checks with gh&quot;), five exact <code>gh</code> commands using <code>--json</code>, and the rule: never merge or delete without explicit instruction.</li>
+<li>Fresh session, <code>/context</code>, note the total; ask for the status of an open pull request and confirm the skill was used.</li>
+<li>Label both totals as your own measurements.</li>
+</ol>
+<ul>
+<li>Improvement: remove the deprecated AWS API server and any duplicate GitHub or Atlassian server in the same pass.</li>
+</ul>
+<h3>4. Scopes and least privilege</h3>
+<ol>
+<li>For each kept server write: credential, who issued it, scope, where stored.</li>
+<li>GitHub: compare the token to the README's documented minimum scopes (repo, read:packages, read:org); where possible use read-only mode and a narrow toolset.</li>
+<li>AWS: confirm the profile and that its policy does not allow deletes you do not need.</li>
+<li>Atlassian: check which sites you selected at sign-in.</li>
+<li>Macuse: System Settings, Privacy and Security: list apps with Accessibility and Full Disk Access; revoke unused ones. Deny unused Macuse tools in permission rules.</li>
+<li>Where read-only mode exists, switch it on and confirm a write tool is skipped.</li>
+</ol>
+<ul>
+<li>Improvement: one line per server in the audit table naming its scope.</li>
+</ul>
+<h3>5. Unattended jobs name their own servers</h3>
+<ol>
+<li>List launchd jobs and cron lines that run <code>claude -p</code>.</li>
+<li>Each should pass <code>--mcp-config &lt;file&gt;</code> naming only the servers it needs, plus <code>--strict-mcp-config</code>.</li>
+<li>Run one by hand and check no other server connects. Note the documented exception: the built-in claude-artifacts server can still load unless artifacts are turned off.</li>
+</ol>
+<ul>
+<li>Improvement: fix the job's command line, not the global config.</li>
+</ul>
+<h2>Sources (all seen 2026-12-31)</h2>
+<ul>
+<li>https://code.claude.com/docs/en/mcp (undated; tool search, <code>ENABLE_TOOL_SEARCH</code>, scopes, OAuth, <code>claude mcp</code> commands, -p behaviour, security warning)</li>
+<li>https://code.claude.com/docs/en/cli-reference (undated; <code>--mcp-config</code>, <code>--strict-mcp-config</code>, built-in claude-artifacts server)</li>
+<li>https://code.claude.com/docs/en/skills (undated; descriptions load at start, body on invocation, 1,536-character cap)</li>
+<li>https://code.claude.com/docs/en/artifacts (undated; Artifact tool, privacy, limits, connectors, how to disable)</li>
+<li>https://code.claude.com/docs/en/plugins-reference (undated; plugin components, namespacing, name rules)</li>
+<li>https://code.claude.com/docs/en/plugins/mods/reference.md (undated; what a mod is)</li>
+<li>https://www.anthropic.com/engineering/code-execution-with-mcp (published 2025-11-04; 98.7% is vendor-reported)</li>
+<li>https://macuse.app/ and https://macuse.app/docs (undated; permissions, privacy statements)</li>
+<li>https://developer.atlassian.com/platform/teamwork-graph/twg-cli/ (undated)</li>
+<li>https://developer.atlassian.com/cloud/twg-cli/agents/skills/ (undated)</li>
+<li>https://support.atlassian.com/atlassian-rovo-mcp-server/docs/getting-started-with-the-atlassian-remote-mcp-server/ (undated)</li>
+<li>https://github.com/awslabs/mcp/tree/main/src/aws-api-mcp-server (README, undated; supersession notice, security notes, Apache-2.0)</li>
+<li>https://docs.aws.amazon.com/aws-mcp/latest/userguide/mcp-server.html and https://aws.amazon.com/about-aws/whats-new/2026/05/aws-mcp-server/ (seen only as search results, not read in full: GA 2026-05-06, IAM SigV4, AWS CLI 2.32.0 or later)</li>
+<li>https://cli.github.com/manual/ (undated)</li>
+<li>https://github.com/github/github-mcp-server (README, undated; first 100,000 of 146,331 characters read)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Macuse: license terms, whether it is open source, how its access token works (the pages read did not say).</li>
+<li>Built-in claude-artifacts server: individual tool names and token cost (it timed out in the research session).</li>
+<li>twg: beta status (from a search snippet only) and authentication details (guide not read).</li>
+<li>Full tool lists of the Atlassian server and the AWS MCP Server; any token comparison of either with its CLI.</li>
+<li>GitHub MCP README beyond the first 100,000 characters (lockdown mode, dynamic toolsets); the <code>gh</code> manual page said nothing on token scopes.</li>
+<li>Easel chart plugin: no primary documentation found; the statement that it is registered by a plugin named cc-plugin-easel comes from the running session's own server instructions, not a document. How a plugin registers a tool (type declarations on GitHub not read). Not the website easel.sh.</li>
+<li>Methodology behind the 150,000 to 2,000 token example; any independent figure.</li>
+<li>What <code>/context</code> breaks down per server.</li>
+<li>The scheduled-job rule is from the engineer's own repository instructions, not a vendor document.</li>
+<li>All keep/replace/drop verdicts and the &quot;CLI plus skill is the cheaper default&quot; claim are host judgment; no vendor document compares them.</li>
+<li>Pages were fetched through a summarizing tool; the MCP and CLI reference pages were partly read from saved copies, and some figures (for example the AWS GA date) came through search summaries.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_06/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_06/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 18:06:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_06.mp3#v3-1798742767</guid>
+      <itunes:duration>23:05</itunes:duration>
+      <itunes:author>Mastery Plan</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_06.mp3?v=1798742767" length="22161492" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Ep. 7/8: The protocol map: MCP, ACP, AG-UI, A2A and where skills sit</title>
+      <description>What each agent protocol covers and does not, which ones your tools speak, the two things called ACP, and where a security proxy can and cannot sit, with sources and what could not be verified.</description>
+      <itunes:summary>What each agent protocol covers and does not, which ones your tools speak, the two things called ACP, and where a security proxy can and cannot sit, with sources and what could not be verified.</itunes:summary>
+      <content:encoded><![CDATA[<h1>Mastery Plan, Episode 7: The Agent Protocol Map (MCP, ACP, AG-UI, A2A) and Where Skills Sit</h1>
+<h2>Summary</h2>
+<ul>
+<li>MCP (Model Context Protocol) is agent-to-tool: current spec version 2026-07-28, transports stdio and Streamable HTTP, optional OAuth 2.1 (draft) authorization for HTTP only; the spec says tool annotations are untrusted unless from a trusted server.</li>
+<li>ACP is two things: the Agent Client Protocol (editor to coding agent; JSON-RPC over stdio for local agents; stable protocol version 1; Hermes Agent and OpenClaw are on its agent list) and IBM's Agent Communication Protocol, which per the Linux Foundation post (2025-08-29) merged into A2A and is no longer a separate target.</li>
+<li>A2A (Agent2Agent) is agent-to-agent: spec 1.0.0, Linux Foundation project, Agent Card at a well-known path, security schemes declared in the card, optional signed cards.</li>
+<li>AG-UI (Agent-User Interaction) is agent-to-user-interface: created by CopilotKit, MIT, described as 1.0 stable with 31 events; no authentication guidance in the pages read. OpenBot's own pages mention AG-UI and MCP only.</li>
+<li>Skills are not a wire protocol (a folder with SKILL.md); an official MCP extension can serve them. A proxy can stand on HTTP-based MCP, A2A and AG-UI, but not on stdio MCP or local ACP at the network level (host judgment).</li>
+</ul>
+<h2>One-minute map</h2>
+<table>
+<thead>
+<tr>
+  <th>Layer</th>
+  <th>Protocol</th>
+  <th>Maintainer / governance (as stated)</th>
+  <th>Version seen</th>
+  <th>In your tools</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Agent to tool</td>
+  <td>MCP</td>
+  <td>LF Projects series; lead and core maintainers; Apache-2.0</td>
+  <td>2026-07-28 (current)</td>
+  <td>Claude Code: yes (stdio, HTTP, SSE deprecated, WebSocket). Antigravity CLI: yes (stdio, Streamable HTTP only)</td>
+</tr>
+<tr>
+  <td>Editor to agent</td>
+  <td>ACP (Agent Client Protocol)</td>
+  <td>Governance and maintainer files exist, not read; Apache-2.0</td>
+  <td>protocol version 1</td>
+  <td>Hermes Agent and OpenClaw listed as ACP agents; Claude Code not listed by name; Antigravity CLI not confirmed</td>
+</tr>
+<tr>
+  <td>Agent to user interface</td>
+  <td>AG-UI</td>
+  <td>CopilotKit; MIT</td>
+  <td>1.0 (per README)</td>
+  <td>OpenBot (own pages)</td>
+</tr>
+<tr>
+  <td>Agent to agent</td>
+  <td>A2A</td>
+  <td>Linux Foundation; banner says part of the Agentic AI Foundation; Apache-2.0</td>
+  <td>1.0.0</td>
+  <td>Not confirmed in any of your tools</td>
+</tr>
+<tr>
+  <td>Agent to agent (old)</td>
+  <td>IBM Agent Communication Protocol</td>
+  <td>merged into A2A (2025-08-29)</td>
+  <td>n/a</td>
+  <td>n/a</td>
+</tr>
+<tr>
+  <td>Instructions, not wire</td>
+  <td>Agent Skills</td>
+  <td>originally Anthropic, released as open standard</td>
+  <td>n/a</td>
+  <td>Claude Code skills; MCP Skills extension (SEP-2640, Final, host support still being implemented)</td>
+</tr>
+</tbody>
+</table>
+<h2>Exercises (run on your Mac)</h2>
+<p>Block 1 tie-in: knowledge-check point 9 (protocol map: MCP, ACP, AG-UI, A2A and where skills sit) and point 7 (chokepoints a proxy must cover and what cannot be proxied).</p>
+<h3>1. Draw your own protocol map</h3>
+<ol>
+<li><code>claude mcp list</code> and copy every server, transport and status.</li>
+<li><code>agy mcp list</code> and copy the same.</li>
+<li>Read the config files: Claude Code project and user MCP config; Antigravity <code>~/.gemini/config/mcp_config.json</code> and the workspace <code>.agents/mcp_config.json</code>.</li>
+<li>Make a table: tool | protocol | direction | transport | who launches it. Add your editor and the local agents (Hermes, OpenClaw, OpenBot). Mark each cell confirmed or unknown; mark ACP or A2A only if that tool's own documentation says so.</li>
+</ol>
+<ul>
+<li>Improvement: save the table in your settings repo and date it.</li>
+</ul>
+<h3>2. One page: what the proxy can see</h3>
+<ol>
+<li>Rows: MCP over stdio, MCP over HTTP, ACP (local), A2A, AG-UI, skills.</li>
+<li>Columns: network-visible yes/no | what is visible | credentials that pass | what cannot be trusted.</li>
+<li>Fill only from the sources below; write &quot;guess&quot; where you are guessing (episode judgment: stdio and local ACP have no network hop; HTTP-based MCP, A2A and AG-UI do).</li>
+<li>Add the rule: never use a tool's own read-only or destructive annotation as a permission decision (the MCP tools page says annotations are untrusted unless the server is trusted).</li>
+</ol>
+<ul>
+<li>Improvement: put the rule in the proxy's design notes.</li>
+</ul>
+<h3>3. Record one MCP server's auth flow</h3>
+<ol>
+<li>Pick one remote MCP server you use. <code>claude mcp get &lt;name&gt;</code> for its transport and URL.</li>
+<li>In a session run <code>/mcp</code> and note its status. Record: how you signed in, which authorization server issued the token, scopes granted, where the token is stored.</li>
+<li><code>claude mcp logout &lt;name&gt;</code>, confirm <code>/mcp</code> shows it needs authentication, then <code>claude mcp login &lt;name&gt;</code>.</li>
+<li>Compare with the spec flow: 401 with resource metadata, authorization server discovery, client registration, PKCE, resource parameter, Bearer header on every request.</li>
+</ol>
+<ul>
+<li>Improvement: write one line per remote server in the audit table naming issuer, scope and token location.</li>
+</ul>
+<h3>4. Check agent cards and AG-UI endpoints</h3>
+<ol>
+<li>For Hermes, OpenClaw and OpenBot, search each project's own documentation for: agent card, A2A, AG-UI, ACP.</li>
+<li>Record &quot;found (page)&quot; or &quot;not documented&quot; per protocol.</li>
+<li>For anything found, fetch the card or endpoint on your own machine and save the response.</li>
+<li>Do not infer one protocol from another.</li>
+</ol>
+<ul>
+<li>Improvement: add the result as a column in the protocol map before the March proxy work.</li>
+</ul>
+<h2>Sources (all seen 2026-12-31)</h2>
+<ul>
+<li>https://modelcontextprotocol.io/specification/latest (spec overview, security principles)</li>
+<li>https://modelcontextprotocol.io/specification/versioning (current version 2026-07-28)</li>
+<li>https://modelcontextprotocol.io/specification/2026-07-28/basic/transports.md (stdio, Streamable HTTP, header mirroring)</li>
+<li>https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization.md (optional; stdio should use environment; OAuth 2.1 draft, RFC 9728, PKCE, resource parameter, no token passthrough)</li>
+<li>https://modelcontextprotocol.io/specification/2026-07-28/server/tools.md (human in the loop; annotations untrusted; x-mcp-header warning)</li>
+<li>https://modelcontextprotocol.io/community/governance (LF Projects series, maintainers, Apache-2.0)</li>
+<li>https://modelcontextprotocol.io/extensions/skills/overview.md (Skills over MCP, SEP-2640 Final)</li>
+<li>https://agentclientprotocol.com/overview/introduction, /overview/clients, /overview/agents (editors and agents lists, transports)</li>
+<li>https://github.com/agentclientprotocol/agent-client-protocol (protocol version 1, Apache-2.0, SDKs; governance files linked, not read)</li>
+<li>https://hermes-agent.nousresearch.com/docs/user-guide/features/acp (seen only as a search result summary)</li>
+<li>https://docs.openclaw.ai/cli/acp.md (seen only as search results, partly mirrors)</li>
+<li>https://lfaidata.foundation/?p=7689 (2025-08-29: ACP merging with A2A)</li>
+<li>https://research.ibm.com/projects/agent-communication-protocol (banner: ACP now part of A2A)</li>
+<li>https://a2a-protocol.org/latest/ and https://a2a-protocol.org/latest/specification/ (1.0.0, bindings, Agent Card, security schemes, signed cards; first 200,000 of 257,811 characters read)</li>
+<li>https://a2a-protocol.org/latest/topics/a2a-and-mcp/ (A2A and MCP complementary)</li>
+<li>https://github.com/a2aproject/A2A (Linux Foundation, Apache-2.0, Agentic AI Foundation logo)</li>
+<li>https://docs.ag-ui.com/introduction and https://github.com/ag-ui-protocol/ag-ui (CopilotKit, MIT, 1.0, 31 events; adoption claim VENDOR-REPORTED)</li>
+<li>https://open.bot/ and https://raw.githubusercontent.com/CopilotKit/OpenBot/main/README.md (AG-UI, MCP, MIT code, gateway and policy claims VENDOR-REPORTED, local Intelligence setup is a preview)</li>
+<li>https://agentskills.io/home (skills format, progressive disclosure, originated at Anthropic)</li>
+<li>https://code.claude.com/docs/en/mcp (transports, OAuth, login and logout; first 100,000 of 196,000 characters read)</li>
+<li>https://code.claude.com/docs/en/skills (seen for episode 6; descriptions at start, body on invocation)</li>
+<li>https://www.antigravity.google/docs/cli/mcp (agy mcp subcommands, config paths, Streamable HTTP only, OAuth with PKCE; ACP not mentioned in the CLI section)</li>
+</ul>
+<h2>Not verified</h2>
+<ul>
+<li>Who maintains and governs the Agent Client Protocol (maintainer and governance files not read; the introduction names no maintainer).</li>
+<li>Whether Claude Code or Antigravity CLI speaks ACP (Claude Code is not listed by name; the Claude Agent SDK adapter is).</li>
+<li>A2A 1.0.0 release date; the last part of the A2A specification (including Appendix B on MCP, section 13 and section 14.3).</li>
+<li>Whether IBM's ACP repository is archived (only a third-party write-up said so).</li>
+<li>AG-UI 1.0 release date, any governance statement, and any authentication guidance; the adoption claim and the 1.0 &quot;frozen&quot; description are from the project's own README.</li>
+<li>OpenBot launch date and maturity label (only third-party pages gave them); OpenBot's security claims were not tested.</li>
+<li>Whether Hermes, OpenClaw or OpenBot expose an A2A agent card or an AG-UI endpoint.</li>
+<li>Whether Claude Code can act as an MCP server (not in the part of the page read).</li>
+<li>Hermes and OpenClaw ACP details came from search summaries and mirrors, not fetched pages.</li>
+<li>All statements about where a proxy can and cannot stand are host judgment built on the specs; none was tested.</li>
+</ul>
+
+<hr />
+<h3>Episode Resources</h3>
+<ul>
+  <li><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_07/script.html">Full Script</a></li>
+</ul>
+<hr />
+<p><a href="https://idallasjlabs.github.io/pke-podcast/mastery/episode_07/show_notes.html">View full show notes</a></p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 18:07:00 +0000</pubDate>
+      <guid isPermaLink="false">https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_07.mp3#v3-1798743355</guid>
+      <itunes:duration>23:26</itunes:duration>
+      <itunes:author>Mastery Plan</itunes:author>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <enclosure url="https://idallasjlabs.github.io/pke-podcast/mastery/audio/episode_07.mp3?v=1798743355" length="22507143" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
